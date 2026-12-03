@@ -1,0 +1,157 @@
+[
+  {
+    "from": "AGENTS.md",
+    "to": "docs/archive/AGENTS.md",
+    "sha256": "373c305205415a8ecdf23543472db957a934eed385c7b528bb66825740a5a55e"
+  },
+  {
+    "from": "HANDOFF.md",
+    "to": "docs/archive/HANDOFF.md",
+    "sha256": "6445f0ab3e9de33de99d3f9c363630ccbf744bfa14673ab4951d72b064eabdb1"
+  },
+  {
+    "from": "00-制作2交接入口.md",
+    "to": "docs/archive/00-制作2交接入口.md",
+    "sha256": "418cf3331025b27cbd45afa083658d78f4accd7d22d089ea5b90ec894b652ac2"
+  },
+  {
+    "from": "00-制作3交接入口.md",
+    "to": "docs/archive/00-制作3交接入口.md",
+    "sha256": "ceeb23020b4e6b5990be864f7d8f1b5a76c04e4b3de7ffa559d507a025edcc1a"
+  },
+  {
+    "from": "PC-README-v025.txt",
+    "to": "docs/archive/PC-README-v025.txt",
+    "sha256": "dee3cb3ba76f6160ec6e724c51dd4e5330d9bd8f1d61bf4da4656fa0502bf215"
+  },
+  {
+    "from": "PC-README-v026.txt",
+    "to": "docs/archive/PC-README-v026.txt",
+    "sha256": "7eaa4e3ff0c9664d405a3b0fd46a6dd76fc54b1f5a0d0c5b2c2269076bb7ac98"
+  },
+  {
+    "from": "PC-README-v027.txt",
+    "to": "docs/archive/PC-README-v027.txt",
+    "sha256": "f91ebdf4553f9b21c1acacdfe0404e3812ce07d19a9c7c046551cad80d7f759c"
+  },
+  {
+    "from": "PC-README-v029.txt",
+    "to": "docs/archive/PC-README-v029.txt",
+    "sha256": "2e0c9ab0e08d9a7ff4b3aca966f5afe8c2ba1ada5ee53b7d28aff61abdb64287"
+  },
+  {
+    "from": "docs/HANDOFF-v006-2026-11-21.md",
+    "to": "docs/archive/docs/HANDOFF-v006-2026-11-21.md",
+    "sha256": "b02ecbc7ea509b3b6c7d19dc048e55920cbce3ec23306289f7732beff4081c79"
+  },
+  {
+    "from": "docs/HANDOFF-v007-2026-11-21.md",
+    "to": "docs/archive/docs/HANDOFF-v007-2026-11-21.md",
+    "sha256": "80da72e2ba504c2cb355f8ba66651cf72827b8f0dd9c58e39bb728010f36f878"
+  },
+  {
+    "from": "docs/HANDOFF-v008-2026-11-21.md",
+    "to": "docs/archive/docs/HANDOFF-v008-2026-11-21.md",
+    "sha256": "5966dfa083e92b6fd6c2095c071dcfcf77e24fb6bc1f1e04380632655b36585d"
+  },
+  {
+    "from": "docs/HANDOFF-v008-WIP-2026-11-21.md",
+    "to": "docs/archive/docs/HANDOFF-v008-WIP-2026-11-21.md",
+    "sha256": "832fda3c0bd0a0cb13d87819536cbe244ce01d1dfc8b6b6eb72296a2d0e2d78c"
+  },
+  {
+    "from": "docs/HANDOFF-v009-2026-11-21.md",
+    "to": "docs/archive/docs/HANDOFF-v009-2026-11-21.md",
+    "sha256": "221888006ef2185af74ba99639ead7f297b6643a6a42d617dcf107cd0566e7d9"
+  },
+  {
+    "from": "docs/HANDOFF-v010-2026-11-21.md",
+    "to": "docs/archive/docs/HANDOFF-v010-2026-11-21.md",
+    "sha256": "7b581f4b3fa7802174f382e755ee7b0a35406d51c30176230cf35e4a1a74e6bd"
+  },
+  {
+    "from": "docs/HANDOFF-v011-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v011-2026-11-22.md",
+    "sha256": "913e17392d4f51eaa9be418c22b3212fdf6b650e023914bc2747b0ea1b446e44"
+  },
+  {
+    "from": "docs/HANDOFF-v011-WIP-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v011-WIP-2026-11-22.md",
+    "sha256": "f8cac711a73cce4c3a41da9af60246a4d2a87fae86ff0771b94862db35197c86"
+  },
+  {
+    "from": "docs/HANDOFF-v012-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v012-2026-11-22.md",
+    "sha256": "82bb6753a63d4d739926013fc19d453fc248fbe32a8917f4d0af8ec451df8399"
+  },
+  {
+    "from": "docs/HANDOFF-v013-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v013-2026-11-22.md",
+    "sha256": "f27a6ce5be0777e02284e0c7e980f02eca03468d116a6397a45fd47930789484"
+  },
+  {
+    "from": "docs/HANDOFF-v014-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v014-2026-11-22.md",
+    "sha256": "f79e2dc22c7bdd9618001983d73199b5734258aa1ac1ea24da66c4866a178456"
+  },
+  {
+    "from": "docs/HANDOFF-v015-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v015-2026-11-22.md",
+    "sha256": "956712f90771f65f2ca685813bf1f71fa192fd7d4f5fe40ff2357259f62c4aef"
+  },
+  {
+    "from": "docs/HANDOFF-v016-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v016-2026-11-22.md",
+    "sha256": "f5cf12edc86db701da27e2a20ac30b58acef97aff63722dd535e6bcc521452df"
+  },
+  {
+    "from": "docs/HANDOFF-v017-WIP-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v017-WIP-2026-11-22.md",
+    "sha256": "95f730161010cd43edf747df941a07dfdb764c026b1fa4268e7d3afec913e4bf"
+  },
+  {
+    "from": "docs/HANDOFF-v018-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v018-2026-11-22.md",
+    "sha256": "eccefdd3b907c7f6ee877f8fd371ac242c79a98e16f12db83e94c6b12ca83be6"
+  },
+  {
+    "from": "docs/HANDOFF-v019-2026-11-22.md",
+    "to": "docs/archive/docs/HANDOFF-v019-2026-11-22.md",
+    "sha256": "a0914c348f999c56f8f26ba48452c68d62a7bb0d90313c1b61208b2ba00b84df"
+  },
+  {
+    "from": "docs/HANDOFF-v020-2026-11-23.md",
+    "to": "docs/archive/docs/HANDOFF-v020-2026-11-23.md",
+    "sha256": "32766b8b0db529def7dca29a2257c7822fa7d871201e9738d023fbd18df2c59d"
+  },
+  {
+    "from": "docs/HANDOFF-v021-2026-11-23.md",
+    "to": "docs/archive/docs/HANDOFF-v021-2026-11-23.md",
+    "sha256": "0a113a328ec100f14fd65220bf8436db28f5ddb982b857ceff880e169773b94c"
+  },
+  {
+    "from": "docs/HANDOFF-v022-mobile-2026-11-23.md",
+    "to": "docs/archive/docs/HANDOFF-v022-mobile-2026-11-23.md",
+    "sha256": "a83ac738c27818033a49634badb525aa0b022abc2f89647e363de2ee281f5491"
+  },
+  {
+    "from": "docs/HANDOFF-v023-mobile-2026-11-23.md",
+    "to": "docs/archive/docs/HANDOFF-v023-mobile-2026-11-23.md",
+    "sha256": "943e02e054c5013201bab5f98560ecab1463107f623330d632b2e142b433a6ae"
+  },
+  {
+    "from": "docs/HANDOFF-v024-video-day01-2026-11-23.md",
+    "to": "docs/archive/docs/HANDOFF-v024-video-day01-2026-11-23.md",
+    "sha256": "86f6a5e5faecf9cb14f497f729d43c66d6a2d3f3ba433f8cf5bec357e79d75d5"
+  },
+  {
+    "from": "docs/HANDOFF-八关完整版制作2-2026-12-03.md",
+    "to": "docs/archive/docs/HANDOFF-八关完整版制作2-2026-12-03.md",
+    "sha256": "ea0bded1ed85c014831fc4d98d541e2d8b929175e3f43087f795908f44a1cf87"
+  },
+  {
+    "from": "docs/HANDOFF-八关完整版制作3-2026-12-03.md",
+    "to": "docs/archive/docs/HANDOFF-八关完整版制作3-2026-12-03.md",
+    "sha256": "9630002c8f20313fbb2391e1db92316546bca6cc23d63a520f0c6e9c24138a0b"
+  }
+]
