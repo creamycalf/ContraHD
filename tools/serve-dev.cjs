@@ -12,7 +12,8 @@ function createDevServer(root=path.resolve(__dirname,'..')){
   let file;
   try{
    let url=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
-   if(url==='/'||url==='/pc-app'||url==='/pc-app/')url='/pc-app/preview-v088.html';
+   if(url==='/'||url==='/pc-app'){res.writeHead(302,{Location:'/pc-app/','Cache-Control':'no-store'});return res.end();}
+   if(url==='/pc-app/')url='/pc-app/preview-v092.html';
    if(url==='/local-game.nes')file=rom;
    else{
     if(!/^\/(pc-app|playtest|art)\//.test(url)||url.split('/').some(p=>p.startsWith('.')||p.includes('\\')))return end(403,'Not available');

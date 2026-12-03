@@ -1,0 +1,11 @@
+{
+  "pc-app/live-projectiles-v092.js": "42589cdc5737442ef4807ea3bd273c943808624b1d84ab5f4d4912e8945b8f2d",
+  "pc-app/live-world-v092.js": "4fedce0dfa6298b1756748cce4c30a077b026076f9eebce3cce3255490dfe6e6",
+  "pc-app/preview-v092.html": "93d415bd381012f1b6fbd0e6e0bf8b4206835341c564b8f17644b72a104f032b",
+  "tools/check-live-projectiles-v092.cjs": "974fb9410b84d0f2aa3310dba751233d0fe6ed4b1a31aeb6b4d550a193d2dc80",
+  "tools/check-live-weapons-v092.cjs": "25f1de805f20112cd9b17454bc6f858a2310278a548713c7d0d6c59297c7b111",
+  "tools/check-live-runtime-v092.cjs": "9287d0559f80679e32310efddd4ec0d625c1cb12af124654c33b966d8be4ed95",
+  "tools/serve-dev.cjs": "404a210636b4ab7644ca0b7c73a6e08665fd4d5ccf150d0387cbcaf1d7ce750c",
+  "tools/check-dev-server-v091.cjs": "41e25857c88d154689dac0d0789f3d77a38cd5a7f8b75f14f2925ecc889810ed",
+  "package.json": "15e595628c12199497af3b98c2c3987ca6b51bd1bc4f42fa371c8c724e515c61"
+}

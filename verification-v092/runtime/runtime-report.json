@@ -1,0 +1,19 @@
+{
+  "scope": "Actual development entry, live native firing and widened projectile lifetime; not full campaign acceptance.",
+  "live": {
+    "stats": {
+      "calls": 121,
+      "extended": 57,
+      "queries": 0,
+      "retired": 1
+    },
+    "drawn": 5,
+    "missing": [],
+    "restored": true,
+    "readOnly": true,
+    "saved": true,
+    "ms": 7838.200000047684,
+    "gl": 0
+  },
+  "passed": true
+}

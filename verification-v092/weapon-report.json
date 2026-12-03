@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "cases": 300,
+  "pairedNativeSteps": 3600,
+  "weapons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "locations": [
+    0,
+    1,
+    128
+  ],
+  "pendingCallRestore": true,
+  "worldSolidCollision": {
+    "query": {
+      "x": 400,
+      "y": 120
+    },
+    "routine": 2,
+    "timer": 6
+  },
+  "targets": [
+    "source",
+    "Chrome61/Safari15"
+  ],
+  "apkBuilt": false,
+  "deviceTested": false
+}

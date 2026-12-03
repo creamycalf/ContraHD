@@ -1,0 +1,70 @@
+{
+  "scope": "Live CPU projectile ownership; native-width route parity and widened lifetime. Not full widescreen campaign acceptance.",
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "calls": 9498,
+      "differences": []
+    },
+    {
+      "stage": 2,
+      "frames": 4695,
+      "calls": 21311,
+      "differences": []
+    },
+    {
+      "stage": 3,
+      "frames": 5489,
+      "calls": 36466,
+      "differences": []
+    },
+    {
+      "stage": 4,
+      "frames": 6120,
+      "calls": 36270,
+      "differences": []
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "calls": 24583,
+      "differences": []
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "calls": 12882,
+      "differences": []
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "calls": 36709,
+      "differences": []
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "calls": 10307,
+      "differences": []
+    }
+  ],
+  "deliveryReady": false,
+  "world": {
+    "cross255": true,
+    "slotReserved": true,
+    "wrappedSpriteSuppressed": true,
+    "cameraReentry": true,
+    "snapshotRoundTrip": true,
+    "invalidRestoreAtomic": true,
+    "wideRetirement": true,
+    "stats": {
+      "calls": 44,
+      "extended": 42,
+      "queries": 0,
+      "retired": 1
+    }
+  },
+  "passed": true
+}
