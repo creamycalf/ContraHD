@@ -1,0 +1,10 @@
+{
+  "status": "否定",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Use the attached exact animation-frame reference to make four high-definition2.5D game sprite candidates in an even2x2 grid, transparent alpha background. Same frame in all four: shirtless muscular man, red headband, blue pants, black boots, side profile facing right; rifle held nearly vertically up, front knee raised with lower leg angled down, other boot tucked behind, matching this specific running/jumping stride exactly. Preserve exact reference rifle angle and muzzle anchor, arm placement, torso proportions, leg spacing and both foot anchors. Do not substitute a standing pose. Entire gun and boots fully visible with broad transparent margins in every quadrant. No text, borders, ground, shadows on a ground plane, extra anatomy or props. Same character identity/color palette, realistic polished shading and new native fine detail instead of pixel enlargement. Four subtle finish variations. Maximum native resolution target2048 square.",
+  "reference": "player-5-reference.png",
+  "index": 31,
+  "reason": "Visible halo artifacts and insufficient gun margin. Not installed."
+}

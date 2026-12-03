@@ -1,0 +1,236 @@
+[
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 80,
+    "config": 1,
+    "index": "base-player/0",
+    "native": [
+      19,
+      45
+    ],
+    "crop": [
+      107,
+      62,
+      100,
+      212
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 4.711111111111111,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 81,
+    "config": 1,
+    "index": "base-player/1",
+    "native": [
+      18,
+      40
+    ],
+    "crop": [
+      415.5,
+      67,
+      95,
+      207
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.175,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 82,
+    "config": 1,
+    "index": "base-player/2",
+    "native": [
+      20,
+      41
+    ],
+    "crop": [
+      721,
+      67,
+      128,
+      198
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 4.829268292682927,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 83,
+    "config": 1,
+    "index": "base-player/3",
+    "native": [
+      16,
+      43
+    ],
+    "crop": [
+      1058.5,
+      64,
+      74,
+      210
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 4.625,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 84,
+    "config": 1,
+    "index": "base-player/4",
+    "native": [
+      24,
+      32
+    ],
+    "crop": [
+      96,
+      388.5,
+      127,
+      169
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.28125,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 85,
+    "config": 1,
+    "index": "base-player/5",
+    "native": [
+      24,
+      45
+    ],
+    "crop": [
+      398.5,
+      355.5,
+      132,
+      234
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.2,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 86,
+    "config": 1,
+    "index": "base-player/6",
+    "native": [
+      24,
+      22
+    ],
+    "crop": [
+      717,
+      406.5,
+      135,
+      134
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.625,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 87,
+    "config": 1,
+    "index": "base-player/7",
+    "native": [
+      19,
+      40
+    ],
+    "crop": [
+      1045.5,
+      363.5,
+      99,
+      228
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.2105263157894735,
+    "passed": false
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 88,
+    "config": 1,
+    "index": "base-player/8",
+    "native": [
+      19,
+      39
+    ],
+    "crop": [
+      92,
+      682,
+      104,
+      217
+    ],
+    "image": {
+      "source": "/art/v018-worlds/base-player.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.473684210526316,
+    "passed": false
+  }
+]

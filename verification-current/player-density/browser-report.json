@@ -53,7 +53,8 @@
   },
   "probe": {
     "proof": null,
-    "pose": null
+    "pose": null,
+    "byIndex": {}
   },
   "toggle": {
     "original": true,

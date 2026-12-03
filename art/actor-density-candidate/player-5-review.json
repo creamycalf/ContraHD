@@ -1,0 +1,42 @@
+[
+  {
+    "candidate": 0,
+    "status": "候选",
+    "pixels": [
+      218,
+      499
+    ],
+    "density": 13.625,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 1,
+    "status": "候选",
+    "pixels": [
+      219,
+      499
+    ],
+    "density": 13.6875,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 2,
+    "status": "候选",
+    "pixels": [
+      218,
+      499
+    ],
+    "density": 13.625,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 3,
+    "status": "候选",
+    "pixels": [
+      218,
+      499
+    ],
+    "density": 13.625,
+    "boundaryTouched": false
+  }
+]

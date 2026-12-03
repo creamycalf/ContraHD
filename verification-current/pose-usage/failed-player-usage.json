@@ -1,0 +1,553 @@
+[
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/soldiers-fixed-0.png",
+    "index": "soldiers-0/8",
+    "density": 5.8125,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/soldiers-fixed-0.png",
+    "index": "soldiers-0/11",
+    "density": 5.541666666666667,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/soldiers-fixed-0.png",
+    "index": "soldiers-0/15",
+    "density": 5.857142857142857,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/base-hall-clean-0.png",
+    "index": "base-hall-0/2",
+    "density": 5.933333333333334,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/base-hall-clean-0.png",
+    "index": "base-hall-0/9",
+    "density": 5.818181818181818,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/base-hall-clean-0.png",
+    "index": "base-hall-0/15",
+    "density": 5.5,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/base2-boss-0.png",
+    "index": "base2-boss-0/11",
+    "density": 5.739130434782608,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "index": "energy-boss-0/0",
+    "density": 4.225806451612903,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "index": "energy-boss-0/1",
+    "density": 4.269230769230769,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "index": "energy-boss-0/2",
+    "density": 4.095238095238095,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "index": "energy-boss-0/3",
+    "density": 5.545454545454546,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "index": "energy-boss-0/4",
+    "density": 5.818181818181818,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "index": "energy-boss-0/5",
+    "density": 4.333333333333333,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/campaign-details.png",
+    "index": "campaign-details/12",
+    "density": 4.6875,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/cold-heat-hazards.png",
+    "index": "cold-heat-hazards/7",
+    "density": 5.25,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/base1-boss-0.png",
+    "index": "base1-boss-0/6",
+    "density": 5.5,
+    "observed": []
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/base1-boss-0.png",
+    "index": "base1-boss-0/14",
+    "density": 5.297872340425532,
+    "observed": []
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": "stage1-player/17",
+    "density": 5.688888888888889,
+    "observed": []
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": "stage1-player/18",
+    "density": 5.681818181818182,
+    "observed": []
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": "stage1-player/21",
+    "density": 5.828571428571428,
+    "observed": []
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": "stage1-player/23",
+    "density": 5.885714285714286,
+    "observed": [
+      {
+        "stage": 1,
+        "frames": 19
+      }
+    ]
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": "stage1-player/25",
+    "density": 5.875,
+    "observed": []
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": "stage1-player/27",
+    "density": 5.533333333333333,
+    "observed": []
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": "stage1-player/33",
+    "density": 5.956521739130435,
+    "observed": []
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": "stage1-player/35",
+    "density": 5.75,
+    "observed": []
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/0",
+    "density": 4.711111111111111,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 1338
+      },
+      {
+        "stage": 4,
+        "frames": 1701
+      }
+    ]
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/1",
+    "density": 5.175,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 73
+      },
+      {
+        "stage": 4,
+        "frames": 149
+      }
+    ]
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/2",
+    "density": 4.829268292682927,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 72
+      },
+      {
+        "stage": 4,
+        "frames": 137
+      }
+    ]
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/3",
+    "density": 4.625,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 68
+      },
+      {
+        "stage": 4,
+        "frames": 124
+      }
+    ]
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/4",
+    "density": 5.28125,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 17
+      },
+      {
+        "stage": 4,
+        "frames": 78
+      }
+    ]
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/5",
+    "density": 5.2,
+    "observed": []
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/6",
+    "density": 5.625,
+    "observed": []
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/7",
+    "density": 5.2105263157894735,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 235
+      },
+      {
+        "stage": 4,
+        "frames": 376
+      }
+    ]
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "index": "base-player/8",
+    "density": 5.473684210526316,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 439
+      },
+      {
+        "stage": 4,
+        "frames": 703
+      }
+    ]
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": 11,
+    "density": 5.6,
+    "observed": []
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": 21,
+    "density": 5.956521739130435,
+    "observed": []
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": 23,
+    "density": 5.75,
+    "observed": []
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 4,
+    "density": 5.688888888888889,
+    "observed": [
+      {
+        "stage": 3,
+        "frames": 285
+      },
+      {
+        "stage": 5,
+        "frames": 27
+      }
+    ]
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 5,
+    "density": 5.681818181818182,
+    "observed": [
+      {
+        "stage": 3,
+        "frames": 296
+      },
+      {
+        "stage": 5,
+        "frames": 112
+      },
+      {
+        "stage": 7,
+        "frames": 2
+      }
+    ]
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 8,
+    "density": 5.857142857142857,
+    "observed": [
+      {
+        "stage": 3,
+        "frames": 67
+      },
+      {
+        "stage": 5,
+        "frames": 185
+      },
+      {
+        "stage": 6,
+        "frames": 8
+      },
+      {
+        "stage": 8,
+        "frames": 4
+      }
+    ]
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 9,
+    "density": 5.970588235294118,
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 2
+      },
+      {
+        "stage": 3,
+        "frames": 136
+      },
+      {
+        "stage": 4,
+        "frames": 1
+      },
+      {
+        "stage": 5,
+        "frames": 49
+      },
+      {
+        "stage": 6,
+        "frames": 13
+      },
+      {
+        "stage": 7,
+        "frames": 33
+      },
+      {
+        "stage": 8,
+        "frames": 4
+      }
+    ]
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 14,
+    "density": 5.914285714285715,
+    "observed": [
+      {
+        "stage": 5,
+        "frames": 107
+      },
+      {
+        "stage": 7,
+        "frames": 4
+      }
+    ]
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 31,
+    "density": 5.9375,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 0,
+    "density": 5,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 1,
+    "density": 4.903225806451613,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 2,
+    "density": 4.9375,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 3,
+    "density": 5,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 4,
+    "density": 4.9375,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 5,
+    "density": 5.166666666666667,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 6,
+    "density": 5.035714285714286,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 7,
+    "density": 4.65625,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 8,
+    "density": 4.96875,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 9,
+    "density": 5.096774193548387,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 10,
+    "density": 4.894736842105263,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 11,
+    "density": 4.928571428571429,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 12,
+    "density": 5.142857142857143,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 13,
+    "density": 5,
+    "observed": []
+  },
+  {
+    "pool": "early-enemy",
+    "source": "v009-faithful/enemy-source-poses-v009.png",
+    "index": 14,
+    "density": 4.8125,
+    "observed": []
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 2,
+  "candidates": 4,
+  "prompt": "Create a CLEAN CUTOUT sprite sheet: four exact pose refinement candidates of the attached reference,2x2 grid, isolated on genuinely empty alpha. Each sprite only contains solid character and rifle pixels, with crisp antialiased edge transitioning directly to alpha0. ABSOLUTELY NO aura, glow, bloom, fringe, gray haze, colored edge lighting, smoke, shadow behind body, checkerboard or background pixels. Same identity and precise reference pose in all four: shirtless muscular male, red headband, blue combat pants, black boots, facing right, rifle nearly straight upward, front knee raised, rear boot tucked behind in this specific animation stride. Match gun muzzle angle, elbows, feet and proportions exactly. Make each entire sprite only75 percent of its quadrant height, centered with broad empty transparent margins; rifle tip and boots completely inside. Neutral studio diffuse light, realistic polished2.5D game style, fine native detail. Four subtle finish variations with NO lighting halos. No text no borders no ground. Max native resolution target2048 square.",
+  "reference": "player-5-reference.png",
+  "source": "v010-complete/player-ground-0.png",
+  "index": 31,
+  "method": "Final allowed round; clean cutout, no scaling, native16x34 target retained. Runtime appearance must be observed before acceptance."
+}

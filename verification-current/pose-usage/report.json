@@ -1,0 +1,1208 @@
+{
+  "scope": "Observed player crop sources in eight isolated native controller routes. This is crop usage, not campaign or widescreen acceptance.",
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/6",
+          "frames": 538,
+          "firstFrame": 3
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/7",
+          "frames": 536,
+          "firstFrame": 9
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/0",
+          "frames": 348,
+          "firstFrame": 35
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/2",
+          "frames": 574,
+          "firstFrame": 43
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/3",
+          "frames": 292,
+          "firstFrame": 51
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/4",
+          "frames": 404,
+          "firstFrame": 59
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/5",
+          "frames": 229,
+          "firstFrame": 75
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/1",
+          "frames": 373,
+          "firstFrame": 127
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/14",
+          "frames": 152,
+          "firstFrame": 131
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/16",
+          "frames": 132,
+          "firstFrame": 139
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": "stage1-player/48",
+          "frames": 12,
+          "firstFrame": 153
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/24",
+          "frames": 15,
+          "firstFrame": 214
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/20",
+          "frames": 2,
+          "firstFrame": 625
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/23",
+          "frames": 19,
+          "firstFrame": 1558
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/19",
+          "frames": 2,
+          "firstFrame": 2736
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/11",
+          "frames": 3,
+          "firstFrame": 3180
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "frames": 4695,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 105,
+          "firstFrame": 708
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 100,
+          "firstFrame": 714
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 117,
+          "firstFrame": 718
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 123,
+          "firstFrame": 724
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/0",
+          "frames": 1338,
+          "firstFrame": 740
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/8",
+          "frames": 439,
+          "firstFrame": 1058
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/7",
+          "frames": 235,
+          "firstFrame": 1069
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/1",
+          "frames": 73,
+          "firstFrame": 1277
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/2",
+          "frames": 72,
+          "firstFrame": 1300
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/3",
+          "frames": 68,
+          "firstFrame": 1308
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/4",
+          "frames": 17,
+          "firstFrame": 1454
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 6,
+          "firstFrame": 3131
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 2,
+          "firstFrame": 3139
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 1,
+          "firstFrame": 3170
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 3,
+          "firstFrame": 3172
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 4,
+          "firstFrame": 3173
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 5,
+          "firstFrame": 3180
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 1,
+          "firstFrame": 3181
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 8,
+          "firstFrame": 3246
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 40,
+          "firstFrame": 3254
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 19,
+          "firstFrame": 3262
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 16,
+          "firstFrame": 3500
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 16,
+          "firstFrame": 3524
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 15,
+          "firstFrame": 3540
+        },
+        {
+          "source": "v011-campaign/mechanism-supplement-clean.png",
+          "index": "mechanism-supplement/0",
+          "frames": 194,
+          "firstFrame": 3595
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "frames": 5489,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 559,
+          "firstFrame": 706
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 537,
+          "firstFrame": 712
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 589,
+          "firstFrame": 716
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 615,
+          "firstFrame": 722
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 136,
+          "firstFrame": 744
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 59,
+          "firstFrame": 750
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 75,
+          "firstFrame": 752
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 67,
+          "firstFrame": 760
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 70,
+          "firstFrame": 800
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 58,
+          "firstFrame": 808
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 170,
+          "firstFrame": 859
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 179,
+          "firstFrame": 862
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 60,
+          "firstFrame": 2160
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 4,
+          "frames": 285,
+          "firstFrame": 2276
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 5,
+          "frames": 296,
+          "firstFrame": 2281
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 1,
+          "firstFrame": 4490
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "frames": 6120,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 177,
+          "firstFrame": 698
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 172,
+          "firstFrame": 702
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 210,
+          "firstFrame": 708
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 223,
+          "firstFrame": 712
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/0",
+          "frames": 1701,
+          "firstFrame": 728
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/8",
+          "frames": 703,
+          "firstFrame": 911
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/7",
+          "frames": 376,
+          "firstFrame": 922
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/1",
+          "frames": 149,
+          "firstFrame": 1150
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/2",
+          "frames": 137,
+          "firstFrame": 1158
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/3",
+          "frames": 124,
+          "firstFrame": 1166
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/4",
+          "frames": 78,
+          "firstFrame": 1168
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 26,
+          "firstFrame": 2533
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 12,
+          "firstFrame": 4504
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 1,
+          "firstFrame": 4509
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 6,
+          "firstFrame": 4513
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 9,
+          "firstFrame": 4515
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 11,
+          "firstFrame": 4521
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 11,
+          "firstFrame": 4531
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 2,
+          "firstFrame": 4542
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 4,
+          "firstFrame": 4547
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 38,
+          "firstFrame": 4878
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 16,
+          "firstFrame": 4886
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 16,
+          "firstFrame": 4894
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 16,
+          "firstFrame": 4910
+        },
+        {
+          "source": "v011-campaign/mechanism-supplement-clean.png",
+          "index": "mechanism-supplement/0",
+          "frames": 194,
+          "firstFrame": 4980
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 500,
+          "firstFrame": 725
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 478,
+          "firstFrame": 729
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 501,
+          "firstFrame": 735
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 534,
+          "firstFrame": 739
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 317,
+          "firstFrame": 761
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 379,
+          "firstFrame": 763
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 608,
+          "firstFrame": 771
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 347,
+          "firstFrame": 779
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 342,
+          "firstFrame": 787
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 261,
+          "firstFrame": 803
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 45,
+          "firstFrame": 835
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 14,
+          "frames": 107,
+          "firstFrame": 839
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 87,
+          "firstFrame": 841
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 60,
+          "firstFrame": 843
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 102,
+          "firstFrame": 845
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 141,
+          "firstFrame": 874
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 98,
+          "firstFrame": 884
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 15,
+          "frames": 87,
+          "firstFrame": 1278
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 2,
+          "frames": 90,
+          "firstFrame": 1286
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 204,
+          "firstFrame": 1300
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 191,
+          "firstFrame": 1302
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 185,
+          "firstFrame": 1310
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 123,
+          "firstFrame": 1491
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 77,
+          "firstFrame": 1678
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 3,
+          "frames": 35,
+          "firstFrame": 1683
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 63,
+          "firstFrame": 2855
+        },
+        {
+          "source": "v010-complete/player-special-fixed-0.png",
+          "index": 10,
+          "frames": 8,
+          "firstFrame": 2973
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 49,
+          "firstFrame": 3045
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 42,
+          "firstFrame": 3419
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 4,
+          "frames": 27,
+          "firstFrame": 6147
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 5,
+          "frames": 112,
+          "firstFrame": 6149
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 210,
+          "firstFrame": 548
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 217,
+          "firstFrame": 552
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 221,
+          "firstFrame": 558
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 238,
+          "firstFrame": 562
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 342,
+          "firstFrame": 596
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 596,
+          "firstFrame": 604
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 313,
+          "firstFrame": 612
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 486,
+          "firstFrame": 620
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 264,
+          "firstFrame": 636
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 386,
+          "firstFrame": 772
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 91,
+          "firstFrame": 878
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 95,
+          "firstFrame": 880
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 85,
+          "firstFrame": 882
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 238,
+          "firstFrame": 1072
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 89,
+          "firstFrame": 1076
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 10,
+          "firstFrame": 1082
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 3,
+          "frames": 6,
+          "firstFrame": 1090
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 4,
+          "firstFrame": 1097
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 13,
+          "firstFrame": 1221
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 9,
+          "firstFrame": 1230
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 8,
+          "firstFrame": 1353
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 140,
+          "firstFrame": 1826
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 15,
+          "frames": 2,
+          "firstFrame": 4192
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 1,
+          "firstFrame": 4229
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 4,
+          "firstFrame": 4436
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 8,
+          "firstFrame": 4440
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 523,
+          "firstFrame": 572
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 495,
+          "firstFrame": 576
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 533,
+          "firstFrame": 582
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 577,
+          "firstFrame": 586
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 603,
+          "firstFrame": 608
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 82,
+          "firstFrame": 610
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 194,
+          "firstFrame": 618
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 112,
+          "firstFrame": 626
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 141,
+          "firstFrame": 634
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 56,
+          "firstFrame": 650
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 346,
+          "firstFrame": 922
+        },
+        {
+          "source": "v010-complete/player-special-fixed-0.png",
+          "index": 10,
+          "frames": 33,
+          "firstFrame": 1196
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 205,
+          "firstFrame": 1209
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 21,
+          "firstFrame": 1238
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 263,
+          "firstFrame": 1239
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 282,
+          "firstFrame": 1241
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 111,
+          "firstFrame": 1242
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 15,
+          "firstFrame": 1244
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 19,
+          "firstFrame": 1249
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 33,
+          "firstFrame": 1353
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 50,
+          "firstFrame": 1354
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 2,
+          "firstFrame": 1381
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 1,
+          "firstFrame": 1388
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 24,
+          "firstFrame": 3703
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 3,
+          "frames": 10,
+          "firstFrame": 3795
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 2,
+          "frames": 6,
+          "firstFrame": 3797
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 14,
+          "frames": 4,
+          "firstFrame": 3803
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 15,
+          "frames": 2,
+          "firstFrame": 3817
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 5,
+          "frames": 2,
+          "firstFrame": 5133
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 307,
+          "firstFrame": 596
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 300,
+          "firstFrame": 600
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 319,
+          "firstFrame": 606
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 319,
+          "firstFrame": 610
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 866,
+          "firstFrame": 684
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 270,
+          "firstFrame": 686
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 446,
+          "firstFrame": 694
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 222,
+          "firstFrame": 702
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 261,
+          "firstFrame": 710
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 185,
+          "firstFrame": 725
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 64,
+          "firstFrame": 837
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 71,
+          "firstFrame": 838
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 33,
+          "firstFrame": 842
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 41,
+          "firstFrame": 846
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 46,
+          "firstFrame": 850
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 2,
+          "firstFrame": 931
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 9,
+          "firstFrame": 1004
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 4,
+          "firstFrame": 1009
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 1,
+          "firstFrame": 1036
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 10,
+          "firstFrame": 1119
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 4,
+          "firstFrame": 1129
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 9,
+          "firstFrame": 1132
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 64,
+          "firstFrame": 2338
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

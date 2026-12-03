@@ -1,0 +1,70 @@
+{
+  "scope": "Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.",
+  "defaultOff": true,
+  "route": {
+    "pose": {
+      "key": "[1,2664239182,[{\"tile\":52,\"attr\":0,\"x\":0,\"y\":16},{\"tile\":54,\"attr\":0,\"x\":8,\"y\":16},{\"tile\":64,\"attr\":0,\"x\":0,\"y\":32},{\"tile\":134,\"attr\":0,\"x\":0,\"y\":0},{\"tile\":136,\"attr\":0,\"x\":8,\"y\":0},{\"tile\":138,\"attr\":0,\"x\":13,\"y\":5}]]",
+      "index": 14,
+      "native": {
+        "x": 120,
+        "y": 115,
+        "w": 21,
+        "h": 35
+      }
+    },
+    "byIndex": {
+      "4": 27,
+      "5": 112,
+      "8": 185,
+      "9": 49,
+      "14": 107
+    },
+    "frames": 8143,
+    "seen": 480,
+    "readOnly": true,
+    "completed": true,
+    "audit": {
+      "enabled": true,
+      "poses": 6,
+      "items": [
+        {
+          "index": 4,
+          "density": 12.844444444444445
+        },
+        {
+          "index": 5,
+          "density": 12.818181818181818
+        },
+        {
+          "index": 8,
+          "density": 16.285714285714285
+        },
+        {
+          "index": 9,
+          "density": 16.794117647058822
+        },
+        {
+          "index": 14,
+          "density": 16.142857142857142
+        },
+        {
+          "index": 31,
+          "density": 13.625
+        }
+      ]
+    },
+    "gl": 0
+  },
+  "probe": {
+    "proof": null,
+    "pose": null,
+    "byIndex": {}
+  },
+  "toggle": {
+    "original": true,
+    "candidate": true,
+    "restored": true
+  },
+  "passed": false,
+  "error": "AssertionError [ERR_ASSERTION]: Actual pose missing in route and ordinary input probe: 31\n    at F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\tools\\check-actor-density-browser.cjs:17:150"
+}
