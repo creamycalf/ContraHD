@@ -18,3 +18,5 @@
 
 本聊天补充：世界执行修复候选与证据见CARD-02-REPAIR.md、verification-current/world-repair/report.json。
 默认入口仍不加载该候选；新旧跨聊天宽屏规则正在等用户选择，避免互相覆盖。
+
+高清生产素材不再提交Git：7048个文件仅保留本地，后续提交遵守ASSETS-LOCAL.md，不用git add -f重新纳入。
