@@ -4,7 +4,7 @@
 第1步已安装，b0b0d98；31份旧文档原字节归档，AGENTS+STATUS仍小于25KB。
 第0步现场差异已保存候选源码656de41，未推送、未新打包。
 第2步候选：第1关4560帧耗尽生命；五关352个AI状态9差异，见BLOCKERS及enemy-summary.json。
-world-actors-v094.js、playtest/jp-core.js本轮期间出现外部改动，保留未提交；先核对diff，不覆盖。
+本轮期间出现持续外部源码改动，保留未提交；先git status/git diff核对，详见BLOCKERS，不覆盖。
 第3步射程淡出未开始；第5步Boss/单双人完整回归未开始；继续先解决第2步战斗状态/炮台首次开火验证。
 第4步侧边装饰候选已提交cec21e9，24组模式检查通过，默认关闭，截图见REVIEW_QUEUE。
 唯一开发入口npm run dev → pc-app/preview.html（继承v093；不加载v094～v096）。
