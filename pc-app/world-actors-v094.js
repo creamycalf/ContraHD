@@ -1,0 +1,101 @@
+/* World ownership for sprite actors. AI, attacks, damage and slot allocation
+ * still execute on the live 6502. Only window-specific coordinates are lifted. */
+(function(root){
+ 'use strict';
+ const signed=(a,b)=>((a-b+128)&255)-128;
+ class WorldActors094 {
+  constructor(core,context){
+   this.core=core;this.context=context;this.slots=new Map();this.pending=null;this.stage=null;this.hitEvents=[];this.stats={calls:0,virtual:0,children:0,aims:0,distances:0,worldCombatHits:0};
+   const c=core.cpu,emulate=c.emulate.bind(c),write=c.write.bind(c),self=this;
+   c.emulate=function(){if(self.before())return 6;return emulate();};
+   c.write=function(address,value){
+    const t=self.pending;if(t?.virtual&&address===0x578+t.p.slot&&value<this.mem[address]){const shot=core.liveProjectiles092?.slots.get(this.REG_X),enemyX=t.ox+this.mem[0x33e+t.p.slot],enemyOutside=enemyX<t.origin.x||enemyX>=t.origin.x+256;if(shot&&(shot.detached||enemyOutside)){self.stats.worldCombatHits++;if(self.hitEvents.length<32)self.hitEvents.push({stage:this.mem[0x30]+1,enemyX,enemyY:this.mem[0x324+t.p.slot],shotX:shot.x,shotY:shot.y,shotOutside:shot.detached,enemyOutside,hpBefore:this.mem[address],hpAfter:value});}}
+    if(address>=0x4b8&&address<0x4c8){const slot=address-0x4b8;if(self.pending&&slot!==self.pending.p.slot&&value===1)self.pending.children.add(slot);if(!value&&slot!==self.pending?.p.slot)self.slots.delete(slot);}
+    const result=write(address,value);
+    if(t?.virtual&&address===0x33e+t.p.slot){const type=this.mem[0x528+t.p.slot],routine=this.mem[0x4b8+t.p.slot];if(value===10&&type===5&&routine===2&&(this.mem[0x568+t.p.slot]&1)||value===16&&type===3&&routine===1)self.rebase(t,t.view.x);}
+    return result;
+   };
+   const oldContext=core.liveEnemies093?.context;if(oldContext)core.liveEnemies093.context=()=>self.pending?.virtual?null:oldContext();
+   const json=core.toJSON.bind(core);core.toJSON=()=>({...json(),wideActors094:this.snapshot()});
+  }
+  supported(type,routine=1){return type===0||type===5||type===6||type===2&&routine>=6||!!this.core.worldTiles095&&([2,3,4,7,8,10,11,12,14,15].includes(type)||this.core.cpu.mem[0x30]===0&&[16,17,18].includes(type));}
+  adopt(slot,x,y){
+   const m=this.core.cpu.mem,type=m[0x528+slot];if(!m[0x4b8+slot])return;if(this.stage!==m[0x30]){this.reset();this.stage=m[0x30];}
+   const p={slot,type,x,y,originX:this.context().origin.x,sprite:m[0x30a+slot],attr:m[0x358+slot],detached:false};
+   if(type===1){const enemy=this.core.liveEnemies093;if(enemy.stage!==m[0x30]){enemy.reset();enemy.stage=m[0x30];}enemy.slots.set(slot,p);}else if(this.supported(type,m[0x4b8+slot]))this.slots.set(slot,p);
+   const env=this.context();m[0x33e+slot]=Math.round(x-env.origin.x)&255;p.detached=x<env.origin.x||x>=env.origin.x+256;if(p.detached)m[0x30a+slot]=0;
+   return p;
+  }
+  reset(){this.slots.clear();this.pending=null;this.stage=null;}
+  rebase(t,ox){
+   const m=this.core.cpu.mem;this.core.liveEnemies093.restoreBullets(t.bullets);t.ox=ox;
+   for(const p of t.players){const local=p.worldX-ox;p.masked=local<0||local>255;p.projected=Math.max(0,Math.min(255,Math.round(local)));m[0x334+p.slot]=p.projected;}
+   this.pending=null;try{t.bullets=this.core.liveEnemies093.projectBullets(ox);}finally{this.pending=t;}
+  }
+  ret(c){c.REG_PC=c.pull()+(c.pull()<<8);return true;}
+  finish(){
+   const t=this.pending,m=this.core.cpu.mem,p=t.p;this.pending=null;
+   if(t.virtual){
+    p.x=t.ox+m[0x33e+p.slot];p.y=m[0x324+p.slot];m[0x68]=t.scroll;
+    for(const a of t.players){m[0x334+a.slot]=(a.x+m[0x334+a.slot]-a.projected)&255;if(a.masked)m[0x90+a.slot]=a.state;}
+    this.core.liveEnemies093.restoreBullets(t.bullets);
+    for(const slot of t.children){this.adopt(slot,t.ox+m[0x33e+slot],m[0x324+slot]);this.stats.children++;}
+   }else{p.x=t.origin.x+t.startX+signed(m[0x33e+p.slot],t.startX);p.y=m[0x324+p.slot];}
+   if(!m[0x4b8+p.slot]){this.slots.delete(p.slot);return;}
+   p.type=m[0x528+p.slot];p.sprite=m[0x30a+p.slot];p.attr=m[0x358+p.slot];p.originX=t.origin.x;
+   if(t.virtual&&(p.x<t.view.x-32||p.x>=t.view.x+t.view.width+32)){m[0x4b8+p.slot]=0;m[0x30a+p.slot]=0;this.slots.delete(p.slot);return;}
+   m[0x33e+p.slot]=Math.round(p.x-t.origin.x)&255;p.detached=p.x<t.origin.x||p.x>=t.origin.x+256;if(p.detached)m[0x30a+p.slot]=0;
+  }
+  before(){
+   const c=this.core.cpu,m=c.mem,pc=c.REG_PC+1,t=this.pending;
+   if(t?.aim&&c.REG_PC===t.aim.returnPC){m[8]=t.aim.x;m[9]=t.aim.y;t.aim=null;delete t.aimPlayer;}
+   if(t?.collision&&c.REG_PC===t.collision.returnPC){for(const p of t.players)if(p.masked)m[0x90+p.slot]=p.state;t.collision=null;}
+   if(t&&pc===0xe586){this.finish();return;}
+   if(t?.virtual){
+    if(pc===0x84ab&&m[pc]===0x85&&m[pc+1]===8&&m[pc+2]===0x84){const trigger=c.REG_ACC; m[8]=trigger;m[9]=c.REG_Y;const world=t.ox+m[0x33e+t.p.slot],threshold=trigger<=128?t.view.x+trigger:t.view.x+t.view.width-(256-trigger);c.REG_ACC=m[0x33e+t.p.slot];c.F_CARRY=world<threshold?1:0;c.F_ZERO=(c.REG_ACC-trigger)&255;c.F_SIGN=c.F_ZERO>>7;return this.ret(c);}
+    if(pc===0xdfb8||pc===0xdfee||pc===0xdfbb&&t.lastQuery){
+     const q=pc===0xdfbb?t.lastQuery:{wx:t.ox+(pc===0xdfee?m[0x13]:c.REG_ACC),wy:c.REG_Y};let code=t.terrain(q.wx,q.wy)??0,carry=code===1?1:0;t.lastQuery=q;
+     if(pc!==0xdfee){carry=code===1&&t.terrain(q.wx,q.wy+16)===3?1:0;if(carry)code=3;}
+     c.REG_ACC=code===3?128:code;c.F_SIGN=c.REG_ACC>>7;c.F_ZERO=c.REG_ACC;c.F_CARRY=carry;return this.ret(c);
+    }
+    if(pc===0xe10a){t.collision={returnPC:m[0x100|((c.REG_SP+1)&255)]+(m[0x100|((c.REG_SP+2)&255)]<<8)};for(const p of t.players)if(p.masked)m[0x90+p.slot]=0;}
+    if(pc===0xec5b){
+     const d=t.players.map(p=>p.state===1?Math.min(255,Math.abs(p.worldX-(t.ox+m[0x33e+t.p.slot]))):p.slot===0?254:255);m[8]=d[0];m[9]=d[1];c.REG_Y=d[1]<d[0]?1:0;c.REG_ACC=d[c.REG_Y];c.F_CARRY=d[1]>=d[0]?1:0;c.F_SIGN=c.REG_ACC>>7;c.F_ZERO=c.REG_ACC;this.stats.distances++;return this.ret(c);
+    }
+    if(pc===0xf492){let player=m[0x0a]&1;if(m[0x90+player]!==1)player^=1;t.aimPlayer=m[0x90+player]===1?player:null;}
+    if(pc===0xf4c4&&t.aimPlayer!==undefined){
+     const target=t.aimPlayer===null?{worldX:t.origin.x+128}:t.players[t.aimPlayer],dx=target.worldX-(t.ox+m[9]),dy=(t.aimPlayer===null?255:m[0x31a+t.aimPlayer])-m[8];
+     t.aim={returnPC:m[0x100|((c.REG_SP+1)&255)]+(m[0x100|((c.REG_SP+2)&255)]<<8),x:m[8],y:m[9]};
+     m[9]=dx<0?255:0;m[0x0b]=dx<0?255-Math.min(255,-dx):Math.min(255,dx);m[8]=dy<0?255:0;m[0x0a]=dy<0?255-Math.min(255,-dy):Math.min(255,dy);this.stats.aims++;
+    }
+   }
+   if(pc!==0xe557)return;const env=this.context();if(!env||env.view.width<=256)return;
+   if(this.stage!==m[0x30]){this.reset();this.stage=m[0x30];}
+   const slot=c.REG_X;if(!m[0x4b8+slot]||!this.supported(m[0x528+slot],m[0x4b8+slot]))return;
+   // The ROM also creates actors through random generators and linked bosses.
+   // Claim their real slot at its first native pass, before any AI runs.
+   const p=this.slots.get(slot)||this.adopt(slot,env.origin.x+m[0x33e+slot],m[0x324+slot]);if(!p)return;
+   const local=p.x-env.origin.x,virtual=p.detached||local<32||local>224;
+   const call={...env,p,virtual,startX:m[0x33e+slot],scroll:m[0x68],players:[],bullets:[],children:new Set(),aim:null,collision:null};
+   if(virtual){
+    call.ox=p.x+env.origin.x-(p.originX??env.origin.x)-128;m[0x33e+slot]=128;m[0x30a+slot]=p.sprite;
+    for(let i=0;i<2;i++){const x=m[0x334+i],worldX=env.origin.x+x,local=worldX-call.ox,masked=local<0||local>255,projected=Math.max(0,Math.min(255,Math.round(local)));call.players.push({slot:i,x,worldX,projected,masked,state:m[0x90+i]});m[0x334+i]=projected;}
+    call.bullets=this.core.liveEnemies093.projectBullets(call.ox);this.stats.virtual++;
+   }
+   this.pending=call;this.stats.calls++;
+  }
+  snapshot(){let pending=null;if(this.pending){const {p,terrain,children,...rest}=this.pending;pending={...rest,slot:p.slot,children:[...children]};}return {format:'contra-world-actors-v094',stage:this.stage,slots:[...this.slots.values()].map(p=>({...p})),pending};}
+  restore(s){
+   if(!s){this.reset();return;}
+   const integer=(v,max,min=0)=>Number.isInteger(v)&&v>=min&&v<=max,byte=v=>integer(v,255),finite=v=>Number.isFinite(v)&&Math.abs(v)<1e7,slot=v=>integer(v,15),returnPC=v=>integer(v,65535);
+   if(s.format!=='contra-world-actors-v094'||!Array.isArray(s.slots)||s.slots.length>16||s.stage!==null&&!integer(s.stage,7))throw Error('Invalid world actor snapshot');
+   const slots=new Map();for(const p of s.slots){if(!slot(p.slot)||slots.has(p.slot)||![p.x,p.y,p.originX].every(finite)||![p.type,p.sprite,p.attr].every(byte)||typeof p.detached!=='boolean')throw Error('Invalid world actor');slots.set(p.slot,{...p});}
+   let pending=null;if(s.pending){const t=s.pending,virtual=t.virtual;
+    if(!slots.has(t.slot)||typeof virtual!=='boolean'||![t.origin?.x,t.origin?.y,t.view?.x,t.view?.y,t.view?.width,t.view?.height].every(finite)||t.view.width<=0||t.view.height<=0||!byte(t.startX)||!byte(t.scroll)||virtual&&!finite(t.ox)||!Array.isArray(t.children)||t.children.length>15||t.children.some(v=>!slot(v)||v===t.slot)||new Set(t.children).size!==t.children.length||!Array.isArray(t.players)||t.players.length!==(virtual?2:0)||new Set(t.players.map(p=>p.slot)).size!==t.players.length||t.players.some(p=>!integer(p.slot,1)||![p.x,p.projected,p.state].every(byte)||!finite(p.worldX)||typeof p.masked!=='boolean')||!Array.isArray(t.bullets)||t.bullets.length!==(virtual?16:0)||new Set(t.bullets.map(p=>p.slot)).size!==t.bullets.length||t.bullets.some(p=>!slot(p.slot)||!byte(p.x)||!byte(p.sprite)))throw Error('Invalid pending world actor');
+    if(t.aim&&(!returnPC(t.aim.returnPC)||!byte(t.aim.x)||!byte(t.aim.y))||t.collision&&!returnPC(t.collision.returnPC)||t.aimPlayer!==undefined&&t.aimPlayer!==null&&!integer(t.aimPlayer,1)||t.lastQuery&&![t.lastQuery.wx,t.lastQuery.wy].every(finite))throw Error('Invalid pending world actor helper');
+    const saved=JSON.parse(JSON.stringify(t));pending={...saved,p:slots.get(t.slot),children:new Set(saved.children),terrain:(x,y)=>this.context().terrain(x,y)};
+   }this.slots=slots;this.stage=s.stage;this.pending=pending;
+  }
+ }
+ root.WorldActors094=WorldActors094;if(typeof module!=='undefined')module.exports=WorldActors094;
+})(globalThis);

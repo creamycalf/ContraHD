@@ -68,7 +68,7 @@
   audit('horizontal-scene',{sharedShader:true,visibleWidth:width,foregroundDifferenceOnGPU:true,errors,glError:gl.getError()});
   }finally{restoreGL(gl,saved);}
  }
- const previous=paint;paint=function(){const r=previous();draw();return r;};window.drawWide083=draw;
+ const previous=paint;paint=function(){const r=previous();draw();window.beforeWorldOverlay095?.();return r;};window.drawWide083=draw;
  campaignReady059.then(()=>{const select=$('display-fit');select.innerHTML='<option value="wide">宽屏视野</option><option value="original">完整原比例</option>';select.value=campaign059.profile.settings.displayFit==='original'?'original':'wide';document.body.dataset.display=select.value;select.onchange=()=>{document.body.dataset.display=select.value;campaign059.profile.settings.displayFit=select.value;campaign059.persist(false);paint();};});
  window.addEventListener('resize',()=>paint());
 })();

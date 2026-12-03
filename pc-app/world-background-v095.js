@@ -1,0 +1,45 @@
+/* Source-selected HD nametable cells in the extra viewport. The native writer
+ * is the only state clock; this class is a read-only renderer. */
+class WorldBackground095 {
+ constructor(){this.cache=new Map();this.atlasCache=new WeakMap();this.stage=-1;}
+ group(renderer,core,stage,bx,by,hashes){
+  const model=core.worldTiles095,s=renderer.worldStages[stage],atlas=renderer.stageAtlases[stage],ppu=core.ppu,base=ppu.f_bgPatternTable?256:0,cells=[];
+  let signature=ppu.imgPalette.join(',');
+  for(let y=0;y<4;y++)for(let x=0;x<4;x++){
+   const wx=bx+x*8,wy=by+y*8,src=renderer.sourceAt(s,wx,wy,false);if(!src){cells.push(null);continue;}
+   const r=renderer.sourceRecords[src.map.recs[src.index]],policy=renderer.liveLayerConfigs.get(r.config),id=model.tiles.get(model.key(stage,wx/8,wy/8))??src.map.ids[src.index],pal=(model.palettes.get(model.key(stage,Math.floor(wx/16),Math.floor(wy/16)))??src.map.pals[src.index]/4)*4,key=hashes[base+id]+'/'+pal;
+   const bg=policy?.backgroundValues[pal],foreground=!!policy&&!policy.surfaceKeys.has(key)&&(policy.ids.has(r.id)||policy.partKeys.has(key))&&ppu.ptTile[base+id].pix.some(v=>v&&!bg?.includes(v));
+   const cell={x,y,wx,wy,id,pal,key,foreground,source:r,continuous:!!policy?.continuousIds.has(r.id)};cells.push(cell);signature+='|'+id+':'+pal+':'+hashes[base+id]+':'+Number(foreground);
+  }
+  const cacheKey=stage+':'+bx+':'+by,cached=this.cache.get(cacheKey);if(cached?.signature===signature)return cached;
+  if(!cells.some(c=>c?.foreground)){const result={canvas:null,signature,missing:[]};this.cache.set(cacheKey,result);return result;}
+  const canvas=document.createElement('canvas');canvas.width=canvas.height=128;const cx=canvas.getContext('2d'),im=cx.createImageData(128,128),nativeMask=new Uint8Array(1024),missing=[];
+  if(cells.some(c=>c?.foreground&&c.continuous)){
+   const pack=s.packing,row=Math.max(0,Math.min(pack.rows-1,Math.floor(bx/pack.core))),reference=s.reference_dimensions,image=s.originalImage,sx=(bx-row*pack.core+pack.overlap)*image.width/reference[0],sy=(row*240+by)*image.height/reference[1];cx.drawImage(image,sx,sy,32*image.width/reference[0],32*image.height/reference[1],0,0,128,128);const result={canvas,signature,missing};this.cache.set(cacheKey,result);return result;
+  }
+  let artCache=this.atlasCache.get(atlas);if(!artCache){artCache=new Map();this.atlasCache.set(atlas,artCache);}
+  for(const cell of cells){if(!cell?.foreground)continue;const slot=atlas.tiles.get(cell.key),pattern=ppu.ptTile[base+cell.id];
+   if(slot===undefined){missing.push(cell.key);continue;}
+   let paint=artCache.get(slot);if(!paint){paint={art:atlas.tileArt.getContext('2d').getImageData(slot%32*32,Math.floor(slot/32)*32,32,32).data,colors:atlas.tileColors.getContext('2d').getImageData(slot%32*8,Math.floor(slot/32)*8,8,8).data};artCache.set(slot,paint);}
+   for(let py=0;py<32;py++)for(let px=0;px<32;px++){
+    const nx=px>>2,ny=py>>2,patternValue=pattern.pix[ny*8+nx],color=ppu.imgPalette[cell.pal+patternValue],ref=(ny*8+nx)*4,source=(py*32+px)*4,out=((cell.y*32+py)*128+cell.x*32+px)*4;
+    let delta=0;for(let ch=0;ch<3;ch++)delta+=(((color>>(ch*8))&255)-paint.colors[ref+ch])**2;
+    let max=0;for(let ch=0;ch<3;ch++){let value=paint.art[source+ch];if(delta>162.5625)value=Math.max(0,Math.min(255,((color>>(ch*8))&255)+(value-paint.colors[ref+ch])*.7));if((color&0xffffff)===0&&Math.max(paint.colors[ref],paint.colors[ref+1],paint.colors[ref+2])>5)value=0;im.data[out+ch]=value;max=Math.max(max,value);}
+    const t=Math.max(0,Math.min(1,(max-4.59)/(16.575-4.59)));im.data[out+3]=Math.round(t*t*(3-2*t)*255);nativeMask[(cell.y*8+ny)*32+cell.x*8+nx]=patternValue?1:0;
+   }
+  }
+  // Preserve enclosed native recesses, while leaving the outer clean painting
+  // visible. The painted edge keeps its soft alpha rather than an 8px cutout.
+  const outside=new Uint8Array(1024),queue=[];const add=i=>{if(i>=0&&i<1024&&!nativeMask[i]&&!outside[i]){outside[i]=1;queue.push(i);}};for(let i=0;i<32;i++){add(i);add(992+i);add(i*32);add(i*32+31);}for(let p=0;p<queue.length;p++){const i=queue[p],x=i&31;if(x)add(i-1);if(x<31)add(i+1);add(i-32);add(i+32);}
+  for(let y=0;y<32;y++)for(let x=0;x<32;x++)if(!nativeMask[y*32+x]&&!outside[y*32+x])for(let dy=0;dy<4;dy++)for(let dx=0;dx<4;dx++)im.data[((y*4+dy)*128+x*4+dx)*4+3]=255;
+  cx.putImageData(im,0,0);const result={canvas,signature,missing};this.cache.set(cacheKey,result);return result;
+ }
+ draw(ctx,renderer,core,view,origin){
+  const stage=core.cpu.mem[0x30],model=core.worldTiles095;if(this.stage!==stage){this.cache.clear();this.stage=stage;}
+  const groups=new Set(),hashes=actors.tileHashes(core.ppu),audit={groups:0,missing:[]};
+  for(let x=Math.floor(view.x/32)*32;x<view.x+view.width;x+=32)for(let y=16;y<240;y+=32)groups.add(Math.floor(x/32)+':'+Math.floor((y-16)/32));
+  const left=Math.max(0,Math.min(ctx.canvas.width,(origin.x-view.x)*4)),right=Math.max(0,Math.min(ctx.canvas.width,(origin.x+256-view.x)*4));ctx.save();ctx.beginPath();ctx.rect(0,0,left,960);ctx.rect(right,0,ctx.canvas.width-right,960);ctx.clip();
+  for(const key of groups){const [gx,gy]=key.split(':').map(Number),bx=gx*32,by=gy*32+16;if(bx>=origin.x&&bx+32<=origin.x+256)continue;const group=this.group(renderer,core,stage,bx,by,hashes);audit.missing.push(...group.missing);if(group.canvas){ctx.drawImage(group.canvas,(bx-view.x)*4,(by-view.y)*4);audit.groups++;}}
+  ctx.restore();return audit;
+ }
+}

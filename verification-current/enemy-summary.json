@@ -1,0 +1,350 @@
+{
+  "scope": "Fresh candidate validation, actual controller route plus diagnostic comparison. Not full campaign acceptance.",
+  "route": {
+    "stage": 1,
+    "final": {
+      "level": 1,
+      "routine": 6,
+      "mode": 5,
+      "page": 0,
+      "scroll": 0,
+      "lives": 0
+    },
+    "scope": "Actual ROM loader and native controller replay; no enemy position/HP/type injection.",
+    "frames": 4560,
+    "peakWorldActors": 5,
+    "spawn": {
+      "calls": 2260,
+      "early": 17,
+      "created": 17,
+      "blocked": 675,
+      "generationCalls": 2260,
+      "generated": 7
+    },
+    "actors": {
+      "calls": 9961,
+      "virtual": 4972,
+      "children": 15,
+      "aims": 17,
+      "distances": 639,
+      "worldCombatHits": 2
+    },
+    "tiles": {
+      "native": 28,
+      "world": 28,
+      "tiles": 896,
+      "collisions": 56,
+      "budgetWaits": 0
+    },
+    "tileCount": 208,
+    "enemy": {
+      "calls": 2935,
+      "virtual": 2935,
+      "queries": 0,
+      "retired": 12,
+      "projectedHits": 0,
+      "worldHits": 0
+    },
+    "hitEvents": [
+      {
+        "stage": 1,
+        "enemyX": 641,
+        "enemyY": 196,
+        "shotX": 631,
+        "shotY": 214,
+        "shotOutside": false,
+        "enemyOutside": true,
+        "hpBefore": 1,
+        "hpAfter": 0
+      },
+      {
+        "stage": 1,
+        "enemyX": 1829,
+        "enemyY": 196,
+        "shotX": 1820,
+        "shotY": 207,
+        "shotOutside": true,
+        "enemyOutside": true,
+        "hpBefore": 1,
+        "hpAfter": 0
+      }
+    ],
+    "passed": true
+  },
+  "ai": {
+    "stages": [
+      {
+        "stage": 1,
+        "frames": 4560,
+        "fixtures": 67
+      },
+      {
+        "stage": 5,
+        "frames": 8143,
+        "fixtures": 86
+      },
+      {
+        "stage": 6,
+        "frames": 5953,
+        "fixtures": 54
+      },
+      {
+        "stage": 7,
+        "frames": 6611,
+        "fixtures": 86
+      },
+      {
+        "stage": 8,
+        "frames": 6306,
+        "fixtures": 59
+      }
+    ],
+    "cases": 352,
+    "failures": [
+      {
+        "stage": 1,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "319",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "34d",
+            "actual": 0,
+            "expected": 16
+          },
+          {
+            "address": "5d7",
+            "actual": 128,
+            "expected": 240
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "type": 16,
+        "routine": 1,
+        "x": 240,
+        "steps": 58,
+        "error": null,
+        "differences": [
+          {
+            "address": "4c7",
+            "actual": 2,
+            "expected": 1
+          },
+          {
+            "address": "547",
+            "actual": 1,
+            "expected": 0
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "type": 5,
+        "routine": 2,
+        "x": 9,
+        "steps": 282,
+        "error": null,
+        "differences": [
+          {
+            "address": "310",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "344",
+            "actual": 147,
+            "expected": 10
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "319",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "34d",
+            "actual": 0,
+            "expected": 16
+          },
+          {
+            "address": "5d7",
+            "actual": 128,
+            "expected": 240
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "type": 18,
+        "routine": 1,
+        "x": 240,
+        "steps": 252,
+        "error": null,
+        "differences": [
+          {
+            "address": "34d",
+            "actual": 160,
+            "expected": 48
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "type": 20,
+        "routine": 2,
+        "x": 240,
+        "steps": 56,
+        "error": null,
+        "differences": [
+          {
+            "address": "34d",
+            "actual": 240,
+            "expected": 128
+          }
+        ]
+      },
+      {
+        "stage": 7,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "310",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "344",
+            "actual": 0,
+            "expected": 16
+          },
+          {
+            "address": "5ce",
+            "actual": 128,
+            "expected": 240
+          }
+        ]
+      },
+      {
+        "stage": 7,
+        "type": 19,
+        "routine": 2,
+        "x": 240,
+        "steps": 175,
+        "error": null,
+        "differences": [
+          {
+            "address": "310",
+            "actual": 0,
+            "expected": 42
+          },
+          {
+            "address": "344",
+            "actual": 104,
+            "expected": 248
+          }
+        ]
+      },
+      {
+        "stage": 8,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "319",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "34d",
+            "actual": 0,
+            "expected": 16
+          },
+          {
+            "address": "5d7",
+            "actual": 128,
+            "expected": 240
+          }
+        ]
+      }
+    ],
+    "passed": false
+  },
+  "browser": {
+    "scope": "Actual v096 entry with real ROM generation and archived controller inputs. No enemy/HP/position injection.",
+    "route": {
+      "frames": 1200,
+      "sampled": 60,
+      "readOnly": true,
+      "missing": [],
+      "ms": 8660.800000071526,
+      "spawn": {
+        "calls": 1200,
+        "early": 11,
+        "created": 11,
+        "blocked": 437,
+        "generationCalls": 1200,
+        "generated": 2
+      },
+      "actors": {
+        "calls": 3850,
+        "virtual": 1868,
+        "children": 4,
+        "aims": 7,
+        "distances": 623,
+        "worldCombatHits": 1
+      },
+      "hits": [
+        {
+          "stage": 1,
+          "enemyX": 641,
+          "enemyY": 196,
+          "shotX": 631,
+          "shotY": 214,
+          "shotOutside": false,
+          "enemyOutside": true,
+          "hpBefore": 1,
+          "hpAfter": 0
+        }
+      ],
+      "tiles": {
+        "native": 10,
+        "world": 8,
+        "tiles": 288,
+        "collisions": 28,
+        "budgetWaits": 0
+      },
+      "displayUploads": 1200,
+      "gl": 0
+    },
+    "resume": {
+      "sameNativeAndWorld": true
+    },
+    "passed": true
+  },
+  "accepted": false
+}

@@ -6,9 +6,9 @@
 ## 队列
 | 卡 | 状态 | 文件/范围 |
 |---|---|---|
-| 0 收尾提交 | 候选 | 核对HEAD761508f；v094～v096源码和v097工具仍未提交，见BLOCKERS |
+| 0 收尾提交 | 候选 | 原现场HEAD761508f未提交；本轮将候选源码保存，验证限制见BLOCKERS |
 | 1 文档 | 已安装 | AGENTS、STATUS、docs/ENTRY_FILES.md、docs/archive/MOVES.json |
-| 2 敌人宽屏 | 候选 | pc-app/world-actors-v094.js、world-spawn-v094.js；未接默认入口 |
+| 2 敌人宽屏 | 候选 | pc-app/world-actors-v094.js、world-spawn-v094.js；未接默认入口；实战失败、AI对照9/352差异 |
 | 3 射程淡出 | 未开始 | pc-app/live-projectiles-v092.js |
 | 4 2/3/4关 | 未开始 | pc-app/unified-wide-v088.js |
 | 5 Boss/单双人回归 | 未开始 | pc-app/world-space-v088.js |

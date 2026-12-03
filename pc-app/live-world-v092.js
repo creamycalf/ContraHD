@@ -22,6 +22,7 @@
  function drawWorldShots(){
   const core=nes,live=core?.liveProjectiles092,out=$('wide-screen');
   if(!live||!out||out.hidden||!gameplayPresentationActive()||wideAudit083.branch!=='horizontal-scene')return;
+  if(core.worldDisplay096&&core.worldDisplay096.displayed.stage!==level)return;
   const x=out.getContext('2d'),s=renderer.worldStages[level],origin=renderer.getOrigin(s,core.ppu);
   const view=renderer.wideWorld.viewport(level,origin,out.width/960),hashes=actors.tileHashes(core.ppu);
   const audit={drawn:0,missing:[],active:live.slots.size,stats:{...live.stats},fullWorldSimulation:false};
@@ -29,16 +30,17 @@
   // edge-crossing poses only in the extra viewport, without double blending.
   const left=Math.max(0,Math.min(out.width,(origin.x-view.x)*4)),right=Math.max(0,Math.min(out.width,(origin.x+256-view.x)*4));
   x.save();x.beginPath();x.rect(0,0,left,out.height);x.rect(right,0,out.width-right,out.height);x.clip();
-  for(const p of live.slots.values()){
-   if(!p.sprite||!live.displaySlots.has(p.slot)||!p.detached&&p.x>origin.x+32&&p.x<origin.x+224)continue;
+  const displayed=core.worldDisplay096?.displayed,shots=displayed?.stage===level?displayed.projectiles:live.slots.values(),selected=displayed?.stage===level?new Set(displayed.selected):live.displaySlots;
+  for(const p of shots){
+   if(!p.sprite||!selected.has(p.slot)||!p.detached&&p.x>origin.x+32&&p.x<origin.x+224)continue;
    const r=actors.campaign.find(r=>r.code===p.sprite&&r.parts.every(part=>{const base=(part.tile&1)*256+(part.tile&254);return hashes[base]===part.hashes[0]&&hashes[base+1]===part.hashes[1];}));
    if(!r){audit.missing.push({slot:p.slot,code:p.sprite});continue;}
-   const paletteMap=new Map(r.parts.map(part=>[part.attr&3,p.attr&3])),art=actors.paletteArt({...r,paletteMap},core.ppu);
+   const paletteMap=new Map(r.parts.map(part=>[part.attr&3,p.attr&4?p.attr&3:part.attr&3])),art=actors.paletteArt({...r,paletteMap},core.ppu);
    const [bx,by,w,h]=r.bounds,flip=p.attr&64,flipY=p.attr&128;
    const wx=p.x+(flip?-bx-w:bx),wy=p.y+(flipY?2-by-h:by);
    x.save();x.translate((wx-view.x+(flip?w:0))*4,(wy-view.y+(flipY?h:0))*4);x.scale(flip?-1:1,flipY?-1:1);x.imageSmoothingEnabled=true;x.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,0,0,w*4,h*4);x.restore();audit.drawn++;
   }
   x.restore();window.liveWorldAudit092=audit;
  }
- const previousPaint=paint;paint=function(){const result=previousPaint();drawWorldShots();return result;};
+ window.drawWorldShots092=drawWorldShots;const previousPaint=paint;paint=function(){const result=previousPaint();if(!window.worldComposite096)drawWorldShots();return result;};
 })();
