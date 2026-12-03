@@ -40,5 +40,26 @@
     "nativeSource": "art/v010-complete/reference/actor-sheets.json",
     "candidateReference": "art\\actor-density-candidate\\player-1-reference.png",
     "status": "候选"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 8,
+    "native": [
+      16,
+      35
+    ],
+    "crop": [
+      4,
+      4,
+      301,
+      570
+    ],
+    "image": "../art/actor-density-candidate/player-2-2.png",
+    "density": 5.857142857142857,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-2-reference.png",
+    "status": "候选"
   }
 ]

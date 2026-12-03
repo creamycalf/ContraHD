@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Refine this exact game sprite animation frame into FOUR high-definition transparent sprites in a 2x2 equal grid. Same animation pose in all four, matching the supplied reference precisely: muscular shirtless man with red headband, blue pants and black boots, profile facing right, rifle aimed DIAGONALLY UP RIGHT at approximately45 degrees, legs bent in this reference-specific stance. Preserve the silhouette, limb positions, boot baseline, torso proportions and gun tip anchor. Entire weapon and boots visible, generous transparent margins in every cell. Genuine alpha background, no checkerboard, no ground plane or shadows, no labels or grid borders. High-end realistic2.5D game character; retain exact color identity. Improve native surface/anatomical detail, not simple pixel enlargement. Four subtle render-finish candidates, target2048 square or max native resolution.",
+  "reference": "player-2-reference.png",
+  "source": "v010-complete/player-ground-0.png",
+  "index": 8,
+  "method": "Exact pose reference; native crops/padding only, preserve target16x35 and key. Default off."
+}
