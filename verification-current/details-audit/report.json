@@ -1,0 +1,80 @@
+{
+  "scope": "Default-entry decoded extra textures, declared sampling footprints and actual stage-three static-core shader draws. No source upscaling counted.",
+  "textures": [
+    {
+      "id": "material-detail-atlas",
+      "source": "/art/v044-surfaces/material-detail-atlas.png",
+      "pixels": [
+        1086,
+        1448
+      ],
+      "native": null,
+      "density": null,
+      "status": "未开始",
+      "scope": "Atlas contains 2x4 swatches sampled over 136x91 native; audit crops independently."
+    },
+    {
+      "id": "material-detail-swatches",
+      "pixels": [
+        543,
+        362
+      ],
+      "native": [
+        136,
+        91
+      ],
+      "density": 3.978021978021978,
+      "status": "否定",
+      "scope": "Per swatch actual GLSL sampling footprint."
+    },
+    {
+      "id": "far-stage-1",
+      "pixels": [
+        1774,
+        887
+      ],
+      "density": null,
+      "status": "未开始",
+      "scope": "Parallax sampling/coverage differs per viewport. Source dimensions alone cannot establish weakest density."
+    },
+    {
+      "id": "far-stage-5",
+      "pixels": [
+        1774,
+        887
+      ],
+      "density": null,
+      "status": "未开始",
+      "scope": "Parallax sampling/coverage differs per viewport. Source dimensions alone cannot establish weakest density."
+    }
+  ],
+  "waterfall": {
+    "nativePause": 0,
+    "clock": 10.25,
+    "frame": 1200,
+    "level": 3,
+    "pauseFrozen": true,
+    "motion": true,
+    "readOnly": true,
+    "gl": [
+      0,
+      0,
+      0
+    ],
+    "stats": {
+      "stage": 3,
+      "motion": true,
+      "far": false,
+      "waterPixels": 3047,
+      "foliagePixels": 0,
+      "farCandidatePixels": 0,
+      "foregroundCoordinateWarp": false,
+      "foamPixels": 849,
+      "sourceUVDisplacement": 0,
+      "waterMethod": "advected procedural sheets, droplets and boundary foam",
+      "treeMotion": false,
+      "farCameraRate": 0
+    }
+  },
+  "passed": true
+}

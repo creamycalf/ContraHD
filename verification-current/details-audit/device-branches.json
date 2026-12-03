@@ -1,0 +1,52 @@
+{
+  "scope": "Declared GPU branches; no device emulation or hardware acceptance.",
+  "images": [
+    {
+      "image": "art/v080-snow-scene/stage-5-native-clean.webp",
+      "pixels": [
+        4096,
+        5760
+      ],
+      "density": 4.0
+    },
+    {
+      "image": "art/v080-snow-scene/stage-5-native-clean-2x.webp",
+      "pixels": [
+        2048,
+        2880
+      ],
+      "density": 2.0
+    },
+    {
+      "image": "art/v084-whole-snow/stage-5-whole.webp",
+      "pixels": [
+        2048,
+        2880
+      ],
+      "density": 2.0
+    }
+  ],
+  "limits": [
+    {
+      "limit": 4096,
+      "snow080": "-2x",
+      "snow084Overrides080": true,
+      "wholeSnowFits": true,
+      "snowMaskFits": false
+    },
+    {
+      "limit": 8192,
+      "snow080": "full",
+      "snow084Overrides080": true,
+      "wholeSnowFits": true,
+      "snowMaskFits": false
+    },
+    {
+      "limit": 16384,
+      "snow080": "full",
+      "snow084Overrides080": true,
+      "wholeSnowFits": true,
+      "snowMaskFits": true
+    }
+  ]
+}

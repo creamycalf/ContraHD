@@ -14,7 +14,7 @@
  proto.decorateWholeFragment=function(source){
   source=fragment.call(this,source).replace('uniform float wideWidth083,','uniform float snowMaskEnabled;uniform sampler2D snowTrees;uniform vec4 snowRects[8],snowUV[8];uniform float snowFrameTime;uniform float wideWidth083,');
   source=source.replace('vec3 art;float original=', 'if(snowMaskEnabled>.5&&sceneStage==5.)motion=vec2(0.);vec3 art;float original=');
-  const hook='    float pal=floor(m.a*255.+.5);';
+  const hook='   gl_FragColor=vec4(art,1.);';
   if(!source.includes(hook))throw Error('Snow shader hook missing');
   return source.replace(hook,`if(snowMaskEnabled>.5&&sceneStage==5.&&(cat<3.||cat==5.)){
    vec2 sp=p+origin;

@@ -21,3 +21,5 @@
 - 精简预览：../verification-current/snow-mask/review.jpg
 - 流程报告：../verification-current/snow-mask/browser-report.json
 地形密度6，ROM遮罩alpha差异0；原比例8143帧过关。截图仍有树不见与角色叠层缺口，已记BLOCKERS，不建议启用为默认效果。雪地旧背景未替换；用户美术认可未开始。
+
+雪地后续：最终合成覆盖问题已定位，当前截图可见独立树。角色叠层仍有缺口。第3关瀑布动态证据：../verification-current/details-audit/waterfall.png；仅1200帧种子静核绘制采样。
