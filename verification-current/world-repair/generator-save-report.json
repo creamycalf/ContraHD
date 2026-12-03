@@ -1,0 +1,65 @@
+{
+  "scope": "Resume live CPU at interrupted actor, aiming, collision, generator and graphics instructions. Archived seeds only.",
+  "cases": [
+    {
+      "name": "spawn",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "generation",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "actor",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "collision",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "aim",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "generation-query",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "shot",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "graphics",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    },
+    {
+      "name": "enemy",
+      "steps": 500,
+      "comparedWith": "Unrestored live CPU continuation"
+    }
+  ],
+  "rejections": [
+    "wideActors094",
+    "wideActors094",
+    "wideSpawn094",
+    "wideSpawn094",
+    "wideSpawn094",
+    "wideSpawn094",
+    "wideSpawn094",
+    "wideSpawn094",
+    "wideSpawn094",
+    "wideTiles095",
+    "wideTiles095",
+    "wideDisplay096"
+  ],
+  "passed": true
+}

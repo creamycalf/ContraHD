@@ -1,0 +1,506 @@
+{
+  "scope": "Native and candidate controller replays from archived per-stage seeds; no gameplay RAM injection. Separate stage routes, not continuous campaign or two-player acceptance.",
+  "stages": [
+    {
+      "stage": 1,
+      "rows": [
+        {
+          "mode": "native",
+          "frames": 4560,
+          "completed": true,
+          "final": {
+            "stage": 2,
+            "routine": 0,
+            "mode": 5,
+            "lives": 3,
+            "over": 0
+          },
+          "firstShots": [
+            {
+              "frame": 1163,
+              "stage": 1,
+              "type": 4,
+              "x": 1265,
+              "y": 160,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                9
+              ]
+            },
+            {
+              "frame": 1548,
+              "stage": 1,
+              "type": 4,
+              "x": 1649,
+              "y": 128,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                15
+              ]
+            },
+            {
+              "frame": 1740,
+              "stage": 1,
+              "type": 4,
+              "x": 1841,
+              "y": 128,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                15
+              ]
+            },
+            {
+              "frame": 1978,
+              "stage": 1,
+              "type": 7,
+              "x": 2064,
+              "y": 160,
+              "nativeLocalX": 185,
+              "playerDistance": 57,
+              "bulletSlots": [
+                14
+              ]
+            },
+            {
+              "frame": 2904,
+              "stage": 1,
+              "type": 4,
+              "x": 2993,
+              "y": 192,
+              "nativeLocalX": 200,
+              "playerDistance": 72,
+              "bulletSlots": [
+                15
+              ]
+            },
+            {
+              "frame": 3034,
+              "stage": 1,
+              "type": 4,
+              "x": 3121,
+              "y": 192,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                12
+              ]
+            }
+          ],
+          "early": 0,
+          "frameRAMSHA256": "4f409709b6a295311b9167774b041a28af1ded45e2b658beda3a17baa7ba7a43",
+          "ramSHA256": "bde25bee4566be2d39c052949eba7cbc83e752164cabb784340dc5124e9e653c"
+        },
+        {
+          "mode": "original",
+          "frames": 4560,
+          "completed": true,
+          "final": {
+            "stage": 2,
+            "routine": 0,
+            "mode": 5,
+            "lives": 3,
+            "over": 0
+          },
+          "firstShots": [
+            {
+              "frame": 1163,
+              "stage": 1,
+              "type": 4,
+              "x": 1265,
+              "y": 160,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                9
+              ]
+            },
+            {
+              "frame": 1548,
+              "stage": 1,
+              "type": 4,
+              "x": 1649,
+              "y": 128,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                15
+              ]
+            },
+            {
+              "frame": 1740,
+              "stage": 1,
+              "type": 4,
+              "x": 1841,
+              "y": 128,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                15
+              ]
+            },
+            {
+              "frame": 1978,
+              "stage": 1,
+              "type": 7,
+              "x": 2064,
+              "y": 160,
+              "nativeLocalX": 185,
+              "playerDistance": 57,
+              "bulletSlots": [
+                14
+              ]
+            },
+            {
+              "frame": 2904,
+              "stage": 1,
+              "type": 4,
+              "x": 2993,
+              "y": 192,
+              "nativeLocalX": 200,
+              "playerDistance": 72,
+              "bulletSlots": [
+                15
+              ]
+            },
+            {
+              "frame": 3034,
+              "stage": 1,
+              "type": 4,
+              "x": 3121,
+              "y": 192,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                12
+              ]
+            }
+          ],
+          "early": 0,
+          "frameRAMSHA256": "4f409709b6a295311b9167774b041a28af1ded45e2b658beda3a17baa7ba7a43",
+          "ramSHA256": "bde25bee4566be2d39c052949eba7cbc83e752164cabb784340dc5124e9e653c"
+        },
+        {
+          "mode": "wide",
+          "frames": 4560,
+          "completed": false,
+          "final": {
+            "stage": 1,
+            "routine": 6,
+            "mode": 5,
+            "lives": 0,
+            "over": 1
+          },
+          "firstShots": [
+            {
+              "frame": 1359,
+              "stage": 1,
+              "type": 4,
+              "x": 1264,
+              "y": 160,
+              "nativeLocalX": 199,
+              "playerDistance": 71,
+              "bulletSlots": [
+                6
+              ]
+            },
+            {
+              "frame": 1784,
+              "stage": 1,
+              "type": 4,
+              "x": 1648,
+              "y": 128,
+              "nativeLocalX": 200,
+              "playerDistance": 72,
+              "bulletSlots": [
+                11
+              ]
+            },
+            {
+              "frame": 2002,
+              "stage": 1,
+              "type": 4,
+              "x": 1840,
+              "y": 128,
+              "nativeLocalX": 212,
+              "playerDistance": 84,
+              "bulletSlots": [
+                15
+              ]
+            },
+            {
+              "frame": 2443,
+              "stage": 1,
+              "type": 7,
+              "x": 2063,
+              "y": 160,
+              "nativeLocalX": 186,
+              "playerDistance": 58,
+              "bulletSlots": [
+                13
+              ]
+            }
+          ],
+          "early": 20,
+          "frameRAMSHA256": "55f85cda07866c15e789feade232216621a7fc61ea8bf0b45175360ab61ce52d",
+          "ramSHA256": "1cec9e75a71b87e7af398c9585d5463d44d962feabd045d2cd213796eade60e4"
+        }
+      ],
+      "originalPassed": true,
+      "widePassed": false,
+      "turretCoverage": {
+        "native": 6,
+        "wide": 4,
+        "accepted": false,
+        "reason": "Recorded first real bullet creation; same-path distance and all turret coverage still require review."
+      }
+    },
+    {
+      "stage": 5,
+      "rows": [
+        {
+          "mode": "native",
+          "frames": 8143,
+          "completed": true,
+          "final": {
+            "stage": 6,
+            "routine": 0,
+            "mode": 5,
+            "lives": 5,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "3aa84b644c2fe5d263d000d04107ba4e3fb6024fe8161019e7a716bdb0cc036d",
+          "ramSHA256": "e7450d1d3cb63baae1492a97ad7c9557b62a2e9108e3b1cf7a8e18236f64bc54"
+        },
+        {
+          "mode": "original",
+          "frames": 8143,
+          "completed": true,
+          "final": {
+            "stage": 6,
+            "routine": 0,
+            "mode": 5,
+            "lives": 5,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "3aa84b644c2fe5d263d000d04107ba4e3fb6024fe8161019e7a716bdb0cc036d",
+          "ramSHA256": "e7450d1d3cb63baae1492a97ad7c9557b62a2e9108e3b1cf7a8e18236f64bc54"
+        },
+        {
+          "mode": "wide",
+          "frames": 8143,
+          "completed": false,
+          "final": {
+            "stage": 5,
+            "routine": 6,
+            "mode": 5,
+            "lives": 0,
+            "over": 1
+          },
+          "firstShots": [],
+          "early": 10,
+          "frameRAMSHA256": "0b861afac943cd29664155dc1bfea62f75376bde25cbf3567f333a7964a791db",
+          "ramSHA256": "404cf38ccbf5e51a71e7202686930ebda07acf35c9b6a12e236b81410c6a78a3"
+        }
+      ],
+      "originalPassed": true,
+      "widePassed": false,
+      "turretCoverage": {
+        "native": 0,
+        "wide": 0,
+        "accepted": false,
+        "reason": "Recorded first real bullet creation; same-path distance and all turret coverage still require review."
+      }
+    },
+    {
+      "stage": 6,
+      "rows": [
+        {
+          "mode": "native",
+          "frames": 5953,
+          "completed": true,
+          "final": {
+            "stage": 7,
+            "routine": 0,
+            "mode": 5,
+            "lives": 6,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "967c96476c229e4199adfc510b01c0530577c57c76608ce00d27260e5709ef53",
+          "ramSHA256": "5bac5746d1d1f91a606c7a63dad1327896e1ed9ddcb72fe9c7b717e2262754ff"
+        },
+        {
+          "mode": "original",
+          "frames": 5953,
+          "completed": true,
+          "final": {
+            "stage": 7,
+            "routine": 0,
+            "mode": 5,
+            "lives": 6,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "967c96476c229e4199adfc510b01c0530577c57c76608ce00d27260e5709ef53",
+          "ramSHA256": "5bac5746d1d1f91a606c7a63dad1327896e1ed9ddcb72fe9c7b717e2262754ff"
+        },
+        {
+          "mode": "wide",
+          "frames": 5953,
+          "completed": false,
+          "final": {
+            "stage": 6,
+            "routine": 6,
+            "mode": 5,
+            "lives": 0,
+            "over": 1
+          },
+          "firstShots": [],
+          "early": 5,
+          "frameRAMSHA256": "01180c7cc5af1757c4702cb3b79589b35184fabbebdd4641ae2b61a2a36110b4",
+          "ramSHA256": "ebbd2ad522d70574b6c10d42d37ee7130880cfece7a4a1247447cbcc4cdd4867"
+        }
+      ],
+      "originalPassed": true,
+      "widePassed": false,
+      "turretCoverage": {
+        "native": 0,
+        "wide": 0,
+        "accepted": false,
+        "reason": "Recorded first real bullet creation; same-path distance and all turret coverage still require review."
+      }
+    },
+    {
+      "stage": 7,
+      "rows": [
+        {
+          "mode": "native",
+          "frames": 6611,
+          "completed": true,
+          "final": {
+            "stage": 8,
+            "routine": 0,
+            "mode": 5,
+            "lives": 7,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "7170c3923486dd3fcb35417a851bccef9e44f245bac003e2efe8ca645c02c594",
+          "ramSHA256": "99cb73cddcc8a869da35cc4f682daa5342041783b454ef27d70226a6b8a4dcaf"
+        },
+        {
+          "mode": "original",
+          "frames": 6611,
+          "completed": true,
+          "final": {
+            "stage": 8,
+            "routine": 0,
+            "mode": 5,
+            "lives": 7,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "7170c3923486dd3fcb35417a851bccef9e44f245bac003e2efe8ca645c02c594",
+          "ramSHA256": "99cb73cddcc8a869da35cc4f682daa5342041783b454ef27d70226a6b8a4dcaf"
+        },
+        {
+          "mode": "wide",
+          "frames": 6611,
+          "completed": false,
+          "final": {
+            "stage": 7,
+            "routine": 6,
+            "mode": 5,
+            "lives": 0,
+            "over": 1
+          },
+          "firstShots": [],
+          "early": 35,
+          "frameRAMSHA256": "3f26f7dff8f073ebcaddf0dae4563213e999ca8168172f5bee4c88067805c5a4",
+          "ramSHA256": "cfd32eade1debc4eeec7235571be6ae61f1bcab4200129cb64376e21357326c1"
+        }
+      ],
+      "originalPassed": true,
+      "widePassed": false,
+      "turretCoverage": {
+        "native": 0,
+        "wide": 0,
+        "accepted": false,
+        "reason": "Recorded first real bullet creation; same-path distance and all turret coverage still require review."
+      }
+    },
+    {
+      "stage": 8,
+      "rows": [
+        {
+          "mode": "native",
+          "frames": 6306,
+          "completed": true,
+          "final": {
+            "stage": 9,
+            "routine": 0,
+            "mode": 6,
+            "lives": 8,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "f381824eeadc8f6189d61bc138db8a7fee78a299ae84f78bd6e3827ab5428952",
+          "ramSHA256": "c22b1aa5c6d5e2511ece1d4bbfad66e361d9d4f7fdb288af752b2aa48ee1c450"
+        },
+        {
+          "mode": "original",
+          "frames": 6306,
+          "completed": true,
+          "final": {
+            "stage": 9,
+            "routine": 0,
+            "mode": 6,
+            "lives": 8,
+            "over": 0
+          },
+          "firstShots": [],
+          "early": 0,
+          "frameRAMSHA256": "f381824eeadc8f6189d61bc138db8a7fee78a299ae84f78bd6e3827ab5428952",
+          "ramSHA256": "c22b1aa5c6d5e2511ece1d4bbfad66e361d9d4f7fdb288af752b2aa48ee1c450"
+        },
+        {
+          "mode": "wide",
+          "frames": 6306,
+          "completed": false,
+          "final": {
+            "stage": 8,
+            "routine": 6,
+            "mode": 5,
+            "lives": 0,
+            "over": 1
+          },
+          "firstShots": [],
+          "early": 7,
+          "frameRAMSHA256": "05d612090bfe218545a45f7d3719c9893e71c9adb83697e5c4d334d2fc9ec79e",
+          "ramSHA256": "1933ac08127267ab5f3489ad320206dafe6c0103eab70ab127da732f15b4d473"
+        }
+      ],
+      "originalPassed": true,
+      "widePassed": false,
+      "turretCoverage": {
+        "native": 0,
+        "wide": 0,
+        "accepted": false,
+        "reason": "Recorded first real bullet creation; same-path distance and all turret coverage still require review."
+      }
+    }
+  ],
+  "passed": false
+}
