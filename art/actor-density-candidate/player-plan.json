@@ -1,0 +1,236 @@
+[
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 4,
+    "native": [
+      14,
+      45
+    ],
+    "crop": [
+      93,
+      347,
+      98,
+      256
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-ground-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.688888888888889,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-0-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 5,
+    "native": [
+      14,
+      44
+    ],
+    "crop": [
+      410,
+      353,
+      97,
+      250
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-ground-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.681818181818182,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-1-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 8,
+    "native": [
+      16,
+      35
+    ],
+    "crop": [
+      85,
+      693,
+      107,
+      205
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-ground-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.857142857142857,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-2-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 9,
+    "native": [
+      19,
+      34
+    ],
+    "crop": [
+      395,
+      696,
+      125,
+      203
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-ground-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.970588235294118,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-3-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 14,
+    "native": [
+      21,
+      35
+    ],
+    "crop": [
+      706,
+      696,
+      151,
+      207
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-ground-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.914285714285715,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-4-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-ground-0.png",
+    "index": 31,
+    "native": [
+      16,
+      34
+    ],
+    "crop": [
+      90,
+      1000,
+      95,
+      209
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-ground-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.9375,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-5-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": 11,
+    "native": [
+      16,
+      15
+    ],
+    "crop": [
+      424,
+      120,
+      93,
+      84
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-special-fixed-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.6,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-6-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": 21,
+    "native": [
+      15,
+      23
+    ],
+    "crop": [
+      1035,
+      388,
+      118,
+      137
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-special-fixed-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.956521739130435,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-7-reference.png"
+  },
+  {
+    "pool": "main-player",
+    "source": "v010-complete/player-special-fixed-0.png",
+    "index": 23,
+    "native": [
+      16,
+      16
+    ],
+    "crop": [
+      404,
+      736,
+      128,
+      92
+    ],
+    "image": {
+      "source": "/art/v010-complete/player-special-fixed-0.png",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 5.75,
+    "passed": false,
+    "nativeSource": "art/v010-complete/reference/actor-sheets.json",
+    "candidateReference": "art\\actor-density-candidate\\player-8-reference.png"
+  }
+]

@@ -50,3 +50,10 @@
 - 四候选：../verification-current/jungle-material/art-gate/comparison.png
 - 实机：../verification-current/jungle-material-stage-1/review.jpg
 第1关4560帧原比例过关；44435个改变像素全部在地形遮罩内。远景与新材质同槽无缩放打包，未增加采样器需求；Boss前原生损坏区域保留旧效果。背景密度仍未修复。
+
+## 第7卡 主角向上瞄准裁片
+状态：候选。2026-12-04。设置“主角向上瞄准高清姿态（候选）”默认关闭，只替换原生形状键对应的index4。
+- 四候选：../verification-current/player-density/art-gate/comparison.png（上排枪口触边已否定）
+- 实战截图：../verification-current/player-density/review.jpg
+- 报告：../verification-current/player-density/browser-report.json
+新裁片密度12.844，原14×45目标与OAM键不变。第5关8143帧过关，真实路线采到27帧该姿态；只读/开关恢复/GPU通过。第1关有优先角色池，未采到此裁片；普通站立UP+FIRE不是同一动作帧，不当作该姿态验收证据。人物外观与锚点仍待用户审看。

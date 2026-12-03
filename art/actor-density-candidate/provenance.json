@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Using the attached game sprite as exact identity and pose reference, make four high-resolution refinement CANDIDATES in a 2x2 evenly spaced grid on a truly TRANSPARENT background. All four are the SAME pose and silhouette as the reference: muscular shirtless side-view male with red headband, blue combat trousers and black boots, holding long rifle vertically aiming straight upward, knees slightly bent, facing right. Preserve weapon angle, limb placement, proportions, head direction and all anchor points. No alternative poses, no ground, no shadow plane, no text, no extra limbs, no duplicate guns, no frame borders. Each full-body sprite completely inside its quadrant with generous transparent margins and identical baseline. Improve fine anatomical shading, fabric/boots/rifle texture and crisp edges at native detail rather than enlarging pixels. Realistic polished 2.5D game sprite, same reference color identity. Four subtle rendering finishes for review; no gameplay changes. 2048 square maximum native resolution.",
+  "reference": "player-0-reference.png",
+  "source": "v010-complete/player-ground-0.png",
+  "index": 4,
+  "method": "Extract exact native pose reference; generate four refinements. Reject top-row cropped gun tips; crop/pad bottom-row candidates without scaling. Runtime native shape keys and target bounds unchanged; optional off by default."
+}
