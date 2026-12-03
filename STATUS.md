@@ -6,7 +6,7 @@
 ## 队列
 | 卡 | 状态 | 文件/范围 |
 |---|---|---|
-| 0 收尾提交 | 候选 | 原现场HEAD761508f未提交；本轮将候选源码保存，验证限制见BLOCKERS |
+| 0 收尾提交 | 已安装 | 候选源码已提交；固定入口启动、现有五组npm检查通过，见docs/CARD-00-CLOSE.md |
 | 1 文档 | 已安装 | AGENTS、STATUS、docs/ENTRY_FILES.md、docs/archive/MOVES.json |
 | 2 敌人宽屏 | 候选 | pc-app/world-actors-v094.js、world-spawn-v094.js；未接默认入口；实战失败、AI对照9/352差异 |
 | 3 射程淡出 | 未开始 | pc-app/live-projectiles-v092.js |

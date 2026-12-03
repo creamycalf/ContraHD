@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "entry": "pc-app/preview-v093.html",
+  "entry": "pc-app/preview.html",
   "rootRedirect": true,
   "staticAssets": true,
   "head": true,
