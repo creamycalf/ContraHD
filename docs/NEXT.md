@@ -12,8 +12,9 @@
 主角index4候选已接，密度12.84/第5关8143帧过关且实际采到27帧；默认关闭。
 主角index5候选已接，密度12.82/实际路线112帧出现；默认关闭。
 当前下一项：主角index8（player-2-reference.png）斜上瞄准四候选。
-50角色裁片分组见art/actor-density-candidate/player-plan.json；背景与基地仍未替换。
+新增优先池后312加载裁片中58个尺寸不足，完整清单art/actor-density-candidate/all-plan.json。
+player-plan.json仅为9个旧main-player姿态；背景与基地仍未替换。
 设备分支报告在verification-current/details-audit/device-branches.json；远景最弱方向待审。
-11主场景、50/232角色仍不足；第3/4候选、第5完整流程仍未验收。
+11主场景、58/312加载裁片仍不足；第3/4候选、第5完整流程仍未验收。
 提交并更新STATUS/NEXT后接下一项，压缩后重读继续；不因上下文变长停下。
 不推送，不覆盖正式素材/玩家档/旧包；正式打包前问用户。

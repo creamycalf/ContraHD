@@ -1,5 +1,10 @@
 {
-  "scope": "Fixed entry stage-three archived controller replay. Original-aspect route with isolated wide screenshot; candidate presentation only, isolated profile, no actual player save. Wide simulation remains off.",
+  "sources": {
+    "pc-app/preview.html": "e19bfdc366a6794eaca1996815136762b59fc0d9a8b2650dd78011dfa12f988a",
+    "pc-app/rock-material.js": "3f7b4f9ed5e738c9ee4ba89d01cb6cedd2022eb3295295e8e8690f8d7e8ac709",
+    "pc-app/snow-mask.js": "a704ba0e9795340d5b4547c553b9e94d0d799e3ab695e3a5064f472227746b79"
+  },
+  "scope": "Fixed entry stage-3 archived controller replay. Original-aspect route with isolated wide screenshot; candidate presentation only, isolated profile, no actual player save. Wide simulation remains off.",
   "defaultOff": true,
   "load": {
     "ready": true,
