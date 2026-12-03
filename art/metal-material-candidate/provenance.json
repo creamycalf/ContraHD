@@ -1,0 +1,8 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four alternative seamless METAL FLOOR/WALL material texture candidates in a 2x2 equal square grid. No gutters, labels, objects or background. Realistic high definition 2.5D side-view classic Contra energy-zone/hangar interior: cold dark gunmetal plates, restrained steel blue highlights, small surface wear, subtle fine scratches and machining grain, sparse seams, occasional subdued warm industrial reflections. Orthographic material only, perfectly flat front view, no perspective, no room, no scenery, no hazard stripes that might confuse gameplay. Four variations: brushed armored steel, coarse cast steel, dark ribbed industrial steel, worn blue steel. Uniform lighting from upper left, medium-dark so characters stay readable. Each quadrant seamless x and y; max native resolution target 2048 square. Material will be repeated at 64 original game units and clipped by ROM collision masks.",
+  "method": "Crop native 627x627 candidates; blend periodic edges without scaling. Repeat at 64 native units and clip by authoritative ROM terrain codes; visual tone awaits review."
+}

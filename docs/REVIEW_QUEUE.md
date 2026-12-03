@@ -30,3 +30,10 @@
 - 实机原比例居中截图：../verification-current/waterfall-rock/stage-3-candidate.png
 - 报告：../verification-current/waterfall-rock/browser-report.json
 密度9.796875，平铺检查通过。第3关5489帧原比例过关；画面差异246037像素全部在ROM地形遮罩内、遮罩外差异0。用户颜色/美术认可未开始，原背景仍低密度。
+
+## 第7卡 能源/机库金属材质
+状态：候选。设置“能源与机库金属材质（候选）”默认关闭，四候选原稿与提示词在art/metal-material-candidate/provenance.json。
+- 四候选：../verification-current/metal-material/art-gate/comparison.png
+- 第6关：../verification-current/metal-material-stage-6/review.jpg
+- 第7关：../verification-current/metal-material-stage-7/review.jpg
+密度9.796875、平铺检查通过。第6关5953帧、第7关6611帧原比例过关；遮罩外差异0。宽屏截图仍受既有角色叠层/裁切缺口影响，不能视为宽屏回归通过。

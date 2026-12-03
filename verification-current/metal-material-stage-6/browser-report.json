@@ -1,0 +1,41 @@
+{
+  "scope": "Fixed entry stage-6 archived controller replay. Original-aspect route plus a wide screenshot; no continuous campaign or wide-combat acceptance.",
+  "defaultOff": true,
+  "load": {
+    "ready": true,
+    "density": 9.796875,
+    "max": 16384
+  },
+  "route": {
+    "maskProof": {
+      "changed": 155417,
+      "outside": 0
+    },
+    "frames": 5953,
+    "toggleRestored": true,
+    "readOnly": true,
+    "pauseSame": true,
+    "completed": true,
+    "final": {
+      "stage": 7,
+      "routine": 0,
+      "lives": 6
+    },
+    "audit": {
+      "enabled": true,
+      "kind": "metal",
+      "stage": 6,
+      "pixels": 5376,
+      "density": 9.796875
+    },
+    "gl": 0,
+    "wide": {
+      "stage": 6,
+      "branch": "original",
+      "sharedShader": false,
+      "fullWorldSimulation": false,
+      "errors": []
+    }
+  },
+  "passed": true
+}
