@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Refine the attached exact rear-view running game sprite into FOUR high-definition cutout candidates in an even2x2 grid on transparent alpha. Same precise frame in all four: shirtless muscular male FROM BEHIND with red headband, black diagonal shoulder strap, blue combat trousers and black boots. Rifle held at right shoulder forward into depth, barrel appearing above right shoulder. Right knee raised/forward toward right side, left leg stretching back/down, exactly like reference. Preserve rear view, leg spacing, boots, arm positions, rifle angle, muzzle and foot anchors. No visible face, no standing substitution or different stride. All of gun and both boots fully inside each quadrant with ample transparent margins. Crisp antialiased edges directly into alpha0, no aura, glow, gray fringe, background, ground, shadows, labels, borders or extra objects. Realistic polished2.5D game art consistent with existing protagonist, four subtle finish variations. Native fine detail, target2048 square max native resolution.",
+  "reference": "base-1-reference.png",
+  "source": "v018-worlds/base-player.png",
+  "index": "base-player/1",
+  "method": "Rear-running native frame reference. Same parts, bounds, palette and clock; crop/pad no scaling. Default off."
+}

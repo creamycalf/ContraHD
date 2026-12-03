@@ -1,7 +1,7 @@
 const {app,BrowserWindow}=require('electron'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{createDevServer}=require('./serve-dev.cjs');
 const stage=Number(process.env.CONTRA_STAGE||5),requiredPool=[2,4].includes(stage)?'base-player':'main-player';
 const root=path.resolve(__dirname,'..'),out=path.join(root,stage===5?'verification-current/player-density':`verification-current/base-density-stage-${stage}`);fs.mkdirSync(out,{recursive:true});app.setPath('userData',path.join(out,'isolated-profile'));let win,server;
-app.whenReady().then(async()=>{const report={scope:'Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.'};try{
+app.whenReady().then(async()=>{const report={sources:Object.fromEntries(['pc-app/actor-density.js','art/actor-density-candidate/player-manifest.json'].map(p=>[p,require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex')])),scope:'Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.'};try{
  server=createDevServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));win=new BrowserWindow({show:false,width:1920,height:1080,webPreferences:{sandbox:true,offscreen:true,backgroundThrottling:false}});const js=s=>win.webContents.executeJavaScript(s);
  await win.loadURL(`http://127.0.0.1:${server.address().port}/pc-app/`);
  for(let i=0;!await js('window.campaign059?.ready&&renderAssetsReady');i++){if(i>600)throw Error('Boot timeout');await new Promise(r=>setTimeout(r,100));}

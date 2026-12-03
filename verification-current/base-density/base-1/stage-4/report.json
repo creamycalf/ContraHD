@@ -1,0 +1,82 @@
+{
+  "sources": {
+    "pc-app/actor-density.js": "40f3cd0da8844dec6f122864ba46e3bd462a2b69fe780f054c050a8395397cdd",
+    "art/actor-density-candidate/player-manifest.json": "2e86f01f98828b119410615881ab0566e3a548b17501360ad9875cccce3fa7d4"
+  },
+  "scope": "Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.",
+  "defaultOff": true,
+  "route": {
+    "pose": {
+      "key": "[1,1974775504,[{\"tile\":120,\"attr\":0,\"x\":2,\"y\":24},{\"tile\":120,\"attr\":64,\"x\":9,\"y\":24},{\"tile\":122,\"attr\":0,\"x\":0,\"y\":40},{\"tile\":122,\"attr\":64,\"x\":11,\"y\":40},{\"tile\":124,\"attr\":0,\"x\":4,\"y\":-8},{\"tile\":126,\"attr\":0,\"x\":2,\"y\":8},{\"tile\":128,\"attr\":0,\"x\":10,\"y\":8}]]",
+      "index": "base-player/0",
+      "native": {
+        "x": 113,
+        "y": 143,
+        "w": 19,
+        "h": 45
+      }
+    },
+    "byIndex": {
+      "9": 1,
+      "base-player/0": 1701,
+      "base-player/1": 149
+    },
+    "frames": 6120,
+    "seen": 1851,
+    "readOnly": true,
+    "completed": true,
+    "audit": {
+      "enabled": true,
+      "poses": 7,
+      "items": [
+        {
+          "pool": "main-player",
+          "index": 4,
+          "density": 12.844444444444445
+        },
+        {
+          "pool": "main-player",
+          "index": 5,
+          "density": 12.818181818181818
+        },
+        {
+          "pool": "main-player",
+          "index": 8,
+          "density": 16.285714285714285
+        },
+        {
+          "pool": "main-player",
+          "index": 9,
+          "density": 16.794117647058822
+        },
+        {
+          "pool": "main-player",
+          "index": 14,
+          "density": 16.142857142857142
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/0",
+          "density": 12.844444444444445
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/1",
+          "density": 15.1
+        }
+      ]
+    },
+    "gl": 0
+  },
+  "probe": {
+    "proof": null,
+    "pose": null,
+    "byIndex": {}
+  },
+  "toggle": {
+    "original": true,
+    "candidate": true,
+    "restored": true
+  },
+  "passed": true
+}

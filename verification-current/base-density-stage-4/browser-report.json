@@ -1,4 +1,8 @@
 {
+  "sources": {
+    "pc-app/actor-density.js": "40f3cd0da8844dec6f122864ba46e3bd462a2b69fe780f054c050a8395397cdd",
+    "art/actor-density-candidate/player-manifest.json": "2e86f01f98828b119410615881ab0566e3a548b17501360ad9875cccce3fa7d4"
+  },
   "scope": "Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.",
   "defaultOff": true,
   "route": {
@@ -14,15 +18,16 @@
     },
     "byIndex": {
       "9": 1,
-      "base-player/0": 1701
+      "base-player/0": 1701,
+      "base-player/1": 149
     },
     "frames": 6120,
-    "seen": 1702,
+    "seen": 1851,
     "readOnly": true,
     "completed": true,
     "audit": {
       "enabled": true,
-      "poses": 6,
+      "poses": 7,
       "items": [
         {
           "pool": "main-player",
@@ -53,6 +58,11 @@
           "pool": "base-player",
           "index": "base-player/0",
           "density": 12.844444444444445
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/1",
+          "density": 15.1
         }
       ]
     },
