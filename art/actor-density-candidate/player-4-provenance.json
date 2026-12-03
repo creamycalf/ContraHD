@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four exact animation-pose refinement candidates from the attached reference, equal2x2 grid on genuine transparent alpha. Preserve this specific running stride: shirtless muscular male with red headband, blue combat pants and black boots, facing right, front knee raised, rear boot lower and behind, rifle aimed DIAGONALLY DOWN RIGHT about35degrees. Match reference silhouette, both foot anchors, gun muzzle angle and position, elbow placement, torso tilt and face direction exactly. No new pose or stride. Full rifle and both boots entirely inside each quadrant with broad transparent margins; no text, borders, background, ground plane, cast shadow or extra anatomy. Realistic polished2.5D game sprite retaining reference colors and identity, new native fine detail instead of enlargement. Four subtle render-finish variants. Target2048 square maximum native resolution.",
+  "reference": "player-4-reference.png",
+  "source": "v010-complete/player-ground-0.png",
+  "index": 14,
+  "method": "Exact reference diagonal-down stride, crop/pad without scaling. Native21x35 target and key retained; default off."
+}

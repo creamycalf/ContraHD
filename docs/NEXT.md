@@ -13,7 +13,8 @@
 主角index5候选已接，密度12.82/实际路线112帧出现；默认关闭。
 主角index8候选已接，密度16.29/实际路线185帧；默认关闭。
 主角index9候选已接，密度16.79/真实路线出现并通过；默认关闭。
-当前下一项：主角index14（player-4-reference.png）斜下跑步四候选。
+主角index14候选已接，密度16.14/真实路线107帧；默认关闭。
+当前下一项：主角index31（player-5-reference.png）向上跑步四候选，已启动生成。
 新增优先池后312加载裁片中58个尺寸不足，完整清单art/actor-density-candidate/all-plan.json。
 player-plan.json仅为9个旧main-player姿态；背景与基地仍未替换。
 设备分支报告在verification-current/details-audit/device-branches.json；远景最弱方向待审。
