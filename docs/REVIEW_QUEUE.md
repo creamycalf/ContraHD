@@ -52,7 +52,7 @@
 第1关4560帧原比例过关；44435个改变像素全部在地形遮罩内。远景与新材质同槽无缩放打包，未增加采样器需求；Boss前原生损坏区域保留旧效果。背景密度仍未修复。
 
 ## 第7卡 主角向上瞄准裁片
-状态：候选。2026-12-04。设置“主角向上瞄准高清姿态（候选）”默认关闭，只替换原生形状键对应的index4。
+状态：候选。2026-12-04。设置“主角高清姿态（候选）”默认关闭，只替换原生形状键对应的index4。
 - 四候选：../verification-current/player-density/art-gate/comparison.png（上排枪口触边已否定）
 - 实战截图：../verification-current/player-density/review.jpg
 - 报告：../verification-current/player-density/browser-report.json
@@ -61,3 +61,5 @@
 主角index5：四候选图 ../verification-current/player-density/index-5/art-gate/comparison.png；密度12.818，实际路线112帧出现。与index4同开关默认关闭，报告见index-5/browser-report.json。
 
 主角index8：四候选 ../verification-current/player-density/index-8/art-gate/comparison.png；实机 ../verification-current/player-density/index-8/review.jpg；密度16.286，真实路线185帧出现，默认关闭。
+
+主角index9跑步斜上瞄准：四候选 ../verification-current/player-density/index-9/art-gate/comparison.png；密度16.794，实际回放出现次数与完整报告在index-9/browser-report.json。默认关闭，同“主角高清姿态（候选）”开关。

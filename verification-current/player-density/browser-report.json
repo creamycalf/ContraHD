@@ -15,15 +15,16 @@
     "byIndex": {
       "4": 27,
       "5": 112,
-      "8": 185
+      "8": 185,
+      "9": 49
     },
     "frames": 8143,
-    "seen": 324,
+    "seen": 373,
     "readOnly": true,
     "completed": true,
     "audit": {
       "enabled": true,
-      "poses": 3,
+      "poses": 4,
       "items": [
         {
           "index": 4,
@@ -36,6 +37,10 @@
         {
           "index": 8,
           "density": 16.285714285714285
+        },
+        {
+          "index": 9,
+          "density": 16.794117647058822
         }
       ]
     },

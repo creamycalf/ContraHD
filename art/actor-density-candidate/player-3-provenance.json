@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Generate four high-definition refinements of the exact attached side-view action game sprite pose, 2x2 equal grid, transparent alpha background. Same frame in every candidate: shirtless muscular man with red headband, blue combat trousers and black boots, facing right, rifle aimed diagonally upward right, RUNNING with front knee raised and rear leg extending diagonally back, as precisely shown. Preserve exact leg spacing, bent arms, rifle angle, silhouette, gun tip and foot anchors; this specific stride must differ from a standing pose. Entire rifle and both boots visible inside every cell, broad transparent margins. No scenery, ground, ground shadow, text, separators or added anatomy. Realistic polished2.5D style matching original character colors. Fine native material detail; four subtle render-finish candidates; maximum native resolution target2048 square.",
+  "reference": "player-3-reference.png",
+  "source": "v010-complete/player-ground-0.png",
+  "index": 9,
+  "method": "Exact stride reference, same native19x34 target and pose key; no image scaling in preparation, default off."
+}
