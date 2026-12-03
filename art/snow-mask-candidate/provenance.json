@@ -1,0 +1,17 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen",
+  "materials": {
+    "original": "material-candidates.png",
+    "prompt": "Game material candidate sheet, exactly 2 by 2 grid of four equal square swatches filling the whole image, no gutters no borders no words. Four alternative variants of seamless icy blue rock wall surface with a thick compact bright snow layer along the TOP EDGE only, side-view orthographic rock material, realistic high definition 2.5D Contra snow biome, neutral light from upper left. Each quadrant is a seamless horizontally repeating snowy rock wall texture, not a scene, no sky no ground perspective no trees no characters. Fine frosted crystal facets, restrained blue cyan and white, dark blue cracks, clear readable snow against icy rock. Each quadrant has different subtle material finish. Output 2048 square if possible. Used as repeated material cropped by exact collision masks; never scenery.",
+    "candidates": 4,
+    "round": 1
+  },
+  "trees": {
+    "original": "tree-candidates.png",
+    "prompt": "Four alternative snow-covered pine tree game sprites arranged as four separate full trees in a single horizontal row. Transparent background, genuinely transparent alpha, no ground no shadow plane no sky no labels. Each full tree isolated and separated by transparent space, all trunks end at same baseline, each top and trunk base completely visible, no overlap. Realistic 2.5D high definition side-view sprites, cold blue-green pine needles with white snow caps on distinct layered branches, gnarled brown trunk, light upper left, bright readable restrained design for classic Contra winter biome. 2048x1024 if possible. Four candidate variations: tall narrow pine, wide mature pine, sparse pine, young pine. Decorative background props only.",
+    "candidates": 4,
+    "round": 1
+  },
+  "method": "Crop material variants; blend opposite x edges. ROM-mask composition at six texels per native unit; no scene registration. Tree pixels padded/cropped without upscaling. Terrain/background approval pending."
+}

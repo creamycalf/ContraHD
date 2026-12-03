@@ -1,0 +1,12 @@
+{
+  "status": "候选",
+  "density": 6,
+  "contactOffset": 0,
+  "alphaMismatches": 0,
+  "treeAnchors": 9,
+  "scope": "Terrain source density only; background remains below threshold. Tone and tree appearance await review.",
+  "sourceSHA256": {
+    "stage-5-floor.bin": "d8d2ce689b1c613f9ae5b2b1e7195ef03c8f454a8f7f7ac2c80acd8730ac102f",
+    "stage-5-materials.bin": "a8dfa90ae8323f9ca54a34def38d03d00e9dc77edded835e7bea0f6328ce9ea0"
+  }
+}

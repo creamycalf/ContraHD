@@ -13,7 +13,7 @@
  };
  const output=document.createElement('canvas');output.id='wide-screen';screen.after(output);const x=output.getContext('2d');
  let overlayGPU,metaCache;
- const texturesToSave=7;
+ const texturesToSave=8;
  function saveGL(gl){
   const active=gl.getParameter(gl.ACTIVE_TEXTURE),textures=[];
   for(let i=0;i<texturesToSave;i++){gl.activeTexture(gl.TEXTURE0+i);textures.push(gl.getParameter(gl.TEXTURE_BINDING_2D));}
