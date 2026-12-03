@@ -12,7 +12,7 @@
 | 3 射程淡出 | 未开始 | pc-app/live-projectiles-v092.js |
 | 4 2/3/4关 | 候选 | pc-app/projection-sides.js；24组显示检查通过，默认关闭；见REVIEW_QUEUE |
 | 5 Boss/单双人回归 | 未开始 | pc-app/world-space-v088.js |
-| 6 雪地遮罩重做 | 未开始 | art/v068-repair/*.bin |
+| 6 雪地遮罩重做 | 候选 | tools/art-gate.py已安装；雪面/冰岩/雪沿/独立树与流程验证未开始 |
 | 7 分辨率审计 | 未开始 | 1440p门槛尚未实测 |
 | 8 打包 | 未开始 | 须用户确认 |
 
