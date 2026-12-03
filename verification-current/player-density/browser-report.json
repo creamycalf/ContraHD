@@ -12,14 +12,27 @@
         "h": 45
       }
     },
+    "byIndex": {
+      "4": 27,
+      "5": 112
+    },
     "frames": 8143,
-    "seen": 27,
+    "seen": 139,
     "readOnly": true,
     "completed": true,
     "audit": {
       "enabled": true,
-      "poses": 1,
-      "density": 12.844444444444445
+      "poses": 2,
+      "items": [
+        {
+          "index": 4,
+          "density": 12.844444444444445
+        },
+        {
+          "index": 5,
+          "density": 12.818181818181818
+        }
+      ]
     },
     "gl": 0
   },

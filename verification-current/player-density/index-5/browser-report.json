@@ -1,0 +1,49 @@
+{
+  "scope": "Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.",
+  "defaultOff": true,
+  "route": {
+    "pose": {
+      "key": "[1,3417403966,[{\"tile\":60,\"attr\":0,\"x\":-4,\"y\":26},{\"tile\":62,\"attr\":0,\"x\":4,\"y\":26},{\"tile\":66,\"attr\":0,\"x\":3,\"y\":42},{\"tile\":128,\"attr\":0,\"x\":-2,\"y\":10},{\"tile\":130,\"attr\":0,\"x\":6,\"y\":-6},{\"tile\":132,\"attr\":0,\"x\":6,\"y\":10}]]",
+      "index": 4,
+      "native": {
+        "x": 86,
+        "y": 137,
+        "w": 14,
+        "h": 45
+      }
+    },
+    "byIndex": {
+      "4": 27,
+      "5": 112
+    },
+    "frames": 8143,
+    "seen": 139,
+    "readOnly": true,
+    "completed": true,
+    "audit": {
+      "enabled": true,
+      "poses": 2,
+      "items": [
+        {
+          "index": 4,
+          "density": 12.844444444444445
+        },
+        {
+          "index": 5,
+          "density": 12.818181818181818
+        }
+      ]
+    },
+    "gl": 0
+  },
+  "probe": {
+    "proof": null,
+    "pose": null
+  },
+  "toggle": {
+    "original": true,
+    "candidate": true,
+    "restored": true
+  },
+  "passed": true
+}

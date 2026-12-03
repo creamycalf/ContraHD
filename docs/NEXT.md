@@ -10,7 +10,8 @@
 第8关异形四候选已接，密度9.80/6306帧过关/遮罩外差异0，默认关闭。
 第1关丛林四候选已接，4560帧过关/遮罩外差异0，默认关闭。
 主角index4候选已接，密度12.84/第5关8143帧过关且实际采到27帧；默认关闭。
-当前下一项：主角index5（player-1-reference.png）四候选，继续检查与真实姿态回放。
+主角index5候选已接，密度12.82/实际路线112帧出现；默认关闭。
+当前下一项：主角index8（player-2-reference.png）斜上瞄准四候选。
 50角色裁片分组见art/actor-density-candidate/player-plan.json；背景与基地仍未替换。
 设备分支报告在verification-current/details-audit/device-branches.json；远景最弱方向待审。
 11主场景、50/232角色仍不足；第3/4候选、第5完整流程仍未验收。

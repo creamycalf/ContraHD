@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Refine the attached exact game animation pose into FOUR high-resolution candidate sprites in a 2x2 equal grid, on genuine transparent alpha. It is the SAME animation frame in all four: shirtless muscular male, red headband, blue cargo pants, black boots, side view facing right, rifle pointing exactly straight up. Match the reference's bent knees, crossed/offset feet, foot baseline, torso tilt, face direction and weapon proportions exactly. This is the next animation frame, so preserve its slightly different leg arrangement; do not copy another pose. All four entire rifle tips and boots must be fully visible with at least 40 pixels transparent margin on every quadrant side. No text, grid lines, ground, shadows on ground, extra anatomy or objects. Polished realistic 2.5D style matching the reference's color identity and anatomy, fine native detail rather than an enlarged pixel grid. Only subtle rendering variations among candidates. Target2048 square maximum native resolution.",
+  "reference": "player-1-reference.png",
+  "source": "v010-complete/player-ground-0.png",
+  "index": 5,
+  "method": "Exact reference pose, transparent crops padded without scaling; same native pose key and target bounds, default off."
+}

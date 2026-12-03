@@ -57,3 +57,5 @@
 - 实战截图：../verification-current/player-density/review.jpg
 - 报告：../verification-current/player-density/browser-report.json
 新裁片密度12.844，原14×45目标与OAM键不变。第5关8143帧过关，真实路线采到27帧该姿态；只读/开关恢复/GPU通过。第1关有优先角色池，未采到此裁片；普通站立UP+FIRE不是同一动作帧，不当作该姿态验收证据。人物外观与锚点仍待用户审看。
+
+主角index5：四候选图 ../verification-current/player-density/index-5/art-gate/comparison.png；密度12.818，实际路线112帧出现。与index4同开关默认关闭，报告见index-5/browser-report.json。
