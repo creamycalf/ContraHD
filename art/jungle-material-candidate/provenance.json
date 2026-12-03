@@ -1,0 +1,8 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four alternative seamless jungle cliff rock MATERIAL texture candidates in exactly 2x2 equal square grid, no gutters no text. Realistic high definition 2.5D original Contra first-stage tropical jungle palette: warm gray-brown rugged granite, dark cracks, small patches of emerald moss, weathered coarse stone with fine-grained detail and readable big facets. Flat front-facing orthographic texture only, no scene no trees no sky no floor perspective no silhouette, no objects or characters. Each quadrant distinct subtle variation, seamlessly repeatable in both axes, uniform upper-left diffuse daylight, medium brightness and restrained contrast for readable characters. Maximum native resolution target2048 square. Used only as a 64-unit repeated material clipped by exact original game ROM terrain masks.",
+  "method": "627x627 native material crops, periodic edge blending without upscaling. Repeated per64 units clipped to exact original collision masks; visual approval pending."
+}

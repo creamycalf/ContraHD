@@ -44,3 +44,9 @@
 - 实机截图：../verification-current/organic-material-stage-8/review.jpg
 - 报告：../verification-current/organic-material-stage-8/browser-report.json
 密度9.796875、平铺通过；第8关6306帧原比例过关，77814个改变像素均在ROM地形遮罩内，外部差异0。用户美术认可未开始，背景和宽屏叠层问题仍保留。
+
+## 第7卡 丛林岩石材质
+状态：候选。2026-12-04。设置“丛林岩石遮罩材质（候选）”默认关闭，四候选与提示词见art/jungle-material-candidate。
+- 四候选：../verification-current/jungle-material/art-gate/comparison.png
+- 实机：../verification-current/jungle-material-stage-1/review.jpg
+第1关4560帧原比例过关；44435个改变像素全部在地形遮罩内。远景与新材质同槽无缩放打包，未增加采样器需求；Boss前原生损坏区域保留旧效果。背景密度仍未修复。

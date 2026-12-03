@@ -1,5 +1,5 @@
 const {app,BrowserWindow}=require('electron'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{createDevServer}=require('./serve-dev.cjs');
-const stage=Number(process.env.CONTRA_STAGE||3),kind=stage===3?'rock':stage===8?'organic':'metal';assert.ok([3,6,7,8].includes(stage));
+const stage=Number(process.env.CONTRA_STAGE||3),kind=stage===1?'jungle':stage===3?'rock':stage===8?'organic':'metal';assert.ok([1,3,6,7,8].includes(stage));
 const root=path.resolve(__dirname,'..'),out=path.join(root,`verification-current/${kind}-material-stage-${stage}`);fs.mkdirSync(out,{recursive:true});app.setPath('userData',path.join(out,'isolated-profile'));let win,server;
 app.whenReady().then(async()=>{const report={scope:`Fixed entry stage-${stage} archived controller replay. Original-aspect route with isolated wide screenshot; candidate presentation only, isolated profile, no actual player save. Wide simulation remains off.`};try{
  server=createDevServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));win=new BrowserWindow({show:false,width:1920,height:1080,webPreferences:{sandbox:true,offscreen:true,backgroundThrottling:false}});const js=s=>win.webContents.executeJavaScript(s);
