@@ -1,0 +1,10 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "reference": "base-0-reference.png",
+  "source": "v018-worlds/base-player.png",
+  "index": "base-player/0",
+  "method": "Rear-facing exact native pose reference. Crop/pad without upscaling; keep native19x45 target and source CHR/OAM keys. Default off."
+}

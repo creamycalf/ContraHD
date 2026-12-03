@@ -14,11 +14,12 @@
       578
     ],
     "image": "../art/actor-density-candidate/player-0-2.png",
-    "density": 5.688888888888889,
-    "passed": false,
     "nativeSource": "art/v010-complete/reference/actor-sheets.json",
     "candidateReference": "art\\actor-density-candidate\\player-0-reference.png",
-    "status": "候选"
+    "status": "候选",
+    "baselineDensity": 5.688888888888889,
+    "baselinePassed": false,
+    "candidateDensity": 12.844444444444445
   },
   {
     "pool": "main-player",
@@ -35,11 +36,12 @@
       564
     ],
     "image": "../art/actor-density-candidate/player-1-2.png",
-    "density": 5.681818181818182,
-    "passed": false,
     "nativeSource": "art/v010-complete/reference/actor-sheets.json",
     "candidateReference": "art\\actor-density-candidate\\player-1-reference.png",
-    "status": "候选"
+    "status": "候选",
+    "baselineDensity": 5.681818181818182,
+    "baselinePassed": false,
+    "candidateDensity": 12.818181818181818
   },
   {
     "pool": "main-player",
@@ -56,11 +58,12 @@
       570
     ],
     "image": "../art/actor-density-candidate/player-2-2.png",
-    "density": 5.857142857142857,
-    "passed": false,
     "nativeSource": "art/v010-complete/reference/actor-sheets.json",
     "candidateReference": "art\\actor-density-candidate\\player-2-reference.png",
-    "status": "候选"
+    "status": "候选",
+    "baselineDensity": 5.857142857142857,
+    "baselinePassed": false,
+    "candidateDensity": 16.285714285714285
   },
   {
     "pool": "main-player",
@@ -77,11 +80,12 @@
       571
     ],
     "image": "../art/actor-density-candidate/player-3-2.png",
-    "density": 5.970588235294118,
-    "passed": false,
     "nativeSource": "art/v010-complete/reference/actor-sheets.json",
     "candidateReference": "art\\actor-density-candidate\\player-3-reference.png",
-    "status": "候选"
+    "status": "候选",
+    "baselineDensity": 5.970588235294118,
+    "baselinePassed": false,
+    "candidateDensity": 16.794117647058822
   },
   {
     "pool": "main-player",
@@ -98,10 +102,33 @@
       565
     ],
     "image": "../art/actor-density-candidate/player-4-2.png",
-    "density": 5.914285714285715,
-    "passed": false,
     "nativeSource": "art/v010-complete/reference/actor-sheets.json",
     "candidateReference": "art\\actor-density-candidate\\player-4-reference.png",
-    "status": "候选"
+    "status": "候选",
+    "baselineDensity": 5.914285714285715,
+    "baselinePassed": false,
+    "candidateDensity": 16.142857142857142
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 80,
+    "config": 1,
+    "index": "base-player/0",
+    "native": [
+      19,
+      45
+    ],
+    "crop": [
+      4,
+      4,
+      285,
+      578
+    ],
+    "image": "../art/actor-density-candidate/base-0-2.png",
+    "status": "候选",
+    "baselineDensity": 4.711111111111111,
+    "baselinePassed": false,
+    "candidateDensity": 12.844444444444445
   }
 ]

@@ -65,3 +65,10 @@
 主角index9跑步斜上瞄准：四候选 ../verification-current/player-density/index-9/art-gate/comparison.png；密度16.794，实际回放出现次数与完整报告在index-9/browser-report.json。默认关闭，同“主角高清姿态（候选）”开关。
 
 主角index14：四候选 ../verification-current/player-density/index-14/art-gate/comparison.png；密度16.143、真实107帧出现，默认关闭。完整报告index-14/browser-report.json。
+
+## 基地背向主角base-player/0
+状态：候选。2026-12-04。同“主角高清姿态（候选）”开关，默认关闭。
+- 四候选：../verification-current/base-density/base-0/art-gate/comparison.png
+- 第2关实机：../verification-current/base-density-stage-2/review.jpg
+- 第4关实机：../verification-current/base-density-stage-4/review.jpg
+密度12.844；实际出现1338/1701帧，两原比例路线过关。外观/脚底与枪口锚点仍待用户审看。

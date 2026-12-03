@@ -25,27 +25,37 @@
     "completed": true,
     "audit": {
       "enabled": true,
-      "poses": 5,
+      "poses": 6,
       "items": [
         {
+          "pool": "main-player",
           "index": 4,
           "density": 12.844444444444445
         },
         {
+          "pool": "main-player",
           "index": 5,
           "density": 12.818181818181818
         },
         {
+          "pool": "main-player",
           "index": 8,
           "density": 16.285714285714285
         },
         {
+          "pool": "main-player",
           "index": 9,
           "density": 16.794117647058822
         },
         {
+          "pool": "main-player",
           "index": 14,
           "density": 16.142857142857142
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/0",
+          "density": 12.844444444444445
         }
       ]
     },

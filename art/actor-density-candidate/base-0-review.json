@@ -1,0 +1,42 @@
+[
+  {
+    "candidate": 0,
+    "status": "候选",
+    "pixels": [
+      285,
+      578
+    ],
+    "density": 12.844444444444445,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 1,
+    "status": "候选",
+    "pixels": [
+      285,
+      578
+    ],
+    "density": 12.844444444444445,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 2,
+    "status": "候选",
+    "pixels": [
+      285,
+      578
+    ],
+    "density": 12.844444444444445,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 3,
+    "status": "候选",
+    "pixels": [
+      285,
+      578
+    ],
+    "density": 12.844444444444445,
+    "boundaryTouched": false
+  }
+]
