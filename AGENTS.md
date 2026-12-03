@@ -57,6 +57,7 @@ Boss战镜头锁定；第2、4关伪3D及第3关纵向保持原比例，两侧�
 - npm run check:projectiles：v089隔离子弹、槽池、移动语法检查。
 - npm run check:enemy：v090原生AI与战斗对照（--combat）。
 - npm run check:live：v092主CPU子弹及五武器接入。
+- npm run check:range：五武器射程/淡出候选、相机锚点、存读档及旧浏览器转换；不代替实战。
 - npm run check:enemy-world：v093主CPU敌弹及世界边界命中。
 这些脚本各有范围，不代替八关实战验收。
 

@@ -1,0 +1,913 @@
+{
+  "scope": "Native ROM dispatch fixtures for five weapon types, 10 aims, source and Chrome61/Safari15; not combat route acceptance.",
+  "cases": [
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 0,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 1,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 2,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 3,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 4,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 5,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 6,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 7,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 8,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 1,
+      "aim": 9,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 0,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 1,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 2,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 3,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 4,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 5,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 6,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 7,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 8,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 2,
+      "aim": 9,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 0,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 1,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 2,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 3,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 4,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 5,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 6,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 7,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 8,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 3,
+      "aim": 9,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 0,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 1,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 2,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 3,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 4,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 5,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 6,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 7,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 8,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 4,
+      "aim": 9,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 0,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 1,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 2,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 3,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 4,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 5,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 6,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 7,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 8,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "source",
+      "type": 5,
+      "aim": 9,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 0,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 1,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 2,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 3,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 4,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 5,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 6,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 7,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 8,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 1,
+      "aim": 9,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 0,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 1,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 2,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 3,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 4,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 5,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 6,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 7,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 8,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 2,
+      "aim": 9,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 0,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 1,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 2,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 3,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 4,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 5,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 6,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 7,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 8,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 3,
+      "aim": 9,
+      "frames": 67,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 0,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 1,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 2,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 3,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 4,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 5,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 6,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 7,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 8,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 4,
+      "aim": 9,
+      "frames": 69,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 0,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 1,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 2,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 3,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 4,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 5,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 6,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 7,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 8,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    },
+    {
+      "target": "compiled",
+      "type": 5,
+      "aim": 9,
+      "frames": 89,
+      "faded": true,
+      "rangeExpired": true,
+      "nativeExpired": false
+    }
+  ],
+  "passed": true,
+  "cameraScroll": true,
+  "originalAspectExempt": true,
+  "defaultOffExempt": true,
+  "nativeImpactBeforeCap": true,
+  "interruptedRangeRestore": true,
+  "invalidRangeAtomic": true,
+  "presentationFilesTransformed": true
+}

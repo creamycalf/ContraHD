@@ -35,6 +35,7 @@
    }
    if(!m[0x388+slot]){this.slots.delete(slot);this.stats.retired++;return;}
    p.sprite=m[0x368+slot];p.attr=m[0x378+slot];
+   p.rangeOpacity=t.rangeLimit?Math.max(0,Math.min(1,(t.rangeLimit-Math.hypot(p.x-p.launchX,p.y-p.launchY))/32)):1;
    m[0x3c8+slot]=Math.round(p.x-t.origin.x)&255;m[0x3b8+slot]=Math.round(p.y-t.origin.y)&255;
    if(t.cx)m[0x478+slot]=Math.round(p.centerX-t.origin.x)&255;
    if(t.cy)m[0x488+slot]=Math.round(p.centerY-t.origin.y)&255;
@@ -50,6 +51,8 @@
    if(t&&pc===0x880c){
     const x=t.virtual?t.ox+m[0x3c8+t.p.slot]:t.origin.x+t.startX+delta(m[0x3c8+t.p.slot],t.startX);
     const y=t.virtual?t.oy+m[0x3b8+t.p.slot]:t.origin.y+t.startY+delta(m[0x3b8+t.p.slot],t.startY),v=t.view;
+    // Use the ROM clear routine for range expiry, including its slot cleanup.
+    if(t.rangeLimit&&Math.hypot(x-t.p.launchX,y-t.p.launchY)>=t.rangeLimit){c.REG_PC=0x8821;return;}
     if(x>=v.x+5&&x<v.x+v.width-5&&y>=v.y+5&&y<v.y+v.height-8){
      if(x<t.origin.x+5||x>=t.origin.x+251)this.stats.extended++;
      if(t.virtual||x<t.origin.x+5||x>=t.origin.x+251){c.REG_PC=c.pull()+(c.pull()<<8);return true;}
@@ -66,8 +69,10 @@
    const origin=env.origin,type=m[0x388+slot]&15,cx=type===3||type===4&&m[0x40]===1,cy=type===3;
    let p=this.slots.get(slot);
    if(!p){p={slot,x:origin.x+m[0x3c8+slot],y:origin.y+m[0x3b8+slot],sprite:m[0x368+slot],attr:m[0x378+slot],centerX:null,centerY:null};this.slots.set(slot,p);}
+   const rangeLimit=env.originalRange&&env.view.width>256?256:0;
+   if(rangeLimit&&p.launchX===undefined){p.launchX=p.x;p.launchY=p.y;}
    const virtual=!!p.detached||this.outside(p,origin);
-   const next={...env,p,virtual,cx,cy,startX:m[0x3c8+slot],startY:m[0x3b8+slot],scroll:m[0x68],returnPC:m[0x100|((c.REG_SP+1)&255)]+(m[0x100|((c.REG_SP+2)&255)]<<8)};
+   const next={...env,p,rangeLimit,virtual,cx,cy,startX:m[0x3c8+slot],startY:m[0x3b8+slot],scroll:m[0x68],returnPC:m[0x100|((c.REG_SP+1)&255)]+(m[0x100|((c.REG_SP+2)&255)]<<8)};
    if(virtual){
     next.ox=p.x-128;next.oy=p.y-120;m[0x3c8+slot]=128;m[0x3b8+slot]=120;m[0x368+slot]=p.sprite;m[0x68]=0;
     if(cx)m[0x478+slot]=Math.round((p.centerX??p.x)-next.ox)&255;
@@ -82,9 +87,10 @@
   restore(s){
    if(!s){this.reset();return;}
    if(s.format!=='contra-live-projectiles-v092'||!Array.isArray(s.slots)||s.slots.length>16||s.stage!==null&&(!Number.isInteger(s.stage)||s.stage<0||s.stage>7))throw Error('Invalid live projectile snapshot');
-   const slots=new Map();for(const p of s.slots){if(!Number.isInteger(p.slot)||p.slot<0||p.slot>=16||slots.has(p.slot)||![p.x,p.y].every(Number.isFinite)||![p.sprite,p.attr].every(v=>Number.isInteger(v)&&v>=0&&v<=255)||[p.centerX,p.centerY].some(v=>v!==null&&!Number.isFinite(v)))throw Error('Invalid live projectile slot');slots.set(p.slot,{...p});}
+   const slots=new Map();for(const p of s.slots){
+    if((p.launchX!==undefined||p.launchY!==undefined)&&![p.launchX,p.launchY].every(Number.isFinite)||p.rangeOpacity!==undefined&&(!Number.isFinite(p.rangeOpacity)||p.rangeOpacity<0||p.rangeOpacity>1))throw Error('Invalid projectile range snapshot');if(!Number.isInteger(p.slot)||p.slot<0||p.slot>=16||slots.has(p.slot)||![p.x,p.y].every(Number.isFinite)||![p.sprite,p.attr].every(v=>Number.isInteger(v)&&v>=0&&v<=255)||[p.centerX,p.centerY].some(v=>v!==null&&!Number.isFinite(v)))throw Error('Invalid live projectile slot');slots.set(p.slot,{...p});}
    let pending=null;if(s.pending){
-    const t=s.pending;if(!slots.has(t.slot)||!Number.isInteger(t.returnPC)||t.returnPC<0||t.returnPC>65535||![t.startX,t.startY,t.scroll].every(v=>Number.isInteger(v)&&v>=0&&v<=255)||![t.origin?.x,t.origin?.y,t.view?.x,t.view?.y,t.view?.width,t.view?.height].every(Number.isFinite)||t.view.width<=0||t.view.height<=0||t.virtual&&![t.ox,t.oy].every(Number.isFinite))throw Error('Invalid pending projectile call');
+    const t=s.pending;if(t.rangeLimit!==undefined&&![0,256].includes(t.rangeLimit)||t.rangeLimit&&![slots.get(t.slot)?.launchX,slots.get(t.slot)?.launchY].every(Number.isFinite))throw Error('Invalid pending projectile range');if(!slots.has(t.slot)||!Number.isInteger(t.returnPC)||t.returnPC<0||t.returnPC>65535||![t.startX,t.startY,t.scroll].every(v=>Number.isInteger(v)&&v>=0&&v<=255)||![t.origin?.x,t.origin?.y,t.view?.x,t.view?.y,t.view?.width,t.view?.height].every(Number.isFinite)||t.view.width<=0||t.view.height<=0||t.virtual&&![t.ox,t.oy].every(Number.isFinite))throw Error('Invalid pending projectile call');
     pending={...t,p:slots.get(t.slot),terrain:(x,y)=>{const env=this.context();if(!env)throw Error('Missing restored world terrain');return env.terrain(x,y);}};
    }
    if(s.displaySlots&&(!Array.isArray(s.displaySlots)||s.displaySlots.length>8||s.displaySlots.some(v=>!Number.isInteger(v)||v<0||v>=16)))throw Error('Invalid displayed projectile slots');

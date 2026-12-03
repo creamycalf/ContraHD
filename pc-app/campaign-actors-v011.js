@@ -73,7 +73,16 @@ class CampaignActorPresenter extends ActorPresenter {
  enemies(ctx,nes){
   this.enemiesDrawn=[];const visible=Array.from({length:24},(_,i)=>({slot:i-8,p:ContraJP.getEntity(nes.ppu,i+2)})).filter(v=>v.p).sort((a,b)=>Math.min(...b.p.parts.map(s=>s.oam))-Math.min(...a.p.parts.map(s=>s.oam)));for(const {slot,p}of visible){
    const s=this.resolveEnemy(nes,p,slot);
-   if(s)this.drawCampaignFrame(ctx,nes,p,s);
+   if(s){
+    // The eight displayed bullet entities alternate between sixteen ROM slots.
+    const index=slot+8,display=nes.worldDisplay096?.displayed;
+    const current=display?.stage===nes.cpu.mem[0x30];
+    const shots=current?display.projectiles:[...(nes.liveProjectiles092?.slots.values()||[])];
+    const counter=current?display.counter:nes.cpu.mem[0x1a];
+    const shot=index>=0&&index<8?shots.find(v=>v.slot===index*2+(counter&1)):null;
+    ctx.save();ctx.globalAlpha*=nes.liveProjectiles092?.context()?.originalRange?(shot?.rangeOpacity??1):1;
+    this.drawCampaignFrame(ctx,nes,p,s);ctx.restore();
+   }
    this.enemiesDrawn.push({slot,label:s?'source-pose-hd':'original-frame',index:s?.index,source:s?.source,flip:s?.flip,flipY:s?.flipY,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts});
   }
  }

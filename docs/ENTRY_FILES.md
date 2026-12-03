@@ -75,5 +75,6 @@ npm run dev → tools/serve-dev.cjs → pc-app/preview.html。以下按HTML顺�
 - `pc-app/live-world-v092.js`
 - `pc-app/live-enemies-v093.js`
 - `pc-app/live-world-v093.js`
+- `pc-app/projectile-range.js`（默认关闭候选开关）
 
 v094～v096模块与预览尚未接入默认入口，属于候选。

@@ -1,0 +1,24 @@
+{
+  "scope": "Fixed development entry with archived stage-one inputs and opt-in range, isolated profile. Screenshot candidate only; no full-world or campaign acceptance.",
+  "defaultOff": true,
+  "route": {
+    "frames": 1500,
+    "faded": 33,
+    "readOnly": true,
+    "shot": {
+      "slot": 0,
+      "x": 446,
+      "y": 95,
+      "sprite": 30,
+      "attr": 0,
+      "centerX": null,
+      "centerY": null,
+      "launchX": 212,
+      "launchY": 95,
+      "rangeOpacity": 0.6875,
+      "detached": true
+    },
+    "gl": 0
+  },
+  "passed": true
+}

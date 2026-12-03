@@ -9,7 +9,7 @@
 | 0 收尾提交 | 已安装 | 候选源码已提交；固定入口启动、现有五组npm检查通过，见docs/CARD-00-CLOSE.md |
 | 1 文档 | 已安装 | AGENTS、STATUS、docs/ENTRY_FILES.md、docs/archive/MOVES.json |
 | 2 敌人宽屏 | 候选 | pc-app/world-actors-v094.js、world-spawn-v094.js；未接默认入口；实战失败、AI对照9/352差异 |
-| 3 射程淡出 | 未开始 | pc-app/live-projectiles-v092.js |
+| 3 射程淡出 | 候选 | live-projectiles-v092.js、projectile-range.js；默认关闭；100组检查及1500帧绘制采样通过，未实战验收 |
 | 4 2/3/4关 | 候选 | pc-app/projection-sides.js；24组显示检查通过，默认关闭；见REVIEW_QUEUE |
 | 5 Boss/单双人回归 | 未开始 | pc-app/world-space-v088.js |
 | 6 雪地遮罩重做 | 候选 | tools/art-gate.py已安装；雪面/冰岩/雪沿/独立树与流程验证未开始 |
@@ -77,3 +77,10 @@
 1/5/6/7/8关原比例逐帧RAM摘要与原生一致并过关；宽屏五关均耗尽生命，未通过。
 首发采样仅第1关type4/7有记录（原生6座、宽屏4座），完整距离核验未通过。
 证据：verification-current/combat-routes/report.json、verification-current/world-repair/generator-save-report.json。
+
+## 第3卡射程候选
+状态：候选。设置中“原版屏宽射程与淡出”默认关闭，仅横向宽屏生效。
+256单位最大位移、末32单位渐隐；保留原ROM更早的命中/寿命退场，原比例不应用。
+五武器×10方向×源/转换版本共100组通过，相机锚点、挂起恢复和非法快照拒绝通过。
+固定入口1500帧回放采到33个渐隐帧，真实扩展绘制和只读检查通过；截图见REVIEW_QUEUE。
+八关实战、五武器真实拾取/连发/激光链及中央原版回退姿态仍待审，不能视为第3卡完成。
