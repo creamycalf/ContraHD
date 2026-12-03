@@ -1,0 +1,8 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Exactly four square tileable rock material texture CANDIDATES in a 2x2 equal grid, no gutters no borders no letters. Four variants of dark damp blue gray layered granite with subtle moss for a realistic high definition 2.5D side-view Contra waterfall cliff. Texture only, orthographic flat surface front view; no scene no waterfall no sky no terrain silhouette no perspective no objects. Natural stone grain and crag facets, restrained cyan light from top left, soft darker fissures; all four variants readable and low contrast behind characters. Each quadrant seamlessly repeatable in x and y, uniform material illumination. Target 2048x2048 or greatest native resolution. This is a material to clip by exact ROM collision masks, never a painting to warp.",
+  "method": "Four 627x627 crops from the native generated sheet, no upscaling. Symmetric 24-pixel edge blending. Repeated per 64 native units and clipped by exact live ROM terrain codes 1/3. Tone awaits visual review."
+}

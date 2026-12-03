@@ -23,3 +23,10 @@
 地形密度6，ROM遮罩alpha差异0；原比例8143帧过关。截图仍有树不见与角色叠层缺口，已记BLOCKERS，不建议启用为默认效果。雪地旧背景未替换；用户美术认可未开始。
 
 雪地后续：最终合成覆盖问题已定位，当前截图可见独立树。角色叠层仍有缺口。第3关瀑布动态证据：../verification-current/details-audit/waterfall.png；仅1200帧种子静核绘制采样。
+
+## 第7卡 瀑布岩石遮罩材质
+状态：候选。设置“瀑布岩石遮罩材质（候选）”默认关闭，四候选内置image_gen原稿与提示词见art/waterfall-rock-candidate/provenance.json。
+- 四候选：../verification-current/waterfall-rock/art-gate/comparison.png
+- 实机原比例居中截图：../verification-current/waterfall-rock/stage-3-candidate.png
+- 报告：../verification-current/waterfall-rock/browser-report.json
+密度9.796875，平铺检查通过。第3关5489帧原比例过关；画面差异246037像素全部在ROM地形遮罩内、遮罩外差异0。用户颜色/美术认可未开始，原背景仍低密度。

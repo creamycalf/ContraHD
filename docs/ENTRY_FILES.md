@@ -80,3 +80,5 @@ npm run dev → tools/serve-dev.cjs → pc-app/preview.html。以下按HTML顺�
 v094～v096模块与预览尚未接入默认入口，属于候选。
 
 - `pc-app/snow-mask.js`：雪地遮罩候选；固定入口加载，设置默认关闭，按需读取本地素材。
+
+- `pc-app/rock-material.js`：第3关ROM遮罩材质候选，默认关闭。

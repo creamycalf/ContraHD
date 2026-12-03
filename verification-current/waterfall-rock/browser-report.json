@@ -1,0 +1,39 @@
+{
+  "scope": "Fixed entry stage-three archived controller replay. Original-aspect route with isolated wide screenshot; candidate presentation only, isolated profile, no actual player save. Wide simulation remains off.",
+  "defaultOff": true,
+  "load": {
+    "ready": true,
+    "density": 9.796875,
+    "max": 16384
+  },
+  "route": {
+    "maskProof": {
+      "changed": 246037,
+      "outside": 0
+    },
+    "frames": 5489,
+    "toggleRestored": true,
+    "readOnly": true,
+    "pauseSame": true,
+    "completed": true,
+    "final": {
+      "stage": 4,
+      "routine": 1,
+      "lives": 4
+    },
+    "audit": {
+      "enabled": true,
+      "pixels": 3840,
+      "density": 9.796875
+    },
+    "gl": 0,
+    "wide": {
+      "stage": 3,
+      "branch": "original",
+      "sharedShader": false,
+      "fullWorldSimulation": false,
+      "errors": []
+    }
+  },
+  "passed": true
+}
