@@ -76,8 +76,12 @@
     }
    }
    if(pc!==0xe557)return;const env=this.context();if(!env||env.view.width<=256)return;
+   return this.beginActor(env,c.REG_X);
+  }
+  beginActor(env,slot){
+   const c=this.core.cpu,m=c.mem;
    if(this.stage!==m[0x30]){this.reset();this.stage=m[0x30];}
-   const slot=c.REG_X;if(!m[0x4b8+slot]||!this.supported(m[0x528+slot],m[0x4b8+slot]))return;
+   if(!m[0x4b8+slot]||!this.supported(m[0x528+slot],m[0x4b8+slot]))return;
    // The ROM also creates actors through random generators and linked bosses.
    // Claim their real slot at its first native pass, before any AI runs.
    const p=this.slots.get(slot)||this.adopt(slot,env.origin.x+m[0x33e+slot],m[0x324+slot]);if(!p)return;

@@ -1,0 +1,123 @@
+{
+  "scope": "Native entry snapshots with recentered live-CPU execution. Native viewport isolates coordinate recentering from authorized wide-edge changes. Diagnostic coverage, not campaign completion.",
+  "cases": 352,
+  "failures": [
+    {
+      "stage": 1,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "5d7",
+          "actual": 128,
+          "expected": 240
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "type": 5,
+      "routine": 2,
+      "x": 9,
+      "steps": 282,
+      "error": null,
+      "differences": [
+        {
+          "address": "310",
+          "actual": 0,
+          "expected": 1
+        },
+        {
+          "address": "4be",
+          "actual": 0,
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "5d7",
+          "actual": 128,
+          "expected": 240
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "type": 18,
+      "routine": 1,
+      "x": 240,
+      "steps": 252,
+      "error": null,
+      "differences": [
+        {
+          "address": "34d",
+          "actual": 160,
+          "expected": 48
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "type": 20,
+      "routine": 2,
+      "x": 240,
+      "steps": 56,
+      "error": null,
+      "differences": [
+        {
+          "address": "34d",
+          "actual": 240,
+          "expected": 128
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "5ce",
+          "actual": 128,
+          "expected": 240
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "5d7",
+          "actual": 128,
+          "expected": 240
+        }
+      ]
+    }
+  ],
+  "passed": false,
+  "sourceSHA256": {
+    "pc-app/world-actors-v094.js": "b32048ed44093d3cd8d06d911b7fabe3fe5e100cae72445332e956b56171873c",
+    "pc-app/world-background-v095.js": "31d118e81dd69d8175463a4c066ebbfbe3ae9d3090984d1a345433135a672369",
+    "pc-app/world-renderer-v088.js": "8bf49cd482b4c26a47cd6415799a62328f5e494c54aff0fdc9bdadf37c824702",
+    "pc-app/world-tiles-v095.js": "2767e1aa0e478efe4e723e7a3cabcbbbf42a093cd4e4a819ea52d85905c166a4"
+  }
+}
