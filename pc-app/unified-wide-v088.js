@@ -36,12 +36,12 @@
   gl.bindTexture(gl.TEXTURE_2D,priorBinding);overlayGPU={program:p,position:gl.getAttribLocation(p,'p'),textures};return overlayGPU;
  }
  function draw(){
-  const mode=document.body.dataset.display;
+  window.projectionSidesAudit=null;const mode=document.body.dataset.display;
   if(mode!=='wide'){audit('original');output.hidden=true;screen.style.opacity='1';screen.style.objectFit='contain';return;}
   const w=Math.max(1,Math.round(960*(screen.parentElement.clientWidth||innerWidth)/(screen.parentElement.clientHeight||innerHeight)));if(output.width!==w){output.width=w;output.height=960;}
   output.hidden=false;screen.style.opacity='0';x.fillStyle='#030913';x.fillRect(0,0,w,960);
   const s=renderer.worldStages?.[level];
-  if(!nes||!gameplayPresentationActive()||s?.kind!=='horizontal'||w<=1024||!materials||!showHD){audit(!nes?'no-session':!gameplayPresentationActive()?'transition':s?.kind!=='horizontal'?'unsupported-projection':w<=1024?'narrow':'hd-disabled');const scale=Math.min(w/1024,1);x.drawImage(screen,(w-1024*scale)/2,(960-960*scale)/2,1024*scale,960*scale);return;}
+  if(!nes||!gameplayPresentationActive()||s?.kind!=='horizontal'||w<=1024||!materials||!showHD){audit(!nes?'no-session':!gameplayPresentationActive()?'transition':s?.kind!=='horizontal'?'unsupported-projection':w<=1024?'narrow':'hd-disabled');if(nes&&gameplayPresentationActive()&&s?.kind!=='horizontal')window.drawProjectionSides?.(x,w,960,level);const scale=Math.min(w/1024,1);x.drawImage(screen,(w-1024*scale)/2,(960-960*scale)/2,1024*scale,960*scale);return;}
   const gl=renderer.gl,origin=renderer.getOrigin(s,nes.ppu),width=w/4,left=Math.max(0,Math.min(origin.x,s.dimensions[0]-width)),offset=left-origin.x;
   const saved=saveGL(gl);
   try{

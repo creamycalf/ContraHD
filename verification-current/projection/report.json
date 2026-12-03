@@ -1,0 +1,318 @@
+{
+  "scope": "Actual fixed entry, archived native seeds, presentation-only 2/3/4 stage and mode switching. Not campaign completion.",
+  "cases": [
+    {
+      "stage": 2,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 2,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 2,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 2,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 2,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 3,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 3,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 3,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 3,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 3,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 4,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 4,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 4,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 4,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 4,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 1,
+      "mode": "wide",
+      "branch": "horizontal-scene",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 1,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 1,
+      "mode": "wide",
+      "branch": "horizontal-scene",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 4,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 4,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 4,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 4,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 4,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 3,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 3,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 3,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 3,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 3,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 2,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 2,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 2,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 2,
+      "mode": "wide",
+      "branch": "unsupported-projection",
+      "audit": {
+        "stage": 2,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 340.5,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "readOnly": true,
+      "centralEqual": true
+    },
+    {
+      "stage": 5,
+      "mode": "wide",
+      "branch": "horizontal-scene",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 5,
+      "mode": "original",
+      "branch": "original",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    },
+    {
+      "stage": 5,
+      "mode": "wide",
+      "branch": "horizontal-scene",
+      "audit": null,
+      "readOnly": true,
+      "centralEqual": null
+    }
+  ],
+  "passed": true
+}

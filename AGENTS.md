@@ -7,7 +7,7 @@
 按队列连续推进，每卡完成提交并接下一卡，不问是否继续。历史移动校验见docs/archive/MOVES.json。
 八关基础高清内容已完成；保留PC v075、手机v076、试玩v081，当前做手机分辨率提升和宽屏。
 基础内容接入不等于新宽屏八关已验收。核对时HEAD为761508f，v094～v096源码及v097工具未提交。
-唯一日常开发入口：npm run dev → /pc-app/ → pc-app/preview-v093.html；实际依赖见docs/ENTRY_FILES.md。
+唯一日常开发入口：npm run dev → /pc-app/ → pc-app/preview.html；实际依赖见docs/ENTRY_FILES.md。
 本地自备匹配日版ROM在private/local-game.nes，不提交。不另建空项目覆盖，不按版本旧删除父类。
 
 ## 原则与宽屏

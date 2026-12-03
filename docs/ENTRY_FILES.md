@@ -1,7 +1,7 @@
 # 当前入口实际依赖
 状态：已安装
 
-npm run dev → tools/serve-dev.cjs → pc-app/preview-v093.html。以下按HTML顺序提取。
+npm run dev → tools/serve-dev.cjs → pc-app/preview.html。以下按HTML顺序提取。
 
 - `pc-app/style.css`
 - `pc-app/modern-v048.css`
@@ -69,6 +69,7 @@ npm run dev → tools/serve-dev.cjs → pc-app/preview-v093.html。以下按HTML
 - `pc-app/campaign-v073-test99.js`
 - `pc-app/controls-ui-v073.js`
 - `pc-app/interface-v077.js`
+- `pc-app/projection-sides.js`
 - `pc-app/unified-wide-v088.js`
 - `pc-app/live-projectiles-v092.js`
 - `pc-app/live-world-v092.js`

@@ -10,7 +10,7 @@
 | 1 文档 | 已安装 | AGENTS、STATUS、docs/ENTRY_FILES.md、docs/archive/MOVES.json |
 | 2 敌人宽屏 | 候选 | pc-app/world-actors-v094.js、world-spawn-v094.js；未接默认入口；实战失败、AI对照9/352差异 |
 | 3 射程淡出 | 未开始 | pc-app/live-projectiles-v092.js |
-| 4 2/3/4关 | 未开始 | pc-app/unified-wide-v088.js |
+| 4 2/3/4关 | 候选 | pc-app/projection-sides.js；24组显示检查通过，默认关闭；见REVIEW_QUEUE |
 | 5 Boss/单双人回归 | 未开始 | pc-app/world-space-v088.js |
 | 6 雪地遮罩重做 | 未开始 | art/v068-repair/*.bin |
 | 7 分辨率审计 | 未开始 | 1440p门槛尚未实测 |
@@ -42,4 +42,4 @@
 
 ## 验证范围
 第1步只整理文档，未重跑游戏，不宣称新宽屏完整通关/美术验收/真机验证。
-默认入口v093，fullWorldSimulation=false。1440p密度、alpha、无缝平铺、落脚偏差待第6/7步实测。
+默认固定入口pc-app/preview.html（继承v093），fullWorldSimulation=false。1440p密度、alpha、无缝平铺、落脚偏差待第6/7步实测。
