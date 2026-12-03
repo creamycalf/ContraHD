@@ -1,0 +1,143 @@
+[
+  {
+    "stage": 1,
+    "changed": 335150,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 1,
+      "pixels": 25600,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 5,
+    "changed": 518626,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 5,
+      "pixels": 32552,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 6,
+    "changed": 774455,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 6,
+      "pixels": 48866,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 7,
+    "changed": 425436,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 7,
+      "pixels": 42168,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 8,
+    "changed": 671815,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 8,
+      "pixels": 48312,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 2,
+    "changed": 0,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 2,
+      "pixels": 0
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 3,
+    "changed": 0,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 3,
+      "pixels": 0
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 4,
+    "changed": 0,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 4,
+      "pixels": 0
+    },
+    "webglError": 0
+  },
+  {
+    "stage": "1-boss",
+    "changed": 4382,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 1,
+      "pixels": 512,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  },
+  {
+    "stage": "5-pines",
+    "changed": 522801,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 5,
+      "pixels": 32768,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  }
+]

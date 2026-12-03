@@ -1,0 +1,16 @@
+{
+  "generator": "built-in image_gen, previously authorized fallback; attempted local AutoDoubao status request was blocked by automatic policy review",
+  "file": "base-states.png",
+  "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-5ac59fd7-0e6d-469c-9ac6-5efc43eeaac6.png",
+  "dimensions": [
+    1811,
+    868
+  ],
+  "mode": "RGBA",
+  "sha256": "ac9182a84aceb7f637b6beb3085b0f48cdf85bed6957e2d267106ae94480c0c8",
+  "byteIdentical": true,
+  "visuallyInspected": true,
+  "prompt": "prompt.txt",
+  "reference": "native-reference.png",
+  "runtimeOnly": "Alpha-component crop bounds, native tile cuts, original CHR/palette/state selection; no generated PNG pixel edits."
+}

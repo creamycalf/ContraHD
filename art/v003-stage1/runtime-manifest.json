@@ -1,0 +1,27 @@
+{
+  "draft": true,
+  "world_width": 3328,
+  "world_height": 240,
+  "segments": [
+    {
+      "start": 0,
+      "end": 768,
+      "file": "art/v003-stage1/paintings/stage1-1-riverbank-v003.png"
+    },
+    {
+      "start": 768,
+      "end": 1536,
+      "file": "art/v003-stage1/paintings/stage1-2-bridges-v003.png"
+    },
+    {
+      "start": 1536,
+      "end": 2304,
+      "file": "art/v003-stage1/paintings/stage1-3-forest-platforms-v003.png"
+    },
+    {
+      "start": 2304,
+      "end": 3328,
+      "file": "art/v003-stage1/paintings/stage1-4-base-entrance-v003.png"
+    }
+  ]
+}

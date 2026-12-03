@@ -1,0 +1,12 @@
+{
+  "id": "title-original",
+  "file": "title-original.ogg",
+  "loop": false,
+  "loopStart": 0,
+  "loopEnd": 5.083333333333333,
+  "duration": 5.083333333333333,
+  "sampleRate": 44100,
+  "source": "Unmodified original Japan-ROM title fanfare recording",
+  "sha256": "6f28aff1da89ccefa977e19aaafaf411852049f001e53f6d1dfa440b65889cef",
+  "bytes": 99616
+}

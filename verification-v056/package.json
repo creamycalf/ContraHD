@@ -1,0 +1,14 @@
+{
+  "version": "0.56.0",
+  "preservedGameFiles": 593,
+  "shellSettingsAndROMUnchanged": true,
+  "firstStageMusicByteIdentical": true,
+  "gameplayOnlyVersionChanged": true,
+  "sourceHashes": {
+    "music-v056.js": "47604cab1bac1f7d22c78a85d270214753e039e4755c7f89ef2c3e8ba4c41865",
+    "game-modern-v056.js": "ecc0f65c6e52b6c55600d1584f2423943b04a3105378815a4369453041669aea",
+    "flow-v056.js": "f7701acc0a442848d09c8fec1c8681357b5b5009a79968c46e6107826cdf1b8d",
+    "preview-v056.html": "4bd4c0fc5acab8851c574729744d78e71cd3323660c7869ae4d33e663b9f2194",
+    "index.html": "4bd4c0fc5acab8851c574729744d78e71cd3323660c7869ae4d33e663b9f2194"
+  }
+}

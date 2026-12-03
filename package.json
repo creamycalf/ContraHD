@@ -1,0 +1,15 @@
+{
+  "name": "contra-hd-development",
+  "version": "0.90.0-dev",
+  "private": true,
+  "description": "Contra HD source development snapshot; unified widescreen migration in progress",
+  "scripts": {
+    "dev": "node tools/serve-dev.cjs",
+    "check:world": "node tools/check-world-space-v088.cjs",
+    "check:projectiles": "node tools/check-projectile-world-v089.cjs && node tools/check-projectile-pool-v089.cjs && node tools/check-projectile-mobile-v089.cjs",
+    "check:enemy": "node tools/check-native-enemy-v090.cjs --combat"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

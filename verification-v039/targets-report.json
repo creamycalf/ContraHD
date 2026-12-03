@@ -1,0 +1,1839 @@
+{
+  "passed": true,
+  "build": "v038 inspection for v039",
+  "nativeFrames": 9350,
+  "pairedCheckpoints": 123,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "cases": [
+    {
+      "name": "stage-2-120",
+      "f": 120,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 24,
+          "code": 53,
+          "bounds": [
+            113,
+            90,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 1,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-2-132",
+      "f": 132,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 24,
+          "code": 54,
+          "bounds": [
+            116,
+            91,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 2,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-2-144",
+      "f": 144,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 24,
+          "code": 55,
+          "bounds": [
+            120,
+            95,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 3,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-2-168",
+      "f": 168,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 18,
+          "code": 53,
+          "bounds": [
+            97,
+            102,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 19,
+          "code": 53,
+          "bounds": [
+            129,
+            102,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 20,
+          "code": 53,
+          "bounds": [
+            129,
+            62,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 21,
+          "code": 157,
+          "bounds": [
+            130,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 22,
+          "code": 157,
+          "bounds": [
+            120,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 23,
+          "code": 157,
+          "bounds": [
+            105,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 25,
+          "code": 53,
+          "bounds": [
+            97,
+            62,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 10,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-2-180",
+      "f": 180,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 18,
+          "code": 54,
+          "bounds": [
+            100,
+            103,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 19,
+          "code": 54,
+          "bounds": [
+            132,
+            103,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 20,
+          "code": 54,
+          "bounds": [
+            132,
+            63,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 21,
+          "code": 158,
+          "bounds": [
+            128,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 22,
+          "code": 158,
+          "bounds": [
+            118,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 23,
+          "code": 158,
+          "bounds": [
+            103,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 25,
+          "code": 54,
+          "bounds": [
+            100,
+            63,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 17,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-2-192",
+      "f": 192,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 18,
+          "code": 55,
+          "bounds": [
+            104,
+            107,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 19,
+          "code": 55,
+          "bounds": [
+            136,
+            107,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 20,
+          "code": 55,
+          "bounds": [
+            136,
+            67,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 21,
+          "code": 159,
+          "bounds": [
+            126,
+            89,
+            14,
+            14
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 22,
+          "code": 159,
+          "bounds": [
+            116,
+            89,
+            14,
+            14
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 23,
+          "code": 159,
+          "bounds": [
+            101,
+            89,
+            14,
+            14
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 25,
+          "code": 55,
+          "bounds": [
+            104,
+            67,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 24,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-2-219",
+      "f": 219,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 24,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-3-180",
+      "f": 180,
+      "stage": 3,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 1920
+      },
+      "softCombat": {
+        "frames": 24,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-3-336",
+      "f": 336,
+      "stage": 3,
+      "blast": [
+        {
+          "e": 25,
+          "code": 56,
+          "bounds": [
+            84,
+            86,
+            24,
+            24
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 1800
+      },
+      "softCombat": {
+        "frames": 25,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-3-348",
+      "f": 348,
+      "stage": 3,
+      "blast": [
+        {
+          "e": 25,
+          "code": 57,
+          "bounds": [
+            82,
+            97,
+            28,
+            28
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 1787
+      },
+      "softCombat": {
+        "frames": 26,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-3-360",
+      "f": 360,
+      "stage": 3,
+      "blast": [
+        {
+          "e": 25,
+          "code": 58,
+          "bounds": [
+            80,
+            95,
+            32,
+            32
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 1787
+      },
+      "softCombat": {
+        "frames": 27,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-3-399",
+      "f": 399,
+      "stage": 3,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 1739
+      },
+      "softCombat": {
+        "frames": 27,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-4-180",
+      "f": 180,
+      "stage": 4,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 27,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-4-552",
+      "f": 552,
+      "stage": 4,
+      "blast": [
+        {
+          "e": 24,
+          "code": 54,
+          "bounds": [
+            116,
+            91,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 28,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-4-564",
+      "f": 564,
+      "stage": 4,
+      "blast": [
+        {
+          "e": 24,
+          "code": 55,
+          "bounds": [
+            120,
+            95,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 29,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-4-576",
+      "f": 576,
+      "stage": 4,
+      "blast": [
+        {
+          "e": 22,
+          "code": 53,
+          "bounds": [
+            137,
+            90,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 23,
+          "code": 53,
+          "bounds": [
+            89,
+            90,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 31,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "stage-4-600",
+      "f": 600,
+      "stage": 4,
+      "blast": [
+        {
+          "e": 15,
+          "code": 54,
+          "bounds": [
+            100,
+            103,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 16,
+          "code": 158,
+          "bounds": [
+            97,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 17,
+          "code": 158,
+          "bounds": [
+            108,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 18,
+          "code": 158,
+          "bounds": [
+            136,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 19,
+          "code": 158,
+          "bounds": [
+            147,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 20,
+          "code": 54,
+          "bounds": [
+            132,
+            103,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 21,
+          "code": 54,
+          "bounds": [
+            132,
+            63,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 22,
+          "code": 55,
+          "bounds": [
+            144,
+            95,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 23,
+          "code": 55,
+          "bounds": [
+            96,
+            95,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 25,
+          "code": 54,
+          "bounds": [
+            100,
+            63,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 41,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-4-612",
+      "f": 612,
+      "stage": 4,
+      "blast": [
+        {
+          "e": 15,
+          "code": 55,
+          "bounds": [
+            104,
+            107,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 16,
+          "code": 159,
+          "bounds": [
+            95,
+            89,
+            14,
+            14
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 17,
+          "code": 159,
+          "bounds": [
+            106,
+            89,
+            14,
+            14
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 18,
+          "code": 159,
+          "bounds": [
+            134,
+            89,
+            14,
+            14
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 19,
+          "code": 159,
+          "bounds": [
+            145,
+            89,
+            14,
+            14
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 20,
+          "code": 55,
+          "bounds": [
+            136,
+            107,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 21,
+          "code": 55,
+          "bounds": [
+            136,
+            67,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        },
+        {
+          "e": 25,
+          "code": 55,
+          "bounds": [
+            104,
+            67,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 49,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-4-780",
+      "f": 780,
+      "stage": 4,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 49,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-4-936",
+      "f": 936,
+      "stage": 4,
+      "blast": [
+        {
+          "e": 20,
+          "code": 157,
+          "bounds": [
+            136,
+            87,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 50,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-4-979",
+      "f": 979,
+      "stage": 4,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 50,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-180",
+      "f": 180,
+      "stage": 5,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 97,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 50,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-288",
+      "f": 288,
+      "stage": 5,
+      "blast": [
+        {
+          "e": 24,
+          "code": 56,
+          "bounds": [
+            118,
+            129,
+            24,
+            24
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 203,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 51,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-300",
+      "f": 300,
+      "stage": 5,
+      "blast": [
+        {
+          "e": 24,
+          "code": 57,
+          "bounds": [
+            104,
+            127,
+            28,
+            28
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 215,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 52,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-360",
+      "f": 360,
+      "stage": 5,
+      "blast": [
+        {
+          "e": 21,
+          "code": 58,
+          "bounds": [
+            142,
+            125,
+            32,
+            32
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 223,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 53,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-780",
+      "f": 780,
+      "stage": 5,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 383,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 53,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-1800",
+      "f": 1800,
+      "stage": 5,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 804,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 53,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-2100",
+      "f": 2100,
+      "stage": 5,
+      "blast": [
+        {
+          "e": 23,
+          "code": 55,
+          "bounds": [
+            153,
+            71,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 880,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 54,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-2112",
+      "f": 2112,
+      "stage": 5,
+      "blast": [
+        {
+          "e": 23,
+          "code": 53,
+          "bounds": [
+            134,
+            66,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 892,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 55,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-2124",
+      "f": 2124,
+      "stage": 5,
+      "blast": [
+        {
+          "e": 23,
+          "code": 54,
+          "bounds": [
+            126,
+            67,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 903,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 56,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-5-2199",
+      "f": 2199,
+      "stage": 5,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 977,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 56,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-6-180",
+      "f": 180,
+      "stage": 6,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 97,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 56,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-6-588",
+      "f": 588,
+      "stage": 6,
+      "blast": [
+        {
+          "e": 24,
+          "code": 57,
+          "bounds": [
+            194,
+            56,
+            28,
+            28
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 263,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 57,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-6-600",
+      "f": 600,
+      "stage": 6,
+      "blast": [
+        {
+          "e": 24,
+          "code": 58,
+          "bounds": [
+            180,
+            54,
+            32,
+            32
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 275,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 58,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-6-649",
+      "f": 649,
+      "stage": 6,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 323,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 58,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-7-180",
+      "f": 180,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 70,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 58,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-7-780",
+      "f": 780,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 266,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 58,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-7-1800",
+      "f": 1800,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 523,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 58,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-7-2568",
+      "f": 2568,
+      "stage": 7,
+      "blast": [
+        {
+          "e": 20,
+          "code": 55,
+          "bounds": [
+            134,
+            87,
+            15,
+            18
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 635,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 59,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-7-2580",
+      "f": 2580,
+      "stage": 7,
+      "blast": [
+        {
+          "e": 20,
+          "code": 53,
+          "bounds": [
+            115,
+            82,
+            30,
+            30
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 647,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 60,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-7-2592",
+      "f": 2592,
+      "stage": 7,
+      "blast": [
+        {
+          "e": 20,
+          "code": 54,
+          "bounds": [
+            106,
+            83,
+            23,
+            27
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 659,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 61,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-7-2699",
+      "f": 2699,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 744,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 61,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-8-180",
+      "f": 180,
+      "stage": 8,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 72,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 61,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-8-684",
+      "f": 684,
+      "stage": 8,
+      "blast": [
+        {
+          "e": 25,
+          "code": 56,
+          "bounds": [
+            176,
+            75,
+            24,
+            24
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 382,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 62,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-8-696",
+      "f": 696,
+      "stage": 8,
+      "blast": [
+        {
+          "e": 25,
+          "code": 57,
+          "bounds": [
+            162,
+            73,
+            28,
+            28
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 394,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 63,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-8-708",
+      "f": 708,
+      "stage": 8,
+      "blast": [
+        {
+          "e": 25,
+          "code": 58,
+          "bounds": [
+            148,
+            71,
+            32,
+            32
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 406,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 64,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-8-780",
+      "f": 780,
+      "stage": 8,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 478,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 64,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-8-1800",
+      "f": 1800,
+      "stage": 8,
+      "blast": [
+        {
+          "e": 25,
+          "code": 56,
+          "bounds": [
+            145,
+            115,
+            24,
+            24
+          ],
+          "source": "v032-combat/combat-0.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 497,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 65,
+        "partialMasks": 4
+      }
+    },
+    {
+      "name": "stage-8-2199",
+      "f": 2199,
+      "stage": 8,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 497,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 65,
+        "partialMasks": 4
+      }
+    }
+  ],
+  "stages": [
+    {
+      "name": "stage-2",
+      "frames": 220,
+      "blastCodes": [
+        53,
+        54,
+        55,
+        157,
+        158,
+        159
+      ],
+      "blastSamples": 6,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "stage-3",
+      "frames": 400,
+      "blastCodes": [
+        56,
+        57,
+        58
+      ],
+      "blastSamples": 3,
+      "mechanismStates": [],
+      "finalStage": 3
+    },
+    {
+      "name": "stage-4",
+      "frames": 980,
+      "blastCodes": [
+        54,
+        55,
+        53,
+        158,
+        159,
+        157
+      ],
+      "blastSamples": 6,
+      "mechanismStates": [],
+      "finalStage": 4
+    },
+    {
+      "name": "stage-5",
+      "frames": 2200,
+      "blastCodes": [
+        56,
+        57,
+        58,
+        55,
+        53,
+        54
+      ],
+      "blastSamples": 6,
+      "mechanismStates": [],
+      "finalStage": 5
+    },
+    {
+      "name": "stage-6",
+      "frames": 650,
+      "blastCodes": [
+        57,
+        58
+      ],
+      "blastSamples": 2,
+      "mechanismStates": [],
+      "finalStage": 6
+    },
+    {
+      "name": "stage-7",
+      "frames": 2700,
+      "blastCodes": [
+        55,
+        53,
+        54
+      ],
+      "blastSamples": 3,
+      "mechanismStates": [
+        "16/2",
+        "16/3",
+        "16/4",
+        "17/2",
+        "17/3"
+      ],
+      "finalStage": 7
+    },
+    {
+      "name": "stage-8",
+      "frames": 2200,
+      "blastCodes": [
+        56,
+        57,
+        58
+      ],
+      "blastSamples": 4,
+      "mechanismStates": [],
+      "finalStage": 8
+    }
+  ],
+  "missingBlastShapes": [],
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false
+}

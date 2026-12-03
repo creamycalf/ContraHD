@@ -1,0 +1,275 @@
+{
+  "version": "0.6.0",
+  "cases": [
+    {
+      "kind": "run",
+      "actor": {
+        "visible": true,
+        "label": "run",
+        "index": 0,
+        "feet": 117,
+        "x": 100,
+        "y": 117,
+        "grounded": true
+      },
+      "enemyDraws": [],
+      "turretDraws": [],
+      "nativeEnemyParts": 0,
+      "hiddenEntities": [
+        0
+      ],
+      "playerBox": {
+        "x": 91,
+        "y": 83,
+        "w": 19,
+        "h": 35
+      }
+    },
+    {
+      "kind": "jump",
+      "actor": {
+        "visible": true,
+        "label": "jump",
+        "angle": 2.748893571891069,
+        "x": 128,
+        "y": 48
+      },
+      "enemyDraws": [
+        {
+          "slot": 13,
+          "type": 6,
+          "code": 67,
+          "index": 4,
+          "x": 190,
+          "y": 213
+        },
+        {
+          "slot": 14,
+          "type": 5,
+          "code": 61,
+          "index": 2,
+          "x": 108,
+          "y": 117
+        }
+      ],
+      "turretDraws": [],
+      "nativeEnemyParts": 9,
+      "hiddenEntities": [
+        0,
+        23,
+        24
+      ],
+      "playerBox": {
+        "x": 120,
+        "y": 40,
+        "w": 16,
+        "h": 20
+      }
+    },
+    {
+      "kind": "death",
+      "actor": {
+        "visible": true,
+        "label": "death",
+        "index": 7,
+        "flip": false,
+        "headDirection": "left",
+        "x": 93,
+        "y": 119
+      },
+      "enemyDraws": [
+        {
+          "slot": 12,
+          "type": 5,
+          "code": 63,
+          "index": 3,
+          "x": 66,
+          "y": 117
+        },
+        {
+          "slot": 13,
+          "type": 6,
+          "code": 65,
+          "index": 4,
+          "x": 139,
+          "y": 213
+        }
+      ],
+      "turretDraws": [],
+      "nativeEnemyParts": 11,
+      "hiddenEntities": [
+        0,
+        22,
+        23
+      ],
+      "playerBox": {
+        "x": 77,
+        "y": 109,
+        "w": 32,
+        "h": 10
+      }
+    },
+    {
+      "kind": "water",
+      "actor": {
+        "visible": true,
+        "label": "water",
+        "index": 8,
+        "waterState": 21,
+        "surface": 214,
+        "x": 128,
+        "y": 214
+      },
+      "enemyDraws": [],
+      "turretDraws": [],
+      "nativeEnemyParts": 0,
+      "hiddenEntities": [
+        0
+      ],
+      "playerBox": {
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15
+      }
+    },
+    {
+      "kind": "combat",
+      "actor": {
+        "visible": true,
+        "label": "death",
+        "index": 2,
+        "flip": false,
+        "headDirection": "left",
+        "x": 119,
+        "y": 97
+      },
+      "enemyDraws": [
+        {
+          "slot": 12,
+          "type": 5,
+          "code": 60,
+          "index": 1,
+          "x": 126,
+          "y": 117
+        },
+        {
+          "slot": 13,
+          "type": 6,
+          "code": 66,
+          "index": 4,
+          "x": 139,
+          "y": 213
+        }
+      ],
+      "turretDraws": [],
+      "nativeEnemyParts": 11,
+      "hiddenEntities": [
+        0,
+        22,
+        23
+      ],
+      "playerBox": {
+        "x": 112,
+        "y": 74,
+        "w": 15,
+        "h": 23
+      }
+    },
+    {
+      "kind": "turret",
+      "actor": {
+        "visible": true,
+        "label": "water",
+        "index": 8,
+        "waterState": 21,
+        "surface": 215,
+        "x": 128,
+        "y": 215
+      },
+      "enemyDraws": [
+        {
+          "slot": 3,
+          "type": 5,
+          "code": 63,
+          "index": 3,
+          "x": 104,
+          "y": 117
+        },
+        {
+          "slot": 4,
+          "type": 5,
+          "code": 61,
+          "index": 2,
+          "x": 118,
+          "y": 117
+        },
+        {
+          "slot": 5,
+          "type": 5,
+          "code": 60,
+          "index": 1,
+          "x": 134,
+          "y": 117
+        },
+        {
+          "slot": 11,
+          "type": 6,
+          "code": 67,
+          "index": 4,
+          "x": 231,
+          "y": 117
+        }
+      ],
+      "turretDraws": [
+        {
+          "slot": 14,
+          "type": 4,
+          "routine": 4,
+          "index": 5,
+          "x": 214,
+          "y": 160
+        }
+      ],
+      "nativeEnemyParts": 37,
+      "hiddenEntities": [
+        0,
+        13,
+        14,
+        15,
+        21
+      ],
+      "playerBox": {
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15
+      }
+    }
+  ],
+  "effectChecks": [
+    {
+      "kind": "run",
+      "changedPixels": 411062,
+      "ramUnchanged": true
+    },
+    {
+      "kind": "water",
+      "changedPixels": 531665,
+      "ramUnchanged": true
+    }
+  ],
+  "runFrames": 12,
+  "runCycle": {
+    "uniqueFrames": 12,
+    "footBaselines": [
+      117
+    ],
+    "bodyScale": 0.10344827586206896
+  },
+  "deathDirection": {
+    "gameHeadRight": false,
+    "renderHeadRight": false
+  },
+  "passed": true
+}

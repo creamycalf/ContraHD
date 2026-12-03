@@ -1,0 +1,37 @@
+{
+  "source": "Original candidates from build-cache/v008-generated-candidates; no regeneration or bitmap editing in this continuation.",
+  "prompt_record": "Full original prompts were not persisted by the previous chat. No prompt is reconstructed or claimed here.",
+  "assets": [
+    {
+      "file": "bill-rig-v008.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "fda766363d69bc11d66ab9fabb30f8ae6467f7e5c211246886835ecd3ff4b886",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "file": "enemy-rig-v008.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "3507eb6935c92b0bcab2a8df7b4c2048709a6c2a62c8ca087c7c6e2de9fc93ea",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "file": "jungle-backdrop-v008.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGB",
+      "sha256": "082aecea0e427bfdbc0072a72f1b64374cf23fdcd0fc1292a6d19f8a12b545d4"
+    }
+  ],
+  "integration": "Runtime Canvas samples torso, pelvis, limbs and arms from originals. Prone, hit/death and sniper states retain existing authored artwork. Forest uses WebGL UV deformation.",
+  "review": "Original images and actual 1024x960 gameplay frames visually inspected."
+}

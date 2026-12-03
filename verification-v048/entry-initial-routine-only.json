@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "sampleRate": 48000,
+  "entries": [
+    {
+      "stage": 1,
+      "nativeFrames": 621,
+      "ms": 2014,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-1.json.gz"
+    },
+    {
+      "stage": 2,
+      "nativeFrames": 605,
+      "ms": 2191.899999856949,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-2.json.gz"
+    },
+    {
+      "stage": 3,
+      "nativeFrames": 603,
+      "ms": 2136.7000000476837,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-3.json.gz"
+    },
+    {
+      "stage": 4,
+      "nativeFrames": 605,
+      "ms": 2118.899999856949,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-4.json.gz"
+    },
+    {
+      "stage": 5,
+      "nativeFrames": 621,
+      "ms": 2276.699999809265,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-5.json.gz"
+    },
+    {
+      "stage": 6,
+      "nativeFrames": 621,
+      "ms": 2195.199999809265,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-6.json.gz"
+    },
+    {
+      "stage": 7,
+      "nativeFrames": 621,
+      "ms": 2189.7000000476837,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-7.json.gz"
+    },
+    {
+      "stage": 8,
+      "nativeFrames": 621,
+      "ms": 2165.899999856949,
+      "stoppedAtFirstControlFrame": true,
+      "file": "entry-8.json.gz"
+    }
+  ]
+}

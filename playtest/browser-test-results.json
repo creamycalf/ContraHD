@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "two_appearances": true,
+  "actions": [
+    {
+      "action": "idle",
+      "matching_original_position": true
+    },
+    {
+      "action": "run",
+      "matching_original_position": true
+    },
+    {
+      "action": "fire",
+      "matching_original_position": true
+    },
+    {
+      "action": "aim-up",
+      "matching_original_position": true
+    },
+    {
+      "action": "prone",
+      "matching_original_position": true
+    },
+    {
+      "action": "jump",
+      "matching_original_position": true
+    },
+    {
+      "action": "land",
+      "matching_original_position": true
+    }
+  ],
+  "screenshots": 14,
+  "source_sheet_row_gutters_reviewed": true,
+  "original_player_replacement_no_missing_frames_in_test": true,
+  "summary": {
+    "frame": 1150,
+    "skin": "bill",
+    "hd": true,
+    "stageEnabled": false,
+    "scrollX": 0,
+    "player": {
+      "x": 42,
+      "y": 84,
+      "w": 23,
+      "h": 34
+    },
+    "pose": "待机",
+    "stats": {
+      "frames": 1150,
+      "drawn": 305,
+      "poses": {
+        "待机": 37,
+        "跑步": 60,
+        "站立射击": 32,
+        "站立向上": 28,
+        "卧倒": 30,
+        "团身跳跃": 118
+      },
+      "missing": 0
+    }
+  },
+  "scene_preview_screenshot": "evidence/stage1-hd-playtest.png",
+  "limitations": [
+    "Water and life-loss art loaded but not exercised in the scripted opening tests.",
+    "Full stage completion and mobile performance are not verified.",
+    "Generated stage art needs collision edge and seam alignment."
+  ]
+}

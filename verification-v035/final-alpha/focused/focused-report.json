@@ -1,0 +1,647 @@
+{
+  "mode": "focused",
+  "nativeFrames": 320,
+  "paintSamples": 90,
+  "cases": [
+    {
+      "name": "fix-missing-background-1",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 56,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-1-0",
+        "fix-missing-background-1-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-background-2",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 56,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-2-0",
+        "fix-missing-background-2-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-background-3",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 56,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-3-0",
+        "fix-missing-background-3-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-background-4",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 56,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-4-0",
+        "fix-missing-background-4-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-background-5",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 54,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-5-0",
+        "fix-missing-background-5-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-background-6",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 54,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-6-0",
+        "fix-missing-background-6-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-background-7",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 54,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-7-0",
+        "fix-missing-background-7-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-background-8",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 54,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fix-missing-background-8-0",
+        "fix-missing-background-8-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "fix-missing-actor-1",
+      "mechanismStates": [],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 77,
+      "missing": 0,
+      "screenPositions": [
+        "6/8"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        21,
+        6,
+        3
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fix-missing-actor-1-0",
+        "fix-missing-actor-1-16"
+      ],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 74
+      }
+    },
+    {
+      "name": "fix-missing-actor-2",
+      "mechanismStates": [
+        "16/2",
+        "18/2",
+        "16/1"
+      ],
+      "frames": 32,
+      "paints": 9,
+      "actorSamples": 47,
+      "missing": 0,
+      "screenPositions": [
+        "6/8"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        3,
+        21,
+        6
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fix-missing-actor-2-0",
+        "fix-missing-actor-2-16"
+      ],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 74
+      }
+    }
+  ],
+  "missingActors": [],
+  "missingBackground": [],
+  "ramMismatch": 0,
+  "cpuMismatch": 0,
+  "oamMismatch": 0,
+  "vramMismatch": 0,
+  "paintMutation": 0,
+  "glErrors": 0,
+  "unownedSpriteFrames": 0,
+  "fullCampaignClear": false,
+  "geometryAccepted": false,
+  "nativeParityPassed": true,
+  "visualCoveragePassed": true,
+  "inspection": {
+    "frames": 100,
+    "fallbacks": [],
+    "bounds": [],
+    "layers": {
+      "2/6/1/105": 160,
+      "2/6/1/12": 160,
+      "2/6/1/106": 160,
+      "2/6/1/111": 160,
+      "7/3/6/35": 254,
+      "7/3/6/33": 42,
+      "7/3/6/45": 134,
+      "7/3/6/4": 77,
+      "7/3/6/43": 30,
+      "7/3/6/62": 37,
+      "7/3/6/61": 526
+    },
+    "waterLegacyPixels": 0
+  },
+  "survey": {
+    "changed": {
+      "2/1/105": {
+        "stage": 2,
+        "config": 1,
+        "id": 105,
+        "mutations": {
+          "242/12/56169458": {
+            "id": 242,
+            "pal": 12,
+            "hash": 56169458,
+            "count": 8,
+            "atlas": true
+          },
+          "243/12/2977354591": {
+            "id": 243,
+            "pal": 12,
+            "hash": 2977354591,
+            "count": 8,
+            "atlas": true
+          },
+          "246/12/2452242076": {
+            "id": 246,
+            "pal": 12,
+            "hash": 2452242076,
+            "count": 16,
+            "atlas": true
+          },
+          "247/12/3846029625": {
+            "id": 247,
+            "pal": 12,
+            "hash": 3846029625,
+            "count": 16,
+            "atlas": true
+          },
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 56,
+            "atlas": true
+          },
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 56,
+            "atlas": true
+          }
+        },
+        "samples": 160
+      },
+      "2/1/12": {
+        "stage": 2,
+        "config": 1,
+        "id": 12,
+        "mutations": {
+          "206/12/1556072744": {
+            "id": 206,
+            "pal": 12,
+            "hash": 1556072744,
+            "count": 80,
+            "atlas": true
+          },
+          "207/12/3839818045": {
+            "id": 207,
+            "pal": 12,
+            "hash": 3839818045,
+            "count": 80,
+            "atlas": true
+          }
+        },
+        "samples": 160
+      },
+      "2/1/106": {
+        "stage": 2,
+        "config": 1,
+        "id": 106,
+        "mutations": {
+          "244/12/1018666943": {
+            "id": 244,
+            "pal": 12,
+            "hash": 1018666943,
+            "count": 8,
+            "atlas": true
+          },
+          "245/12/281418390": {
+            "id": 245,
+            "pal": 12,
+            "hash": 281418390,
+            "count": 8,
+            "atlas": true
+          },
+          "248/12/2743782241": {
+            "id": 248,
+            "pal": 12,
+            "hash": 2743782241,
+            "count": 16,
+            "atlas": true
+          },
+          "249/12/1757947246": {
+            "id": 249,
+            "pal": 12,
+            "hash": 1757947246,
+            "count": 16,
+            "atlas": true
+          },
+          "204/12/3522407375": {
+            "id": 204,
+            "pal": 12,
+            "hash": 3522407375,
+            "count": 56,
+            "atlas": true
+          },
+          "205/12/2185171635": {
+            "id": 205,
+            "pal": 12,
+            "hash": 2185171635,
+            "count": 56,
+            "atlas": true
+          }
+        },
+        "samples": 160
+      },
+      "2/1/111": {
+        "stage": 2,
+        "config": 1,
+        "id": 111,
+        "mutations": {
+          "208/12/3819217568": {
+            "id": 208,
+            "pal": 12,
+            "hash": 3819217568,
+            "count": 80,
+            "atlas": true
+          },
+          "209/12/1946743975": {
+            "id": 209,
+            "pal": 12,
+            "hash": 1946743975,
+            "count": 80,
+            "atlas": true
+          }
+        },
+        "samples": 160
+      },
+      "2/1/21": {
+        "stage": 2,
+        "config": 1,
+        "id": 21,
+        "mutations": {
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 44,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 44,
+            "atlas": true
+          },
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 36,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 36,
+            "atlas": true
+          }
+        },
+        "samples": 160
+      },
+      "2/1/22": {
+        "stage": 2,
+        "config": 1,
+        "id": 22,
+        "mutations": {
+          "254/4/721423659": {
+            "id": 254,
+            "pal": 4,
+            "hash": 721423659,
+            "count": 44,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 308,
+            "atlas": true
+          },
+          "254/4/242310735": {
+            "id": 254,
+            "pal": 4,
+            "hash": 242310735,
+            "count": 36,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 252,
+            "atlas": true
+          }
+        },
+        "samples": 640
+      },
+      "2/1/20": {
+        "stage": 2,
+        "config": 1,
+        "id": 20,
+        "mutations": {
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 704,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 576,
+            "atlas": true
+          }
+        },
+        "samples": 1280
+      },
+      "2/1/18": {
+        "stage": 2,
+        "config": 1,
+        "id": 18,
+        "mutations": {
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 308,
+            "atlas": true
+          },
+          "255/4/365094854": {
+            "id": 255,
+            "pal": 4,
+            "hash": 365094854,
+            "count": 44,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 252,
+            "atlas": true
+          },
+          "255/4/247792578": {
+            "id": 255,
+            "pal": 4,
+            "hash": 247792578,
+            "count": 36,
+            "atlas": true
+          }
+        },
+        "samples": 640
+      },
+      "2/1/19": {
+        "stage": 2,
+        "config": 1,
+        "id": 19,
+        "mutations": {
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 44,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 44,
+            "atlas": true
+          },
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 36,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 36,
+            "atlas": true
+          }
+        },
+        "samples": 160
+      }
+    },
+    "seen": 3520
+  }
+}

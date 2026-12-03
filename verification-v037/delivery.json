@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "scope": "first-stage optional PC preview only",
+  "sourceBuild": "v036",
+  "artGenerator": "built-in imagegen, two images, 1254x1254 each",
+  "stagesUnchanged": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "nativePairedFrames": 6803,
+  "firstStageRouteCompleted": true,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "protectedPixelChanges": 0,
+  "glErrors": 0,
+  "baselinePixelChanges": 0,
+  "uiStartPassed": true,
+  "optionalAssetFallbackPassed": true,
+  "video": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "duration": 20.0,
+    "silent": true,
+    "editRangesNativeFrames": [
+      [
+        0,
+        600
+      ],
+      [
+        2600,
+        3200
+      ]
+    ],
+    "fullPlaythroughVideo": false
+  },
+  "physicalAndroidTested": false,
+  "fullCampaignClear": false,
+  "userArtAccepted": false,
+  "files": [
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v037-depth\\stage-1-materials.png",
+      "bytes": 3340681,
+      "sha256": "6df6d4694b35aafd12898fe44e3836c94c4f388bd5a6836e5d4a58a174b8e1be"
+    },
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v037-depth\\stage-1-rear-planes.png",
+      "bytes": 3046740,
+      "sha256": "3665a84dd560cb3c0851df1995e2a19847a54c3b003d80fe9349dd7a9e384dc3"
+    },
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\pc-app\\depth-preview-v037.js",
+      "bytes": 5758,
+      "sha256": "9cf550dd541de52027c002a5add520d1a48d3f6b7a23b1854b224f71c512f9f9"
+    },
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\pc-app\\game-depth-v037.js",
+      "bytes": 14757,
+      "sha256": "4d6621f6d13c55dd11448f74fba0b620ddbd265e4724987aa8bf54b0f6b3933b"
+    },
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\pc-app\\preview-v037.html",
+      "bytes": 3975,
+      "sha256": "2e176cf180179b25d0dca6a75253d10ab12bb52e14bef6c66021ecd7ba0853d7"
+    },
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\verification-v037\\stage1-depth-comparison.mp4",
+      "bytes": 9214607,
+      "sha256": "b0b1539e185e3510c4954d46171d0b73007e2d82c753b460646a3fc457b8dbde"
+    }
+  ]
+}

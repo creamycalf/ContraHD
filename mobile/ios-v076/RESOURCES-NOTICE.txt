@@ -1,0 +1,1 @@
+源码树为避免重复未复制Resources/www；先从项目根运行手机prepare、Babel与prepare-ios-v076.py，再打开Xcode工程。products中的独立iOS工程ZIP已经含全部www，可直接在Mac解压打开。

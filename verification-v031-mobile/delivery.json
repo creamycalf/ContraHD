@@ -1,0 +1,2089 @@
+{
+  "passed": true,
+  "apk": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-Android-v031-99Lives.apk",
+  "bytes": 187474402,
+  "sha256": "e4ffb920883b07a3100b0173ca1a8d514959c77259c9c9e7a0d3bd55dc99e330",
+  "versionCode": 31,
+  "package": "local.contrahd.playtest",
+  "sameCertificateAsV030": true,
+  "certificateSHA256": "98264f5fe7a55c44e8901156fa7ca5b96d1c694e0048d79469e0512b2ec853ae",
+  "assetCount": 246,
+  "tests": {
+    "practice-all": {
+      "platform": "Chromium touch emulation, not a physical Android device",
+      "stages": [
+        {
+          "requestedStage": 1,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 968,
+              "stage": 1,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57344,
+              "whole": {
+                "stage": 1,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": "stage1-player/1",
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 84,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 83,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 3
+                  },
+                  {
+                    "y": 83,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 18
+                  },
+                  {
+                    "y": 115,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 22
+                  },
+                  {
+                    "y": 83,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 33
+                  },
+                  {
+                    "y": 99,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 37
+                  },
+                  {
+                    "y": 99,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 52
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1076,
+              "stage": 1,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57343,
+              "whole": {
+                "stage": 1,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": "stage1-player/1",
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 84,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 83,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 7
+                  },
+                  {
+                    "y": 83,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 22
+                  },
+                  {
+                    "y": 115,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 26
+                  },
+                  {
+                    "y": 83,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 37
+                  },
+                  {
+                    "y": 99,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 41
+                  },
+                  {
+                    "y": 99,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 56
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        },
+        {
+          "requestedStage": 2,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 968,
+              "stage": 2,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58242,
+              "whole": {
+                "stage": 2,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 55296,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 4,
+                "sourceMatches": 892,
+                "sourceSamples": 896,
+                "views": [
+                  0
+                ]
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": "base-player/0",
+                "source": "v018-worlds/base-player.png",
+                "flip": false,
+                "x": 102,
+                "y": 143,
+                "w": 19,
+                "h": 45,
+                "parts": [
+                  {
+                    "y": 151,
+                    "tile": 126,
+                    "attr": 1,
+                    "x": 104,
+                    "oam": 7
+                  },
+                  {
+                    "y": 183,
+                    "tile": 122,
+                    "attr": 0,
+                    "x": 102,
+                    "oam": 11
+                  },
+                  {
+                    "y": 135,
+                    "tile": 124,
+                    "attr": 1,
+                    "x": 106,
+                    "oam": 22
+                  },
+                  {
+                    "y": 167,
+                    "tile": 120,
+                    "attr": 64,
+                    "x": 111,
+                    "oam": 26
+                  },
+                  {
+                    "y": 167,
+                    "tile": 120,
+                    "attr": 0,
+                    "x": 104,
+                    "oam": 41
+                  },
+                  {
+                    "y": 151,
+                    "tile": 128,
+                    "attr": 1,
+                    "x": 112,
+                    "oam": 56
+                  },
+                  {
+                    "y": 183,
+                    "tile": 122,
+                    "attr": 64,
+                    "x": 113,
+                    "oam": 60
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1076,
+              "stage": 2,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58242,
+              "whole": {
+                "stage": 2,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 55296,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 4,
+                "sourceMatches": 892,
+                "sourceSamples": 896,
+                "views": [
+                  0
+                ]
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": "base-player/0",
+                "source": "v018-worlds/base-player.png",
+                "flip": false,
+                "x": 102,
+                "y": 143,
+                "w": 19,
+                "h": 45,
+                "parts": [
+                  {
+                    "y": 151,
+                    "tile": 128,
+                    "attr": 1,
+                    "x": 112,
+                    "oam": 4
+                  },
+                  {
+                    "y": 183,
+                    "tile": 122,
+                    "attr": 64,
+                    "x": 113,
+                    "oam": 8
+                  },
+                  {
+                    "y": 151,
+                    "tile": 126,
+                    "attr": 1,
+                    "x": 104,
+                    "oam": 19
+                  },
+                  {
+                    "y": 183,
+                    "tile": 122,
+                    "attr": 0,
+                    "x": 102,
+                    "oam": 23
+                  },
+                  {
+                    "y": 135,
+                    "tile": 124,
+                    "attr": 1,
+                    "x": 106,
+                    "oam": 34
+                  },
+                  {
+                    "y": 167,
+                    "tile": 120,
+                    "attr": 64,
+                    "x": 111,
+                    "oam": 38
+                  },
+                  {
+                    "y": 167,
+                    "tile": 120,
+                    "attr": 0,
+                    "x": 104,
+                    "oam": 53
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        },
+        {
+          "requestedStage": 3,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 968,
+              "stage": 3,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 61426,
+              "whole": {
+                "stage": 3,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 1920
+                },
+                "masterPixels": 61440,
+                "dynamicPixels": 0,
+                "dirtyBlocks": 0,
+                "sourceMatches": 960,
+                "sourceSamples": 960,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 164,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 163,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 3
+                  },
+                  {
+                    "y": 163,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 18
+                  },
+                  {
+                    "y": 195,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 22
+                  },
+                  {
+                    "y": 163,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 33
+                  },
+                  {
+                    "y": 179,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 37
+                  },
+                  {
+                    "y": 179,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 52
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1076,
+              "stage": 3,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 61426,
+              "whole": {
+                "stage": 3,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 1920
+                },
+                "masterPixels": 61440,
+                "dynamicPixels": 0,
+                "dirtyBlocks": 0,
+                "sourceMatches": 960,
+                "sourceSamples": 960,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 164,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 163,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 7
+                  },
+                  {
+                    "y": 163,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 22
+                  },
+                  {
+                    "y": 195,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 26
+                  },
+                  {
+                    "y": 163,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 37
+                  },
+                  {
+                    "y": 179,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 41
+                  },
+                  {
+                    "y": 179,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 56
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        },
+        {
+          "requestedStage": 4,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 963,
+              "stage": 4,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 59056,
+              "whole": {
+                "stage": 4,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 55296,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 4,
+                "sourceMatches": 884,
+                "sourceSamples": 896,
+                "views": [
+                  0
+                ]
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": "base-player/6",
+                "source": "v018-worlds/base-player.png",
+                "flip": false,
+                "x": 100,
+                "y": 171,
+                "w": 24,
+                "h": 22,
+                "parts": [
+                  {
+                    "y": 165,
+                    "tile": 106,
+                    "attr": 64,
+                    "x": 112,
+                    "oam": 10
+                  },
+                  {
+                    "y": 181,
+                    "tile": 110,
+                    "attr": 65,
+                    "x": 112,
+                    "oam": 14
+                  },
+                  {
+                    "y": 165,
+                    "tile": 106,
+                    "attr": 0,
+                    "x": 104,
+                    "oam": 25
+                  },
+                  {
+                    "y": 181,
+                    "tile": 110,
+                    "attr": 1,
+                    "x": 104,
+                    "oam": 29
+                  },
+                  {
+                    "y": 165,
+                    "tile": 104,
+                    "attr": 0,
+                    "x": 96,
+                    "oam": 40
+                  },
+                  {
+                    "y": 181,
+                    "tile": 108,
+                    "attr": 1,
+                    "x": 96,
+                    "oam": 44
+                  },
+                  {
+                    "y": 165,
+                    "tile": 104,
+                    "attr": 64,
+                    "x": 120,
+                    "oam": 59
+                  },
+                  {
+                    "y": 181,
+                    "tile": 108,
+                    "attr": 65,
+                    "x": 120,
+                    "oam": 63
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1071,
+              "stage": 4,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 59056,
+              "whole": {
+                "stage": 4,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 55296,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 4,
+                "sourceMatches": 884,
+                "sourceSamples": 896,
+                "views": [
+                  0
+                ]
+              },
+              "actor": {
+                "visible": false,
+                "label": "original-hidden"
+              },
+              "webglError": 0
+            }
+          ]
+        },
+        {
+          "requestedStage": 5,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 968,
+              "stage": 5,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57846,
+              "whole": {
+                "stage": 5,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 116,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 115,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 3
+                  },
+                  {
+                    "y": 115,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 18
+                  },
+                  {
+                    "y": 147,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 22
+                  },
+                  {
+                    "y": 115,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 33
+                  },
+                  {
+                    "y": 131,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 37
+                  },
+                  {
+                    "y": 131,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 52
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1076,
+              "stage": 5,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57848,
+              "whole": {
+                "stage": 5,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 116,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 115,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 7
+                  },
+                  {
+                    "y": 115,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 22
+                  },
+                  {
+                    "y": 147,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 26
+                  },
+                  {
+                    "y": 115,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 37
+                  },
+                  {
+                    "y": 131,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 41
+                  },
+                  {
+                    "y": 131,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 56
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        },
+        {
+          "requestedStage": 6,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 963,
+              "stage": 6,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57693,
+              "whole": {
+                "stage": 6,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 180,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 179,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 2
+                  },
+                  {
+                    "y": 195,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 6
+                  },
+                  {
+                    "y": 195,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 21
+                  },
+                  {
+                    "y": 179,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 36
+                  },
+                  {
+                    "y": 179,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 51
+                  },
+                  {
+                    "y": 211,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 55
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1071,
+              "stage": 6,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57693,
+              "whole": {
+                "stage": 6,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 180,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 179,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 6
+                  },
+                  {
+                    "y": 195,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 10
+                  },
+                  {
+                    "y": 195,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 25
+                  },
+                  {
+                    "y": 179,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 40
+                  },
+                  {
+                    "y": 179,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 55
+                  },
+                  {
+                    "y": 211,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 59
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        },
+        {
+          "requestedStage": 7,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 963,
+              "stage": 7,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58253,
+              "whole": {
+                "stage": 7,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 116,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 115,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 2
+                  },
+                  {
+                    "y": 131,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 6
+                  },
+                  {
+                    "y": 131,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 21
+                  },
+                  {
+                    "y": 115,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 36
+                  },
+                  {
+                    "y": 115,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 51
+                  },
+                  {
+                    "y": 147,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 55
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1071,
+              "stage": 7,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58253,
+              "whole": {
+                "stage": 7,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 116,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 115,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 6
+                  },
+                  {
+                    "y": 131,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 10
+                  },
+                  {
+                    "y": 131,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 25
+                  },
+                  {
+                    "y": 115,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 40
+                  },
+                  {
+                    "y": 115,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 55
+                  },
+                  {
+                    "y": 147,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 59
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        },
+        {
+          "requestedStage": 8,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 963,
+              "stage": 8,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58465,
+              "whole": {
+                "stage": 8,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 180,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 179,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 2
+                  },
+                  {
+                    "y": 195,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 6
+                  },
+                  {
+                    "y": 195,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 21
+                  },
+                  {
+                    "y": 179,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 36
+                  },
+                  {
+                    "y": 179,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 51
+                  },
+                  {
+                    "y": 211,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 55
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1071,
+              "stage": 8,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58465,
+              "whole": {
+                "stage": 8,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 180,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 179,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 6
+                  },
+                  {
+                    "y": 195,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 10
+                  },
+                  {
+                    "y": 195,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 25
+                  },
+                  {
+                    "y": 179,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 40
+                  },
+                  {
+                    "y": 179,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 55
+                  },
+                  {
+                    "y": 211,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 59
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    "practice-wait": {
+      "platform": "Chromium touch emulation, not a physical Android device",
+      "stages": [
+        {
+          "requestedStage": 2,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 963,
+              "stage": 2,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58242,
+              "whole": {
+                "stage": 2,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 55296,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 4,
+                "sourceMatches": 892,
+                "sourceSamples": 896,
+                "views": [
+                  0
+                ]
+              },
+              "actor": {
+                "visible": false,
+                "label": "original-hidden"
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1071,
+              "stage": 2,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 58242,
+              "whole": {
+                "stage": 2,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 55296,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 4,
+                "sourceMatches": 892,
+                "sourceSamples": 896,
+                "views": [
+                  0
+                ]
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": "base-player/0",
+                "source": "v018-worlds/base-player.png",
+                "flip": false,
+                "x": 102,
+                "y": 143,
+                "w": 19,
+                "h": 45,
+                "parts": [
+                  {
+                    "y": 135,
+                    "tile": 124,
+                    "attr": 1,
+                    "x": 106,
+                    "oam": 3
+                  },
+                  {
+                    "y": 167,
+                    "tile": 120,
+                    "attr": 64,
+                    "x": 111,
+                    "oam": 7
+                  },
+                  {
+                    "y": 167,
+                    "tile": 120,
+                    "attr": 0,
+                    "x": 104,
+                    "oam": 22
+                  },
+                  {
+                    "y": 151,
+                    "tile": 128,
+                    "attr": 1,
+                    "x": 112,
+                    "oam": 37
+                  },
+                  {
+                    "y": 183,
+                    "tile": 122,
+                    "attr": 64,
+                    "x": 113,
+                    "oam": 41
+                  },
+                  {
+                    "y": 151,
+                    "tile": 126,
+                    "attr": 1,
+                    "x": 104,
+                    "oam": 52
+                  },
+                  {
+                    "y": 183,
+                    "tile": 122,
+                    "attr": 0,
+                    "x": 102,
+                    "oam": 56
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    "practice-cancel": {
+      "platform": "Chromium touch emulation, not a physical Android device",
+      "stages": [
+        {
+          "requestedStage": 5,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 968,
+              "stage": 5,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57846,
+              "whole": {
+                "stage": 5,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 116,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 115,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 3
+                  },
+                  {
+                    "y": 115,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 18
+                  },
+                  {
+                    "y": 147,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 22
+                  },
+                  {
+                    "y": 115,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 33
+                  },
+                  {
+                    "y": 131,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 37
+                  },
+                  {
+                    "y": 131,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 52
+                  }
+                ]
+              },
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1076,
+              "stage": 5,
+              "routine": 4,
+              "location": 0,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": true,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 57848,
+              "whole": {
+                "stage": 5,
+                "boss": false,
+                "origin": {
+                  "x": 0,
+                  "y": 0
+                },
+                "masterPixels": 57344,
+                "dynamicPixels": 4096,
+                "dirtyBlocks": 0,
+                "sourceMatches": 896,
+                "sourceSamples": 896,
+                "views": []
+              },
+              "actor": {
+                "visible": true,
+                "label": "source-pose-hd",
+                "index": 1,
+                "source": "v009-faithful/player-source-poses-v009.png",
+                "flip": false,
+                "x": 42,
+                "y": 116,
+                "w": 23,
+                "h": 34,
+                "parts": [
+                  {
+                    "y": 115,
+                    "tile": 152,
+                    "attr": 1,
+                    "x": 57,
+                    "oam": 7
+                  },
+                  {
+                    "y": 115,
+                    "tile": 150,
+                    "attr": 1,
+                    "x": 49,
+                    "oam": 22
+                  },
+                  {
+                    "y": 147,
+                    "tile": 66,
+                    "attr": 0,
+                    "x": 46,
+                    "oam": 26
+                  },
+                  {
+                    "y": 115,
+                    "tile": 148,
+                    "attr": 1,
+                    "x": 41,
+                    "oam": 37
+                  },
+                  {
+                    "y": 131,
+                    "tile": 62,
+                    "attr": 0,
+                    "x": 47,
+                    "oam": 41
+                  },
+                  {
+                    "y": 131,
+                    "tile": 60,
+                    "attr": 0,
+                    "x": 39,
+                    "oam": 56
+                  }
+                ]
+              },
+              "webglError": 0
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "queuedPracticeCancelled": true,
+      "passed": true
+    },
+    "practice-failure": {
+      "platform": "Chromium touch emulation, not a physical Android device",
+      "stages": [
+        {
+          "requestedStage": 2,
+          "samples": [
+            {
+              "advance": 12,
+              "frame": 963,
+              "stage": 2,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": false,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 0,
+              "actor": {},
+              "webglError": 0
+            },
+            {
+              "advance": 108,
+              "frame": 1071,
+              "stage": 2,
+              "routine": 4,
+              "location": 1,
+              "mode": 5,
+              "bank0": 1,
+              "play": true,
+              "hd": false,
+              "showHD": true,
+              "materials": true,
+              "coreUnchanged": true,
+              "changed": 0,
+              "actor": {},
+              "webglError": 0
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "hdFailureDidNotSilentlyStart": true,
+      "passed": true
+    },
+    "touch": {
+      "platform": "Chromium mobile viewport / real CDP touch events; not an Android device",
+      "cases": [
+        {
+          "name": "entire HD pipeline completed, not merely parent renderer",
+          "passed": true
+        },
+        {
+          "name": "mobile menu ready",
+          "passed": true
+        },
+        {
+          "name": "startup message visible beside Start",
+          "passed": true
+        },
+        {
+          "name": "campaign starts with 99 total lives",
+          "passed": true
+        },
+        {
+          "name": "HD renderer / actors / presentation ready",
+          "passed": true
+        },
+        {
+          "name": "touch controls do not cover the game at 844x390",
+          "passed": true,
+          "layout": {
+            "screen": {
+              "x": 237.46875,
+              "y": 44,
+              "w": 369.0625,
+              "h": 346,
+              "right": 606.53125,
+              "bottom": 390
+            },
+            "pad": {
+              "x": 14,
+              "y": 216,
+              "w": 156,
+              "h": 156,
+              "right": 170,
+              "bottom": 372
+            },
+            "actions": {
+              "x": 676,
+              "y": 221,
+              "w": 154,
+              "h": 145,
+              "right": 830,
+              "bottom": 366
+            },
+            "viewport": {
+              "w": 844,
+              "h": 390
+            }
+          }
+        },
+        {
+          "name": "touch direction right",
+          "passed": true,
+          "held": [
+            "ArrowRight"
+          ]
+        },
+        {
+          "name": "release right",
+          "passed": true
+        },
+        {
+          "name": "touch direction down-right",
+          "passed": true,
+          "held": [
+            "ArrowDown",
+            "ArrowRight"
+          ]
+        },
+        {
+          "name": "release down-right",
+          "passed": true
+        },
+        {
+          "name": "touch direction down",
+          "passed": true,
+          "held": [
+            "ArrowDown"
+          ]
+        },
+        {
+          "name": "release down",
+          "passed": true
+        },
+        {
+          "name": "touch direction down-left",
+          "passed": true,
+          "held": [
+            "ArrowDown",
+            "ArrowLeft"
+          ]
+        },
+        {
+          "name": "release down-left",
+          "passed": true
+        },
+        {
+          "name": "touch direction left",
+          "passed": true,
+          "held": [
+            "ArrowLeft"
+          ]
+        },
+        {
+          "name": "release left",
+          "passed": true
+        },
+        {
+          "name": "touch direction up-left",
+          "passed": true,
+          "held": [
+            "ArrowLeft",
+            "ArrowUp"
+          ]
+        },
+        {
+          "name": "release up-left",
+          "passed": true
+        },
+        {
+          "name": "touch direction up",
+          "passed": true,
+          "held": [
+            "ArrowUp"
+          ]
+        },
+        {
+          "name": "release up",
+          "passed": true
+        },
+        {
+          "name": "touch direction up-right",
+          "passed": true,
+          "held": [
+            "ArrowRight",
+            "ArrowUp"
+          ]
+        },
+        {
+          "name": "release up-right",
+          "passed": true
+        },
+        {
+          "name": "three-finger movement + shooting + jumping",
+          "passed": true
+        },
+        {
+          "name": "drag direction preserves fire and jump",
+          "passed": true
+        },
+        {
+          "name": "touch cancel releases every button",
+          "passed": true
+        },
+        {
+          "name": "opening menu releases held touch input",
+          "passed": true
+        },
+        {
+          "name": "background pause releases touch input",
+          "passed": true
+        },
+        {
+          "name": "mobile save stored locally",
+          "passed": true
+        },
+        {
+          "name": "save survives page reload and preserves 99 lives",
+          "passed": true
+        },
+        {
+          "name": "reload restores HD session and ready UI without stale compatibility menu",
+          "passed": true
+        },
+        {
+          "name": "controls and canvas fit 640x360",
+          "passed": true,
+          "layout": {
+            "p": {
+              "x": 8,
+              "y": 224.40625,
+              "right": 129.59375,
+              "bottom": 346
+            },
+            "a": {
+              "x": 500,
+              "y": 208,
+              "right": 632,
+              "bottom": 340
+            },
+            "s": {
+              "x": 151.46875,
+              "y": 44,
+              "right": 488.53125,
+              "bottom": 360
+            },
+            "w": 640,
+            "h": 360
+          }
+        },
+        {
+          "name": "controls and canvas fit 390x844",
+          "passed": true,
+          "layout": {
+            "p": {
+              "x": 14,
+              "y": 670,
+              "right": 164,
+              "bottom": 820
+            },
+            "a": {
+              "x": 222,
+              "y": 669,
+              "right": 376,
+              "bottom": 814
+            },
+            "s": {
+              "x": 6,
+              "y": 163.8125,
+              "right": 384,
+              "bottom": 518.1875
+            },
+            "w": 390,
+            "h": 844
+          }
+        },
+        {
+          "name": "no browser errors",
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "errors": [],
+      "bootState": {
+        "coreReady": true,
+        "hdReady": true,
+        "hdError": null,
+        "renderAssetsReady": true,
+        "compatibleSession": false,
+        "startLabel": "开始战役",
+        "status": "高清已就绪 · 点击开始战役 · 99 条生命"
+      },
+      "passed": true
+    },
+    "campaign-hd-failure": {
+      "mobileEmulation": true,
+      "physicalAndroidTested": false,
+      "fault": "hd-fail",
+      "checks": [
+        {
+          "name": "core ready enables start independently of HD",
+          "passed": true
+        },
+        {
+          "name": "HD failure keeps compatible start available",
+          "passed": true
+        },
+        {
+          "name": "HD failure reports the actual resource",
+          "passed": true
+        },
+        {
+          "name": "real input starts native campaign with 99 total lives",
+          "passed": true
+        },
+        {
+          "name": "added scenery and its settings are removed",
+          "passed": true
+        },
+        {
+          "name": "no rejected scenery assets or scripts are requested",
+          "passed": true
+        },
+        {
+          "name": "failed HD uses the entire original presentation consistently",
+          "passed": true
+        },
+        {
+          "name": "compatible mode keeps original actors and HUD visible",
+          "passed": true
+        },
+        {
+          "name": "game advances after startup",
+          "passed": true
+        },
+        {
+          "name": "save/load preserves remaining lives",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "passed": true
+    }
+  },
+  "parity": {
+    "pairedFrames": 1400,
+    "ramParity": true,
+    "spriteParity": true,
+    "registerParity": true,
+    "nativeRasterParity": true,
+    "passed": true
+  },
+  "knownDefectReproduced": true,
+  "phoneRootCauseConfirmed": false,
+  "physicalAndroidTested": false,
+  "fullPlaythrough": false
+}

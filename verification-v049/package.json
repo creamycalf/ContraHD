@@ -1,0 +1,27 @@
+{
+  "version": "0.49.0",
+  "preservedAppFiles": 539,
+  "coreROMPreloadMainUnchanged": true,
+  "gameOnlyVersionChanged": true,
+  "flowOnlyMenuLabelChanged": true,
+  "musicOnlyAssetRootChanged": true,
+  "sourceHashes": {
+    "preview-v049.html": "1eff39aab91ae5a2c0f45a56ba8b73311e75a2dd349fb624e827c2f91bd3f82d",
+    "game-modern-v049.js": "c3f5f1e834aac1d240e08086d5c25d382633ecafda0e789540478f971405d839",
+    "flow-v049.js": "af572f5ace63f50ce20f267a2db1c76d0679ff69cd6b42a2cccbe03c4d82b24d",
+    "music-v049.js": "3591354845b2c9c9c952d43b1a5ad9160436f3e78871741bb1c5adaf48d5e845",
+    "index.html": "1eff39aab91ae5a2c0f45a56ba8b73311e75a2dd349fb624e827c2f91bd3f82d"
+  },
+  "music": {
+    "stage-1-symphonic-rock.ogg": "846abb9a8988b8bdf172b4f9f13fb34a8b015f794e70f248c5b3ebb63c29a4dc",
+    "stage-2-symphonic-rock.ogg": "fae442e41e0ecb4fc37a9f52652e80e6e3195ee55c0fbdea7c4fd4cad8d785e2",
+    "stage-3-symphonic-rock.ogg": "2c24e6a8e1b22871cd39f1cf037d0614a7441ca9c99f15dd18b017c362fcab71",
+    "stage-4-symphonic-rock.ogg": "c91e3d6e38b2d8a78f041260f4c45b30ceff3a8954eb5acf65542b3c971cd70d",
+    "stage-5-symphonic-rock.ogg": "7b5eb328e1b9328e2ff51ca0f9e5e955d9bf3428d70add277a3a7280e7168a7b",
+    "stage-6-symphonic-rock.ogg": "e11bb2e891717d42fb89000153bb357ca178b6734a47c2e0142936912f4aa103",
+    "stage-7-symphonic-rock.ogg": "f2365c7af3838441d4bce27e72da6ff98aa9071a771382af92c05f59fbd43a85",
+    "stage-8-symphonic-rock.ogg": "ec480969cd1147bd444fd7859114a3b61ec8cc322c6626f8dfe4adedad839a71"
+  },
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false
+}

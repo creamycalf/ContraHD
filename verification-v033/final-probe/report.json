@@ -1,0 +1,99 @@
+{
+  "kind": "authentic first-boss checkpoint and native input, final mobile assets",
+  "frames": 700,
+  "nativeMismatch": 0,
+  "paintMutation": 0,
+  "glErrors": 0,
+  "missingLayers": [],
+  "samples": [
+    {
+      "f": 0,
+      "whole": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 1,
+        "sourceMatches": 891,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 308,
+        "restoredTiles": 60
+      }
+    },
+    {
+      "f": 120,
+      "whole": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 5,
+        "sourceMatches": 858,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 297,
+        "restoredTiles": 71
+      }
+    },
+    {
+      "f": 360,
+      "whole": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57088,
+        "dynamicPixels": 4352,
+        "dirtyBlocks": 12,
+        "sourceMatches": 794,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 269,
+        "restoredTiles": 99
+      }
+    },
+    {
+      "f": 600,
+      "whole": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57088,
+        "dynamicPixels": 4352,
+        "dirtyBlocks": 12,
+        "sourceMatches": 794,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 269,
+        "restoredTiles": 99
+      }
+    }
+  ],
+  "passed": true
+}

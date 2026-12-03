@@ -1,0 +1,42 @@
+[
+  {
+    "file": "guardian-atlas-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-ac1e0477-4853-4653-ab81-40e81bec82c9.png",
+    "dimensions": [
+      1160,
+      1355
+    ],
+    "sha256": "513cc3b8a150d94c1203c2796eb3899137e02768733d5b556a413100c5b361dc",
+    "tool": "image_gen.imagegen",
+    "mode": "edit",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt"
+  },
+  {
+    "file": "robot-sheet-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-68123541-fcf3-4879-a51d-a9622bca80ae.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "sha256": "285d5d4cd9d3161f832167c6c86aa4b3c368456fbb0ebd5df1e74185bdb80e87",
+    "tool": "image_gen.imagegen",
+    "mode": "edit",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt"
+  },
+  {
+    "file": "ice-material-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-de8fd2e3-c152-405c-a8d4-9b29e76fe40f.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "sha256": "d7e215195f2ad23c2e50b7f7478ddc23d959ebe8922372358f0880bca4521d6f",
+    "tool": "image_gen.imagegen",
+    "mode": "generate",
+    "prompt": "prompts.txt",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt"
+  }
+]

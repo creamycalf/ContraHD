@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "sampleRate": 48000,
+  "entries": [
+    {
+      "stage": 1,
+      "nativeFrames": 657,
+      "ms": 2136.7000000476837,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-1.json.gz",
+      "sha256": "6d4dea198870604c5e643bdfb29161f53838792c125760902f70dc7fc727ad4b",
+      "bytes": 134076
+    },
+    {
+      "stage": 2,
+      "nativeFrames": 641,
+      "ms": 2320.300000190735,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-2.json.gz",
+      "sha256": "9396d856bde021dfb0bd948085eb09c50b1637c455a58960d22cd47c63a5d777",
+      "bytes": 127360
+    },
+    {
+      "stage": 3,
+      "nativeFrames": 645,
+      "ms": 2340.7000000476837,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-3.json.gz",
+      "sha256": "d8c718fcb85910261e1afdcaf05b81d5c2568d4d3a5de2313f92e49600596db7",
+      "bytes": 140110
+    },
+    {
+      "stage": 4,
+      "nativeFrames": 641,
+      "ms": 2345.5,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-4.json.gz",
+      "sha256": "0ca004a541fbd9dfc1c9c8465de5ea57dafa48e0cdf4bc30f87ffbc8029fae9a",
+      "bytes": 126969
+    },
+    {
+      "stage": 5,
+      "nativeFrames": 663,
+      "ms": 2345.800000190735,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-5.json.gz",
+      "sha256": "10d0e9ced0dd97deb3b431cbb8de3529f6e73df5a521be14aa3aaa3587db74fd",
+      "bytes": 127545
+    },
+    {
+      "stage": 6,
+      "nativeFrames": 674,
+      "ms": 2399.2999999523163,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-6.json.gz",
+      "sha256": "c84ed0816cbc8013b1e799ac5c1785ce4ae34e64d57be96926a2f9ab9cd9e9ae",
+      "bytes": 123415
+    },
+    {
+      "stage": 7,
+      "nativeFrames": 663,
+      "ms": 2307.7999999523163,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-7.json.gz",
+      "sha256": "c7a8e73cad66542322372e28d402bf64398f88927d86bc3a44b81263332b2507",
+      "bytes": 126934
+    },
+    {
+      "stage": 8,
+      "nativeFrames": 674,
+      "ms": 2380.5,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-8.json.gz",
+      "sha256": "f476f73917351dd0583ed35842346953aba1abd21e891a396c327d3078323d1d",
+      "bytes": 136206
+    }
+  ],
+  "version": 1,
+  "romSHA256": "6ba53139fa88b8de1ae527c438bda6f1541d1ee7df26d63dec5164a32d166bfe",
+  "source": "Original ROM Start input, native arrival physics complete and player settled before capture; captured before 99-life grant; no position, collision, health or routine writes"
+}

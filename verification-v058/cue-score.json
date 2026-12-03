@@ -1,0 +1,142 @@
+{
+  "tracks": [
+    {
+      "id": "title-fanfare",
+      "stage": 0,
+      "file": "title-fanfare.ogg",
+      "code": 63,
+      "musicCodes": [
+        63,
+        63,
+        63,
+        63
+      ],
+      "source": "verification-v058/cue-3f.json",
+      "sourceSHA256": "1a56899865b7ec7b61a4f2284cec19b9efdeb4a066085970f82ffdc70e55d52a",
+      "sampleRate": 44100,
+      "duration": 5.083333333333333,
+      "loop": false,
+      "loopStart": 0.0,
+      "loopEnd": 5.083333333333333,
+      "cycleFrames": 305,
+      "subdivisionFrames": 9,
+      "sourceEntryNativeFrame": 0,
+      "frames": 305
+    },
+    {
+      "id": "base-boss",
+      "stage": 0,
+      "file": "base-boss.ogg",
+      "code": 94,
+      "musicCodes": [
+        94,
+        94,
+        94,
+        94
+      ],
+      "source": "verification-v058/cue-5e.json",
+      "sourceSHA256": "fed86c2714fcf696c19d1228a9d447af34856c76677221ad928588fbba7038f0",
+      "sampleRate": 44100,
+      "duration": 35.0,
+      "loop": true,
+      "loopStart": 0.0,
+      "loopEnd": 35.0,
+      "cycleFrames": 2100,
+      "subdivisionFrames": 7,
+      "sourceEntryNativeFrame": 0,
+      "frames": 2100
+    },
+    {
+      "id": "victory",
+      "stage": 0,
+      "file": "victory.ogg",
+      "code": 98,
+      "musicCodes": [
+        98,
+        98,
+        98,
+        98
+      ],
+      "source": "verification-v058/cue-62.json",
+      "sourceSHA256": "fe8e60a8680499f293d9171507f31888291d49afdf8d7d9884e000cce55dd853",
+      "sampleRate": 44100,
+      "duration": 3.8666666666666667,
+      "loop": false,
+      "loopStart": 0.0,
+      "loopEnd": 3.8666666666666667,
+      "cycleFrames": 232,
+      "subdivisionFrames": 7,
+      "sourceEntryNativeFrame": 0,
+      "frames": 232
+    },
+    {
+      "id": "final-victory",
+      "stage": 0,
+      "file": "final-victory.ogg",
+      "code": 102,
+      "musicCodes": [
+        102,
+        102,
+        102,
+        102
+      ],
+      "source": "verification-v058/cue-66.json",
+      "sourceSHA256": "08b05c9bd86b74be52b43e0cfc3275071a358e9e2be197f0d2fca2503336e8d5",
+      "sampleRate": 44100,
+      "duration": 7.716666666666667,
+      "loop": false,
+      "loopStart": 0.0,
+      "loopEnd": 7.716666666666667,
+      "cycleFrames": 463,
+      "subdivisionFrames": 7,
+      "sourceEntryNativeFrame": 0,
+      "frames": 463
+    },
+    {
+      "id": "ending",
+      "stage": 0,
+      "file": "ending.ogg",
+      "code": 106,
+      "musicCodes": [
+        106,
+        106,
+        106,
+        106
+      ],
+      "source": "verification-v058/cue-6a.json",
+      "sourceSHA256": "d49812037921d0e0fecdbe81d9ab537ac21c8c8956e9cc46c0224b546f4fac1f",
+      "sampleRate": 44100,
+      "duration": 77.61666666666666,
+      "loop": false,
+      "loopStart": 0.0,
+      "loopEnd": 77.61666666666666,
+      "cycleFrames": 4657,
+      "subdivisionFrames": 6,
+      "sourceEntryNativeFrame": 0,
+      "frames": 4657
+    },
+    {
+      "id": "failure",
+      "stage": 0,
+      "file": "failure.ogg",
+      "code": 110,
+      "musicCodes": [
+        110,
+        110,
+        110,
+        110
+      ],
+      "source": "verification-v058/cue-6e.json",
+      "sourceSHA256": "dac77e5f21bc8344fa71fadcfa572c10905e2c4a31db524e21a68535833d57ea",
+      "sampleRate": 44100,
+      "duration": 5.733333333333333,
+      "loop": false,
+      "loopStart": 0.0,
+      "loopEnd": 5.733333333333333,
+      "cycleFrames": 344,
+      "subdivisionFrames": 7,
+      "sourceEntryNativeFrame": 0,
+      "frames": 344
+    }
+  ]
+}

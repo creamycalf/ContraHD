@@ -1,0 +1,48 @@
+{
+  "audio": [
+    {
+      "file": "第一关-架子鼓加强摇滚试听-v053.wav",
+      "duration": 36.0,
+      "peak": 0.79571533203125,
+      "rms": 0.15386056900024414,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.004085127729922533
+    },
+    {
+      "file": "第一关-架子鼓加强摇滚试听-v053.mp3",
+      "duration": 36.0,
+      "peak": 0.8075255155563354,
+      "rms": 0.15387816727161407,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.004097113385796547
+    }
+  ],
+  "unchangedBandStems": {
+    "lead": true,
+    "harmony": true,
+    "rhythm-0": true,
+    "rhythm-1": true,
+    "bass": true
+  },
+  "melodyEventsUnchanged": true,
+  "inheritedNativeMelodyGateCheck": [
+    {
+      "channel": 0,
+      "missingFrames": 0,
+      "extraFrames": 0
+    },
+    {
+      "channel": 1,
+      "missingFrames": 0,
+      "extraFrames": 0
+    }
+  ],
+  "drumGainRelativeToV052DB": 3.718784056896161,
+  "gameModified": false,
+  "listeningApproved": false,
+  "fullLoopTested": false,
+  "referenceAudioHeard": false,
+  "passed": true
+}

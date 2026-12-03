@@ -1,0 +1,6 @@
+Use case: precise-object-edit
+Image 1 is the edit target, an RGBA 4x4 sprite sheet with 11 occupied cells. Image 2 is the authoritative original-pose blueprint.
+Change ONLY these two sprites in image 1; preserve every other sprite and all empty cells exactly:
+- Cell 1 (row 1 column 1): lower the rifle from its nearly vertical angle to the original approximately 45-degree UP-RIGHT aim in image 2, with both hands and forearms following the source. Keep the original running/airborne leg stance. Do NOT aim vertically.
+- Cell 8 (row 2 column 4): correct the death tumble orientation. In the source the flesh head/torso is in the UPPER RIGHT, the blue bent knees/boots are BELOW and to the LEFT. Draw that phase upright/sideways curled with head upper-right and boots lower-left. The current edit has head down and blue hips up, which is wrong. Follow cell 8 of image 2 exactly.
+Maintain clean painted commando identity, blue pants, genuine transparent alpha 0 background, same crop/size and original positions, 4x4 layout. No other changes, no background, no matte, no labels.

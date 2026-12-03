@@ -1,0 +1,16 @@
+{
+  "pc-app/game.js": true,
+  "pc-app/index.html": true,
+  "playtest/jp-core.js": true,
+  "playtest/vendor/jsnes.js": true,
+  "AGENTS.md": true,
+  "HANDOFF.md": true,
+  "shell_version": true,
+  "packaged_rom": true,
+  "source_test": true,
+  "packaged_test": true,
+  "exe_smoke": true,
+  "historical_package_unchanged": true,
+  "zip_crc": true,
+  "zip_game_matches": true
+}

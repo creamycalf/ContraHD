@@ -1,0 +1,190 @@
+{
+  "kind": "whole-campaign-map-integration",
+  "frames": 2880,
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 358,
+      "playerMissing": 0,
+      "actorFrames": 745,
+      "actorMissing": 0,
+      "minimumSourceRatio": 1,
+      "views": [],
+      "hud": [
+        2
+      ],
+      "meanTickMs": 14.7152777797646,
+      "sourceScrollPositions": 97,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 358,
+      "playerMissing": 0,
+      "actorFrames": 2193,
+      "actorMissing": 0,
+      "minimumSourceRatio": 0.9464285714285714,
+      "views": [
+        0
+      ],
+      "hud": [
+        1
+      ],
+      "meanTickMs": 12.920555557145013,
+      "sourceScrollPositions": 1,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 358,
+      "playerMissing": 0,
+      "actorFrames": 592,
+      "actorMissing": 0,
+      "minimumSourceRatio": 1,
+      "views": [],
+      "hud": [
+        2
+      ],
+      "meanTickMs": 11.918611120515399,
+      "sourceScrollPositions": 1,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 304,
+      "playerMissing": 0,
+      "actorFrames": 1284,
+      "actorMissing": 0,
+      "minimumSourceRatio": 0.9866071428571429,
+      "views": [
+        0
+      ],
+      "hud": [
+        1
+      ],
+      "meanTickMs": 12.02083332604832,
+      "sourceScrollPositions": 1,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 358,
+      "playerMissing": 0,
+      "actorFrames": 670,
+      "actorMissing": 0,
+      "minimumSourceRatio": 1,
+      "views": [],
+      "hud": [
+        2
+      ],
+      "meanTickMs": 14.169166661633385,
+      "sourceScrollPositions": 97,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 358,
+      "playerMissing": 0,
+      "actorFrames": 661,
+      "actorMissing": 0,
+      "minimumSourceRatio": 1,
+      "views": [],
+      "hud": [
+        2
+      ],
+      "meanTickMs": 13.272500002384186,
+      "sourceScrollPositions": 97,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 358,
+      "playerMissing": 0,
+      "actorFrames": 613,
+      "actorMissing": 0,
+      "minimumSourceRatio": 1,
+      "views": [],
+      "hud": [
+        2
+      ],
+      "meanTickMs": 11.6866666648123,
+      "sourceScrollPositions": 70,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "frames": 360,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "paintMutations": 0,
+      "glErrors": 0,
+      "masterFrames": 360,
+      "playerFrames": 358,
+      "playerMissing": 0,
+      "actorFrames": 697,
+      "actorMissing": 0,
+      "minimumSourceRatio": 1,
+      "views": [],
+      "hud": [
+        2
+      ],
+      "meanTickMs": 13.171666662560568,
+      "sourceScrollPositions": 92,
+      "passed": true
+    }
+  ],
+  "missing": [],
+  "fullCampaignClear": false,
+  "passed": true,
+  "geometryAcceptance": false
+}

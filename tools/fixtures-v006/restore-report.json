@@ -1,0 +1,41 @@
+{
+  "tests": [
+    {
+      "name": "run",
+      "frames": 60,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "jump",
+      "frames": 60,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "death",
+      "frames": 60,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "water",
+      "frames": 60,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "combat",
+      "frames": 60,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "turret",
+      "frames": 60,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    }
+  ],
+  "passed": true
+}

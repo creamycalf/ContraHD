@@ -1,0 +1,39 @@
+{
+  "generator": "built-in image_gen",
+  "records": [
+    {
+      "file": "bill-run-v006.png",
+      "prompt": "Create a transparent 2D HD game sprite sheet: exactly TWELVE frames of ONE complete running animation cycle, 4 columns by 3 rows, equal cells and consistent baseline. Character is Contra's Bill: shirtless muscular soldier, short brown hair, red headband, blue combat trousers, black boots, black assault rifle. All twelve frames face RIGHT and aim rifle horizontally RIGHT. Stable torso, arms and head; legs alternate smoothly through a full two-step run cycle with different neighboring phases, from right-foot contact through passing to left-foot contact and back to right-foot contact. Full body, no cropped boots or rifle, 12% empty transparent margins inside each cell. Hand painted realistic 1980s arcade character style, clear small-scale silhouette, same scale and anatomy across every frame. NO shooting flashes, extra poses, text, grid, shadows, floor, checkerboard or white background. True alpha zero background. Use the reference only for the consistent soldier appearance.",
+      "source": "exec-4eea5632-d5a5-4b77-ad79-b2cbc5f68d33.png",
+      "status": "accepted-development-preview"
+    },
+    {
+      "file": "bill-death-water-v006.png",
+      "prompt": "Use case: stylized-concept. Production 2D game sprite animation, hand-painted realistic 1980s arcade military action, side view. Reference is character identity ONLY, do not reproduce its composition. Same muscular bare-chested soldier, short brown hair, red headband with trailing tails, blue combat pants and black boots, dark assault rifle. True transparent RGBA alpha background: outside silhouette alpha exactly zero, NO white matte, NO checkerboard painted pixels, NO ground shadow, NO labels or borders. Equal 4 columns x 3 rows grid of 12 clearly separated cells, each sprite centered with wide 12% empty margin all around, full body never cropped, never touching adjacent cells. Every cell faces screen RIGHT. Consistent face, anatomy, body scale, rifle length, lighting, same floor baseline within cell. This is an 8-step death/fall pose study plus 4 swimming poses. Grid cells 0-7: soldier initially facing RIGHT gets hit and recoils BACKWARDS to screen LEFT; progressively falling on his BACK, chest upward, head travels LEFT of his hips and feet, rifle stays in hands. Cell0 chest recoil upright; cell1 leans back 25 degrees; cell2 leans back 50; cell3 leans back 75; cell4 horizontal falling, head on LEFT feet on RIGHT; cell5 lands back on ground head LEFT; cell6 fully prone on back head LEFT feet RIGHT; cell7 same terminal pose slightly relaxed. No gore or blood. Cells8-11 (bottom row) are FOUR swimming/wading poses with only head, shoulders, chest and both arms visible ABOVE waist-level waterline, rifle aimed horizontally RIGHT, alternating modest bob and shoulder motion. NO water or splashes drawn into sprite; lower body completely absent and lower edge ends at waist for game water masking. Death and swimming must be clearly distinguished, consistent character identity, no perspective turn.",
+      "source": "exec-a2552669-8e41-4d87-9e35-989e967969a2.png",
+      "status": "accepted-development-preview"
+    },
+    {
+      "file": "bill-tuck-v006.png",
+      "prompt": "Use case: stylized-concept. One SINGLE full-body tightly curled somersault sprite for Contra 1 HD 2D game. Character identity reference: muscular bare-chested man, short brown hair, red headband, blue combat trousers, black combat boots, one black assault rifle. Exact side view, face looking screen RIGHT. Both knees drawn very tightly against chest, back rounded in compact circular tuck, hands hold rifle close across chest, boots folded close to hips, NO limb or gun protrudes far. The entire silhouette fits inside a nearly circular bounding box. One coherent anatomically correct curled body, readable head, visible two legs and two arms. Hand-painted detailed 1980s military arcade illustration matching reference. True RGBA transparent background with alpha EXACTLY zero beyond silhouette, no ground, no shadow, no grid or checkerboard, no text or border. Center sprite with 20% empty transparent margin on every side. This is a single canonical tuck frame which the game rotates smoothly through 360 degrees at runtime; do NOT draw multiple poses or rotation trails.",
+      "source": "exec-c80e0880-4aaf-4976-a8fb-e380a9566c84.png",
+      "status": "accepted-development-preview"
+    },
+    {
+      "file": "soldiers-v006.png",
+      "prompt": "Use case: stylized-concept. Production game sprite sheet for faithful Contra 1 HD remake. Exactly 4 columns x 2 rows = 8 equally sized cells on truly transparent RGBA background, ZERO alpha in all empty areas, no checkerboard, no white veil, no labels, no ground shadow. Realistic hand-painted 2D side view, same soldier scale in every cell, 15% clear margin in each cell. Enemy wears original red uniform trousers, black boots, dark reddish sleeveless military shirt/vest, small dark helmet with red head detail, light skin, carries black rifle. NOT the bare-chested blue-trouser hero. Every cell faces screen LEFT. Top row 4 running frames alternating footwork across full run cycle, rifle aimed horizontally left, four clearly distinct leg phases. Bottom row: cell4 standing left-facing rifle aim, cell5 crouched kneeling left-facing rifle aim, cell6 prone lying on stomach firing left with head LEFT and legs RIGHT, cell7 same prone sniper with rifle tilted up-left 25 degrees. Same anatomy and equipment across all frames, readable at small game size, no muzzle flash, no blood, no extra limbs. Pixel-perfect orthographic side view but HD painting not pixel art. Empty alpha between every pose, complete silhouettes inside each cell.",
+      "source": "exec-81555f47-874d-473c-8412-3039b5fd3b3a.png",
+      "status": "accepted-development-preview"
+    },
+    {
+      "file": "turrets-v006.png",
+      "prompt": "Use case: stylized-concept. Production Contra 1 HD military wall enemy sprites. Exact 4 columns x 2 rows equal-cell sprite sheet, transparent background, alpha zero all empty corners and between sprites. Detailed hand-painted 2D orthographic game art with sharp readable edges. No walls, no environment, no floor, no shadows outside machine, no frame, NO text, NO checkerboard. Top row 4 RED round armored wall turret states: first retracted low red dome, second dome half-open rising, third fully emerged circular red armored turret with short dark barrel aimed LEFT, fourth same red turret barrel aimed UP-LEFT 45 degrees. Bottom row 4 rotating wall cannon variants: first closed gray-green square armored hatch with beveled steel frame; second open square hatch with small circular gray gun inside aimed LEFT; third same gun aimed UP-LEFT; fourth same gun aimed UPWARD. Each complete object is centered in cell with 15% empty padding, same scale, 2D side/front elevation as original side scrolling arcade wall turrets. Red chipped painted steel, dark iron and worn gray plates, small bolts, no lights except a tiny red targeting lens. Objects look mounted into a cliff but do NOT paint any cliff into image. Not spaceship guns, not large boss designs, no explosion or muzzle flashes.",
+      "source": "exec-06bc3ea0-aaa7-435c-95c2-787f969ed15f.png",
+      "status": "accepted-development-preview"
+    }
+  ],
+  "notes": [
+    "Two run-sheet attempts failed with network errors before the accepted sheet.",
+    "Alpha and cell bounds checked. Some adjacent run phases are similar; further art polish remains."
+  ]
+}

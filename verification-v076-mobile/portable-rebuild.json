@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "description": "Build in isolated transferred project, no prior dist or build-cache present",
+  "mobileAssetHashesMatched": 725,
+  "pcGameHashesMatched": 702,
+  "pcShellAndRomMatched": true,
+  "pcExecutableMatched": true,
+  "packageMetadataMatched": true,
+  "temporaryGeneratedOutputsRemoved": true,
+  "seconds": 25.28200000000652,
+  "actualPhoneTest": false,
+  "iosCompiled": false
+}

@@ -1,0 +1,2773 @@
+{
+  "mode": "record",
+  "build": "v038 unified first-stage preview",
+  "passed": true,
+  "nativeFrames": 6035,
+  "paintSamples": 616,
+  "nativeMutations": 0,
+  "glErrors": 0,
+  "outputFrames": 600,
+  "firstStageRouteCompleted": true,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "userArtAccepted": false,
+  "cases": [
+    {
+      "f": 0,
+      "stage": 1,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 0,
+        "partialMasks": 0
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 180,
+      "stage": 1,
+      "origin": {
+        "x": 98,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 0,
+        "partialMasks": 0
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 540,
+      "stage": 1,
+      "origin": {
+        "x": 454,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 0,
+        "partialMasks": 0
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 1100,
+      "stage": 1,
+      "origin": {
+        "x": 996,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 4,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 2600,
+      "stage": 1,
+      "origin": {
+        "x": 2253,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 19,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 2800,
+      "stage": 1,
+      "origin": {
+        "x": 2450,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 19,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 3000,
+      "stage": 1,
+      "origin": {
+        "x": 2619,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 19,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 4000,
+      "stage": 1,
+      "origin": {
+        "x": 2776,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "softCombat": {
+        "frames": 19,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 0
+    },
+    {
+      "f": 4302,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 0
+      },
+      "softCombat": {
+        "frames": 20,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 73,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ],
+      "bodyPixels": 22528
+    },
+    {
+      "f": 4308,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 0
+      },
+      "softCombat": {
+        "frames": 21,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22528
+    },
+    {
+      "f": 4380,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 0
+      },
+      "softCombat": {
+        "frames": 22,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22528
+    },
+    {
+      "f": 4500,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 0
+      },
+      "softCombat": {
+        "frames": 62,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 55,
+          "entity": 14,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22528
+    },
+    {
+      "f": 4740,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 0
+      },
+      "softCombat": {
+        "frames": 146,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ],
+      "bodyPixels": 22528
+    },
+    {
+      "f": 4860,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 0
+      },
+      "softCombat": {
+        "frames": 160,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 101,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22528
+    },
+    {
+      "f": 4872,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 167,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4878,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 179,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 185,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4884,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 191,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 53,
+          "entity": 20,
+          "x": 146,
+          "y": 162,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 23,
+          "x": 178,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 24,
+          "x": 33,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 138,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4890,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 205,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 56,
+          "entity": 19,
+          "x": 160,
+          "y": 28,
+          "w": 24,
+          "h": 24
+        },
+        {
+          "code": 54,
+          "entity": 20,
+          "x": 149,
+          "y": 163,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 53,
+          "entity": 23,
+          "x": 178,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 24,
+          "x": 33,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 138,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4896,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 220,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 56,
+          "entity": 19,
+          "x": 160,
+          "y": 28,
+          "w": 24,
+          "h": 24
+        },
+        {
+          "code": 54,
+          "entity": 20,
+          "x": 149,
+          "y": 163,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 23,
+          "x": 181,
+          "y": 115,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 24,
+          "x": 36,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 25,
+          "x": 141,
+          "y": 115,
+          "w": 23,
+          "h": 27
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4902,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 235,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 57,
+          "entity": 19,
+          "x": 158,
+          "y": 26,
+          "w": 28,
+          "h": 28
+        },
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 54,
+          "entity": 23,
+          "x": 181,
+          "y": 115,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4908,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 250,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 58,
+          "entity": 19,
+          "x": 156,
+          "y": 24,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 185,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4914,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 64,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 260,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 58,
+          "entity": 19,
+          "x": 156,
+          "y": 24,
+          "w": 32,
+          "h": 32
+        }
+      ],
+      "bodyPixels": 22464
+    },
+    {
+      "f": 4980,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 374,
+        "partialMasks": 2
+      },
+      "blast": [
+        {
+          "code": 53,
+          "entity": 19,
+          "x": 194,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 197,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 169,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 233,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 226,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        }
+      ],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5100,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5220,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5340,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5460,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5580,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5700,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5820,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 5940,
+      "stage": 1,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    },
+    {
+      "f": 6034,
+      "stage": 2,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "depth": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "erasedBossPixels": 1728,
+        "damageEdge": "inward-only, native erasure driven"
+      },
+      "softCombat": {
+        "frames": 428,
+        "partialMasks": 2
+      },
+      "blast": [],
+      "bodyPixels": 20800
+    }
+  ],
+  "blastEvents": [
+    {
+      "f": 4302,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 73,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4308,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4314,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4326,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 97,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4332,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 101,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4338,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 101,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4350,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 18,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4356,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 18,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4362,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 18,
+          "x": 55,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4368,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 17,
+          "x": 124,
+          "y": 195,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4374,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4380,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4398,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 73,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4404,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4410,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4428,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 60,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4434,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 64,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4446,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 17,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4452,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 17,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4458,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 55,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4476,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 15,
+          "x": 60,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4482,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 15,
+          "x": 64,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4494,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 14,
+          "x": 73,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4500,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 14,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4506,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 14,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4524,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 60,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4530,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 64,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4542,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 17,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4548,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 17,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4554,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 55,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4566,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 15,
+          "x": 75,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4572,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 15,
+          "x": 75,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4578,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 15,
+          "x": 79,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4596,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 14,
+          "x": 36,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4602,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 14,
+          "x": 40,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4608,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 16,
+          "x": 124,
+          "y": 195,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4614,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 16,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4620,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 16,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4632,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 100,
+          "y": 195,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4638,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 104,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4644,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 104,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4656,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 17,
+          "x": 124,
+          "y": 195,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4662,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4668,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4686,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 16,
+          "x": 73,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4692,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 16,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4698,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 16,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4704,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 124,
+          "y": 195,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4710,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4716,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 128,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4734,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4740,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4746,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 55,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4758,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 18,
+          "x": 75,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4764,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 18,
+          "x": 75,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4770,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 18,
+          "x": 79,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4776,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 100,
+          "y": 195,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4782,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 104,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4788,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 104,
+          "y": 199,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4806,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 17,
+          "x": 97,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4812,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 101,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4818,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 17,
+          "x": 101,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4830,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4836,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 51,
+          "y": 197,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4842,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 55,
+          "y": 201,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4854,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 97,
+          "y": 196,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4860,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 101,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4866,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 101,
+          "y": 200,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4872,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4878,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 185,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4884,
+      "blast": [
+        {
+          "code": 53,
+          "entity": 20,
+          "x": 146,
+          "y": 162,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 23,
+          "x": 178,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 24,
+          "x": 33,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 138,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        }
+      ]
+    },
+    {
+      "f": 4890,
+      "blast": [
+        {
+          "code": 56,
+          "entity": 19,
+          "x": 160,
+          "y": 28,
+          "w": 24,
+          "h": 24
+        },
+        {
+          "code": 54,
+          "entity": 20,
+          "x": 149,
+          "y": 163,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 53,
+          "entity": 23,
+          "x": 178,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 24,
+          "x": 33,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 138,
+          "y": 114,
+          "w": 30,
+          "h": 30
+        }
+      ]
+    },
+    {
+      "f": 4896,
+      "blast": [
+        {
+          "code": 56,
+          "entity": 19,
+          "x": 160,
+          "y": 28,
+          "w": 24,
+          "h": 24
+        },
+        {
+          "code": 54,
+          "entity": 20,
+          "x": 149,
+          "y": 163,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 23,
+          "x": 181,
+          "y": 115,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 24,
+          "x": 36,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 25,
+          "x": 141,
+          "y": 115,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4902,
+      "blast": [
+        {
+          "code": 57,
+          "entity": 19,
+          "x": 158,
+          "y": 26,
+          "w": 28,
+          "h": 28
+        },
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 54,
+          "entity": 23,
+          "x": 181,
+          "y": 115,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4908,
+      "blast": [
+        {
+          "code": 58,
+          "entity": 19,
+          "x": 156,
+          "y": 24,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "code": 55,
+          "entity": 20,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 185,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4914,
+      "blast": [
+        {
+          "code": 58,
+          "entity": 19,
+          "x": 156,
+          "y": 24,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "f": 4926,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 137,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4932,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 137,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 130,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        }
+      ]
+    },
+    {
+      "f": 4938,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 169,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 137,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 130,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        }
+      ]
+    },
+    {
+      "f": 4944,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 169,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 24,
+          "x": 130,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 25,
+          "x": 133,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4950,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 169,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 23,
+          "x": 162,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 24,
+          "x": 133,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 25,
+          "x": 133,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4956,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 201,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 22,
+          "x": 162,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 53,
+          "entity": 23,
+          "x": 162,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 24,
+          "x": 133,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 137,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4962,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 19,
+          "x": 201,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 201,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 22,
+          "x": 162,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 23,
+          "x": 165,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 137,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 137,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4968,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 19,
+          "x": 201,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 21,
+          "x": 194,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 165,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 169,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 137,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4974,
+      "blast": [
+        {
+          "code": 53,
+          "entity": 19,
+          "x": 194,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 197,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 22,
+          "x": 165,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 23,
+          "x": 169,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 233,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 4980,
+      "blast": [
+        {
+          "code": 53,
+          "entity": 19,
+          "x": 194,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 21,
+          "x": 197,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 169,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 233,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 226,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        }
+      ]
+    },
+    {
+      "f": 4986,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 19,
+          "x": 197,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 201,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 22,
+          "x": 169,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 233,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 25,
+          "x": 226,
+          "y": 146,
+          "w": 30,
+          "h": 30
+        }
+      ]
+    },
+    {
+      "f": 4992,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 19,
+          "x": 201,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 21,
+          "x": 201,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 53,
+          "entity": 24,
+          "x": 226,
+          "y": 178,
+          "w": 30,
+          "h": 30
+        },
+        {
+          "code": 54,
+          "entity": 25,
+          "x": 229,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 4998,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 19,
+          "x": 201,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 54,
+          "entity": 24,
+          "x": 229,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 54,
+          "entity": 25,
+          "x": 229,
+          "y": 147,
+          "w": 23,
+          "h": 27
+        }
+      ]
+    },
+    {
+      "f": 5004,
+      "blast": [
+        {
+          "code": 54,
+          "entity": 24,
+          "x": 229,
+          "y": 179,
+          "w": 23,
+          "h": 27
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 233,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 5010,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 233,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        },
+        {
+          "code": 55,
+          "entity": 25,
+          "x": 233,
+          "y": 151,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    },
+    {
+      "f": 5016,
+      "blast": [
+        {
+          "code": 55,
+          "entity": 24,
+          "x": 233,
+          "y": 183,
+          "w": 15,
+          "h": 18
+        }
+      ]
+    }
+  ],
+  "effectRaster": {
+    "tested": 0,
+    "frameBoundsLeaks": 0,
+    "invisibleRowLeaks": 0,
+    "restoredCapacityPixels": 0
+  }
+}

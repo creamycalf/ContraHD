@@ -1,0 +1,27 @@
+{
+  "generator": "Built-in imagegen via imagegen skill; previously authorized fallback. No AutoDoubao tool exposed.",
+  "materials": {
+    "prompt": "Edit the FIRST image, a Contra stage-one horizontally scrolling game texture atlas arranged as FOUR equal horizontal strips in one square. Preserve ALL layout exactly: same camera, same precise ledge heights, every grassy platform and gap silhouette, every object position, same four strips with identical boundaries and width; no added objects, no text or borders. The SECOND image is the target realistic material/style reference for the same map. Repaint the first atlas in the cohesive grounded material style of the second: natural cool brown-grey rough rock, dimensional grass and tropical foliage, subdued moonlit forest, restrained believable reflections. CRITICAL: redesign ONLY THE SURFACE MATERIALS of the large blue mechanical BOSS FORTRESS at bottom right, retaining its EXACT position, scale, silhouette, red core, blue armored panels, metal rails, cannon openings and base contact. It must feel built into this same jungle cliff and rest on the existing ground, not floating or a shiny cutout: grounded rough cobalt painted steel, satin brushed titanium ribs, ambient green reflected vegetation, consistent upper-left moonlight, natural recess shadows, localized grime where metal meets ground, modest wear. No bright white sticker outline around the boss. No extra scenery behind or over the game terrain, no parallax layers, no cinematic perspective tilt. The whole atlas must look like one art-directed modern side-scrolling environment. Keep bridge, hatch and machine locations from image one, keep the native side-on composition, do not move any ledge. Render a full square atlas matching the reference aspect ratio, not an enlarged crop of the boss.",
+    "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-a890ecbd-3fef-4ea7-89a2-e3b478a4bdef.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "review": "Full four-strip atlas with matched brown-grey rock and subdued cobalt satin metal; less bright boss outline, weathered grounded base. Some small foliage contour drift remains; visual acceptance is not established."
+  },
+  "cleanPlate": {
+    "prompt": "Create the CLEAN PLATE version of this exact four-horizontal-strip side-scrolling game atlas. Keep the image's entire composition, dimensions, all rock and grass silhouettes and their exact locations, all foliage, water, lighting, and all four strip boundaries unchanged. Remove ONLY manmade objects: the small square metal wall hatch/weapon boxes, the two narrow bridge sections, and the large blue boss fortress at the far bottom right. Where the hatches were, continue the existing local natural rock/grass material with no square seam. Where the bridges were, show the same water/sky that surrounds them. Where the fortress was, continue the surrounding deep tropical forest behind it and the existing bottom grassy ground at exactly the existing level. No new cliffs, no added platforms, no shifted ledges, no extra scenery, no text. This must be a matching scenery substrate for the same map with live mechanisms drawn separately. Maintain the exact moonlight, rock surface, forest color and fine realistic material of the supplied image. Do NOT redesign or repaint unaffected regions.",
+    "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-9da545f5-1aa4-4d17-97f7-a09bb85cb9c0.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "review": "Matching removal plate with no boss, bridges or hatch frames. Generated pair has small foliage/texture differences, not a mathematically identical inpaint. Runtime native state still controls all live body regions."
+  },
+  "style_direction": "立体写实：像现代横版动作游戏",
+  "style_direction_confirmed_by_user": true,
+  "user_art_accepted": false,
+  "full_stage_art_accepted": false,
+  "resolution_claim": "1254x1254 original; not native 4K, mesh geometry or real-time PBR",
+  "originals_preserved": true
+}

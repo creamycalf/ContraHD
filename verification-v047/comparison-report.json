@@ -1,0 +1,378 @@
+{
+  "passed": true,
+  "capturePairs": [
+    {
+      "name": "capture-after-1-4500.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-1-4800.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-1-4872.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-1-5100.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-1-6600.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-2-3114.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-2-3473.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-2-4200.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-3-1800.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-3-5200.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-3-96.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-5-3000.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-5-780.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-5-96.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-after-8-780.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-barrier-timer-fixture.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-core-variant-0.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-core-variant-12.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-core-variant-4.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-core-variant-8.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-dread-stage-6.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-dread-stage-7.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-dread-stage-8.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-1-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-1-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-2-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-2-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-3-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-3-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-4-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-4-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-5-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-5-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-6-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-6-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-7-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-7-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-8-off.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-features-8-on.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-erased-layout-stage-3-page-8.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-erased-layout-stage-8-page-2.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-full-erased-alien.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-2-boss.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-3-page-8.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-4-boss.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-5-page-0.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-5-page-3.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-5-page-5.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-8-page-2.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-guardian-entrance.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-1.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-2.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-3.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-4.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-5.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-6.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-7.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-intro-8.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-1-moving.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-1.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-2.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-3.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-4.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-5.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-6-moving.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-6.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-7-moving.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-7.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-8-moving.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-stage-8.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-water-moving-3-1800.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-water-moving-3-5200.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    },
+    {
+      "name": "capture-water-moving-3-96.png",
+      "changedPixels": 0,
+      "maxChannelDifference": 0
+    }
+  ],
+  "atlasCanvases": 32,
+  "identicalGraphAndRGBA": true,
+  "medianBootMilliseconds": {
+    "baseline": 8694.400000095367,
+    "boot": 7451.399999856949
+  },
+  "loadTimeReductionPercent": 14.29655870703883,
+  "method": "Three alternating v046/v047 launches, isolated fresh Electron profiles, same machine; OS disk cache not flushed. Page-navigation through all-HD readiness, not EXE process start."
+}

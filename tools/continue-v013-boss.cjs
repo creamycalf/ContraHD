@@ -1,0 +1,5 @@
+const fs=require('node:fs'),path=require('node:path'),jsnes=require('../playtest/vendor/jsnes.js');require('../playtest/jp-core.js');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'verification-v013/source'),rom=fs.readFileSync(path.resolve(root,'../contra80s/local-roms/Contra-Japan-source.nes'));
+const n=new jsnes.NES({emulateSound:true,onFrame:()=>{}});ContraJP.loadJapan(n,rom);ContraJP.restoreState(n,JSON.parse(fs.readFileSync(path.join(out,'boss-1-1260.json'))));const inputs=[],events=[];
+for(let f=0;f<2400;f++){for(let b=0;b<8;b++)n.buttonUp(1,b);n.frame();inputs.push([]);const m=n.cpu.mem;if(f%120===0||m[0x30]){events.push({f,game:m[0x18],levelRoutine:m[0x2c],stage:m[0x30],gameOver:m[0x38],playerState:m[0x90],death:m[0xb4],x:m[0x334],y:m[0x31a],pc:n.cpu.REG_PC});console.log(JSON.stringify(events.at(-1)))}if(m[0x30]){fs.writeFileSync(path.join(out,'stage1-complete.json'),JSON.stringify(n.toJSON()));break}}
+fs.writeFileSync(path.join(out,'continue-inputs.json'),JSON.stringify({seed:'boss-1-1260',inputs,events}));

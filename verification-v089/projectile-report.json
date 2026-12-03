@@ -1,0 +1,98 @@
+{
+  "scope": "Isolated execution of actual Japanese projectile routines, paired with real route execution. Not full-game widescreen delivery.",
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "pairedCalls": 9498,
+      "types": {
+        "1": 285,
+        "2": 197,
+        "3": 1728,
+        "4": 7288
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "frames": 4695,
+      "pairedCalls": 21311,
+      "types": {
+        "4": 21311
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "frames": 5489,
+      "pairedCalls": 36466,
+      "types": {
+        "4": 36466
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "frames": 6120,
+      "pairedCalls": 36270,
+      "types": {
+        "4": 36270
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "pairedCalls": 24583,
+      "types": {
+        "4": 24583
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "pairedCalls": 12882,
+      "types": {
+        "4": 12882
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "pairedCalls": 36709,
+      "types": {
+        "4": 36709
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "pairedCalls": 10307,
+      "types": {
+        "4": 10307
+      },
+      "mismatches": [],
+      "finalMemoryMatches": true,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "deliveryReady": false
+}

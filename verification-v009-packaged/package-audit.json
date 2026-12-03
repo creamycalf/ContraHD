@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "archive_hash": true,
+    "active_source_matches": true,
+    "core_matches": true,
+    "shell_matches": true,
+    "assets_match": true,
+    "legacy_rig_absent": true,
+    "zip_runtime_matches": true,
+    "v007_preserved": true,
+    "v008_preserved": true,
+    "pc-verification": true,
+    "faithful-verification": true,
+    "parity": true
+  },
+  "zip_bytes": 175408441,
+  "sha256": "f2816066c99cb3793c3e7d4d7e17bba3bef762c1f91a3d6a7d239951a18c9edc",
+  "parity_frames": 2520,
+  "passed": true
+}

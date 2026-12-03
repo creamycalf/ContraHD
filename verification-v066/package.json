@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "preservedGameFiles": 741,
+  "sourceFiles": {
+    "preview-v066.html": "47ca1024efdfd67a7733d41f8b18b11de4c701146e6dbadd88f787724bcdfeb0",
+    "game-modern-v066.js": "8371fc6486bb607920d5b2061bd8b6ae1d2e421734bf1d755cbb291814bc90e9",
+    "states-v066.js": "f3780d58f9b90d84139897d94d547c203defd5d28b186c0fe4f9732bc76a43f8",
+    "campaign-v066-test99.js": "59a44e1ca21f4d15e1087c57e4852f91a8a243c3120b42a4156271d48058ae2b"
+  },
+  "assets": {
+    "guardian-half-original.png": "c59189fe3b274c11f3f35b1087b8411e55ad3e14cd2f9962151374a4c581d2c8",
+    "guardian-open-original.png": "bbef7e847dfe1018c5edbf7af4b741140fb53faedcab33b3ce27aa5d7bb7a55e",
+    "guardian-cave-original.png": "40b63c0916d6b611a2f215420dc25bc7751964b0b126095dd25ce7ad803dfa83",
+    "heart-poses-original.png": "34e35a890647ff0e7c6b91c12e737ed42e6fa2d03d61dca92d391d093d3a9a45",
+    "arteries-original.png": "b5c0c914a6bca740209d4b7242aa77d5c6992f6acbdaef087b28614c4c7693ad",
+    "truck-body-original.png": "a4fcd2f2c093e4e253668734a923ce3841f2e7fa5da6dde3856ff35593c9e1a4",
+    "truck-complete.png": "6f0e4647a90f9ee9414b51c40eb7786e1b185d133569c3dc6207febbfc7da792",
+    "snow-material-original.png": "7653140319a8a3e1325098d6383116cea35e9981a1f17f972394e7db57e0ba28",
+    "stage-5-native-clean.webp": "3e2f7be3e327c83305dd4da46c8884a5188d4ac29221b8e816cabe5ca238bd83",
+    "stage-5-native-far.webp": "d170b5c2518a2f3fbc10b6f458a265fcd2cfd3a97a8ff778e32173acfbda6f24",
+    "stage-5-materials.bin": "5b097c884691997b74fbc84bf81f4be3f8c702786562b1c9186bd07b5c93321d",
+    "stage-5-floor.bin": "009cdfaa37819dfdd25e5e93fe50acf18602334678e728cdd4213511ae2a325a",
+    "snow-geometry.json": "0c6b2b39710a8addc1d87f90145d7f0ece3fc04d3df13a0ef329d3cf6d4e23c7",
+    "production.json": "37877f1e52a551784213588efa46d10661137ecdda35e23a845e5d65cc0a399f",
+    "prompts.txt": "d1add34ea5a8aac04f1aef62ba9eee82214068a4e64d81834a79046f54be2e99"
+  },
+  "previousZipSHA256": "46ec68b973227ae56525b13587e81cee4fa0e68324ce6b0d809e7cb85937c03d",
+  "sameTestUserData": "ContraHD-99Life-Test-v064"
+}

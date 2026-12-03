@@ -1,0 +1,179 @@
+{
+  "checks": [
+    {
+      "name": "PC inherited starting lives",
+      "passed": true
+    },
+    {
+      "name": "canvas fills PC 1360x900",
+      "passed": true
+    },
+    {
+      "name": "canvas fills PC 1920x1080",
+      "passed": true
+    },
+    {
+      "name": "canvas fills PC 900x650",
+      "passed": true
+    },
+    {
+      "name": "dedicated pause panel and release",
+      "passed": true
+    },
+    {
+      "name": "wide presentation active",
+      "passed": true
+    },
+    {
+      "name": "native state frozen while paused",
+      "passed": true
+    },
+    {
+      "name": "settings remains paused",
+      "passed": true
+    },
+    {
+      "name": "original ratio option",
+      "passed": true
+    },
+    {
+      "name": "settings back to pause",
+      "passed": true
+    },
+    {
+      "name": "explicit save",
+      "passed": true
+    },
+    {
+      "name": "resume in place",
+      "passed": true
+    },
+    {
+      "name": "native frames advance after resume",
+      "passed": true
+    },
+    {
+      "name": "Enter pauses shell",
+      "passed": true
+    },
+    {
+      "name": "save and return home",
+      "passed": true
+    },
+    {
+      "name": "saved campaign continues",
+      "passed": true
+    },
+    {
+      "name": "all five credits cards renamed",
+      "passed": true
+    },
+    {
+      "name": "menu signature renamed",
+      "passed": true
+    },
+    {
+      "name": "mobile inherited starting lives",
+      "passed": true
+    },
+    {
+      "name": "canvas fills mobile 844x390",
+      "passed": true
+    },
+    {
+      "name": "touch controls fit 844x390",
+      "passed": true
+    },
+    {
+      "name": "canvas fills mobile 640x360",
+      "passed": true
+    },
+    {
+      "name": "touch controls fit 640x360",
+      "passed": true
+    },
+    {
+      "name": "canvas fills mobile 390x844",
+      "passed": true
+    },
+    {
+      "name": "touch controls fit 390x844",
+      "passed": true
+    },
+    {
+      "name": "mobile 3-finger move/fire/jump",
+      "passed": true
+    },
+    {
+      "name": "dedicated pause panel and release",
+      "passed": true
+    },
+    {
+      "name": "wide presentation active",
+      "passed": true
+    },
+    {
+      "name": "native state frozen while paused",
+      "passed": true
+    },
+    {
+      "name": "settings remains paused",
+      "passed": true
+    },
+    {
+      "name": "original ratio option",
+      "passed": true
+    },
+    {
+      "name": "settings back to pause",
+      "passed": true
+    },
+    {
+      "name": "explicit save",
+      "passed": true
+    },
+    {
+      "name": "resume in place",
+      "passed": true
+    },
+    {
+      "name": "native frames advance after resume",
+      "passed": true
+    },
+    {
+      "name": "Enter pauses shell",
+      "passed": true
+    },
+    {
+      "name": "background pause hides touch",
+      "passed": true
+    },
+    {
+      "name": "system back resumes pause",
+      "passed": true
+    },
+    {
+      "name": "save and return home",
+      "passed": true
+    },
+    {
+      "name": "saved campaign continues",
+      "passed": true
+    },
+    {
+      "name": "all five credits cards renamed",
+      "passed": true
+    },
+    {
+      "name": "menu signature renamed",
+      "passed": true
+    },
+    {
+      "name": "no browser errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Chromium actual input + packaged resources; no physical device or eight-stage clear claim",
+  "passed": true
+}

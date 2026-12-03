@@ -1,0 +1,193 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "stage": 1,
+      "title": "1 / 丛林",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "width": 960,
+          "height": 960
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 2,
+      "title": "2 / 基地一",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1586,
+          "height": 992
+        },
+        {
+          "width": 768,
+          "height": 480
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 3,
+      "title": "3 / 瀑布",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1160,
+          "height": 1355
+        },
+        {
+          "width": 768,
+          "height": 896
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 4,
+      "title": "4 / 基地二",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1586,
+          "height": 992
+        },
+        {
+          "width": 768,
+          "height": 480
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 5,
+      "title": "5 / 雪原",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1058,
+          "height": 1487
+        },
+        {
+          "width": 1024,
+          "height": 1440
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 6,
+      "title": "6 / 能源区",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "width": 960,
+          "height": 960
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 7,
+      "title": "7 / 机库",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1335,
+          "height": 1178
+        },
+        {
+          "width": 1088,
+          "height": 960
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 8,
+      "title": "8 / 异形巢穴",
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1527,
+          "height": 1030
+        },
+        {
+          "width": 1067,
+          "height": 720
+        }
+      ],
+      "tabs": 8
+    },
+    {
+      "stage": 2,
+      "boss": true,
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1295,
+          "height": 1214
+        },
+        {
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "boss": true,
+      "images": [
+        {
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "width": 1295,
+          "height": 1214
+        },
+        {
+          "width": 256,
+          "height": 240
+        }
+      ]
+    }
+  ]
+}

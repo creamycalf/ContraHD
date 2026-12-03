@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "current": true,
+    "invalidRejected": true,
+    "interruptedSafe": true,
+    "backupRecovered": true,
+    "orderedWrites": true,
+    "legacyUntouched": true
+  },
+  "passed": true,
+  "fixture": true
+}

@@ -1,0 +1,75 @@
+{
+  "id": "victory",
+  "stage": 0,
+  "file": "victory.ogg",
+  "code": 98,
+  "musicCodes": [
+    98,
+    98,
+    98,
+    98
+  ],
+  "source": "verification-v058/cue-62.json",
+  "sourceSHA256": "fe8e60a8680499f293d9171507f31888291d49afdf8d7d9884e000cce55dd853",
+  "sampleRate": 44100,
+  "duration": 3.8666666666666667,
+  "loop": false,
+  "loopStart": 0.0,
+  "loopEnd": 3.8666666666666667,
+  "cycleFrames": 232,
+  "subdivisionFrames": 7,
+  "sourceEntryNativeFrame": 0,
+  "frames": 232,
+  "sha256": "0a23f90d8a4751155e51afa492c6aa4cf9f6e06e82fbf18329f2f4b18d2121b0",
+  "bytes": 81129,
+  "arrangement": "v058-native-special-cue-softened-guitars-prominent-acoustic-drums",
+  "stemsRMS": {
+    "lead": 0.05483498234765003,
+    "harmony": 0.0610487332622242,
+    "rhythm-0": 0.039780660737469914,
+    "rhythm-1": 0.039779706976284995,
+    "bass": 0.07839399772391406,
+    "drums": 0.19336060766368193
+  },
+  "stats": {
+    "nativeVoiceRMS": [
+      4.135631544983434,
+      4.604626608846427
+    ],
+    "voiceTargets": [
+      0.048882200843713475,
+      0.05442561317556637
+    ],
+    "guitar-0-0": {
+      "attacks": 18,
+      "firstFrame": 8
+    },
+    "guitar-1-2": {
+      "attacks": 18,
+      "firstFrame": 8
+    },
+    "rhythm-0": {
+      "attacks": 16,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "rhythm-1": {
+      "attacks": 16,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "drumHits": {
+      "kick": 18,
+      "snare": 3,
+      "bottom": 4,
+      "rim": 2,
+      "hat": 16,
+      "crash": 2,
+      "open": 1,
+      "mid": 2,
+      "low": 2,
+      "high": 1
+    }
+  },
+  "referenceRecordingsUsed": false,
+  "peak": 0.7947182059288025,
+  "nonfinite": 0
+}

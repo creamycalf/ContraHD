@@ -1,0 +1,13 @@
+{
+  "nativeStateUnchanged": true,
+  "offIsStatic": true,
+  "maxLeaves": 0,
+  "bestTime": 0,
+  "visibleLeaves": [],
+  "sourceWaterPixels": 0,
+  "changedPixels": 0,
+  "frames": 160,
+  "fps": 20,
+  "purpose": "frozen authentic native state; environment-only comparison; not gameplay clearance",
+  "passed": false
+}

@@ -1,0 +1,129 @@
+{
+  "generator": "built-in image_gen, previously authorized fallback after AutoDoubao status connection refused",
+  "files": [
+    {
+      "file": "stage-2-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-e5beb4a3-1f0b-404b-8570-34e652338e96.png",
+      "dimensions": [
+        1585,
+        992
+      ],
+      "sha256": "eee37b9b6a922a1ebecc9d03d0fccd1c328a4199afad4f661e033236cd16ebcd",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-3-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-26b91ffc-496f-42b8-9e83-aabe5f0939e0.png",
+      "dimensions": [
+        1160,
+        1355
+      ],
+      "sha256": "b812f16f3b5fdf7a3bf1e4ed477f25f57bc792bff04392327d7144dcc0ac0d49",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-4-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-ba017f02-8280-40b2-9065-0fd800ead6c7.png",
+      "dimensions": [
+        1585,
+        992
+      ],
+      "sha256": "8fd1051172a8644d3ff58e324d56c95f224c5f4dfb37941d3d2338884844e13a",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-5-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-9f139c23-d9c8-4899-98da-b66bb6aeacba.png",
+      "dimensions": [
+        1058,
+        1487
+      ],
+      "sha256": "66e3a5e085a633777a34e1fb13d9f80c5c535526ddfb300cefe428e1f241784b",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-6-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-4b89540d-e820-49ef-bd59-6ebf6859bd5a.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "6286f8d5729d377d52b637428af8c6d070c5343b9412ff18964cf2f963c5b69e",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-7-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-09f4705f-5ec6-459f-828f-3c1a16049f58.png",
+      "dimensions": [
+        1335,
+        1178
+      ],
+      "sha256": "acd43b70cf1a0abd9d4284d07478eebdc2d350da17f6d32e7fb39d25d7111a3b",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-8-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-86e01938-3385-48ad-8413-ee3c1056176f.png",
+      "dimensions": [
+        1527,
+        1030
+      ],
+      "sha256": "887351a14fbe4e77141e03baa9f98d3372640d9d45ea2e98c7922874fedcc3ab",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-2-boss-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-fce7d0e5-eafe-4541-a381-38036fdd734e.png",
+      "dimensions": [
+        1295,
+        1215
+      ],
+      "sha256": "ae6ddf154db7e3aed49c1c8f6d2853fa2bd4ea3987a5058ba5ebc9bdc7931b3e",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-4-boss-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-8882799e-0217-4179-8ef8-8b92e6863da7.png",
+      "dimensions": [
+        1295,
+        1215
+      ],
+      "sha256": "23ead5217c89477730760a9cef1654e418b11ae907095f83981ddba590e5a71c",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "stage-1-clean.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-cfdc5d74-e069-40d3-8833-abcb31e1d6f1.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "fe4d1fd65497e67ad831404a26e983f8735377e1929575bca55b78d1ec1a7aed",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    },
+    {
+      "file": "combat-1.png",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c7429223-f469-44c3-86bc-87d95317c8e0.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "d7e58ae711f0ecf01dcc867ae67cedbe35f8d10e03954e1be555992146882a3d",
+      "byteIdentical": true,
+      "visuallyInspected": true
+    }
+  ],
+  "nativeCoreChanged": false,
+  "artAcceptance": "Local visual inspection only, not user acceptance or complete eight-stage playthrough.",
+  "prompts": "prompts.json"
+}

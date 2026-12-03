@@ -1,0 +1,9 @@
+{
+  "v022_missing_globalThis_reproduced": true,
+  "originalFailure": "globalThis is not defined",
+  "v023_core_loads_without_original_globalThis": true,
+  "flat_polyfill_matches": true,
+  "flatMap_polyfill_matches": true,
+  "image_decode_available": true,
+  "passed": true
+}

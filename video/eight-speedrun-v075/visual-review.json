@@ -1,0 +1,7 @@
+{
+  "reviewed": true,
+  "method": "Sampled decoded frames from the final v075 eight-stage movie, compared with same native-input frames from the baseline, source and packaged EXE renderer.",
+  "samples": [{"stage":5,"seconds":331.15,"observation":"Large Boss body and small UFOs visible."},{"stage":6,"seconds":403.533333,"observation":"Steel joints and crimson armor readable against the background; projectile volley visible."},{"stage":7,"seconds":427.866667,"observation":"Destroyed side spikes absent, corridor and live floor base present; original ceiling anchors remain."}],
+  "intactWallCheck": "Packaged frame3200 is pixel-identical to baseline; native frame1560/1620 retains intact wall pixels.",
+  "scope": "Confirms these corrections and samples only. No claim of every artwork defect fixed, human manual speedrun, or user acceptance. User clarified stage5 appears then disappears, consistent with the audited native teleport/erase/reappearance cycle; native timing unchanged."
+}

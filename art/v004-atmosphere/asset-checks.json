@@ -1,0 +1,38 @@
+[
+  {
+    "file": "paintings\\stage1-1-riverbank-v004.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGB",
+    "sha256": "4758d071cd1af960fa7c9bffc8719253141abfb7450879151a785a8ffc17b0f1"
+  },
+  {
+    "file": "paintings\\stage1-2-bridges-v004.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGB",
+    "sha256": "fbab1c2ce48cdf0e5d4492cca99b9a4638df4bd10151fafa59e0a7ef5cfdc561"
+  },
+  {
+    "file": "paintings\\stage1-3-forest-platforms-v004.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGB",
+    "sha256": "453ca48e0aa01f1a86632737f285597d7a4d8f1fcf648355846b83ce5e4ba92d"
+  },
+  {
+    "file": "paintings\\stage1-4-base-entrance-v004.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGB",
+    "sha256": "7fcfdf8f6d43ce7ee8fb4a2268b553bac0376658db9d440b51d365d1e38aaf90"
+  }
+]

@@ -1,0 +1,361 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "stage-1-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "name": "stage-1-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-2-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1586,
+        992
+      ]
+    },
+    {
+      "name": "stage-2-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-3-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1160,
+        1355
+      ]
+    },
+    {
+      "name": "stage-3-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-4-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1586,
+        992
+      ]
+    },
+    {
+      "name": "stage-4-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-5-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1058,
+        1487
+      ]
+    },
+    {
+      "name": "stage-5-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-6-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "name": "stage-6-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-7-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1335,
+        1178
+      ]
+    },
+    {
+      "name": "stage-7-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-8-master-original-byte-identity",
+      "passed": true,
+      "details": [
+        1527,
+        1030
+      ]
+    },
+    {
+      "name": "stage-8-master-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-2-boss-original-byte-identity",
+      "passed": true,
+      "details": [
+        1295,
+        1214
+      ]
+    },
+    {
+      "name": "stage-2-boss-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-4-boss-original-byte-identity",
+      "passed": true,
+      "details": [
+        1295,
+        1214
+      ]
+    },
+    {
+      "name": "stage-4-boss-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "base-player-original-byte-identity",
+      "passed": true,
+      "details": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "name": "base-player-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "base-mechanisms-original-byte-identity",
+      "passed": true,
+      "details": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "name": "base-mechanisms-prompt-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "eight-maps-two-boss-rooms",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-1-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-1-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-2-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-2-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-2-boss-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-2-boss-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-3-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-3-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-4-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-4-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-4-boss-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-4-boss-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-5-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-5-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-6-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-6-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-7-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-7-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-8-master-uv-size",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stage-8-master-geometry-status-honest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "rom-unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native-core-unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v016-archive-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v011-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v010-2026-11-21.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v015-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v017-WIP-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v018-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v011-WIP-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v012-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v013-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v007-2026-11-21.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v008-WIP-2026-11-21.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v016-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v009-2026-11-21.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v006-2026-11-21.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v014-2026-11-22.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "handoff-principles-HANDOFF-v008-2026-11-21.md",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

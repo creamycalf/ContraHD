@@ -1,0 +1,31 @@
+{
+  "kind": "stage-seven-dynamic-claw-clean-plate",
+  "mode": "built-in image_gen edit",
+  "skill": "C:/Users/Administrator/.codex/skills/.system/imagegen/SKILL.md",
+  "autodoubao": {
+    "status": "doubao_status connection failed",
+    "url": "http://127.0.0.1:8878/mcp",
+    "jobs_enqueued": 0,
+    "fallback": "previous session authorization"
+  },
+  "input": "../v018-worlds/stage-7-master.png",
+  "input_sha256": "c4bfbb850efabec55248b727023f386e5541fb927efaa7526dd4fc7296cd5fd2",
+  "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-66eabba7-9010-4483-9539-224254de944d.png",
+  "file": "stage-7-clean.png",
+  "dimensions": [
+    1335,
+    1178
+  ],
+  "sha256": "b767ed32c91d81dc52857e5562d51496b67f47cc4c7774cf809d9f76d1c1912b",
+  "prompt": "Use case: precise-object-edit. Edit target: the attached complete industrial game map, packed as FOUR horizontal strips. Create a CLEAN BACKGROUND PLATE for dynamic gold hanging mechanical claws. Remove ONLY every dangling GOLD/ORANGE three-prong claw, its thin vertical telescopic shaft and lower piston below the small fixed ceiling/platform collar. These gold hanging claw assemblies appear below the ceiling and below raised platforms in every strip, including the gold hanging cluster at the start of the fourth strip. Fill their removed silhouettes with the surrounding continuous dark green industrial wall or the existing dark void, preserving its lighting. Keep the small fixed mounting sockets/collars, all SILVER nonmoving ceiling fittings, all platforms, floor surfaces, railings, doors, vertical structural pillars, horizontal gold pipes, and sideways spikes on tall pillars EXACTLY as they are. Do not remove or move floor railings behind the hanging claws. Keep all four strip layouts, identical proportions, framing, positions, geometry and seamless industrial material style. No characters, no new objects, no text. Change only the hanging gold claw assemblies into clean background; the removed claws will be animated separately by the game. Maintain image aspect ratio and maximum available detail.",
+  "review": {
+    "visually_inspected": true,
+    "gold_hanging_parts_removed": true,
+    "platforms_retained": true,
+    "sideways_spiked_columns_retained": true,
+    "silver_mounts_retained": true,
+    "geometry_acceptance": false,
+    "observed_defect": "Some fixed silver tip silhouettes were also removed by generation; runtime restores their native palette-4 HD components by exact source tile/hash."
+  },
+  "runtime": "Live JP PPU tile/palette/CHR selects the existing HD mechanical part; no visual clock; black atlas backdrop becomes transparent over the clean whole painting. Fixed silver fittings use native palette 4; gold telescoping parts use native palette 0."
+}

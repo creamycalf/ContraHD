@@ -1,0 +1,217 @@
+{
+  "passed": true,
+  "physicalAndroidTested": false,
+  "allStagesFullPlaythrough": false,
+  "sameStateChecks": [
+    {
+      "stage": 1,
+      "changed": 335150,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 1,
+        "pixels": 25600,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 5,
+      "changed": 518626,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 5,
+        "pixels": 32552,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 6,
+      "changed": 774455,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 6,
+        "pixels": 48866,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 7,
+      "changed": 425436,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 7,
+        "pixels": 42168,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 8,
+      "changed": 671815,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 8,
+        "pixels": 48312,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 2,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 2,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 3,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 3,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 4,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 4,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": "1-boss",
+      "changed": 4382,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 1,
+        "pixels": 512,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": "5-pines",
+      "changed": 522801,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 5,
+        "pixels": 32768,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    }
+  ],
+  "startupTests": [
+    "pc-normal",
+    "mobile-normal",
+    "pc-depth-art-missing",
+    "mobile-depth-art-missing",
+    "pc-depth-tree-missing",
+    "mobile-depth-tree-missing",
+    "pc-depth-fail",
+    "mobile-depth-fail"
+  ],
+  "scroll": [
+    {
+      "stage": 1,
+      "frames": 120,
+      "firstOrigin": 0,
+      "lastOrigin": 391,
+      "presentationStateUnchanged": true,
+      "protectedPixelChanges": 0
+    },
+    {
+      "stage": 5,
+      "frames": 120,
+      "firstOrigin": 0,
+      "lastOrigin": 223,
+      "presentationStateUnchanged": true,
+      "protectedPixelChanges": 0
+    },
+    {
+      "stage": 7,
+      "frames": 120,
+      "firstOrigin": 0,
+      "lastOrigin": 237,
+      "presentationStateUnchanged": true,
+      "protectedPixelChanges": 0
+    },
+    {
+      "stage": 8,
+      "frames": 120,
+      "firstOrigin": 0,
+      "lastOrigin": 241,
+      "presentationStateUnchanged": true,
+      "protectedPixelChanges": 0
+    }
+  ],
+  "video": {
+    "width": 1280,
+    "height": 660,
+    "fps": 15.0,
+    "frames": 480
+  },
+  "artifacts": [
+    {
+      "path": "dist\\ContraHD-PC-v027.zip",
+      "bytes": 377799099,
+      "sha256": "024d770aaeb8194655dec224ec41b629c96263961038871cb0a00c744c236dab"
+    },
+    {
+      "path": "dist\\ContraHD-Android-v027-99Lives.apk",
+      "bytes": 192292895,
+      "sha256": "aa36ee7834d4a5694dd70b47488bb6f09e5ff3ccf3eb0d01d532fd7f12dc3d02"
+    },
+    {
+      "path": "dist\\v027-previews\\depth-before-after.mp4",
+      "bytes": 5335353,
+      "sha256": "826c03553b00c5fd166b5e31725892e2d7c9e05e37d34354132a0de3d9a9c6f4"
+    }
+  ],
+  "generatedEnvironmentOriginal": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v027-depth\\environment-atlas.png",
+  "promptFile": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v027-depth\\generation-prompt.txt"
+}

@@ -1,0 +1,175 @@
+{
+  "generator": "built-in image_gen; fallback authorization recorded in conversation",
+  "images": [
+    {
+      "file": "v009-faithful/enemy-source-poses-v009.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "a851c60e41f23c6c2725f24a24766bc09367ef04306d61e950747a65a302e39a"
+    },
+    {
+      "file": "v009-faithful/player-source-poses-v009.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "14b52483e08ec86400edf193467aa5b0caf506adb1f04dcfb092102ce09bd804"
+    },
+    {
+      "file": "v010-complete/fixed-guns.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "20a0492eec6bda147e68f7e009cdccefa8d66420378b4fd1ee56a1a2de90b0d8"
+    },
+    {
+      "file": "v010-complete/forest.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "f2f967ec57d390b65f10c4cace37ecf04a4276149be5a212edd7a1ead2311750"
+    },
+    {
+      "file": "v010-complete/mountains.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "100698e9b1ad94197d757342e3bf17b9d19309fe739e687932cfe81c8922084d"
+    },
+    {
+      "file": "v010-complete/player-final-0.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "27ee4962f067b3550d4458573db3dcf415c97676b235366956f5ab937000e1bd"
+    },
+    {
+      "file": "v010-complete/player-ground-0.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "485aee0f78f611b511342977ae8b9188173c7ebe473a5cd8f8364a40b73cd525"
+    },
+    {
+      "file": "v010-complete/player-special-fixed-0.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "f0678d56465133ba3c91269e3430fa5b8b48a80ca5e42aa386fe38922ea3004e"
+    },
+    {
+      "file": "v010-complete/player-terminal.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "b5bc52fe0012f47b3f0447d5ce224bedd659d6e5c4c951bd21495195026144d6"
+    },
+    {
+      "file": "v010-complete/player-water-0.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "579ca242a769d16a9315c465e3b5c73cb90c3c09e41fe1e2fc87973ed8bd7bab"
+    },
+    {
+      "file": "v010-complete/structures-0.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "3bd49889ebe4253e3681211d9b64f472ed64335575d8571eda1776015f7a0551"
+    },
+    {
+      "file": "v010-complete/structures-1.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "c2ec92a676b49fb6655d8f29deab5a0972c690e4b8f102bf8c4790e48942b1b7"
+    },
+    {
+      "file": "v010-complete/terrain-extra.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "feac5a91379f9479b06260ee1310976d00b9c97e2c64f45af028c869d7f4ee62"
+    },
+    {
+      "file": "v010-complete/terrain.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "4b4af8b24e934f154dc70cbfbb3ed1511ef384411b68ff423e98a92c91ac1bfe"
+    },
+    {
+      "file": "v010-complete/wall-guns.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "dcde5935aada5f972bae2ac758d6bf0ebfff5c98b191c15fc4cdf8b21465b517"
+    },
+    {
+      "file": "v010-complete/water.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "ffc4daa224a5c0b9038d84ab02c5db55d5677992d987cec27ed7983492fd42da"
+    }
+  ],
+  "playerPoses": 51,
+  "enemyPoses": 15,
+  "blockCells": 113,
+  "uniqueBlockIds": 108,
+  "promptFiles": [
+    "art\\v010-complete\\fixed-prompt.txt",
+    "art\\v010-complete\\forest-prompt.txt",
+    "art\\v010-complete\\mountains-prompt.txt",
+    "art\\v010-complete\\player-final-prompt.txt",
+    "art\\v010-complete\\player-ground-prompt.txt",
+    "art\\v010-complete\\player-special-fix-prompt.txt",
+    "art\\v010-complete\\player-special-prompt.txt",
+    "art\\v010-complete\\player-water-prompt.txt",
+    "art\\v010-complete\\structures-0-prompt.txt",
+    "art\\v010-complete\\structures-1-prompt.txt",
+    "art\\v010-complete\\terminal-prompt.txt",
+    "art\\v010-complete\\terrain-extra-prompt.txt",
+    "art\\v010-complete\\terrain-prompt.txt",
+    "art\\v010-complete\\wall-prompt.txt",
+    "art\\v010-complete\\watertexture-prompt.txt"
+  ]
+}

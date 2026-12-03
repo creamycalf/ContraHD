@@ -1,0 +1,11 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'local.contrahd.playtest'
+ compileSdk 36
+ buildToolsVersion '35.0.0'
+ defaultConfig { applicationId 'local.contrahd.playtest.v077'; minSdk 26; targetSdk 35; versionCode 77; versionName '0.77-mobile' }
+ sourceSets { main.assets.srcDir '../../../build-cache/mobile-v076-assets' }
+ signingConfigs { debug { storeFile file(System.getenv('CONTRA_KEYSTORE') ?: '../../../build-cache/mobile-signing/debug.keystore') } }
+ buildTypes { release { minifyEnabled false; signingConfig signingConfigs.debug } }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

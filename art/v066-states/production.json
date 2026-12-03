@@ -1,0 +1,93 @@
+[
+  {
+    "file": "guardian-open-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-5126f5b7-e5eb-4833-9ca9-f029893199d2.png",
+    "dimensions": [
+      1160,
+      1355
+    ],
+    "sha256": "bbef7e847dfe1018c5edbf7af4b741140fb53faedcab33b3ce27aa5d7bb7a55e",
+    "tool": "image_gen.imagegen",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt",
+    "mode": "RGB"
+  },
+  {
+    "file": "guardian-half-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-571a47aa-9be9-4838-8361-389855b12009.png",
+    "dimensions": [
+      1160,
+      1355
+    ],
+    "sha256": "c59189fe3b274c11f3f35b1087b8411e55ad3e14cd2f9962151374a4c581d2c8",
+    "tool": "image_gen.imagegen",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt",
+    "mode": "RGB"
+  },
+  {
+    "file": "snow-material-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-442002cb-5468-406d-ba31-38cf600c369f.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "sha256": "7653140319a8a3e1325098d6383116cea35e9981a1f17f972394e7db57e0ba28",
+    "tool": "image_gen.imagegen",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt",
+    "mode": "RGB"
+  },
+  {
+    "file": "heart-poses-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-dbe4e14b-5a28-4dc0-8ebe-a4b7e3040d21.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "sha256": "34e35a890647ff0e7c6b91c12e737ed42e6fa2d03d61dca92d391d093d3a9a45",
+    "tool": "image_gen.imagegen",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt",
+    "mode": "RGBA"
+  },
+  {
+    "file": "truck-body-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-f992f01b-7a19-4b1c-a6ae-01b7f69aef40.png",
+    "dimensions": [
+      1554,
+      1012
+    ],
+    "sha256": "a4fcd2f2c093e4e253668734a923ce3841f2e7fa5da6dde3856ff35593c9e1a4",
+    "tool": "image_gen.imagegen",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt",
+    "mode": "RGBA"
+  },
+  {
+    "file": "arteries-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-d394169e-bb38-4f61-bd14-244c888dacdc.png",
+    "dimensions": [
+      971,
+      1619
+    ],
+    "sha256": "b5c0c914a6bca740209d4b7242aa77d5c6992f6acbdaef087b28614c4c7693ad",
+    "tool": "image_gen.imagegen",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt",
+    "mode": "RGBA"
+  },
+  {
+    "file": "guardian-cave-original.png",
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-5bcaf34d-0ddc-4122-827f-6a2bc971ea6b.png",
+    "dimensions": [
+      1160,
+      1355
+    ],
+    "sha256": "40b63c0916d6b611a2f215420dc25bc7751964b0b126095dd25ce7ad803dfa83",
+    "tool": "image_gen.imagegen",
+    "visuallyReviewed": true,
+    "promptNotes": "prompts.txt",
+    "mode": "RGB"
+  }
+]

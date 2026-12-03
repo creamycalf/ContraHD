@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "baseline": "v025 before added distant backgrounds",
+  "checks": [
+    {
+      "name": 1,
+      "full": "26b8a57d4d40d5719a6144a730249f365fdb2e0f5ec24a75e4a180950d987e03",
+      "terrain": "025a7d2309e82751a1cd8432ac5611ba2f1993918dbe75d18989b9e65a489314",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": 2,
+      "full": "ae663e7cf24836ee4b0acac45473410108b93b108e19f53e1933500cdb54d8e1",
+      "terrain": "0de3f69d29f7fc4210fcea944718fd547a12b467bf2201f19c6a4d93d43eee01",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": 3,
+      "full": "f88260b8add14a308b2a7071da90830f1eabfaea8bc9812c74e5a25a2cbef82d",
+      "terrain": "00de9c0864d2efe929ed5b2caacd9b65988bf5f110917a182b1059047e8e3648",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": 4,
+      "full": "f9688317abc1fe5c5639419b5c4a8b5e857a949cbc4f5760c9aa4e48169f5ade",
+      "terrain": "0faf15e276c93c291801465aa10924be49a29d7b5f1439a15707e7530e32a930",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": 5,
+      "full": "6f8a27c986655aa3e5e3d9fe46d7dedb79db8dde00f76625b6b1789cfa03ea61",
+      "terrain": "73d246471a9ea2ec09b3c4de87c1a506f4f9f79c1ac619ed9060effa4aeec351",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": 6,
+      "full": "d603fa624ad045049e1f082b0d091888ec380688dcb115a6e7709d6b482af8e8",
+      "terrain": "6e0cef4998deeb5f2f77a1f2a7844f44635df7ffb8f53d1cebc32c30c8dae3e0",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": 7,
+      "full": "76e07a6873e835f1eaeaa7df89e69d96414e7a02e6470772fe22ccbc1b7fa699",
+      "terrain": "bd102273af774258bb626783486a06073f43e7234fa8e9b61d402b85ccad8489",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": 8,
+      "full": "3062509cdd5e065a87a01ee735431e54621d7e3f542003e8c0d5f4a82082988d",
+      "terrain": "af59a4436390ad3761b7c3769108745cb3f6e331323ed5ef22e9d98d1207a13f",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": "forest",
+      "full": "61f478ff8f9ff0b4bfdb7a7873ab4223e7fa484c64c118ff314c12b216641f5b",
+      "terrain": "62e745d8cb8dd7dc0dd29eaa47ca07ddcfbd75e940f422a30c14351758e2c44a",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    },
+    {
+      "name": "boss",
+      "full": "97987ebec8f90c14fe87439e84c66bbc3c100c447bf9afd2e0e6009624d4027d",
+      "terrain": "22e5f770add34960672969f6e8bb4618d3fedfc45cec3cd445c03d4790c058e2",
+      "unchanged": true,
+      "webglError": 0,
+      "terrainMatchesOriginalHD": true,
+      "fullFrameMatchesOriginalHD": true
+    }
+  ]
+}

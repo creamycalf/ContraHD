@@ -1,0 +1,199 @@
+{
+  "rows": [
+    {
+      "stage": 1,
+      "duration": 54.583333333333336,
+      "peak": 0.8158617615699768,
+      "rms": 0.15948456525802612,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.005531896837055683,
+      "integratedLUFS": -14.11,
+      "truePeakDBTP": -1.76,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "duration": 49.2,
+      "peak": 0.8155196905136108,
+      "rms": 0.16932041943073273,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.0016401427565142512,
+      "integratedLUFS": -13.62,
+      "truePeakDBTP": -1.74,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "duration": 41.083333333333336,
+      "peak": 0.818411111831665,
+      "rms": 0.1628948152065277,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.005036242306232452,
+      "integratedLUFS": -14.08,
+      "truePeakDBTP": -1.72,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "duration": 49.2,
+      "peak": 0.8155196905136108,
+      "rms": 0.16932041943073273,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.0016401427565142512,
+      "integratedLUFS": -13.62,
+      "truePeakDBTP": -1.74,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "duration": 36.083333333333336,
+      "peak": 0.8209314346313477,
+      "rms": 0.1551656574010849,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.003112832084298134,
+      "integratedLUFS": -14.08,
+      "truePeakDBTP": -1.7,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "duration": 25.783333333333335,
+      "peak": 0.817683756351471,
+      "rms": 0.1616087406873703,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.002582749119028449,
+      "integratedLUFS": -14.05,
+      "truePeakDBTP": -1.74,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "duration": 54.583333333333336,
+      "peak": 0.8158617615699768,
+      "rms": 0.15948456525802612,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.005531896837055683,
+      "integratedLUFS": -14.11,
+      "truePeakDBTP": -1.76,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "duration": 33.483333333333334,
+      "peak": 0.831632673740387,
+      "rms": 0.16745653748512268,
+      "nonfinite": 0,
+      "clipped": 0,
+      "loopBoundaryJump": 0.00029754539718851447,
+      "integratedLUFS": -13.76,
+      "truePeakDBTP": -1.6,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "referenceAudioUsed": false,
+  "fullCampaignClear": false
+}

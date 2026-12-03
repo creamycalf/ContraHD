@@ -1,0 +1,44 @@
+[
+  {
+    "file": "bill-aim-v007.png",
+    "size": [
+      1448,
+      1086
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "corners": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "transparentFraction": 0.6930204104473815,
+    "sha256": "efa80dd4e0288d4c734b105c3edae8be9e0af7fdaa32f0ea40152e3b7829140f",
+    "passed": true
+  },
+  {
+    "file": "enemy-states-v007.png",
+    "size": [
+      1774,
+      887
+    ],
+    "mode": "RGBA",
+    "alpha": [
+      0,
+      255
+    ],
+    "corners": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "transparentFraction": 0.7922979934389891,
+    "sha256": "945e8e8adff80aa18febc3aacb90cc8618ef2de218e904bdf78913b677c70cf7",
+    "passed": true
+  }
+]

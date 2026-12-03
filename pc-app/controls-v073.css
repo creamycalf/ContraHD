@@ -1,0 +1,6 @@
+#settings-menu .front-dialog{max-height:92vh;overflow-y:auto}
+.key-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}.key-heading h3{margin:0}.key-heading button{font-size:13px;padding:7px 12px}
+.key-settings{padding:16px;background:#091116;border:1px solid #304249}.key-settings .small{color:#b9cbd4;font-size:13px}
+#key-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}#key-grid>div{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}#key-grid button{min-width:100px;padding:7px 12px;font-size:14px}#key-grid button.waiting{border-color:#ffc45b;color:#ffe1a5;box-shadow:0 0 0 2px #ffc45b50}
+#key-message{font-size:13px;color:#e8c48c;margin-bottom:0;min-height:20px}#cheat-status{color:#ffe1a5;text-shadow:0 1px 4px #000;font-size:14px;margin:6px 0}
+@media(max-width:650px){#key-grid{grid-template-columns:1fr}}

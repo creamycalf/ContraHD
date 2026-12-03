@@ -1,0 +1,21 @@
+{
+  "version": "0.48.0",
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v048",
+  "preservedFiles": 471,
+  "originalCoreAndROMUnchanged": true,
+  "preloadUnchanged": true,
+  "mainChange": "MIME types only: lossless WebP, Ogg, gzip entry states, MP3",
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "sourceHashes": {
+    "performance-v048.js": "6b86ee4414bcae0f7f0afcb2aa566d5d65cce90cbd9e6fc8f49b2da607e9a052",
+    "game-modern-v048.js": "c3a0c3e8d50513f8a8010727de4c4b4d92d836e82fd5ee1baffc59015197c192",
+    "ending-v048.js": "70172cc0f2964976b766816873a1a9b8698686a09caf6013a047e0381e7c8911",
+    "music-v048.js": "81d5b9d8de0459ff4699b50d9c703d694d5e168609808bb7b419f7386bc7894e",
+    "flow-v048.js": "67913dce7fc4ffca752e24b6770c778cf1f66951134b9a3524e5b4e0371d9bfa",
+    "modern-v048.css": "2a7d9c471e4d092de5870f15e3e3b4e76c03b74199bb7638c488a2b7239a8f99",
+    "preview-v048.html": "109f1939d482db4a856d26e2569d73c714ab377d13595c69904ed50f05372d65",
+    "index.html": "109f1939d482db4a856d26e2569d73c714ab377d13595c69904ed50f05372d65"
+  },
+  "mainSHA256": "7cd099ad9d05dede52d20c39a7c3003b70d3ef976048aa98583e529f852a3a57"
+}

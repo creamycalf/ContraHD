@@ -1,0 +1,25 @@
+{
+  "tree": {
+    "tool": "built-in image_gen",
+    "file": "conifer-original.png",
+    "prompt": "prompt.txt",
+    "size": [
+      1024,
+      1536
+    ],
+    "hasActualAlpha": true
+  },
+  "background": {
+    "file": "mountains-original.png",
+    "source": "../v041-atmosphere/stage-5-distant.png",
+    "size": [
+      1774,
+      887
+    ],
+    "generationAttempt": "connection failed; existing authored source reused"
+  },
+  "build": "tools/build-snow-scene-v080.py",
+  "approvedIceSource": "../v079-snow-hd",
+  "maskSource": "../v068-repair",
+  "newPackageCreated": false
+}

@@ -1,0 +1,48 @@
+{
+  "jobs": [
+    {
+      "id": "bill-jump-v002",
+      "family": "jump",
+      "character": "bill",
+      "cells": [
+        "somersault_000",
+        "somersault_045",
+        "somersault_090",
+        "somersault_135",
+        "somersault_180",
+        "somersault_225",
+        "somersault_270",
+        "somersault_315",
+        "jump_takeoff",
+        "jump_open_air",
+        "jump_descend",
+        "jump_land"
+      ],
+      "detail": "Cells 1–8 form a complete clockwise airborne tucked somersault, as in classic Contra jumping. Both knees tuck close to the chest, arms hold the same prop close to the body, no dropped equipment. Rotate the entire tucked body IN THE PICTURE PLANE about one fixed center, not around its vertical axis: cell 1 upright compact tuck (0 degrees), cell 2 leaned 45 degrees forward, cell 3 horizontal head right (90 degrees), cell 4 head down-right (135 degrees), cell 5 fully upside down (180 degrees), cell 6 head down-left (225 degrees), cell 7 horizontal head left (270 degrees), cell 8 head up-left (315 degrees). Keep body scale and rotation center identical, a readable complete eight-phase flip, not eight upright knee bends.\nLast row: cell 9 takeoff with knees compressing and heels lifting; cell 10 open airborne ready pose with legs bent below body; cell 11 descending with legs extending to receive the floor; cell 12 landing with knees absorbing the motion. In these last four cells, face right and hold prop horizontally right. Whole figures fully visible.",
+      "prompt": "Create a 2D game character animation sprite sheet using the attached approved character study as the identity and rendering-style reference. Preserve his exact face, red headband, bare upper body, blue trousers, black boots, carried rifle, proportions, and hand-painted detailed 2D style. This is an isolated movement study for a retro side-scrolling game.\nOne landscape 4:3 PNG on a TRUE TRANSPARENT background. EXACTLY 4 columns and 3 rows, twelve separate complete sprites, no labels, text, boxes, grid, floor shadows, scenery, particles, brush residue, ghost shapes, or background colors. Keep alpha completely empty outside each clean figure silhouette. Generous transparent margin within each cell, no figure may touch the image edge or another figure. Constant body scale, no enlarged torsos or shrunken figures. Side-on game projection. Consistent face, costume, anatomy and equipment. Read left to right then top to bottom.\nCells 1–8 form a complete clockwise airborne tucked somersault, as in classic Contra jumping. Both knees tuck close to the chest, arms hold the same prop close to the body, no dropped equipment. Rotate the entire tucked body IN THE PICTURE PLANE about one fixed center, not around its vertical axis: cell 1 upright compact tuck (0 degrees), cell 2 leaned 45 degrees forward, cell 3 horizontal head right (90 degrees), cell 4 head down-right (135 degrees), cell 5 fully upside down (180 degrees), cell 6 head down-left (225 degrees), cell 7 horizontal head left (270 degrees), cell 8 head up-left (315 degrees). Keep body scale and rotation center identical, a readable complete eight-phase flip, not eight upright knee bends.\nLast row: cell 9 takeoff with knees compressing and heels lifting; cell 10 open airborne ready pose with legs bent below body; cell 11 descending with legs extending to receive the floor; cell 12 landing with knees absorbing the motion. In these last four cells, face right and hold prop horizontally right. Whole figures fully visible.",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\bill-character-study-v001.png"
+    },
+    {
+      "id": "bill-water-fall-v002",
+      "family": "water-fall",
+      "character": "bill",
+      "cells": [
+        "water_idle_head_shoulders",
+        "water_ready_horizontal",
+        "water_ready_up45",
+        "water_ready_up90",
+        "water_exit_low",
+        "water_exit_high",
+        "lose_balance_start",
+        "fall_back_lean",
+        "fall_back_horizontal",
+        "fall_back_descend",
+        "ground_contact",
+        "lying_still"
+      ],
+      "detail": "Twelve game movement poses, non-graphic, no opponents, no impact effects or injury details.\nRow 1 is a WATER-LAYER sprite study: only the body parts ABOVE an imagined waterline are drawn; everything below that line is truly transparent, with no drawn water. Cell 1 head and shoulders idle, arms mostly below the line. Cell 2 upper torso ready holding the prop horizontally right. Cell 3 upper torso holding prop up-right at 45 degrees. Cell 4 upper torso holding prop vertically up. Keep head size consistent with the full-body reference, do not enlarge these partial figures to fill cells.\nRow 2: cell 5 exiting the water onto a low ledge, one elbow braced, torso lifting and one knee coming up, no ledge drawn; cell 6 standing up out of that motion with one knee raised, keep full figure. Cell 7 full-body loss of balance, leaning backward left but face right, both hands retain equipment; cell 8 a stronger backward lean with feet lifting.\nRow 3 continues that same harmless game fall: cell 9 airborne horizontal tumble toward the left, head on right, feet left; cell 10 descending toward the floor while body reclines; cell 11 sitting/reclining on ground after the fall; cell 12 lying still on back/side, head right and feet left. Same complete character and equipment, no gore, wounds or damage effects. These are motion references for the game's life-loss animation.",
+      "prompt": "Create a 2D game character animation sprite sheet using the attached approved character study as the identity and rendering-style reference. Preserve his exact face, red headband, bare upper body, blue trousers, black boots, carried rifle, proportions, and hand-painted detailed 2D style. This is an isolated movement study for a retro side-scrolling game.\nOne landscape 4:3 PNG on a TRUE TRANSPARENT background. EXACTLY 4 columns and 3 rows, twelve separate complete sprites, no labels, text, boxes, grid, floor shadows, scenery, particles, brush residue, ghost shapes, or background colors. Keep alpha completely empty outside each clean figure silhouette. Generous transparent margin within each cell, no figure may touch the image edge or another figure. Constant body scale, no enlarged torsos or shrunken figures. Side-on game projection. Consistent face, costume, anatomy and equipment. Read left to right then top to bottom.\nTwelve game movement poses, non-graphic, no opponents, no impact effects or injury details.\nRow 1 is a WATER-LAYER sprite study: only the body parts ABOVE an imagined waterline are drawn; everything below that line is truly transparent, with no drawn water. Cell 1 head and shoulders idle, arms mostly below the line. Cell 2 upper torso ready holding the prop horizontally right. Cell 3 upper torso holding prop up-right at 45 degrees. Cell 4 upper torso holding prop vertically up. Keep head size consistent with the full-body reference, do not enlarge these partial figures to fill cells.\nRow 2: cell 5 exiting the water onto a low ledge, one elbow braced, torso lifting and one knee coming up, no ledge drawn; cell 6 standing up out of that motion with one knee raised, keep full figure. Cell 7 full-body loss of balance, leaning backward left but face right, both hands retain equipment; cell 8 a stronger backward lean with feet lifting.\nRow 3 continues that same harmless game fall: cell 9 airborne horizontal tumble toward the left, head on right, feet left; cell 10 descending toward the floor while body reclines; cell 11 sitting/reclining on ground after the fall; cell 12 lying still on back/side, head right and feet left. Same complete character and equipment, no gore, wounds or damage effects. These are motion references for the game's life-loss animation.",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\bill-character-study-v001.png"
+    }
+  ]
+}

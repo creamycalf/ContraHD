@@ -1,0 +1,765 @@
+[
+  {
+    "file": "player-00.rgba",
+    "scenario": "idle",
+    "frame": 0,
+    "hash": "cfd80e1bf9c90aece2eb12ff0bba92b477ad75d5ba2f3ae7754e4db92a939d81",
+    "center": [
+      99,
+      100
+    ],
+    "bounds": [
+      91,
+      83,
+      19,
+      35
+    ],
+    "poseKey": "[1,2664696545,[{\"tile\":40,\"attr\":1,\"x\":3,\"y\":0},{\"tile\":42,\"attr\":1,\"x\":11,\"y\":0},{\"tile\":52,\"attr\":0,\"x\":0,\"y\":16},{\"tile\":54,\"attr\":0,\"x\":8,\"y\":16},{\"tile\":64,\"attr\":0,\"x\":0,\"y\":32}]]",
+    "aim": 2,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 83,
+        "tile": 40,
+        "attr": 1,
+        "x": 94,
+        "oam": 5
+      },
+      {
+        "y": 115,
+        "tile": 64,
+        "attr": 0,
+        "x": 91,
+        "oam": 9
+      },
+      {
+        "y": 99,
+        "tile": 54,
+        "attr": 0,
+        "x": 99,
+        "oam": 24
+      },
+      {
+        "y": 99,
+        "tile": 52,
+        "attr": 0,
+        "x": 91,
+        "oam": 39
+      },
+      {
+        "y": 83,
+        "tile": 42,
+        "attr": 1,
+        "x": 102,
+        "oam": 54
+      }
+    ],
+    "index": 0,
+    "sourceCellBounds": [
+      90,
+      58,
+      76,
+      140
+    ]
+  },
+  {
+    "file": "player-01.rgba",
+    "scenario": "idle",
+    "frame": 1,
+    "hash": "4bdceacc4fef5b7bf3aaf338a4791425ddf1eb7737bf9dea94fd5a68c7943459",
+    "center": [
+      99,
+      100
+    ],
+    "bounds": [
+      93,
+      84,
+      23,
+      34
+    ],
+    "poseKey": "[1,1838022354,[{\"tile\":60,\"attr\":0,\"x\":-3,\"y\":15},{\"tile\":62,\"attr\":0,\"x\":5,\"y\":15},{\"tile\":66,\"attr\":0,\"x\":4,\"y\":31},{\"tile\":148,\"attr\":1,\"x\":-1,\"y\":-1},{\"tile\":150,\"attr\":1,\"x\":7,\"y\":-1},{\"tile\":152,\"attr\":1,\"x\":15,\"y\":-1}]]",
+    "aim": 2,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 83,
+        "tile": 150,
+        "attr": 1,
+        "x": 100,
+        "oam": 9
+      },
+      {
+        "y": 115,
+        "tile": 66,
+        "attr": 0,
+        "x": 97,
+        "oam": 13
+      },
+      {
+        "y": 83,
+        "tile": 148,
+        "attr": 1,
+        "x": 92,
+        "oam": 24
+      },
+      {
+        "y": 99,
+        "tile": 62,
+        "attr": 0,
+        "x": 98,
+        "oam": 28
+      },
+      {
+        "y": 99,
+        "tile": 60,
+        "attr": 0,
+        "x": 90,
+        "oam": 43
+      },
+      {
+        "y": 83,
+        "tile": 152,
+        "attr": 1,
+        "x": 108,
+        "oam": 58
+      }
+    ],
+    "index": 1,
+    "sourceCellBounds": [
+      82,
+      60,
+      92,
+      136
+    ]
+  },
+  {
+    "file": "player-03.rgba",
+    "scenario": "run",
+    "frame": 6,
+    "hash": "f84a526f8ff887a07a48bfbe18f52dbc4cb9f4c9ee3d13fe2790fcdcc10f2dbe",
+    "center": [
+      106,
+      100
+    ],
+    "bounds": [
+      97,
+      86,
+      20,
+      31
+    ],
+    "poseKey": "[1,3718464363,[{\"tile\":44,\"attr\":1,\"x\":4,\"y\":-2},{\"tile\":46,\"attr\":1,\"x\":12,\"y\":-2},{\"tile\":56,\"attr\":0,\"x\":0,\"y\":12},{\"tile\":58,\"attr\":0,\"x\":8,\"y\":12},{\"tile\":66,\"attr\":0,\"x\":12,\"y\":28}]]",
+    "aim": 2,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 98,
+        "tile": 58,
+        "attr": 0,
+        "x": 105,
+        "oam": 10
+      },
+      {
+        "y": 98,
+        "tile": 56,
+        "attr": 0,
+        "x": 97,
+        "oam": 25
+      },
+      {
+        "y": 84,
+        "tile": 46,
+        "attr": 1,
+        "x": 109,
+        "oam": 40
+      },
+      {
+        "y": 84,
+        "tile": 44,
+        "attr": 1,
+        "x": 101,
+        "oam": 55
+      },
+      {
+        "y": 114,
+        "tile": 66,
+        "attr": 0,
+        "x": 109,
+        "oam": 59
+      }
+    ],
+    "index": 2,
+    "sourceCellBounds": [
+      88,
+      66,
+      80,
+      124
+    ]
+  },
+  {
+    "file": "player-06.rgba",
+    "scenario": "run",
+    "frame": 14,
+    "hash": "cc6f0204d0c4b489cced448b936cf4fc6c3176a27fd55a4a74a0b809dcbe13bf",
+    "center": [
+      114,
+      100
+    ],
+    "bounds": [
+      107,
+      84,
+      16,
+      34
+    ],
+    "poseKey": "[1,1898842845,[{\"tile\":48,\"attr\":1,\"x\":0,\"y\":-1},{\"tile\":50,\"attr\":1,\"x\":8,\"y\":-1},{\"tile\":60,\"attr\":0,\"x\":-3,\"y\":15},{\"tile\":62,\"attr\":0,\"x\":5,\"y\":15},{\"tile\":66,\"attr\":0,\"x\":4,\"y\":31}]]",
+    "aim": 2,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 83,
+        "tile": 50,
+        "attr": 1,
+        "x": 115,
+        "oam": 0
+      },
+      {
+        "y": 83,
+        "tile": 48,
+        "attr": 1,
+        "x": 107,
+        "oam": 15
+      },
+      {
+        "y": 115,
+        "tile": 66,
+        "attr": 0,
+        "x": 111,
+        "oam": 19
+      },
+      {
+        "y": 99,
+        "tile": 62,
+        "attr": 0,
+        "x": 112,
+        "oam": 34
+      },
+      {
+        "y": 99,
+        "tile": 60,
+        "attr": 0,
+        "x": 104,
+        "oam": 49
+      }
+    ],
+    "index": 3,
+    "sourceCellBounds": [
+      96,
+      60,
+      64,
+      136
+    ]
+  },
+  {
+    "file": "player-07.rgba",
+    "scenario": "run",
+    "frame": 22,
+    "hash": "cc5b3886e005f41bedfd3f9abcef223d6ba4d848c18bcbfc9f61c68e3fca6f85",
+    "center": [
+      122,
+      100
+    ],
+    "bounds": [
+      113,
+      84,
+      18,
+      34
+    ],
+    "poseKey": "[1,1292485140,[{\"tile\":48,\"attr\":1,\"x\":2,\"y\":-1},{\"tile\":50,\"attr\":1,\"x\":10,\"y\":-1},{\"tile\":52,\"attr\":0,\"x\":0,\"y\":15},{\"tile\":54,\"attr\":0,\"x\":8,\"y\":15},{\"tile\":64,\"attr\":0,\"x\":0,\"y\":31}]]",
+    "aim": 2,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 99,
+        "tile": 52,
+        "attr": 0,
+        "x": 113,
+        "oam": 9
+      },
+      {
+        "y": 83,
+        "tile": 50,
+        "attr": 1,
+        "x": 123,
+        "oam": 24
+      },
+      {
+        "y": 83,
+        "tile": 48,
+        "attr": 1,
+        "x": 115,
+        "oam": 39
+      },
+      {
+        "y": 115,
+        "tile": 64,
+        "attr": 0,
+        "x": 113,
+        "oam": 43
+      },
+      {
+        "y": 99,
+        "tile": 54,
+        "attr": 0,
+        "x": 121,
+        "oam": 58
+      }
+    ],
+    "index": 4,
+    "sourceCellBounds": [
+      92,
+      60,
+      72,
+      136
+    ]
+  },
+  {
+    "file": "player-12.rgba",
+    "scenario": "run",
+    "frame": 38,
+    "hash": "571da45ebc52d126f664fe9630d3f5f7a0b8c3fec6af283f32c76079f528291f",
+    "center": [
+      128,
+      100
+    ],
+    "bounds": [
+      123,
+      83,
+      16,
+      35
+    ],
+    "poseKey": "[1,784322272,[{\"tile\":40,\"attr\":1,\"x\":0,\"y\":0},{\"tile\":42,\"attr\":1,\"x\":8,\"y\":0},{\"tile\":60,\"attr\":0,\"x\":-4,\"y\":16},{\"tile\":62,\"attr\":0,\"x\":4,\"y\":16},{\"tile\":66,\"attr\":0,\"x\":3,\"y\":32}]]",
+    "aim": 2,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 83,
+        "tile": 42,
+        "attr": 1,
+        "x": 131,
+        "oam": 8
+      },
+      {
+        "y": 83,
+        "tile": 40,
+        "attr": 1,
+        "x": 123,
+        "oam": 23
+      },
+      {
+        "y": 115,
+        "tile": 66,
+        "attr": 0,
+        "x": 126,
+        "oam": 27
+      },
+      {
+        "y": 99,
+        "tile": 62,
+        "attr": 0,
+        "x": 127,
+        "oam": 42
+      },
+      {
+        "y": 99,
+        "tile": 60,
+        "attr": 0,
+        "x": 119,
+        "oam": 57
+      }
+    ],
+    "index": 5,
+    "sourceCellBounds": [
+      96,
+      58,
+      64,
+      140
+    ]
+  },
+  {
+    "file": "player-13.rgba",
+    "scenario": "jump",
+    "frame": 1,
+    "hash": "5542421e6c8de4ba79959f3609638a377f73df223917f279e32fd3935b8ef1fc",
+    "center": [
+      100,
+      96
+    ],
+    "bounds": [
+      91,
+      92,
+      16,
+      20
+    ],
+    "poseKey": "[1,446432391,[{\"tile\":68,\"attr\":1,\"x\":0,\"y\":-5},{\"tile\":70,\"attr\":0,\"x\":0,\"y\":11},{\"tile\":72,\"attr\":1,\"x\":8,\"y\":-5},{\"tile\":74,\"attr\":0,\"x\":8,\"y\":11}]]",
+    "aim": 2,
+    "jump": 49,
+    "parts": [
+      {
+        "y": 87,
+        "tile": 72,
+        "attr": 1,
+        "x": 99,
+        "oam": 9
+      },
+      {
+        "y": 87,
+        "tile": 68,
+        "attr": 1,
+        "x": 91,
+        "oam": 24
+      },
+      {
+        "y": 103,
+        "tile": 74,
+        "attr": 0,
+        "x": 99,
+        "oam": 43
+      },
+      {
+        "y": 103,
+        "tile": 70,
+        "attr": 0,
+        "x": 91,
+        "oam": 58
+      }
+    ],
+    "index": 6,
+    "sourceCellBounds": [
+      96,
+      88,
+      64,
+      80
+    ]
+  },
+  {
+    "file": "player-15.rgba",
+    "scenario": "jump",
+    "frame": 5,
+    "hash": "8a0b559d1c10e83cdfa740acf4cf014199a2ae1573e77f8d913d5a6dee265af1",
+    "center": [
+      104,
+      82
+    ],
+    "bounds": [
+      93,
+      78,
+      19,
+      16
+    ],
+    "poseKey": "[1,3878938841,[{\"tile\":76,\"attr\":0,\"x\":0,\"y\":0},{\"tile\":78,\"attr\":1,\"x\":8,\"y\":0},{\"tile\":80,\"attr\":1,\"x\":16,\"y\":0}]]",
+    "aim": 2,
+    "jump": 49,
+    "parts": [
+      {
+        "y": 78,
+        "tile": 80,
+        "attr": 1,
+        "x": 109,
+        "oam": 6
+      },
+      {
+        "y": 78,
+        "tile": 78,
+        "attr": 1,
+        "x": 101,
+        "oam": 21
+      },
+      {
+        "y": 78,
+        "tile": 76,
+        "attr": 0,
+        "x": 93,
+        "oam": 36
+      }
+    ],
+    "index": 7,
+    "sourceCellBounds": [
+      90,
+      96,
+      76,
+      64
+    ]
+  },
+  {
+    "file": "player-16.rgba",
+    "scenario": "jump",
+    "frame": 10,
+    "hash": "772d2a0410ec7f6b8354ea7691bfd80e3c1ca6aaed8870ba6627826fa00d031f",
+    "center": [
+      109,
+      67
+    ],
+    "bounds": [
+      100,
+      60,
+      16,
+      20
+    ],
+    "poseKey": "[1,446432391,[{\"tile\":68,\"attr\":193,\"x\":8,\"y\":9},{\"tile\":70,\"attr\":192,\"x\":8,\"y\":-7},{\"tile\":72,\"attr\":193,\"x\":0,\"y\":9},{\"tile\":74,\"attr\":192,\"x\":0,\"y\":-7}]]",
+    "aim": 2,
+    "jump": 49,
+    "parts": [
+      {
+        "y": 69,
+        "tile": 68,
+        "attr": 193,
+        "x": 108,
+        "oam": 3
+      },
+      {
+        "y": 53,
+        "tile": 74,
+        "attr": 192,
+        "x": 100,
+        "oam": 22
+      },
+      {
+        "y": 53,
+        "tile": 70,
+        "attr": 192,
+        "x": 108,
+        "oam": 37
+      },
+      {
+        "y": 69,
+        "tile": 72,
+        "attr": 193,
+        "x": 100,
+        "oam": 52
+      }
+    ],
+    "index": 8,
+    "sourceCellBounds": [
+      96,
+      88,
+      64,
+      80
+    ]
+  },
+  {
+    "file": "player-18.rgba",
+    "scenario": "jump",
+    "frame": 15,
+    "hash": "cde879878c85639affa70ddbae14a7536b119f2b8b1f4df06d4997eccf141dbb",
+    "center": [
+      114,
+      56
+    ],
+    "bounds": [
+      104,
+      51,
+      19,
+      16
+    ],
+    "poseKey": "[1,3878938841,[{\"tile\":76,\"attr\":192,\"x\":11,\"y\":0},{\"tile\":78,\"attr\":193,\"x\":3,\"y\":0},{\"tile\":80,\"attr\":193,\"x\":-5,\"y\":0}]]",
+    "aim": 2,
+    "jump": 49,
+    "parts": [
+      {
+        "y": 51,
+        "tile": 80,
+        "attr": 193,
+        "x": 99,
+        "oam": 4
+      },
+      {
+        "y": 51,
+        "tile": 78,
+        "attr": 193,
+        "x": 107,
+        "oam": 19
+      },
+      {
+        "y": 51,
+        "tile": 76,
+        "attr": 192,
+        "x": 115,
+        "oam": 34
+      }
+    ],
+    "index": 9,
+    "sourceCellBounds": [
+      90,
+      96,
+      76,
+      64
+    ]
+  },
+  {
+    "file": "player-32.rgba",
+    "scenario": "jump-fire",
+    "frame": 1,
+    "hash": "8f8da47b2d066811eccde0781898c87d85073a143d639f6ed12528dcd58c8ed7",
+    "center": [
+      100,
+      96
+    ],
+    "bounds": [
+      91,
+      93,
+      16,
+      20
+    ],
+    "poseKey": "[1,446432391,[{\"tile\":68,\"attr\":9,\"x\":0,\"y\":-5},{\"tile\":70,\"attr\":8,\"x\":0,\"y\":11},{\"tile\":72,\"attr\":9,\"x\":8,\"y\":-5},{\"tile\":74,\"attr\":8,\"x\":8,\"y\":11}]]",
+    "aim": 2,
+    "jump": 49,
+    "parts": [
+      {
+        "y": 88,
+        "tile": 72,
+        "attr": 9,
+        "x": 99,
+        "oam": 9
+      },
+      {
+        "y": 88,
+        "tile": 68,
+        "attr": 9,
+        "x": 91,
+        "oam": 24
+      },
+      {
+        "y": 104,
+        "tile": 74,
+        "attr": 8,
+        "x": 99,
+        "oam": 43
+      },
+      {
+        "y": 104,
+        "tile": 70,
+        "attr": 8,
+        "x": 91,
+        "oam": 58
+      }
+    ],
+    "index": 10,
+    "sourceCellBounds": [
+      96,
+      88,
+      64,
+      80
+    ]
+  },
+  {
+    "file": "player-33.rgba",
+    "scenario": "prone",
+    "frame": 1,
+    "hash": "f8a7982a2bc34023eef8175f5712153e0de8ec1b9580adb0529ee3553936af43",
+    "center": [
+      99,
+      100
+    ],
+    "bounds": [
+      83,
+      102,
+      32,
+      16
+    ],
+    "poseKey": "[1,4271642225,[{\"tile\":156,\"attr\":8,\"x\":0,\"y\":0},{\"tile\":158,\"attr\":8,\"x\":8,\"y\":0},{\"tile\":160,\"attr\":9,\"x\":16,\"y\":0},{\"tile\":162,\"attr\":9,\"x\":24,\"y\":0}]]",
+    "aim": 4,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 102,
+        "tile": 158,
+        "attr": 8,
+        "x": 91,
+        "oam": 9
+      },
+      {
+        "y": 102,
+        "tile": 156,
+        "attr": 8,
+        "x": 83,
+        "oam": 24
+      },
+      {
+        "y": 102,
+        "tile": 162,
+        "attr": 9,
+        "x": 107,
+        "oam": 43
+      },
+      {
+        "y": 102,
+        "tile": 160,
+        "attr": 9,
+        "x": 99,
+        "oam": 58
+      }
+    ],
+    "index": 11,
+    "sourceCellBounds": [
+      64,
+      96,
+      128,
+      64
+    ]
+  },
+  {
+    "file": "player-34.rgba",
+    "scenario": "prone",
+    "frame": 5,
+    "hash": "c5d4a1741f5e981d6a00ab4ec502ca44f70828872870d8b6217e4978e218d260",
+    "center": [
+      99,
+      100
+    ],
+    "bounds": [
+      83,
+      101,
+      32,
+      16
+    ],
+    "poseKey": "[1,4271642225,[{\"tile\":156,\"attr\":0,\"x\":0,\"y\":0},{\"tile\":158,\"attr\":0,\"x\":8,\"y\":0},{\"tile\":160,\"attr\":1,\"x\":16,\"y\":0},{\"tile\":162,\"attr\":1,\"x\":24,\"y\":0}]]",
+    "aim": 4,
+    "jump": 0,
+    "parts": [
+      {
+        "y": 101,
+        "tile": 160,
+        "attr": 1,
+        "x": 99,
+        "oam": 6
+      },
+      {
+        "y": 101,
+        "tile": 158,
+        "attr": 0,
+        "x": 91,
+        "oam": 21
+      },
+      {
+        "y": 101,
+        "tile": 156,
+        "attr": 0,
+        "x": 83,
+        "oam": 36
+      },
+      {
+        "y": 101,
+        "tile": 162,
+        "attr": 1,
+        "x": 107,
+        "oam": 55
+      }
+    ],
+    "index": 12,
+    "sourceCellBounds": [
+      64,
+      96,
+      128,
+      64
+    ]
+  }
+]

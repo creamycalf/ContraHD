@@ -1,0 +1,23 @@
+{
+  "version": "v020",
+  "paired_native_frames": 24062,
+  "sampled_paints": 6147,
+  "all_observed_hd_coverage_passed": true,
+  "native_parity_passed": true,
+  "assets_audit_passed": true,
+  "packaged_files_identical": 327,
+  "package_startup": true,
+  "offline_review_cases": 9,
+  "offline_review_views": 18,
+  "zip_crc_ok": true,
+  "zip_entries": 406,
+  "full_campaign_clear": false,
+  "all_boss_states_accepted": false,
+  "exact_map_geometry_accepted": false,
+  "build": {
+    "exe": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v020\\ContraHD.exe",
+    "zip": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v020.zip",
+    "zip_bytes": 370617362,
+    "sha256": "bbe9341e1d35d24f41e0ebd911fde829c0a3300913413a5999a49f0f3e8fc808"
+  }
+}

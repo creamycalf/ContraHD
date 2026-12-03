@@ -1,0 +1,84 @@
+{
+  "project": "Contra Japan HD visual prototype",
+  "version": "v001",
+  "status": "completed_first_visual_samples",
+  "preferred_generator": "AutoDoubao MCP",
+  "generator_endpoint": "http://127.0.0.1:8878/mcp",
+  "scope": "Title-menu visual and the two protagonists' initial appearance studies. These are not a complete animation set or a playable stage.",
+  "style": {
+    "retain": [
+      "FC/NES first-game identities",
+      "bare upper bodies",
+      "blue-trouser and red-trouser player distinction",
+      "side-view run-and-gun silhouettes",
+      "1980s military science-fiction mood"
+    ],
+    "rendering": "High-resolution hand-painted 2D game illustration with clean silhouettes and restrained detail",
+    "avoid": [
+      "Contra80s movie crossover designs",
+      "photographic actor likenesses",
+      "3D models",
+      "chibi proportions",
+      "modern tactical body armour",
+      "gacha/mobile-RPG costume embellishments"
+    ]
+  },
+  "references": {
+    "identity_only": "Original sprite-library frames, used to check the blue/red player colours and stance; not final HD assets.",
+    "source": "https://github.com/vermiceli/nes-contra-us/tree/main/docs/sprite_library/contra_sprites",
+    "files": [
+      "references/sprite_02.png",
+      "references/sprite_02_p2.png",
+      "references/sprite_03.png",
+      "references/sprite_03_p2.png"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "title-menu",
+      "ratio": "4:3",
+      "candidate_count": 1,
+      "target_pixels": [
+        2048,
+        1536
+      ],
+      "output_subdir": "contra-hd-jp/v001/menu",
+      "prompt": "生成一张 FC 日版《魂斗罗一代》高清二维重制版的游戏标题菜单画面，4:3 横向构图，目标2048×1536像素。保留八十年代红白机动作游戏的克制布局：接近纯黑的背景，上半部是巨大、辨识度强的 CONTRA 标题字样，红色到橙色的金属渐变、银色硬朗描边；标题附近保留日文汉字‘魂斗羅’，所有文字清楚、拼写准确。下半部只有两项菜单，严格逐字写‘1 PLAYER’和‘2 PLAYERS’，纵向居中排列，左侧小三角箭头选中1 PLAYER。底部仅小字‘HD VISUAL PROTOTYPE’，不要伪造官方版权声明。背景边缘允许极淡的深绿色丛林与外星机械剪影，但菜单区域必须干净、易读。画面使用高清手绘二维游戏美术、锐利清晰轮廓、受控细节，不是粗颗粒像素放大，不是照片，不是3D。保留原作军事科幻、紧张直接的气质。不要人物肖像，不要网页导航，不要商店、充值、战力、抽卡、每日签到、额外按钮，不要手机外框，不要水印。交付完整菜单视觉样板。"
+    },
+    {
+      "id": "player-one-bill",
+      "ratio": "3:4",
+      "candidate_count": 1,
+      "target_pixels": [
+        1536,
+        2048
+      ],
+      "output_subdir": "contra-hd-jp/v001/characters",
+      "prompt": "为 FC 日版《魂斗罗一代》的高清二维重制版绘制主角1P比尔 Bill Rizer 的单个人物造型样板，3:4竖向，目标1536×2048像素。忠实保持原版游戏精灵的辨识特征：成年男性突击队员、短棕色头发和红色头带、赤裸上身、肌肉健壮但保持真实人体比例、蓝色军裤、深色军靴、简洁腰带，双手持与原版轮廓接近的长步枪。人物完整从头顶到脚底可见，头、枪口和靴子不截断，画面四周留足空白。采用二维横版游戏的侧视站立射击姿势，人物面朝右、步枪水平向右，双脚稳定落在同一地面基线，重心清楚，枪托与肩膀、双手握持关系正确。高清手绘二维游戏角色，干净明确的外轮廓，清晰面部和衣物褶皱，冷暖适度、柔和上方光照，细节在缩小到游戏人物尺寸时仍可读。背景为均匀浅灰色，不要地面布景、不要投影、不要文字、不要水印、不要多个姿势或多个角色。不要演员肖像、兰博或铁血战士电影角色改编，不要防弹衣、披风、外骨骼、科幻重甲，不要3D渲染，不要照片，不要Q版，不要变成新的服装设计。这是保持FC原版造型和蓝色裤子身份的高清重绘。"
+    },
+    {
+      "id": "player-two-lance",
+      "ratio": "3:4",
+      "candidate_count": 1,
+      "target_pixels": [
+        1536,
+        2048
+      ],
+      "output_subdir": "contra-hd-jp/v001/characters",
+      "prompt": "为 FC 日版《魂斗罗一代》的高清二维重制版绘制主角2P兰斯 Lance Bean 的单个人物造型样板，3:4竖向，目标1536×2048像素。忠实保持原版游戏精灵的辨识特征：成年男性突击队员、短棕色头发、赤裸上身、肌肉健壮但保持真实人体比例、鲜明红色军裤、深色军靴、简洁腰带，双手持与原版轮廓接近的长步枪。人物完整从头顶到脚底可见，头、枪口和靴子不截断，画面四周留足空白。采用二维横版游戏的侧视站立射击姿势，人物面朝右、步枪水平向右，双脚稳定落在同一地面基线，重心清楚，枪托与肩膀、双手握持关系正确。与1P蓝裤突击队员保持一致的人物头身比、枪械比例、轮廓锐度、画法和照明。高清手绘二维游戏角色，干净明确的外轮廓，清晰面部和衣物褶皱，冷暖适度、柔和上方光照，细节在缩小到游戏人物尺寸时仍可读。背景为均匀浅灰色，不要地面布景、不要投影、不要文字、不要水印、不要多个姿势或多个角色。不要演员肖像、兰博或铁血战士电影角色改编，不要防弹衣、披风、外骨骼、科幻重甲，不要3D渲染，不要照片，不要Q版，不要变成新的服装设计。这是保持FC原版造型和红色裤子身份的高清重绘。"
+    }
+  ],
+  "review": [
+    "Check actual file dimensions and MIME type from the returned original file.",
+    "Check menu spelling, exactly two player-count choices, and readable hierarchy.",
+    "Check blue/red trouser identities and original silhouettes.",
+    "Check complete anatomy, two hands, gun grip, feet, muzzle and margins.",
+    "Inspect each original before copying it into accepted assets.",
+    "If rejected, state visible defects and make at most one targeted retry per asset."
+  ],
+  "actual_generator": "built-in image_gen, explicitly approved by user",
+  "actual_prompt_record": "generation-prompts.json",
+  "result_record": "generation-result.json",
+  "jobs_are_initial_doubao_plan": true,
+  "actual_prompts_are_in": "generation-prompts.json"
+}

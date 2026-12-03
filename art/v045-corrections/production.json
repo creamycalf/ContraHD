@@ -1,0 +1,12 @@
+{
+  "tool": "image_gen.imagegen",
+  "mode": "edit from existing stage-3-master.png",
+  "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-5214a7d7-bd83-4d20-90d0-812c4d3acb45.png",
+  "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v045-corrections\\stage-3-material-original.png",
+  "dimensions": [
+    1160,
+    1355
+  ],
+  "sha256": "247be8f016be1bc6b84c54c9b681f84f0ae7bbe15a2eb864ccea0e7f4d5aed64",
+  "review": "Boss bronze and steel improved; whole atlas contains incidental terrain changes. Runtime uses only upper-left guardian region, preserving every other atlas region. Gameplay geometry unchanged; visual acceptance pending."
+}

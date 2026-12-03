@@ -1,0 +1,5240 @@
+{
+  "passed": true,
+  "fixture": true,
+  "fullCampaignClear": false,
+  "glErrors": 0,
+  "missing": [],
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "entries": [
+    {
+      "stage": 1,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 2,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 3,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 1920
+      }
+    },
+    {
+      "stage": 4,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 5,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 6,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 7,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 8,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "routes": [
+    {
+      "stage": 5,
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 156,
+      "origin": {
+        "x": 74,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 212,
+      "origin": {
+        "x": 129,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 278,
+      "origin": {
+        "x": 194,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 333,
+      "origin": {
+        "x": 223,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 628,
+      "origin": {
+        "x": 352,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 1077,
+      "origin": {
+        "x": 608,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2083,
+      "origin": {
+        "x": 864,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2134,
+      "origin": {
+        "x": 914,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2343,
+      "origin": {
+        "x": 1120,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2972,
+      "origin": {
+        "x": 1376,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 3155,
+      "origin": {
+        "x": 1536,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 5,
+      "f": 3415,
+      "origin": {
+        "x": 1792,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 7,
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "stage": 7,
+      "f": 206,
+      "origin": {
+        "x": 96,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 5504
+      }
+    },
+    {
+      "stage": 7,
+      "f": 303,
+      "origin": {
+        "x": 192,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 5824
+      }
+    },
+    {
+      "stage": 7,
+      "f": 1165,
+      "origin": {
+        "x": 384,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 4096
+      }
+    },
+    {
+      "stage": 7,
+      "f": 1295,
+      "origin": {
+        "x": 512,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 5120
+      }
+    },
+    {
+      "stage": 7,
+      "f": 2267,
+      "origin": {
+        "x": 538,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 7376
+      }
+    },
+    {
+      "stage": 7,
+      "f": 2342,
+      "origin": {
+        "x": 612,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 12928
+      }
+    },
+    {
+      "stage": 7,
+      "f": 2560,
+      "origin": {
+        "x": 631,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 14664
+      }
+    },
+    {
+      "stage": 7,
+      "f": 2610,
+      "origin": {
+        "x": 677,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 15968
+      }
+    },
+    {
+      "stage": 7,
+      "f": 3552,
+      "origin": {
+        "x": 744,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 14144
+      }
+    },
+    {
+      "stage": 7,
+      "f": 4300,
+      "origin": {
+        "x": 772,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 16320
+      }
+    },
+    {
+      "stage": 7,
+      "f": 4566,
+      "origin": {
+        "x": 870,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 11696
+      }
+    },
+    {
+      "stage": 7,
+      "f": 5160,
+      "origin": {
+        "x": 1024,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 11584
+      }
+    },
+    {
+      "stage": 7,
+      "f": 5479,
+      "origin": {
+        "x": 1137,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 8120
+      }
+    },
+    {
+      "stage": 7,
+      "f": 5789,
+      "origin": {
+        "x": 1174,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 8064
+      }
+    },
+    {
+      "stage": 7,
+      "f": 6516,
+      "origin": {
+        "x": 1280,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6464
+      }
+    },
+    {
+      "stage": 7,
+      "f": 6802,
+      "origin": {
+        "x": 1536,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 3520
+      }
+    },
+    {
+      "stage": 7,
+      "f": 7202,
+      "origin": {
+        "x": 1728,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 3456
+      }
+    },
+    {
+      "stage": 7,
+      "f": 7433,
+      "origin": {
+        "x": 1815,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 2520
+      }
+    },
+    {
+      "stage": 7,
+      "f": 7638,
+      "origin": {
+        "x": 1984,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 1856
+      }
+    },
+    {
+      "stage": 7,
+      "f": 7898,
+      "origin": {
+        "x": 2241,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "stage": 8,
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "stage": 8,
+      "f": 349,
+      "origin": {
+        "x": 240,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "stage": 8,
+      "f": 652,
+      "origin": {
+        "x": 352,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "stage": 8,
+      "f": 709,
+      "origin": {
+        "x": 408,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "stage": 8,
+      "f": 749,
+      "origin": {
+        "x": 448,
+        "y": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    }
+  ],
+  "ending": [
+    {
+      "f": 0,
+      "phase": 0,
+      "presentation": {},
+      "pausedStable": true
+    },
+    {
+      "f": 180,
+      "phase": 1,
+      "crew": [
+        {
+          "id": 10,
+          "index": "stage1-player/5",
+          "x": 166,
+          "y": 135
+        }
+      ],
+      "rotor": {
+        "nativeFrame": 199,
+        "angle": 231.3154670838165
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 20,
+          "y": 96,
+          "n": 93
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 360,
+      "phase": 1,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 123,
+        "angle": 142.97388166487147
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 20,
+          "y": 96,
+          "n": 93
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 540,
+      "phase": 1,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 47,
+        "angle": 54.632296245926504
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 20,
+          "y": 96,
+          "n": 93
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 720,
+      "phase": 1,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 227,
+        "angle": 263.8623669750067
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 19,
+          "y": 34,
+          "n": 88
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 1080,
+      "phase": 3,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 74,
+        "angle": 86.01680685528854
+      },
+      "presentation": {
+        "phase": "island",
+        "intact": true,
+        "helicopter": {
+          "x": 93,
+          "y": 106,
+          "w": 16,
+          "h": 12,
+          "angle": -0.7853981633974483
+        },
+        "explosions": 0,
+        "nativePosition": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 1260,
+      "phase": 3,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "island",
+        "intact": false,
+        "helicopter": {
+          "x": 159,
+          "y": 20,
+          "w": 48,
+          "h": 31,
+          "angle": -0.7853981633974483
+        },
+        "explosions": 4,
+        "nativePosition": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 1800,
+      "phase": 5,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "credits",
+        "card": 0,
+        "nativeLine": 5,
+        "roles": [
+          [
+            "制作人",
+            "魔杰"
+          ],
+          [
+            "游戏策划人",
+            "魔杰"
+          ]
+        ]
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 3600,
+      "phase": 5,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "credits",
+        "card": 2,
+        "nativeLine": 33,
+        "roles": [
+          [
+            "程序开发",
+            "魔杰、AI"
+          ],
+          [
+            "动作与画面整合",
+            "魔杰、AI"
+          ]
+        ]
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 5760,
+      "phase": 5,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "credits",
+        "card": 4,
+        "nativeLine": 70,
+        "roles": [
+          [
+            "并肩协作",
+            "魔杰、AI"
+          ],
+          [
+            "特别感谢",
+            "每一位一起长大的玩家"
+          ]
+        ]
+      },
+      "pausedStable": true
+    }
+  ],
+  "mechanical": [
+    {
+      "index": "energy-boss-0/0",
+      "nativeBounds": [
+        -31,
+        -37,
+        52,
+        62
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/1",
+      "nativeBounds": [
+        -31,
+        -35,
+        52,
+        61
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/2",
+      "nativeBounds": [
+        -40,
+        -37,
+        63,
+        58
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/3",
+      "nativeBounds": [
+        -8,
+        -3,
+        16,
+        11
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/4",
+      "nativeBounds": [
+        -8,
+        -3,
+        16,
+        11
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/5",
+      "nativeBounds": [
+        -40,
+        -35,
+        60,
+        60
+      ],
+      "material": true
+    }
+  ],
+  "layouts": [
+    {
+      "name": "layout-stage-1-page-0",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-1",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-2",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-3",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 64,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-4",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 80,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-5",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-6",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 32,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-7",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-8",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-9",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-10",
+      "stage": 1,
+      "config": 0,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-11",
+      "stage": 1,
+      "config": 13,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 2816,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-1-page-12",
+      "stage": 1,
+      "config": 13,
+      "boss": false,
+      "source": {
+        "stage": 1,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 1,
+        "liveTiles": 308,
+        "restoredTiles": 60
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-2-view-0",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-2-view-1",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          1
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-2-view-2",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 58752,
+        "dynamicPixels": 640,
+        "dirtyBlocks": 6,
+        "sourceMatches": 886,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          2
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-2-view-3",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59136,
+        "dynamicPixels": 256,
+        "dirtyBlocks": 2,
+        "sourceMatches": 892,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          2,
+          3
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-2-view-4",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          4
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 8,
+        "restoredTiles": 24
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-2-view-5",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          5
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 12,
+        "restoredTiles": 20
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-2-boss",
+      "stage": 2,
+      "config": 8,
+      "boss": true,
+      "source": {
+        "stage": 2,
+        "boss": true,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 145,
+        "restoredTiles": 79
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-0",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1920
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-1",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1680
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 32,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-2",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1440
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-3",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1200
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 64,
+        "restoredTiles": 24
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-4",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 960
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-5",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 720
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 48,
+        "restoredTiles": 24
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-6",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 480
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 32,
+        "restoredTiles": 8
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-7",
+      "stage": 3,
+      "config": 14,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 240
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-3-page-8",
+      "stage": 3,
+      "config": 14,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 239,
+        "restoredTiles": 193
+      },
+      "guardian": {
+        "pixels": 26112,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-4-view-0",
+      "stage": 4,
+      "config": 3,
+      "boss": false,
+      "source": {
+        "stage": 4,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0
+        ]
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-4-view-1",
+      "stage": 4,
+      "config": 3,
+      "boss": false,
+      "source": {
+        "stage": 4,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          1
+        ]
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-4-view-2",
+      "stage": 4,
+      "config": 3,
+      "boss": false,
+      "source": {
+        "stage": 4,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 58752,
+        "dynamicPixels": 640,
+        "dirtyBlocks": 6,
+        "sourceMatches": 886,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          2
+        ]
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-4-view-3",
+      "stage": 4,
+      "config": 3,
+      "boss": false,
+      "source": {
+        "stage": 4,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59136,
+        "dynamicPixels": 256,
+        "dirtyBlocks": 2,
+        "sourceMatches": 892,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          2,
+          3
+        ]
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-4-view-4",
+      "stage": 4,
+      "config": 3,
+      "boss": false,
+      "source": {
+        "stage": 4,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          4
+        ]
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 8,
+        "restoredTiles": 24
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-4-view-5",
+      "stage": 4,
+      "config": 3,
+      "boss": false,
+      "source": {
+        "stage": 4,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0,
+          5
+        ]
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 12,
+        "restoredTiles": 20
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-4-boss",
+      "stage": 4,
+      "config": 9,
+      "boss": true,
+      "source": {
+        "stage": 4,
+        "boss": true,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 0,
+        "restoredTiles": 64
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-0",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-1",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-2",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-3",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-4",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-5",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-6",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-7",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 9344
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-8",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 2816
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-9",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-10",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 78,
+        "restoredTiles": 18
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-11",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2816,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-12",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-13",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3328,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-14",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3584,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 78,
+        "restoredTiles": 18
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-15",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3840,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-16",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4096,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-17",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4352,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-18",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4608,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-19",
+      "stage": 5,
+      "config": 15,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4864,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-5-page-20",
+      "stage": 5,
+      "config": 15,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 5120,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-0",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-1",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-2",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-3",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-4",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-5",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-6",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-7",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-8",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-9",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-10",
+      "stage": 6,
+      "config": 5,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-11",
+      "stage": 6,
+      "config": 16,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 2816,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-6-page-12",
+      "stage": 6,
+      "config": 16,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 97,
+        "restoredTiles": 47
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6920
+      }
+    },
+    {
+      "name": "layout-stage-7-page-0",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 1,
+        "restoredTiles": 175
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 10240
+      }
+    },
+    {
+      "name": "layout-stage-7-page-1",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 24,
+        "restoredTiles": 168
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 7040
+      }
+    },
+    {
+      "name": "layout-stage-7-page-2",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 17,
+        "restoredTiles": 127
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6016
+      }
+    },
+    {
+      "name": "layout-stage-7-page-3",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 4,
+        "restoredTiles": 44
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 16320
+      }
+    },
+    {
+      "name": "layout-stage-7-page-4",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 5,
+        "restoredTiles": 187
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6848
+      }
+    },
+    {
+      "name": "layout-stage-7-page-5",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 32,
+        "restoredTiles": 160
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 6976
+      }
+    },
+    {
+      "name": "layout-stage-7-page-6",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 11,
+        "restoredTiles": 181
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 3520
+      }
+    },
+    {
+      "name": "layout-stage-7-page-7",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 31,
+        "restoredTiles": 257
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 2688
+      }
+    },
+    {
+      "name": "layout-stage-7-page-8",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 6,
+        "restoredTiles": 122
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 1920
+      }
+    },
+    {
+      "name": "layout-stage-7-page-9",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 20,
+        "restoredTiles": 108
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 8704
+      }
+    },
+    {
+      "name": "layout-stage-7-page-10",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 5,
+        "restoredTiles": 171
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 7168
+      }
+    },
+    {
+      "name": "layout-stage-7-page-11",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2816,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 0,
+        "restoredTiles": 48
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 3584
+      }
+    },
+    {
+      "name": "layout-stage-7-page-12",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 15616
+      }
+    },
+    {
+      "name": "layout-stage-7-page-13",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 3328,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 32896
+      }
+    },
+    {
+      "name": "layout-stage-7-page-14",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 3584,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 12,
+        "restoredTiles": 4
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-0",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 0,
+        "restoredTiles": 208
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-1",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 0,
+        "restoredTiles": 16
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-2",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 159,
+        "restoredTiles": 177
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-3",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 32,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-4",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 64,
+        "restoredTiles": 16
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-5",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 32,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-6",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 48,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-7",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 48,
+        "restoredTiles": 0
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-8",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 48,
+        "restoredTiles": 16
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-9",
+      "stage": 8,
+      "config": 17,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 32,
+        "restoredTiles": 320
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    },
+    {
+      "name": "layout-stage-8-page-10",
+      "stage": 8,
+      "config": 17,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 123,
+        "restoredTiles": 341
+      },
+      "guardian": {
+        "pixels": 16000,
+        "groups": 35,
+        "paletteIndependent": true
+      },
+      "ground": {
+        "nativeRegisteredTerrain": true,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "waterPixels": 0
+      },
+      "spikes": {
+        "cleanPixels": 21824
+      }
+    }
+  ],
+  "erasers": [
+    {
+      "name": "layout-stage-1-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-8",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-9",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-10",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-11",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-1-page-12",
+      "pixels": 10496,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-2-view-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-2-view-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-2-view-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-2-view-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-2-view-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-2-view-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-2-boss",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-8",
+      "pixels": 12672,
+      "stale": 2048
+    },
+    {
+      "name": "layout-stage-4-view-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-4-view-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-4-view-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-4-view-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-4-view-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-4-view-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-4-boss",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-8",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-9",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-10",
+      "pixels": 3072,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-11",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-12",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-13",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-14",
+      "pixels": 3072,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-15",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-16",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-17",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-18",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-19",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-20",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-8",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-9",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-10",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-11",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-6-page-12",
+      "pixels": 4608,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-8",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-9",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-10",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-11",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-12",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-13",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-14",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-0",
+      "pixels": 6272,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-1",
+      "pixels": 512,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-2",
+      "pixels": 7040,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-4",
+      "pixels": 512,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-8",
+      "pixels": 512,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-9",
+      "pixels": 10240,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-10",
+      "pixels": 12288,
+      "stale": 0
+    }
+  ],
+  "coreVariants": [
+    {
+      "palette": 0,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 4,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 8,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 12,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    }
+  ],
+  "guardianEntrance": {
+    "fixture": true,
+    "arcs": 3,
+    "sourceReadonly": true
+  },
+  "snowWaterMotion": {
+    "fixture": true,
+    "pixels": 9344,
+    "changed": 8981,
+    "sourceCoordinatesFixed": true,
+    "nativeClock": 11
+  },
+  "fullErasure": {
+    "fixture": true,
+    "pixels": 24576,
+    "stale": 7168,
+    "stats": {
+      "deadCells": 17,
+      "cleanedPixels": 10752,
+      "releasedNeckPixels": 0,
+      "sourceStateOnly": true
+    },
+    "survivors": {
+      "17/76": {
+        "pixels": 7168,
+        "sample": [
+          32,
+          48
+        ]
+      },
+      "17/106": {
+        "pixels": 1280,
+        "sample": [
+          184,
+          48
+        ]
+      },
+      "17/110": {
+        "pixels": 896,
+        "sample": [
+          160,
+          176
+        ]
+      }
+    }
+  },
+  "layoutCoreReadonly": true,
+  "clipFixtures": [
+    {
+      "code": 104,
+      "stable": true,
+      "visible": true,
+      "hidden": true,
+      "nativePoseOnly": true
+    },
+    {
+      "code": 139,
+      "stable": true,
+      "visible": true,
+      "hidden": true,
+      "nativePoseOnly": true
+    }
+  ],
+  "consoleErrors": []
+}

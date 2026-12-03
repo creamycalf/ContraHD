@@ -1,0 +1,26 @@
+[
+  {
+    "stage": 5,
+    "f": 6500,
+    "changedPixels": 0
+  },
+  {
+    "stage": 6,
+    "f": 4400,
+    "changedPixels": 27215,
+    "beforeLuma": 48.84841868822341,
+    "afterLuma": 89.76191609774021
+  },
+  {
+    "stage": 7,
+    "f": 1800,
+    "changedPixels": 155158,
+    "beforeLuma": 57.2832601941247,
+    "afterLuma": 32.86615471970507
+  },
+  {
+    "stage": 7,
+    "f": 3200,
+    "changedPixels": 0
+  }
+]

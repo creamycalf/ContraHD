@@ -1,0 +1,12 @@
+{
+  "front": "loading",
+  "boot": {
+    "coreReady": true,
+    "hdReady": false,
+    "hdError": null
+  },
+  "detail": "读取游戏与高清资源…",
+  "interface": true,
+  "campaign": true,
+  "bootHidden": false
+}

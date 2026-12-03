@@ -1,0 +1,38 @@
+﻿[
+    {
+        "decodedResourceBytes":  234353997,
+        "round":  1,
+        "mode":  "baseline",
+        "ms":  10231.800000190735
+    },
+    {
+        "decodedResourceBytes":  163483370,
+        "round":  1,
+        "mode":  "boot",
+        "ms":  7499.600000143051
+    },
+    {
+        "decodedResourceBytes":  234353997,
+        "round":  2,
+        "mode":  "baseline",
+        "ms":  8578.600000143051
+    },
+    {
+        "decodedResourceBytes":  163483370,
+        "round":  2,
+        "mode":  "boot",
+        "ms":  7406.700000047684
+    },
+    {
+        "decodedResourceBytes":  234353997,
+        "round":  3,
+        "mode":  "baseline",
+        "ms":  8694.400000095367
+    },
+    {
+        "decodedResourceBytes":  163483370,
+        "round":  3,
+        "mode":  "boot",
+        "ms":  7451.399999856949
+    }
+]

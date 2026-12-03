@@ -1,0 +1,12 @@
+{
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v039",
+  "version": "0.39.0",
+  "source_build": "v038",
+  "changed_files": {
+    "index.html": "e54e73a61350613d367952ca5caaa1c8b529dfdc5ea6dc3628d72e7d446862f0",
+    "combat-shapes-v039.js": "dbd330993962aee599a44ef29bedb37efc2b129e9971b3d41f24a0a7c7e94702",
+    "game-combat-v039.js": "1133495846be66d6eca956a54bb88417f6b46f7f0d82278ebce187515b8a56a2"
+  },
+  "game_art_unchanged": true,
+  "android_built": false
+}

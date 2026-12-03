@@ -1,0 +1,42 @@
+﻿[
+    {
+        "path":  "pc-app/game.js",
+        "identical":  true
+    },
+    {
+        "path":  "pc-app/actors.js",
+        "identical":  true
+    },
+    {
+        "path":  "pc-app/rig.js",
+        "identical":  true
+    },
+    {
+        "path":  "pc-app/world.js",
+        "identical":  true
+    },
+    {
+        "path":  "pc-app/materials.js",
+        "identical":  true
+    },
+    {
+        "path":  "pc-app/particles.js",
+        "identical":  true
+    },
+    {
+        "path":  "pc-app/index.html",
+        "identical":  true
+    },
+    {
+        "path":  "art/v008-feedback/bill-rig-v008.png",
+        "identical":  true
+    },
+    {
+        "path":  "art/v008-feedback/enemy-rig-v008.png",
+        "identical":  true
+    },
+    {
+        "path":  "art/v008-feedback/jungle-backdrop-v008.png",
+        "identical":  true
+    }
+]

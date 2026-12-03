@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "name": "turret7routine3phase0-0-8",
+      "seed": "turret7routine3phase0",
+      "move": 0,
+      "buttons": [
+        1
+      ],
+      "f": 8,
+      "repairs": {
+        "pixels": 512,
+        "repairs": [
+          {
+            "id": 79,
+            "x": 222,
+            "y": 144,
+            "height": 16,
+            "donor": {
+              "x": 2048,
+              "y": 144
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mutation": 0,
+  "glErrors": 0,
+  "frames": 3990,
+  "best": {
+    "seed": "turret7routine3phase0",
+    "move": 0
+  }
+}

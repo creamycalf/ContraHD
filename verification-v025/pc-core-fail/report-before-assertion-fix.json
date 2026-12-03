@@ -1,0 +1,18 @@
+{
+  "mobileEmulation": false,
+  "physicalAndroidTested": false,
+  "fault": "core-fail",
+  "checks": [
+    {
+      "name": "missing core disables start and exposes reload",
+      "passed": true
+    },
+    {
+      "name": "missing core clearly reported beside Start",
+      "passed": false
+    }
+  ],
+  "errors": [],
+  "passed": false,
+  "failure": "Error: missing core clearly reported beside Start\n    at check (E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\tools\\test-v025-recovery.cjs:8:86)\n    at E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\tools\\test-v025-recovery.cjs:29:3"
+}

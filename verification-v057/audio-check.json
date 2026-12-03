@@ -1,0 +1,473 @@
+{
+  "passed": true,
+  "notesAndDrumEventsByteIdentical": true,
+  "tempoAndLoopParametersUnchanged": true,
+  "listeningApproved": false,
+  "actualReamping": false,
+  "rows": [
+    {
+      "stage": 1,
+      "duration": 54.583333333333336,
+      "peak": 0.8292790651321411,
+      "nonfinite": 0,
+      "loopJump": 0.007091878913342953,
+      "normalizationRecovered": 0.5961494696385274,
+      "reconstructionRelativeError": 0.00018781669874987422,
+      "recoveredDrumStemPeakSamples": 215,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.07853634395281361,
+          "afterRMS": 0.06383673699280674,
+          "highBandChangeDB": -10.370349797480385,
+          "sourceSHA256": "be43b957ab5868b30efc09e83d5a2ac555b0ca580c8794e0df127c4cb3c817c6"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.02319658787316366,
+          "afterRMS": 0.018854894494189506,
+          "highBandChangeDB": -9.873650129219898,
+          "sourceSHA256": "2b44723245284a6c1211b16a4499ba1caf23e144566be073b76e516670b5ad77"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.06888528379599067,
+          "afterRMS": 0.048767046269476554,
+          "highBandChangeDB": -13.121366520954915,
+          "sourceSHA256": "9860f99957cd058da31b185e7d78993bb7f1c2273e7801de2526569ac0a74c39"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.068933707177488,
+          "afterRMS": 0.04880132739827321,
+          "highBandChangeDB": -11.82299800346895,
+          "sourceSHA256": "aaa7964d5591a97eab3a2b30a4b4870d4c80296751c9c15a05837cbdccaeece0"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.07061800007258166,
+          "afterRMS": 0.07061800007258166,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "53ce8ebba7b8c2ca54fec8e4df12f241e4035fbc591cb0e4e8c4501e50ee73d1"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.14498786184737472,
+          "afterRMS": 0.1683959511663085,
+          "highBandChangeDB": 1.3000000000000012,
+          "sourceSHA256": "8c6cb31c40469d2ae264f91cb6b8788d7452d85466a07ee7aceaec3f6e7ead5b"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "duration": 49.2,
+      "peak": 0.8197202682495117,
+      "nonfinite": 0,
+      "loopJump": 0.0016221581026911736,
+      "normalizationRecovered": 0.6694782426031352,
+      "reconstructionRelativeError": 0.0001799820079264692,
+      "recoveredDrumStemPeakSamples": 211,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.05475594312874151,
+          "afterRMS": 0.04450730151638702,
+          "highBandChangeDB": -10.47719101535488,
+          "sourceSHA256": "85ef90327c8bc2ba06c57d12ea57e7a864ef337f855665dcde63c6dac0b7a5ac"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.07254750678770204,
+          "afterRMS": 0.05896882738866634,
+          "highBandChangeDB": -9.936095035951118,
+          "sourceSHA256": "8ae47da0e8ec7706d74702b23a6b16eae129d4a64aa9cd607a4337254e5551f6"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.050405205567822416,
+          "afterRMS": 0.035684152792755754,
+          "highBandChangeDB": -12.74865044452004,
+          "sourceSHA256": "c5b54f2d887070f86405e638bbf5bcd47a3159790a7e93e34915fffde30aea2b"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05040121786331084,
+          "afterRMS": 0.03568132971415741,
+          "highBandChangeDB": -11.277337502633554,
+          "sourceSHA256": "ae9dfe9e78a91c65a3c5d2a6a41c4c5013e1d177024466d4bf6f610040946bb0"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.0706924655663427,
+          "afterRMS": 0.0706924655663427,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "a9b02681f531727dd08f2d524e182103c14689a72d021940c54473d9bce4e323"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.14498783514599392,
+          "afterRMS": 0.1683959201540268,
+          "highBandChangeDB": 1.3000000000000012,
+          "sourceSHA256": "50283b7079fe3f67480ee94fc9cebf2e35ce1d39728b31626895a58a706b29fa"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "duration": 41.083333333333336,
+      "peak": 0.8206697106361389,
+      "nonfinite": 0,
+      "loopJump": 0.0025021240580826998,
+      "normalizationRecovered": 0.6632757141635045,
+      "reconstructionRelativeError": 0.00018795983943652682,
+      "recoveredDrumStemPeakSamples": 195,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.05856498751249842,
+          "afterRMS": 0.04760340902892811,
+          "highBandChangeDB": -10.43676749236634,
+          "sourceSHA256": "83d619658e6960f122f29089fbba1c3412d30f6a8e64a9e61c604a3ff521f0b3"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.06973789297857959,
+          "afterRMS": 0.056685087545975565,
+          "highBandChangeDB": -9.462476278698462,
+          "sourceSHA256": "741d63b51146b76df7f581afa02e6030dfb82ac12a515e8791fff3a57c461b80"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05029372604437197,
+          "afterRMS": 0.035605231334083866,
+          "highBandChangeDB": -12.725646209768698,
+          "sourceSHA256": "d7770ebbcf443a4b2e054271459730eeab593df3f97ab490476699a9bd69aed0"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05031743904574801,
+          "afterRMS": 0.03562201885344312,
+          "highBandChangeDB": -10.89629217119027,
+          "sourceSHA256": "4e6debe84a1857d76666445c791f154a1b024696d843d59035c1dd8f5d0b090a"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.0708332832070932,
+          "afterRMS": 0.0708332832070932,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "ba89e80f9adef2f4a9cd713a772557920986981c073eafd2cd1f6ed1310f7407"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.14498784799802997,
+          "afterRMS": 0.16839593508100623,
+          "highBandChangeDB": 1.2999999999999998,
+          "sourceSHA256": "1cba1436affe0068e3cd40543b90ab94116e05594a8c1431ce3403dfb50c04a3"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "duration": 49.2,
+      "peak": 0.8197202682495117,
+      "nonfinite": 0,
+      "loopJump": 0.0016221581026911736,
+      "normalizationRecovered": 0.6694782426031352,
+      "reconstructionRelativeError": 0.0001799820079264692,
+      "recoveredDrumStemPeakSamples": 211,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.05475594312874151,
+          "afterRMS": 0.04450730151638702,
+          "highBandChangeDB": -10.47719101535488,
+          "sourceSHA256": "85ef90327c8bc2ba06c57d12ea57e7a864ef337f855665dcde63c6dac0b7a5ac"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.07254750678770204,
+          "afterRMS": 0.05896882738866634,
+          "highBandChangeDB": -9.936095035951118,
+          "sourceSHA256": "8ae47da0e8ec7706d74702b23a6b16eae129d4a64aa9cd607a4337254e5551f6"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.050405205567822416,
+          "afterRMS": 0.035684152792755754,
+          "highBandChangeDB": -12.74865044452004,
+          "sourceSHA256": "c5b54f2d887070f86405e638bbf5bcd47a3159790a7e93e34915fffde30aea2b"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05040121786331084,
+          "afterRMS": 0.03568132971415741,
+          "highBandChangeDB": -11.277337502633554,
+          "sourceSHA256": "ae9dfe9e78a91c65a3c5d2a6a41c4c5013e1d177024466d4bf6f610040946bb0"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.0706924655663427,
+          "afterRMS": 0.0706924655663427,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "a9b02681f531727dd08f2d524e182103c14689a72d021940c54473d9bce4e323"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.14498783514599392,
+          "afterRMS": 0.1683959201540268,
+          "highBandChangeDB": 1.3000000000000012,
+          "sourceSHA256": "50283b7079fe3f67480ee94fc9cebf2e35ce1d39728b31626895a58a706b29fa"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "duration": 36.083333333333336,
+      "peak": 0.8272678256034851,
+      "nonfinite": 0,
+      "loopJump": 0.003400640096515417,
+      "normalizationRecovered": 0.6516476282659516,
+      "reconstructionRelativeError": 0.00018189130003224007,
+      "recoveredDrumStemPeakSamples": 134,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.06330398110460049,
+          "afterRMS": 0.0514554076364948,
+          "highBandChangeDB": -9.747310443342691,
+          "sourceSHA256": "8a10a70be414f1e2093a2f37bd0b6f5226f08b37f08180348327b561fd1676e2"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.06566296617423859,
+          "afterRMS": 0.05337286268827214,
+          "highBandChangeDB": -9.552482005272228,
+          "sourceSHA256": "44f4a830b7b47e4e5a5a8947247a08d8b35c3adcd0082c18c68ace4b0a562e38"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05052039533081247,
+          "afterRMS": 0.035765700899868774,
+          "highBandChangeDB": -12.896634860800688,
+          "sourceSHA256": "0416e78f59c68e8130278a6902c9b9a6adfee23a53793155e38e42916dab1c1d"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.0505638322861377,
+          "afterRMS": 0.03579645190927775,
+          "highBandChangeDB": -11.345139489535716,
+          "sourceSHA256": "c6037ac3f1be84e667b93059161397805b80f1047285c418bae646d63102b3d8"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.07093535295430603,
+          "afterRMS": 0.07093535295430603,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "90d28e605b9a847850ab9d43c0e93f94d2975d640b75fc85e7f850429370d112"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.1449878215045847,
+          "afterRMS": 0.16839590431023096,
+          "highBandChangeDB": 1.3000000000000007,
+          "sourceSHA256": "fc91a22a6f1dde77fc052929e0de75c9062e2e3d798a6676bd7d000ba78be662"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "duration": 25.783333333333335,
+      "peak": 0.8256667256355286,
+      "nonfinite": 0,
+      "loopJump": 0.0010452010901644826,
+      "normalizationRecovered": 0.6445620554360835,
+      "reconstructionRelativeError": 0.00017686911308418982,
+      "recoveredDrumStemPeakSamples": 97,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.0619804500076322,
+          "afterRMS": 0.050379601171786824,
+          "highBandChangeDB": -10.617073975280702,
+          "sourceSHA256": "cf3fa06a8ff43c717d01a117174d2d6270fafed353aecc59065393b176558daf"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.06758796370468817,
+          "afterRMS": 0.05493755942456209,
+          "highBandChangeDB": -10.153747015711375,
+          "sourceSHA256": "c25fd308fa456d14f25bd628be8e4c017e3a4a8a4596e7daec269eb0d93a7e95"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.0507334102624108,
+          "afterRMS": 0.035916503922704686,
+          "highBandChangeDB": -13.072282591109111,
+          "sourceSHA256": "60c68856128a75855d52619416c09c560a0288e6282d4cef3851c504f9e4e3fa"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05078261699167668,
+          "afterRMS": 0.035951339619251794,
+          "highBandChangeDB": -11.77451872181345,
+          "sourceSHA256": "f84ba27d06fff6e581fd9b780d8d366c479cab8d0637850c3b94908c142788e1"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.0713311531159347,
+          "afterRMS": 0.0713311531159347,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "f1560e53936ba6c20a044c500dd709a9e32ff00e9699e98cab5b826eef041eb9"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.1449878801409649,
+          "afterRMS": 0.16839597241337345,
+          "highBandChangeDB": 1.3000000000000007,
+          "sourceSHA256": "cfad23ca626a01c9b92d2b7270f1bbc004811b1a7254b2da1cab05bfbc93a160"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "duration": 54.583333333333336,
+      "peak": 0.8309741616249084,
+      "nonfinite": 0,
+      "loopJump": 0.0014613892417401075,
+      "normalizationRecovered": 0.6111724731157474,
+      "reconstructionRelativeError": 0.00018789387727707695,
+      "recoveredDrumStemPeakSamples": 215,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.055571026112814934,
+          "afterRMS": 0.045169825839048,
+          "highBandChangeDB": -10.38179835087515,
+          "sourceSHA256": "6da40a02aa685752b926bbc171a68163f207da7a033ccb3afc29f20d10c1e401"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.07180488086685297,
+          "afterRMS": 0.05836519837810575,
+          "highBandChangeDB": -9.900731051712818,
+          "sourceSHA256": "b1d23d1ee16d9b3b1caa73c1108906ebc27624c2c61ad549207c25c1458ed991"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.050222470318066675,
+          "afterRMS": 0.0355547861430328,
+          "highBandChangeDB": -12.873576981553725,
+          "sourceSHA256": "d27e5d8851dec54a3c00197b90641ea93e7881a89b868fdb9db11a7720f6578c"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05026104713452214,
+          "afterRMS": 0.0355820964376174,
+          "highBandChangeDB": -11.33823740906083,
+          "sourceSHA256": "286d1d7707d5e34f041c27d56e589a5aad5712a2b20b671558669703b175bfd8"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.07061800007258166,
+          "afterRMS": 0.07061800007258166,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "53ce8ebba7b8c2ca54fec8e4df12f241e4035fbc591cb0e4e8c4501e50ee73d1"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.1449878506262842,
+          "afterRMS": 0.1683959381335884,
+          "highBandChangeDB": 1.3000000000000007,
+          "sourceSHA256": "8c6cb31c40469d2ae264f91cb6b8788d7452d85466a07ee7aceaec3f6e7ead5b"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "duration": 33.483333333333334,
+      "peak": 0.8250707387924194,
+      "nonfinite": 0,
+      "loopJump": 0.0007658106624148786,
+      "normalizationRecovered": 0.6003276087950247,
+      "reconstructionRelativeError": 0.00018028509879373434,
+      "recoveredDrumStemPeakSamples": 477,
+      "stemChanges": {
+        "lead": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.05765166683394885,
+          "afterRMS": 0.04686103411035933,
+          "highBandChangeDB": -10.477819646213435,
+          "sourceSHA256": "a783a274f9ab26236910fb99bb084b1a749759fe2925d269475ee5dfea280a63"
+        },
+        "harmony": {
+          "gainDB": -1.8,
+          "beforeRMS": 0.07081253923654621,
+          "afterRMS": 0.05755859281853239,
+          "highBandChangeDB": -10.293189005481832,
+          "sourceSHA256": "76e5937d7fa8d5d950fb55e09a5e63de5a2b7fba83aa379c848ece0a5b8dda74"
+        },
+        "rhythm-0": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05052358359658973,
+          "afterRMS": 0.03576795801918528,
+          "highBandChangeDB": -12.879065605722941,
+          "sourceSHA256": "78aed4b0927d965d9e61fc0a8948a38caecbfec8ff02198093d1cabe25752b9a"
+        },
+        "rhythm-1": {
+          "gainDB": -3.0,
+          "beforeRMS": 0.05058698798872739,
+          "afterRMS": 0.03581284489131058,
+          "highBandChangeDB": -11.559196685849809,
+          "sourceSHA256": "6eed7b1befc1b4b0b22cdc3d6724c666f2cf5833e5608f7c228a60702a0137ea"
+        },
+        "bass": {
+          "gainDB": 0,
+          "beforeRMS": 0.07101406171977552,
+          "afterRMS": 0.07101406171977552,
+          "highBandChangeDB": 0.0,
+          "sourceSHA256": "9dc2b0620c0ff4c7933beffdd9302186202d18a61f57e47b808b8ea2f54413c4"
+        },
+        "drums": {
+          "gainDB": 1.3,
+          "beforeRMS": 0.14498827686366786,
+          "afterRMS": 0.1683964331864069,
+          "highBandChangeDB": 1.3000000000000012,
+          "sourceSHA256": "f9ed52d7da98821897e298bc42dbb5718776c09661781e9fcc14a10486c7cbad"
+        }
+      },
+      "foldedTail": "existing shared release bus retained at -0.5dB",
+      "drumToMelodyChangeDB": 3.1,
+      "drumToRhythmChangeDB": 4.3,
+      "passed": true
+    }
+  ]
+}

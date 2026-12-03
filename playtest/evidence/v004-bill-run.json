@@ -1,0 +1,28 @@
+{
+  "frame": 885,
+  "skin": "bill",
+  "hd": true,
+  "stageEnabled": true,
+  "scrollX": 0,
+  "environment": {
+    "enabled": true,
+    "time": 4.269100000000003,
+    "version": "v004"
+  },
+  "player": {
+    "x": 69,
+    "y": 84,
+    "w": 18,
+    "h": 34
+  },
+  "pose": "\u8dd1\u6b65",
+  "stats": {
+    "frames": 885,
+    "drawn": 40,
+    "poses": {
+      "\u5f85\u673a": 10,
+      "\u8dd1\u6b65": 30
+    },
+    "missing": 0
+  }
+}

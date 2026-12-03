@@ -1,0 +1,11 @@
+{
+  "mode": "built-in image_gen reference-based edit",
+  "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-ee123675-cb31-4e45-ab18-07f660dab0cf.png",
+  "selected": "stage1-clear-portrait.png",
+  "dimensions": [
+    2076,
+    757
+  ],
+  "sha256": "df48778446212bcb6f439a7827296d49b63248cdbeda2cc69873db53f078252c",
+  "review": "Five source-aligned portrait states. Body is locked to column zero at runtime; only original changing hand rectangles read the other columns. The reference upper fragments remain at their native positions."
+}

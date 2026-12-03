@@ -1,0 +1,28 @@
+{
+  "nativeRulesChanged": false,
+  "nativeMaskUnchanged": true,
+  "atlasScale": 4,
+  "sourceRockPixels": [
+    1254,
+    1254
+  ],
+  "oldRockStripHeight": 37,
+  "outputs": [
+    {
+      "file": "stage-5-native-clean.webp",
+      "size": [
+        4096,
+        5760
+      ]
+    },
+    {
+      "file": "stage-5-native-far.webp",
+      "size": [
+        4096,
+        5760
+      ]
+    }
+  ],
+  "outsideIcePixelsChanged": 0,
+  "materialsSHA256": "a8dfa90ae8323f9ca54a34def38d03d00e9dc77edded835e7bea0f6328ce9ea0"
+}

@@ -1,0 +1,27 @@
+{
+  "frame": 1066,
+  "skin": "lance",
+  "hd": true,
+  "stageEnabled": false,
+  "scrollX": 0,
+  "player": {
+    "x": 73,
+    "y": 83,
+    "w": 14,
+    "h": 35
+  },
+  "pose": "\u7ad9\u7acb\u5411\u4e0a",
+  "stats": {
+    "frames": 1066,
+    "drawn": 221,
+    "poses": {
+      "\u5f85\u673a": 27,
+      "\u8dd1\u6b65": 60,
+      "\u7ad9\u7acb\u5c04\u51fb": 32,
+      "\u7ad9\u7acb\u5411\u4e0a": 28,
+      "\u5367\u5012": 15,
+      "\u56e2\u8eab\u8df3\u8dc3": 59
+    },
+    "missing": 0
+  }
+}

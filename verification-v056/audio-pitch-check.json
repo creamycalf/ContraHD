@@ -1,0 +1,3257 @@
+{
+  "stage1ByteIdentical": true,
+  "rows": [
+    {
+      "stage": 2,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "actualPitchMeasurements": [
+        {
+          "channel": 0,
+          "beginFrame": 5,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.0055434866005806
+        },
+        {
+          "channel": 0,
+          "beginFrame": 17,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.535639301087041,
+          "processedCents": 6.1118675266827776
+        },
+        {
+          "channel": 0,
+          "beginFrame": 35,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.740614365279985
+        },
+        {
+          "channel": 0,
+          "beginFrame": 53,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.214295050162192,
+          "processedCents": 4.879063704291502
+        },
+        {
+          "channel": 0,
+          "beginFrame": 89,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.367815438821112,
+          "processedCents": 4.9955696915556445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 101,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.005694602076258
+        },
+        {
+          "channel": 0,
+          "beginFrame": 113,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.535639301087041,
+          "processedCents": 6.1118675266827776
+        },
+        {
+          "channel": 0,
+          "beginFrame": 131,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.740614365279985
+        },
+        {
+          "channel": 0,
+          "beginFrame": 149,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.214295050162192,
+          "processedCents": 4.879063704291502
+        },
+        {
+          "channel": 0,
+          "beginFrame": 185,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.367815438821112,
+          "processedCents": 4.9955696915556445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 197,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.005694602076258
+        },
+        {
+          "channel": 0,
+          "beginFrame": 209,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.535639301087041,
+          "processedCents": 6.1118675266827776
+        },
+        {
+          "channel": 0,
+          "beginFrame": 227,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.740614365279985
+        },
+        {
+          "channel": 0,
+          "beginFrame": 245,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.214295050162192,
+          "processedCents": 4.879063704291502
+        },
+        {
+          "channel": 0,
+          "beginFrame": 281,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.367815438821112,
+          "processedCents": 4.9955696915556445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 293,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.005694602076258
+        },
+        {
+          "channel": 0,
+          "beginFrame": 305,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.9276403010382883,
+          "processedCents": 2.6925629908636504
+        },
+        {
+          "channel": 0,
+          "beginFrame": 323,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.223858513409904,
+          "processedCents": -2.541604023943392
+        },
+        {
+          "channel": 0,
+          "beginFrame": 341,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 4.792413242850019,
+          "processedCents": 3.867107702780778
+        },
+        {
+          "channel": 0,
+          "beginFrame": 377,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.7405115053251303
+        },
+        {
+          "channel": 0,
+          "beginFrame": 389,
+          "expectedHz": 369.177599009901,
+          "dryCents": 4.206648931813088,
+          "processedCents": 3.996961370001325
+        },
+        {
+          "channel": 0,
+          "beginFrame": 401,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.434929521935848,
+          "processedCents": 6.828424048447114
+        },
+        {
+          "channel": 0,
+          "beginFrame": 419,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.223858513409904,
+          "processedCents": -2.5414489238226445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 437,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 4.804279363050766,
+          "processedCents": 4.026569726633586
+        },
+        {
+          "channel": 0,
+          "beginFrame": 473,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.7405115053251303
+        },
+        {
+          "channel": 0,
+          "beginFrame": 485,
+          "expectedHz": 369.177599009901,
+          "dryCents": 4.206648931813088,
+          "processedCents": 3.996961370001325
+        },
+        {
+          "channel": 0,
+          "beginFrame": 497,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.434929521935848,
+          "processedCents": 6.828424048447114
+        },
+        {
+          "channel": 0,
+          "beginFrame": 515,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.223858513409904,
+          "processedCents": -2.5414489238226445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 533,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 4.804279363050766,
+          "processedCents": 4.026569726633586
+        },
+        {
+          "channel": 0,
+          "beginFrame": 569,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.7405115053251303
+        },
+        {
+          "channel": 0,
+          "beginFrame": 581,
+          "expectedHz": 369.177599009901,
+          "dryCents": 4.206648931813088,
+          "processedCents": 3.996961370001325
+        },
+        {
+          "channel": 0,
+          "beginFrame": 593,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.434929521935848,
+          "processedCents": 6.828424048447114
+        },
+        {
+          "channel": 1,
+          "beginFrame": 5,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.499909533918124
+        },
+        {
+          "channel": 1,
+          "beginFrame": 17,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.5003265312321334,
+          "processedCents": -0.47832143731306564
+        },
+        {
+          "channel": 1,
+          "beginFrame": 35,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07296121741576383
+        },
+        {
+          "channel": 1,
+          "beginFrame": 53,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.3246485897282105,
+          "processedCents": -2.2672756245520573
+        },
+        {
+          "channel": 1,
+          "beginFrame": 89,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.364363283573699,
+          "processedCents": 6.81400517135797
+        },
+        {
+          "channel": 1,
+          "beginFrame": 101,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.5000688294999907
+        },
+        {
+          "channel": 1,
+          "beginFrame": 113,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.5003265312321334,
+          "processedCents": -0.47832143731306564
+        },
+        {
+          "channel": 1,
+          "beginFrame": 131,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07296121741576383
+        },
+        {
+          "channel": 1,
+          "beginFrame": 149,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.3246485897282105,
+          "processedCents": -2.2672756245520573
+        },
+        {
+          "channel": 1,
+          "beginFrame": 185,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.364363283573699,
+          "processedCents": 6.81400517135797
+        },
+        {
+          "channel": 1,
+          "beginFrame": 197,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.5000688294999907
+        },
+        {
+          "channel": 1,
+          "beginFrame": 209,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.5003265312321334,
+          "processedCents": -0.47832143731306564
+        },
+        {
+          "channel": 1,
+          "beginFrame": 227,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07296121741576383
+        },
+        {
+          "channel": 1,
+          "beginFrame": 245,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.3246485897282105,
+          "processedCents": -2.2672756245520573
+        },
+        {
+          "channel": 1,
+          "beginFrame": 281,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.364363283573699,
+          "processedCents": 6.81400517135797
+        },
+        {
+          "channel": 1,
+          "beginFrame": 293,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.5000688294999907
+        },
+        {
+          "channel": 1,
+          "beginFrame": 305,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3944763488339618,
+          "processedCents": -1.0491091697782222
+        },
+        {
+          "channel": 1,
+          "beginFrame": 323,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.3494957373385035,
+          "processedCents": 0.3305287121118428
+        },
+        {
+          "channel": 1,
+          "beginFrame": 341,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.4460895053287797,
+          "processedCents": 1.184394429195386
+        },
+        {
+          "channel": 1,
+          "beginFrame": 377,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07295818763566933
+        },
+        {
+          "channel": 1,
+          "beginFrame": 389,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.296052639602218,
+          "processedCents": -2.537352369942768
+        },
+        {
+          "channel": 1,
+          "beginFrame": 401,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.464623052482179,
+          "processedCents": 0.8647711959373198
+        },
+        {
+          "channel": 1,
+          "beginFrame": 419,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.1217017280334862,
+          "processedCents": 0.37889587597050706
+        },
+        {
+          "channel": 1,
+          "beginFrame": 437,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 2.8541830147422216,
+          "processedCents": 0.14385268013975586
+        },
+        {
+          "channel": 1,
+          "beginFrame": 473,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07295818763566933
+        },
+        {
+          "channel": 1,
+          "beginFrame": 485,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.296052639602218,
+          "processedCents": -2.537352369942768
+        },
+        {
+          "channel": 1,
+          "beginFrame": 497,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.464623052482179,
+          "processedCents": 0.8647711959373198
+        },
+        {
+          "channel": 1,
+          "beginFrame": 515,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.1217017280334862,
+          "processedCents": 0.37889587597050706
+        },
+        {
+          "channel": 1,
+          "beginFrame": 533,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 2.8541830147422216,
+          "processedCents": 0.14385268013975586
+        },
+        {
+          "channel": 1,
+          "beginFrame": 569,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07295818763566933
+        },
+        {
+          "channel": 1,
+          "beginFrame": 581,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.296052639602218,
+          "processedCents": -2.537352369942768
+        },
+        {
+          "channel": 1,
+          "beginFrame": 593,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.464623052482179,
+          "processedCents": 0.8647711959373198
+        }
+      ],
+      "medianDryPitchErrorCents": 3.853859123850505,
+      "medianProcessedPitchErrorCents": 3.005694602076258,
+      "originalReferenceAlignment": {
+        "offset": 0,
+        "matches": 236,
+        "compared": 236
+      },
+      "voiceBalanceDB": 2.443507785983324,
+      "nativeVoiceBalanceDB": 2.443507785983324,
+      "peak": 0.8170310258865356,
+      "duration": 49.2,
+      "loopBoundaryJump": 0.0016341647133231163,
+      "nonfinite": 0,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "actualPitchMeasurements": [
+        {
+          "channel": 0,
+          "beginFrame": 2,
+          "expectedHz": 219.7658398821218,
+          "dryCents": 9.192003080237747,
+          "processedCents": 10.096271338064902
+        },
+        {
+          "channel": 0,
+          "beginFrame": 67,
+          "expectedHz": 292.82935209424085,
+          "dryCents": 3.332573871212605,
+          "processedCents": 4.27868209046346
+        },
+        {
+          "channel": 0,
+          "beginFrame": 163,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.678974347714101,
+          "processedCents": 4.809628048209421
+        },
+        {
+          "channel": 0,
+          "beginFrame": 259,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 3.011975155551886,
+          "processedCents": 2.1579464133342934
+        },
+        {
+          "channel": 0,
+          "beginFrame": 355,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.641145916209447,
+          "processedCents": 4.3755681645908036
+        },
+        {
+          "channel": 0,
+          "beginFrame": 547,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.7627408244289424,
+          "processedCents": 4.981837594144542
+        },
+        {
+          "channel": 0,
+          "beginFrame": 577,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.033206369536232,
+          "processedCents": 4.8650825466858185
+        },
+        {
+          "channel": 0,
+          "beginFrame": 595,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.210327348686748,
+          "processedCents": 3.061694173882723
+        },
+        {
+          "channel": 0,
+          "beginFrame": 637,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 8.077291338722778,
+          "processedCents": 16.401441940365117
+        },
+        {
+          "channel": 0,
+          "beginFrame": 679,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 7.749862005737764,
+          "processedCents": 16.19463479811637
+        },
+        {
+          "channel": 0,
+          "beginFrame": 703,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 7.749862005737764,
+          "processedCents": 16.195361805366968
+        },
+        {
+          "channel": 0,
+          "beginFrame": 721,
+          "expectedHz": 97.86597769028872,
+          "dryCents": 7.072637044375537,
+          "processedCents": 23.85799062546205
+        },
+        {
+          "channel": 0,
+          "beginFrame": 739,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 12.664540092938523,
+          "processedCents": 32.24726988868718
+        },
+        {
+          "channel": 0,
+          "beginFrame": 769,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.858659793443118,
+          "processedCents": 3.6384543981108264
+        },
+        {
+          "channel": 0,
+          "beginFrame": 787,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 1.4385070098872292,
+          "processedCents": 1.5287989461734295
+        },
+        {
+          "channel": 0,
+          "beginFrame": 829,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 6.966328297762814,
+          "processedCents": 10.907491848730986
+        },
+        {
+          "channel": 0,
+          "beginFrame": 871,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 8.077291338722778,
+          "processedCents": 16.40055618097025
+        },
+        {
+          "channel": 0,
+          "beginFrame": 895,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 8.077291338722778,
+          "processedCents": 16.40064034408234
+        },
+        {
+          "channel": 0,
+          "beginFrame": 913,
+          "expectedHz": 97.86597769028872,
+          "dryCents": 7.246869244540896,
+          "processedCents": 15.836281548678368
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1013,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.3280006851916752,
+          "processedCents": 0.12139943814823267
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1109,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.5065278203037924,
+          "processedCents": -0.38309924904022113
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1123,
+          "expectedHz": 97.86597769028872,
+          "dryCents": 8.22168898221216,
+          "processedCents": 15.98880007343642
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1207,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 13.638496592022543,
+          "processedCents": 39.68520432969701
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1219,
+          "expectedHz": 97.86597769028872,
+          "dryCents": 7.923247761976001,
+          "processedCents": 22.850933120719258
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1303,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 4.051679245279403,
+          "processedCents": 4.822170499228421
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1315,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 12.664540092938523,
+          "processedCents": 32.24882971705429
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1345,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.858659793443118,
+          "processedCents": 3.6384543981108264
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1363,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 1.4385070098872292,
+          "processedCents": 1.5287989461734295
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1405,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 6.966328297762814,
+          "processedCents": 10.907491848730986
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1447,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 8.077291338722778,
+          "processedCents": 16.40055618097025
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1471,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 8.077291338722778,
+          "processedCents": 16.40064034408234
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1489,
+          "expectedHz": 97.86597769028872,
+          "dryCents": 7.246869244540896,
+          "processedCents": 15.836281548678368
+        },
+        {
+          "channel": 1,
+          "beginFrame": 547,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.1467402471641055,
+          "processedCents": 4.1850235176122546
+        },
+        {
+          "channel": 1,
+          "beginFrame": 577,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.2483196209681156,
+          "processedCents": -1.3948669565980798
+        },
+        {
+          "channel": 1,
+          "beginFrame": 595,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.659344220915745,
+          "processedCents": 7.610889970516807
+        },
+        {
+          "channel": 1,
+          "beginFrame": 637,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.0477961704702488,
+          "processedCents": 0.2047593566728761
+        },
+        {
+          "channel": 1,
+          "beginFrame": 685,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.3519818648385649,
+          "processedCents": 0.3178099035290097
+        },
+        {
+          "channel": 1,
+          "beginFrame": 739,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.1467402471641055,
+          "processedCents": 4.1852028409638775
+        },
+        {
+          "channel": 1,
+          "beginFrame": 769,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.2483196209681156,
+          "processedCents": -1.3948669565980798
+        },
+        {
+          "channel": 1,
+          "beginFrame": 787,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.659344220915745,
+          "processedCents": 7.610889970516807
+        },
+        {
+          "channel": 1,
+          "beginFrame": 829,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.0477961704702488,
+          "processedCents": 0.2047593566728761
+        },
+        {
+          "channel": 1,
+          "beginFrame": 877,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.3519818648385649,
+          "processedCents": 0.3178099035290097
+        },
+        {
+          "channel": 1,
+          "beginFrame": 931,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.4771890888545323,
+          "processedCents": 1.1838554445835334
+        },
+        {
+          "channel": 1,
+          "beginFrame": 955,
+          "expectedHz": 782.2434440559441,
+          "dryCents": 1.3646477069978125,
+          "processedCents": 0.7265961147063443
+        },
+        {
+          "channel": 1,
+          "beginFrame": 979,
+          "expectedHz": 873.91259765625,
+          "dryCents": 0.296449748197658,
+          "processedCents": -0.037025440738745245
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1003,
+          "expectedHz": 981.235197368421,
+          "dryCents": 1.7244839999346706,
+          "processedCents": 1.7339226462511759
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1027,
+          "expectedHz": 782.2434440559441,
+          "dryCents": 2.5364177334186837,
+          "processedCents": 0.710695030483315
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1051,
+          "expectedHz": 873.91259765625,
+          "dryCents": -0.6181427204218736,
+          "processedCents": -0.40853845758931046
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1075,
+          "expectedHz": 981.235197368421,
+          "dryCents": 1.3855493406072885,
+          "processedCents": 1.6242275767829066
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1099,
+          "expectedHz": 1045.4281542056074,
+          "dryCents": 1.4418438322330456,
+          "processedCents": 2.3763941501036245
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1315,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.987314814425488,
+          "processedCents": 3.452567651762326
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1345,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.3487784374823084,
+          "processedCents": -0.016063469290968812
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1363,
+          "expectedHz": 492.77890969162996,
+          "dryCents": -3.1242891106978634,
+          "processedCents": -2.7746150488019574
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1405,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.325237897648018,
+          "processedCents": 0.9037742424371416
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1453,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 2.605444622039539,
+          "processedCents": -0.16982272987893773
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1507,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.987314814425488,
+          "processedCents": 3.4525767210245
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1537,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.3487784374823084,
+          "processedCents": -0.016063469290968812
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1555,
+          "expectedHz": 492.77890969162996,
+          "dryCents": -3.1242891106978634,
+          "processedCents": -2.7746150488019574
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1597,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.325237897648018,
+          "processedCents": 0.9037742424371416
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1645,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 2.605444622039539,
+          "processedCents": -0.16982272987893773
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1699,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 2.599360558312985,
+          "processedCents": 1.0408053721864716
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1723,
+          "expectedHz": 782.2434440559441,
+          "dryCents": 2.5364177334186837,
+          "processedCents": 0.7107246004861146
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1747,
+          "expectedHz": 873.91259765625,
+          "dryCents": -0.6181427204218736,
+          "processedCents": -0.4085384595393119
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1771,
+          "expectedHz": 981.235197368421,
+          "dryCents": 1.3855493406072885,
+          "processedCents": 1.6242275767829066
+        }
+      ],
+      "medianDryPitchErrorCents": 3.5057741094633528,
+      "medianProcessedPitchErrorCents": 3.2571309128225243,
+      "originalReferenceAlignment": {
+        "offset": 0,
+        "matches": 314,
+        "compared": 314
+      },
+      "voiceBalanceDB": 1.516418833058509,
+      "nativeVoiceBalanceDB": 1.516605910419993,
+      "peak": 0.8323041200637817,
+      "duration": 41.083333333333336,
+      "loopBoundaryJump": 0.004299717489629984,
+      "nonfinite": 0,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "actualPitchMeasurements": [
+        {
+          "channel": 0,
+          "beginFrame": 5,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.0055434866005806
+        },
+        {
+          "channel": 0,
+          "beginFrame": 17,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.535639301087041,
+          "processedCents": 6.1118675266827776
+        },
+        {
+          "channel": 0,
+          "beginFrame": 35,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.740614365279985
+        },
+        {
+          "channel": 0,
+          "beginFrame": 53,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.214295050162192,
+          "processedCents": 4.879063704291502
+        },
+        {
+          "channel": 0,
+          "beginFrame": 89,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.367815438821112,
+          "processedCents": 4.9955696915556445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 101,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.005694602076258
+        },
+        {
+          "channel": 0,
+          "beginFrame": 113,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.535639301087041,
+          "processedCents": 6.1118675266827776
+        },
+        {
+          "channel": 0,
+          "beginFrame": 131,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.740614365279985
+        },
+        {
+          "channel": 0,
+          "beginFrame": 149,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.214295050162192,
+          "processedCents": 4.879063704291502
+        },
+        {
+          "channel": 0,
+          "beginFrame": 185,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.367815438821112,
+          "processedCents": 4.9955696915556445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 197,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.005694602076258
+        },
+        {
+          "channel": 0,
+          "beginFrame": 209,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.535639301087041,
+          "processedCents": 6.1118675266827776
+        },
+        {
+          "channel": 0,
+          "beginFrame": 227,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.740614365279985
+        },
+        {
+          "channel": 0,
+          "beginFrame": 245,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.214295050162192,
+          "processedCents": 4.879063704291502
+        },
+        {
+          "channel": 0,
+          "beginFrame": 281,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.367815438821112,
+          "processedCents": 4.9955696915556445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 293,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.555875881213222,
+          "processedCents": 3.005694602076258
+        },
+        {
+          "channel": 0,
+          "beginFrame": 305,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.9276403010382883,
+          "processedCents": 2.6925629908636504
+        },
+        {
+          "channel": 0,
+          "beginFrame": 323,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.223858513409904,
+          "processedCents": -2.541604023943392
+        },
+        {
+          "channel": 0,
+          "beginFrame": 341,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 4.792413242850019,
+          "processedCents": 3.867107702780778
+        },
+        {
+          "channel": 0,
+          "beginFrame": 377,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.7405115053251303
+        },
+        {
+          "channel": 0,
+          "beginFrame": 389,
+          "expectedHz": 369.177599009901,
+          "dryCents": 4.206648931813088,
+          "processedCents": 3.996961370001325
+        },
+        {
+          "channel": 0,
+          "beginFrame": 401,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.434929521935848,
+          "processedCents": 6.828424048447114
+        },
+        {
+          "channel": 0,
+          "beginFrame": 419,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.223858513409904,
+          "processedCents": -2.5414489238226445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 437,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 4.804279363050766,
+          "processedCents": 4.026569726633586
+        },
+        {
+          "channel": 0,
+          "beginFrame": 473,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.7405115053251303
+        },
+        {
+          "channel": 0,
+          "beginFrame": 485,
+          "expectedHz": 369.177599009901,
+          "dryCents": 4.206648931813088,
+          "processedCents": 3.996961370001325
+        },
+        {
+          "channel": 0,
+          "beginFrame": 497,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.434929521935848,
+          "processedCents": 6.828424048447114
+        },
+        {
+          "channel": 0,
+          "beginFrame": 515,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.223858513409904,
+          "processedCents": -2.5414489238226445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 533,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 4.804279363050766,
+          "processedCents": 4.026569726633586
+        },
+        {
+          "channel": 0,
+          "beginFrame": 569,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.910218517827993,
+          "processedCents": 3.7405115053251303
+        },
+        {
+          "channel": 0,
+          "beginFrame": 581,
+          "expectedHz": 369.177599009901,
+          "dryCents": 4.206648931813088,
+          "processedCents": 3.996961370001325
+        },
+        {
+          "channel": 0,
+          "beginFrame": 593,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.434929521935848,
+          "processedCents": 6.828424048447114
+        },
+        {
+          "channel": 1,
+          "beginFrame": 5,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.499909533918124
+        },
+        {
+          "channel": 1,
+          "beginFrame": 17,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.5003265312321334,
+          "processedCents": -0.47832143731306564
+        },
+        {
+          "channel": 1,
+          "beginFrame": 35,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07296121741576383
+        },
+        {
+          "channel": 1,
+          "beginFrame": 53,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.3246485897282105,
+          "processedCents": -2.2672756245520573
+        },
+        {
+          "channel": 1,
+          "beginFrame": 89,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.364363283573699,
+          "processedCents": 6.81400517135797
+        },
+        {
+          "channel": 1,
+          "beginFrame": 101,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.5000688294999907
+        },
+        {
+          "channel": 1,
+          "beginFrame": 113,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.5003265312321334,
+          "processedCents": -0.47832143731306564
+        },
+        {
+          "channel": 1,
+          "beginFrame": 131,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07296121741576383
+        },
+        {
+          "channel": 1,
+          "beginFrame": 149,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.3246485897282105,
+          "processedCents": -2.2672756245520573
+        },
+        {
+          "channel": 1,
+          "beginFrame": 185,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.364363283573699,
+          "processedCents": 6.81400517135797
+        },
+        {
+          "channel": 1,
+          "beginFrame": 197,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.5000688294999907
+        },
+        {
+          "channel": 1,
+          "beginFrame": 209,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.5003265312321334,
+          "processedCents": -0.47832143731306564
+        },
+        {
+          "channel": 1,
+          "beginFrame": 227,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07296121741576383
+        },
+        {
+          "channel": 1,
+          "beginFrame": 245,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.3246485897282105,
+          "processedCents": -2.2672756245520573
+        },
+        {
+          "channel": 1,
+          "beginFrame": 281,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 8.364363283573699,
+          "processedCents": 6.81400517135797
+        },
+        {
+          "channel": 1,
+          "beginFrame": 293,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.797499729873017,
+          "processedCents": 3.5000688294999907
+        },
+        {
+          "channel": 1,
+          "beginFrame": 305,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3944763488339618,
+          "processedCents": -1.0491091697782222
+        },
+        {
+          "channel": 1,
+          "beginFrame": 323,
+          "expectedHz": 658.0047794117647,
+          "dryCents": 1.3494957373385035,
+          "processedCents": 0.3305287121118428
+        },
+        {
+          "channel": 1,
+          "beginFrame": 341,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.4460895053287797,
+          "processedCents": 1.184394429195386
+        },
+        {
+          "channel": 1,
+          "beginFrame": 377,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07295818763566933
+        },
+        {
+          "channel": 1,
+          "beginFrame": 389,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.296052639602218,
+          "processedCents": -2.537352369942768
+        },
+        {
+          "channel": 1,
+          "beginFrame": 401,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.464623052482179,
+          "processedCents": 0.8647711959373198
+        },
+        {
+          "channel": 1,
+          "beginFrame": 419,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.1217017280334862,
+          "processedCents": 0.37889587597050706
+        },
+        {
+          "channel": 1,
+          "beginFrame": 437,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 2.8541830147422216,
+          "processedCents": 0.14385268013975586
+        },
+        {
+          "channel": 1,
+          "beginFrame": 473,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07295818763566933
+        },
+        {
+          "channel": 1,
+          "beginFrame": 485,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.296052639602218,
+          "processedCents": -2.537352369942768
+        },
+        {
+          "channel": 1,
+          "beginFrame": 497,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.464623052482179,
+          "processedCents": 0.8647711959373198
+        },
+        {
+          "channel": 1,
+          "beginFrame": 515,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.1217017280334862,
+          "processedCents": 0.37889587597050706
+        },
+        {
+          "channel": 1,
+          "beginFrame": 533,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 2.8541830147422216,
+          "processedCents": 0.14385268013975586
+        },
+        {
+          "channel": 1,
+          "beginFrame": 569,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3300889643688316,
+          "processedCents": 0.07295818763566933
+        },
+        {
+          "channel": 1,
+          "beginFrame": 581,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.296052639602218,
+          "processedCents": -2.537352369942768
+        },
+        {
+          "channel": 1,
+          "beginFrame": 593,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.464623052482179,
+          "processedCents": 0.8647711959373198
+        }
+      ],
+      "medianDryPitchErrorCents": 3.853859123850505,
+      "medianProcessedPitchErrorCents": 3.005694602076258,
+      "originalReferenceAlignment": {
+        "offset": 0,
+        "matches": 236,
+        "compared": 236
+      },
+      "voiceBalanceDB": 2.443507785983324,
+      "nativeVoiceBalanceDB": 2.443507785983324,
+      "peak": 0.8170310258865356,
+      "duration": 49.2,
+      "loopBoundaryJump": 0.0016341647133231163,
+      "nonfinite": 0,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "actualPitchMeasurements": [
+        {
+          "channel": 0,
+          "beginFrame": 151,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.914081158730119,
+          "processedCents": 5.024473144329867
+        },
+        {
+          "channel": 0,
+          "beginFrame": 193,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.220544682392476,
+          "processedCents": 8.698633900048197
+        },
+        {
+          "channel": 0,
+          "beginFrame": 205,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.0410841600481553,
+          "processedCents": 1.9211074023279706
+        },
+        {
+          "channel": 0,
+          "beginFrame": 217,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.345429109911054,
+          "processedCents": 4.306393261099533
+        },
+        {
+          "channel": 0,
+          "beginFrame": 229,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.116634769706302,
+          "processedCents": 6.912035295816245
+        },
+        {
+          "channel": 0,
+          "beginFrame": 247,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.914081158730119,
+          "processedCents": 5.024473116862027
+        },
+        {
+          "channel": 0,
+          "beginFrame": 289,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.220544682392476,
+          "processedCents": 8.698633900048197
+        },
+        {
+          "channel": 0,
+          "beginFrame": 301,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.0410841600481553,
+          "processedCents": 1.9211074023279706
+        },
+        {
+          "channel": 0,
+          "beginFrame": 313,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.345429109911054,
+          "processedCents": 4.306393261099533
+        },
+        {
+          "channel": 0,
+          "beginFrame": 325,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.116634769706302,
+          "processedCents": 6.912035295816245
+        },
+        {
+          "channel": 0,
+          "beginFrame": 343,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.914081158730119,
+          "processedCents": 5.024473116862027
+        },
+        {
+          "channel": 0,
+          "beginFrame": 385,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.220544682392476,
+          "processedCents": 8.698633900048197
+        },
+        {
+          "channel": 0,
+          "beginFrame": 397,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.0410841600481553,
+          "processedCents": 1.9211074023279706
+        },
+        {
+          "channel": 0,
+          "beginFrame": 409,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.345429109911054,
+          "processedCents": 4.306393261099533
+        },
+        {
+          "channel": 0,
+          "beginFrame": 421,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.116634769706302,
+          "processedCents": 6.912035295816245
+        },
+        {
+          "channel": 0,
+          "beginFrame": 439,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.914081158730119,
+          "processedCents": 5.024473116862027
+        },
+        {
+          "channel": 0,
+          "beginFrame": 481,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.220544682392476,
+          "processedCents": 8.698633900048197
+        },
+        {
+          "channel": 0,
+          "beginFrame": 493,
+          "expectedHz": 329.00238970588236,
+          "dryCents": 3.0410841600481553,
+          "processedCents": 1.9211074023279706
+        },
+        {
+          "channel": 0,
+          "beginFrame": 505,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.345429109911054,
+          "processedCents": 4.306393261099533
+        },
+        {
+          "channel": 0,
+          "beginFrame": 517,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.116634769706302,
+          "processedCents": 6.912035295816245
+        },
+        {
+          "channel": 0,
+          "beginFrame": 535,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 1.3479156557252931,
+          "processedCents": 1.3845536761844888
+        },
+        {
+          "channel": 0,
+          "beginFrame": 577,
+          "expectedHz": 492.77890969162996,
+          "dryCents": -2.5924151523000436,
+          "processedCents": -2.5760900637501494
+        },
+        {
+          "channel": 0,
+          "beginFrame": 589,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 3.929041585836543,
+          "processedCents": 3.0832310714690077
+        },
+        {
+          "channel": 0,
+          "beginFrame": 601,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.707216324168431,
+          "processedCents": 7.953536613099269
+        },
+        {
+          "channel": 0,
+          "beginFrame": 613,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -2.8516192286258337,
+          "processedCents": -2.412003793248784
+        },
+        {
+          "channel": 0,
+          "beginFrame": 631,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 1.3479156557252931,
+          "processedCents": 1.3845536470813227
+        },
+        {
+          "channel": 0,
+          "beginFrame": 673,
+          "expectedHz": 492.77890969162996,
+          "dryCents": -2.5924151523000436,
+          "processedCents": -2.5760900637501494
+        },
+        {
+          "channel": 0,
+          "beginFrame": 685,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 3.929041585836543,
+          "processedCents": 3.0832310714690077
+        },
+        {
+          "channel": 0,
+          "beginFrame": 697,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.707216324168431,
+          "processedCents": 7.953536613099269
+        },
+        {
+          "channel": 0,
+          "beginFrame": 709,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -2.8516192286258337,
+          "processedCents": -2.412003793248784
+        },
+        {
+          "channel": 0,
+          "beginFrame": 727,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 1.3479156557252931,
+          "processedCents": 1.3845536470813227
+        },
+        {
+          "channel": 0,
+          "beginFrame": 769,
+          "expectedHz": 492.77890969162996,
+          "dryCents": -2.5924151523000436,
+          "processedCents": -2.5760900637501494
+        },
+        {
+          "channel": 1,
+          "beginFrame": 151,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.359510495096069,
+          "processedCents": 5.6509235572331145
+        },
+        {
+          "channel": 1,
+          "beginFrame": 193,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.91071237452898,
+          "processedCents": 8.05434954343624
+        },
+        {
+          "channel": 1,
+          "beginFrame": 205,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.433602426411253,
+          "processedCents": 8.547280121653769
+        },
+        {
+          "channel": 1,
+          "beginFrame": 217,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.48809612762053,
+          "processedCents": 5.430998310581428
+        },
+        {
+          "channel": 1,
+          "beginFrame": 229,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.735287445722147,
+          "processedCents": 6.650280971724996
+        },
+        {
+          "channel": 1,
+          "beginFrame": 247,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.359510495096069,
+          "processedCents": 5.650923520503159
+        },
+        {
+          "channel": 1,
+          "beginFrame": 289,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.91071237452898,
+          "processedCents": 8.05434954343624
+        },
+        {
+          "channel": 1,
+          "beginFrame": 301,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.433602426411253,
+          "processedCents": 8.547280121653769
+        },
+        {
+          "channel": 1,
+          "beginFrame": 313,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.48809612762053,
+          "processedCents": 5.430998310581428
+        },
+        {
+          "channel": 1,
+          "beginFrame": 325,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.735287445722147,
+          "processedCents": 6.650280971724996
+        },
+        {
+          "channel": 1,
+          "beginFrame": 343,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.359510495096069,
+          "processedCents": 5.650923520503159
+        },
+        {
+          "channel": 1,
+          "beginFrame": 385,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.91071237452898,
+          "processedCents": 8.05434954343624
+        },
+        {
+          "channel": 1,
+          "beginFrame": 397,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.433602426411253,
+          "processedCents": 8.547280121653769
+        },
+        {
+          "channel": 1,
+          "beginFrame": 409,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.48809612762053,
+          "processedCents": 5.430998310581428
+        },
+        {
+          "channel": 1,
+          "beginFrame": 421,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.735287445722147,
+          "processedCents": 6.650280971724996
+        },
+        {
+          "channel": 1,
+          "beginFrame": 439,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.359510495096069,
+          "processedCents": 5.650923520503159
+        },
+        {
+          "channel": 1,
+          "beginFrame": 481,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 8.91071237452898,
+          "processedCents": 8.05434954343624
+        },
+        {
+          "channel": 1,
+          "beginFrame": 493,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.433602426411253,
+          "processedCents": 8.547280121653769
+        },
+        {
+          "channel": 1,
+          "beginFrame": 505,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.48809612762053,
+          "processedCents": 5.430998310581428
+        },
+        {
+          "channel": 1,
+          "beginFrame": 517,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.735287445722147,
+          "processedCents": 6.650280971724996
+        },
+        {
+          "channel": 1,
+          "beginFrame": 535,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.525222127574332,
+          "processedCents": 4.751652588929352
+        },
+        {
+          "channel": 1,
+          "beginFrame": 577,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.4131614877155394,
+          "processedCents": 0.03130892127634958
+        },
+        {
+          "channel": 1,
+          "beginFrame": 589,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -2.7247975497205323,
+          "processedCents": -2.4365833868100166
+        },
+        {
+          "channel": 1,
+          "beginFrame": 601,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 0.9994279719156681,
+          "processedCents": -1.2306605697385504
+        },
+        {
+          "channel": 1,
+          "beginFrame": 613,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3528531351325046,
+          "processedCents": 0.06971690291050436
+        },
+        {
+          "channel": 1,
+          "beginFrame": 631,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.525222127574332,
+          "processedCents": 4.751652488235891
+        },
+        {
+          "channel": 1,
+          "beginFrame": 673,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.4131614877155394,
+          "processedCents": 0.03130892127634958
+        },
+        {
+          "channel": 1,
+          "beginFrame": 685,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -2.7247975497205323,
+          "processedCents": -2.4365833868100166
+        },
+        {
+          "channel": 1,
+          "beginFrame": 697,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 0.9994279719156681,
+          "processedCents": -1.2306605697385504
+        },
+        {
+          "channel": 1,
+          "beginFrame": 709,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3528531351325046,
+          "processedCents": 0.06971690291050436
+        },
+        {
+          "channel": 1,
+          "beginFrame": 727,
+          "expectedHz": 492.77890969162996,
+          "dryCents": 5.525222127574332,
+          "processedCents": 4.751652488235891
+        },
+        {
+          "channel": 1,
+          "beginFrame": 769,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.4131614877155394,
+          "processedCents": 0.03130892127634958
+        }
+      ],
+      "medianDryPitchErrorCents": 4.220544682392476,
+      "medianProcessedPitchErrorCents": 5.024473116862027,
+      "originalReferenceAlignment": {
+        "offset": 0,
+        "matches": 209,
+        "compared": 209
+      },
+      "voiceBalanceDB": 0.3177027658748904,
+      "nativeVoiceBalanceDB": 0.3177094021532089,
+      "peak": 0.8133083581924438,
+      "duration": 36.083333333333336,
+      "loopBoundaryJump": 0.004980897530913353,
+      "nonfinite": 0,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "actualPitchMeasurements": [
+        {
+          "channel": 0,
+          "beginFrame": 25,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 2.4096585331349725,
+          "processedCents": 2.2867251671648874
+        },
+        {
+          "channel": 0,
+          "beginFrame": 97,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.54503643807048,
+          "processedCents": 3.0902660255878307
+        },
+        {
+          "channel": 0,
+          "beginFrame": 109,
+          "expectedHz": 347.3938276397516,
+          "dryCents": 1.4125997243251467,
+          "processedCents": 1.6492470566491724
+        },
+        {
+          "channel": 0,
+          "beginFrame": 169,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 12.912571075544712,
+          "processedCents": 15.97208295020283
+        },
+        {
+          "channel": 0,
+          "beginFrame": 181,
+          "expectedHz": 276.19953703703703,
+          "dryCents": 6.404491504897933,
+          "processedCents": 7.353584424861364
+        },
+        {
+          "channel": 0,
+          "beginFrame": 241,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 3.889828158270898,
+          "processedCents": 5.031511952807286
+        },
+        {
+          "channel": 0,
+          "beginFrame": 253,
+          "expectedHz": 276.19953703703703,
+          "dryCents": 2.3114875644410215,
+          "processedCents": 2.2561993977213812
+        },
+        {
+          "channel": 0,
+          "beginFrame": 277,
+          "expectedHz": 232.0763744813278,
+          "dryCents": 8.675609919545899,
+          "processedCents": 10.794903270404463
+        },
+        {
+          "channel": 0,
+          "beginFrame": 289,
+          "expectedHz": 195.21956806282722,
+          "dryCents": 8.837256336569899,
+          "processedCents": 12.408719495381074
+        },
+        {
+          "channel": 0,
+          "beginFrame": 313,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 2.4096585331349725,
+          "processedCents": 2.2867510623052696
+        },
+        {
+          "channel": 0,
+          "beginFrame": 385,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.54503643807048,
+          "processedCents": 3.0902660255878307
+        },
+        {
+          "channel": 0,
+          "beginFrame": 397,
+          "expectedHz": 347.3938276397516,
+          "dryCents": 1.4125997243251467,
+          "processedCents": 1.6492470566491724
+        },
+        {
+          "channel": 0,
+          "beginFrame": 457,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 12.912571075544712,
+          "processedCents": 15.97208295020283
+        },
+        {
+          "channel": 0,
+          "beginFrame": 469,
+          "expectedHz": 276.19953703703703,
+          "dryCents": 6.404491504897933,
+          "processedCents": 7.353584424861364
+        },
+        {
+          "channel": 0,
+          "beginFrame": 493,
+          "expectedHz": 412.7705258302583,
+          "dryCents": 4.320087026448567,
+          "processedCents": 4.196906631468168
+        },
+        {
+          "channel": 0,
+          "beginFrame": 505,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.055144724881498,
+          "processedCents": 2.3640467691718547
+        },
+        {
+          "channel": 0,
+          "beginFrame": 529,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 3.5036630494387744,
+          "processedCents": 2.0158248757201647
+        },
+        {
+          "channel": 0,
+          "beginFrame": 541,
+          "expectedHz": 276.19953703703703,
+          "dryCents": 4.635061754220272,
+          "processedCents": 5.473842677612578
+        },
+        {
+          "channel": 0,
+          "beginFrame": 565,
+          "expectedHz": 232.0763744813278,
+          "dryCents": 9.27684868412878,
+          "processedCents": 9.630236277136987
+        },
+        {
+          "channel": 0,
+          "beginFrame": 577,
+          "expectedHz": 195.21956806282722,
+          "dryCents": 10.481874059866216,
+          "processedCents": 17.62200610283271
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1177,
+          "expectedHz": 1364.15625,
+          "dryCents": 1.5851219859421743,
+          "processedCents": 1.1389719696110532
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1321,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 2.4096585331349725,
+          "processedCents": 2.2867251671648874
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1393,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.54503643807048,
+          "processedCents": 3.0902660255878307
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1405,
+          "expectedHz": 347.3938276397516,
+          "dryCents": 1.4125997243251467,
+          "processedCents": 1.6492470566491724
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1465,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 12.912571075544712,
+          "processedCents": 15.97208295020283
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1477,
+          "expectedHz": 276.19953703703703,
+          "dryCents": 6.404491504897933,
+          "processedCents": 7.353584424861364
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1537,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 3.889828158270898,
+          "processedCents": 5.031511952807286
+        },
+        {
+          "channel": 1,
+          "beginFrame": 25,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 1.4610766810470424,
+          "processedCents": 1.5814024664729556
+        },
+        {
+          "channel": 1,
+          "beginFrame": 97,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.247201073920223,
+          "processedCents": -2.5302434812593853
+        },
+        {
+          "channel": 1,
+          "beginFrame": 109,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 4.753081881951479,
+          "processedCents": 4.033165619291716
+        },
+        {
+          "channel": 1,
+          "beginFrame": 169,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.260227897193009,
+          "processedCents": 4.28458351898209
+        },
+        {
+          "channel": 1,
+          "beginFrame": 181,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 3.0027806445096377,
+          "processedCents": 2.0395561507957436
+        },
+        {
+          "channel": 1,
+          "beginFrame": 241,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.13462419295409,
+          "processedCents": 4.962534932162096
+        },
+        {
+          "channel": 1,
+          "beginFrame": 253,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 1.3949504743199352,
+          "processedCents": 1.3197705654946486
+        },
+        {
+          "channel": 1,
+          "beginFrame": 277,
+          "expectedHz": 310.72447916666664,
+          "dryCents": 13.130973779547572,
+          "processedCents": 19.545535696986107
+        },
+        {
+          "channel": 1,
+          "beginFrame": 289,
+          "expectedHz": 261.35703855140184,
+          "dryCents": 6.734853191938001,
+          "processedCents": 7.788661849288764
+        },
+        {
+          "channel": 1,
+          "beginFrame": 313,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 1.4610766810470424,
+          "processedCents": 1.5814751167830476
+        },
+        {
+          "channel": 1,
+          "beginFrame": 385,
+          "expectedHz": 522.7140771028037,
+          "dryCents": -3.247201073920223,
+          "processedCents": -2.5302434812593853
+        },
+        {
+          "channel": 1,
+          "beginFrame": 397,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 4.753081881951479,
+          "processedCents": 4.033165619291716
+        },
+        {
+          "channel": 1,
+          "beginFrame": 457,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.260227897193009,
+          "processedCents": 4.28458351898209
+        },
+        {
+          "channel": 1,
+          "beginFrame": 469,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 3.0027806445096377,
+          "processedCents": 2.0395561507957436
+        },
+        {
+          "channel": 1,
+          "beginFrame": 529,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.13462419295409,
+          "processedCents": 4.962534932162096
+        },
+        {
+          "channel": 1,
+          "beginFrame": 541,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 1.3949504743199352,
+          "processedCents": 1.3197705654946486
+        },
+        {
+          "channel": 1,
+          "beginFrame": 565,
+          "expectedHz": 310.72447916666664,
+          "dryCents": 13.130973779547572,
+          "processedCents": 19.545535696986107
+        },
+        {
+          "channel": 1,
+          "beginFrame": 577,
+          "expectedHz": 261.35703855140184,
+          "dryCents": 6.734853191938001,
+          "processedCents": 7.788661849288764
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1321,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.444303614638806,
+          "processedCents": 3.0260050603363595
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1393,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.50835937975962,
+          "processedCents": 6.117949962380845
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1405,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 3.863195633140817,
+          "processedCents": 4.13609665754159
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1465,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 5.13462419295409,
+          "processedCents": 4.962496773707971
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1477,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 1.3949504743199352,
+          "processedCents": 1.3197705654946486
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1537,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.29426317483921,
+          "processedCents": 5.197638330009239
+        }
+      ],
+      "medianDryPitchErrorCents": 4.260227897193009,
+      "medianProcessedPitchErrorCents": 4.13609665754159,
+      "originalReferenceAlignment": {
+        "offset": 0,
+        "matches": 292,
+        "compared": 292
+      },
+      "voiceBalanceDB": 0.7520848602030281,
+      "nativeVoiceBalanceDB": 0.7521339490509658,
+      "peak": 0.8212985396385193,
+      "duration": 25.783333333333335,
+      "loopBoundaryJump": 0.0019865273497998714,
+      "nonfinite": 0,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "actualPitchMeasurements": [
+        {
+          "channel": 0,
+          "beginFrame": 19,
+          "expectedHz": 232.0763744813278,
+          "dryCents": 8.896820492787091,
+          "processedCents": 11.164412661531768
+        },
+        {
+          "channel": 0,
+          "beginFrame": 49,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 6.567366117568104,
+          "processedCents": 7.686983835443752
+        },
+        {
+          "channel": 0,
+          "beginFrame": 127,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.4940012878160154,
+          "processedCents": 3.0935617139934775
+        },
+        {
+          "channel": 0,
+          "beginFrame": 145,
+          "expectedHz": 462.23476239669424,
+          "dryCents": 3.856511599394785,
+          "processedCents": 4.606328205723442
+        },
+        {
+          "channel": 0,
+          "beginFrame": 241,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 6.567366117568104,
+          "processedCents": 7.686987634947292
+        },
+        {
+          "channel": 0,
+          "beginFrame": 319,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.4940012878160154,
+          "processedCents": 3.0935617139934775
+        },
+        {
+          "channel": 0,
+          "beginFrame": 337,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 12.841094573407561,
+          "processedCents": 15.923583849383222
+        },
+        {
+          "channel": 0,
+          "beginFrame": 433,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 6.567366117568104,
+          "processedCents": 7.686949136219016
+        },
+        {
+          "channel": 0,
+          "beginFrame": 511,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.4940012878160154,
+          "processedCents": 3.0935617139934775
+        },
+        {
+          "channel": 0,
+          "beginFrame": 529,
+          "expectedHz": 462.23476239669424,
+          "dryCents": 3.856511599394785,
+          "processedCents": 4.606328205723442
+        },
+        {
+          "channel": 0,
+          "beginFrame": 625,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 6.567366117568104,
+          "processedCents": 7.686987634947292
+        },
+        {
+          "channel": 0,
+          "beginFrame": 703,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.4940012878160154,
+          "processedCents": 3.0935617139934775
+        },
+        {
+          "channel": 0,
+          "beginFrame": 721,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 12.841094573407561,
+          "processedCents": 15.923583849383222
+        },
+        {
+          "channel": 0,
+          "beginFrame": 991,
+          "expectedHz": 520.2828488372093,
+          "dryCents": 5.249343050287955,
+          "processedCents": 3.8424548382644415
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1153,
+          "expectedHz": 520.2828488372093,
+          "dryCents": 8.533292388258264,
+          "processedCents": 6.13984522334832
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1177,
+          "expectedHz": 690.4988425925926,
+          "dryCents": 1.3658879805060262,
+          "processedCents": 1.021609808602538
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1297,
+          "expectedHz": 195.21956806282722,
+          "dryCents": 8.767444571417736,
+          "processedCents": 12.447176919217167
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1405,
+          "expectedHz": 130.52603558926486,
+          "dryCents": 8.475185616303394,
+          "processedCents": 18.572035719768277
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1423,
+          "expectedHz": 146.41467604712042,
+          "dryCents": 8.952057021567697,
+          "processedCents": 23.88660103513758
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1441,
+          "expectedHz": 155.14675797503466,
+          "dryCents": 14.622094282025815,
+          "processedCents": 16.378401014595774
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1471,
+          "expectedHz": 195.21956806282722,
+          "dryCents": 10.507308857789344,
+          "processedCents": 17.862022141753435
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1504,
+          "expectedHz": 174.23802570093457,
+          "dryCents": 10.251129899029575,
+          "processedCents": 15.654590884745472
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1552,
+          "expectedHz": 232.0763744813278,
+          "dryCents": 7.492646749173656,
+          "processedCents": 8.949155357067257
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1600,
+          "expectedHz": 309.86374653739614,
+          "dryCents": 4.139322962157534,
+          "processedCents": 1.6597236560462556
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1648,
+          "expectedHz": 462.23476239669424,
+          "dryCents": 4.326698247065961,
+          "processedCents": 5.827220865686452
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1699,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 4.659474618021343,
+          "processedCents": 6.133367140794939
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1729,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 2.9819154013510354,
+          "processedCents": 2.3020141664858986
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1759,
+          "expectedHz": 436.956298828125,
+          "dryCents": 4.848903723277402,
+          "processedCents": 3.9562506108047124
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1795,
+          "expectedHz": 260.74781468531467,
+          "dryCents": 2.4094759908303427,
+          "processedCents": 2.010774905000218
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1825,
+          "expectedHz": 389.75892857142856,
+          "dryCents": 3.5450596307991566,
+          "processedCents": 3.060847894981335
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1855,
+          "expectedHz": 520.2828488372093,
+          "dryCents": 8.544671111054926,
+          "processedCents": 6.110302858132755
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1873,
+          "expectedHz": 174.23802570093457,
+          "dryCents": 10.540443252761335,
+          "processedCents": 14.333290928671088
+        },
+        {
+          "channel": 1,
+          "beginFrame": 49,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.653114767202138,
+          "processedCents": 2.964952786848016
+        },
+        {
+          "channel": 1,
+          "beginFrame": 127,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 5.252033369686233,
+          "processedCents": 4.041020636509921
+        },
+        {
+          "channel": 1,
+          "beginFrame": 145,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 2.9709221966011925,
+          "processedCents": 0.04837345154762775
+        },
+        {
+          "channel": 1,
+          "beginFrame": 241,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.653114767202138,
+          "processedCents": 2.9648510410836164
+        },
+        {
+          "channel": 1,
+          "beginFrame": 319,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 5.252033369686233,
+          "processedCents": 4.041020636509921
+        },
+        {
+          "channel": 1,
+          "beginFrame": 337,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.376168273332434,
+          "processedCents": 4.259217685278901
+        },
+        {
+          "channel": 1,
+          "beginFrame": 433,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.653114767202138,
+          "processedCents": 2.964975517384049
+        },
+        {
+          "channel": 1,
+          "beginFrame": 511,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 5.252033369686233,
+          "processedCents": 4.041020636509921
+        },
+        {
+          "channel": 1,
+          "beginFrame": 529,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 2.9709221966011925,
+          "processedCents": 0.04837345154762775
+        },
+        {
+          "channel": 1,
+          "beginFrame": 625,
+          "expectedHz": 348.47605140186914,
+          "dryCents": 4.653114767202138,
+          "processedCents": 2.9648510410836164
+        },
+        {
+          "channel": 1,
+          "beginFrame": 703,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 5.252033369686233,
+          "processedCents": 4.041020636509921
+        },
+        {
+          "channel": 1,
+          "beginFrame": 721,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.376168273332434,
+          "processedCents": 4.259217685278901
+        },
+        {
+          "channel": 1,
+          "beginFrame": 829,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 8.466285334372355,
+          "processedCents": 6.095902237280226
+        },
+        {
+          "channel": 1,
+          "beginFrame": 847,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 3.1454803413854897,
+          "processedCents": 1.1491488260524865
+        },
+        {
+          "channel": 1,
+          "beginFrame": 925,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 3.1454803413854897,
+          "processedCents": 1.1490783877788713
+        },
+        {
+          "channel": 1,
+          "beginFrame": 943,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.39478721216486,
+          "processedCents": -1.0545326312762708
+        },
+        {
+          "channel": 1,
+          "beginFrame": 991,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.1214032941464338,
+          "processedCents": 0.38007898434740556
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1021,
+          "expectedHz": 522.7140771028037,
+          "dryCents": 5.162089892789511,
+          "processedCents": 4.158353874959403
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1039,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.3318099928229332,
+          "processedCents": 0.0015551829029739168
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1117,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.3318099928229332,
+          "processedCents": 0.001607453407287126
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1135,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 2.8541806472563636,
+          "processedCents": 0.1422304850154996
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1153,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 2.620395984735794,
+          "processedCents": 1.038687403772804
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1177,
+          "expectedHz": 924.4695247933885,
+          "dryCents": 1.1466992807857912,
+          "processedCents": 0.6263620894913868
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1297,
+          "expectedHz": 261.35703855140184,
+          "dryCents": 6.827814618070759,
+          "processedCents": 7.649740166942219
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1393,
+          "expectedHz": 261.35703855140184,
+          "dryCents": 6.593445582886173,
+          "processedCents": 7.830153198741788
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1504,
+          "expectedHz": 219.7658398821218,
+          "dryCents": 10.238349234678093,
+          "processedCents": 10.958117517871708
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1552,
+          "expectedHz": 292.82935209424085,
+          "dryCents": 5.102935019549361,
+          "processedCents": 8.454912465267581
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1600,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 4.928259035998917,
+          "processedCents": 3.0801547379134826
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1648,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 3.592115542133689,
+          "processedCents": 2.9115619822314143
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1699,
+          "expectedHz": 261.35703855140184,
+          "dryCents": 4.66962901495723,
+          "processedCents": 6.1129522019387155
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1729,
+          "expectedHz": 391.12172202797206,
+          "dryCents": 2.9843159873759877,
+          "processedCents": 2.010786627196927
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1759,
+          "expectedHz": 438.6698529411765,
+          "dryCents": 4.8914181661659475,
+          "processedCents": 3.4955859920690675
+        }
+      ],
+      "medianDryPitchErrorCents": 4.664551816489286,
+      "medianProcessedPitchErrorCents": 4.041020636509921,
+      "originalReferenceAlignment": {
+        "offset": 0,
+        "matches": 301,
+        "compared": 301
+      },
+      "voiceBalanceDB": 2.2257043693054355,
+      "nativeVoiceBalanceDB": 2.224811803678616,
+      "peak": 0.8271389007568359,
+      "duration": 54.583333333333336,
+      "loopBoundaryJump": 0.004359085112810135,
+      "nonfinite": 0,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "gates": [
+        {
+          "channel": 0,
+          "missing": 0,
+          "extra": 0
+        },
+        {
+          "channel": 1,
+          "missing": 0,
+          "extra": 0
+        }
+      ],
+      "actualPitchMeasurements": [
+        {
+          "channel": 0,
+          "beginFrame": 2,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.324768672749953,
+          "processedCents": -2.2504950841422326
+        },
+        {
+          "channel": 0,
+          "beginFrame": 121,
+          "expectedHz": 782.2434440559441,
+          "dryCents": 2.5580287880212915,
+          "processedCents": 0.6861514282425886
+        },
+        {
+          "channel": 0,
+          "beginFrame": 289,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3303296833328688,
+          "processedCents": 0.053140770990697445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 457,
+          "expectedHz": 873.91259765625,
+          "dryCents": 0.333629268831196,
+          "processedCents": -0.03933507457519704
+        },
+        {
+          "channel": 0,
+          "beginFrame": 637,
+          "expectedHz": 232.55886174636174,
+          "dryCents": 7.464897100253929,
+          "processedCents": 9.141301115859546
+        },
+        {
+          "channel": 0,
+          "beginFrame": 658,
+          "expectedHz": 310.72447916666664,
+          "dryCents": 4.116714014520614,
+          "processedCents": 0.7293538235329478
+        },
+        {
+          "channel": 0,
+          "beginFrame": 721,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.4423464739777871,
+          "processedCents": 0.8640947355200697
+        },
+        {
+          "channel": 0,
+          "beginFrame": 791,
+          "expectedHz": 232.55886174636174,
+          "dryCents": 7.464897100253929,
+          "processedCents": 9.141301115859546
+        },
+        {
+          "channel": 0,
+          "beginFrame": 812,
+          "expectedHz": 310.72447916666664,
+          "dryCents": 4.116714014520614,
+          "processedCents": 0.7293538235329478
+        },
+        {
+          "channel": 0,
+          "beginFrame": 875,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.4423464739777871,
+          "processedCents": 0.8640947355200697
+        },
+        {
+          "channel": 0,
+          "beginFrame": 933,
+          "expectedHz": 462.23476239669424,
+          "dryCents": 4.7203557179463225,
+          "processedCents": 4.188157589684107
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1199,
+          "expectedHz": 116.27943087318087,
+          "dryCents": 6.720106113179972,
+          "processedCents": 15.163409968125405
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1213,
+          "expectedHz": 116.27943087318087,
+          "dryCents": 5.6514269957764185,
+          "processedCents": 8.554900562901334
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1283,
+          "expectedHz": 109.77508586849852,
+          "dryCents": 6.276625636053901,
+          "processedCents": 11.185237722678133
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1297,
+          "expectedHz": 109.77508586849852,
+          "dryCents": 6.97361524162914,
+          "processedCents": 15.940670203198978
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1367,
+          "expectedHz": 103.5748263888889,
+          "dryCents": 7.783173994673396,
+          "processedCents": 18.523513854819036
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1381,
+          "expectedHz": 103.5748263888889,
+          "dryCents": 8.135330515258875,
+          "processedCents": 18.603911795367146
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1535,
+          "expectedHz": 116.27943087318087,
+          "dryCents": 6.720106113179972,
+          "processedCents": 15.163409968125405
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1549,
+          "expectedHz": 116.27943087318087,
+          "dryCents": 5.6514269957764185,
+          "processedCents": 8.554900562901334
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1619,
+          "expectedHz": 109.77508586849852,
+          "dryCents": 6.276625636053901,
+          "processedCents": 11.185237722678133
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1633,
+          "expectedHz": 109.77508586849852,
+          "dryCents": 6.97361524162914,
+          "processedCents": 15.940670203198978
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1647,
+          "expectedHz": 207.1496527777778,
+          "dryCents": 8.824729185179052,
+          "processedCents": 11.070473946908926
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1710,
+          "expectedHz": 232.55886174636174,
+          "dryCents": 6.292137223889231,
+          "processedCents": 8.435131549797955
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1731,
+          "expectedHz": 414.2993055555556,
+          "dryCents": 4.255754458252754,
+          "processedCents": 5.501414417068759
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1787,
+          "expectedHz": 464.1527489626556,
+          "dryCents": 4.702330143295556,
+          "processedCents": 4.044232232070182
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1815,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.422984037434733,
+          "processedCents": 0.9041436628001037
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1836,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.450595839233894,
+          "processedCents": 0.1759160072707276
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1857,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.2438464852152846,
+          "processedCents": 0.8298713971087964
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1871,
+          "expectedHz": 585.6587041884817,
+          "dryCents": 1.7187289641133296,
+          "processedCents": -1.2774985213970083
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1885,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 1.0784074467516251,
+          "processedCents": 0.40903595793342445
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1899,
+          "expectedHz": 553.7663985148515,
+          "dryCents": -3.586825092435671,
+          "processedCents": -2.351051234454945
+        },
+        {
+          "channel": 0,
+          "beginFrame": 1913,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 2.422984037434733,
+          "processedCents": 0.9043247160490421
+        },
+        {
+          "channel": 1,
+          "beginFrame": 2,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.0238563445522435,
+          "processedCents": 0.20926689314800576
+        },
+        {
+          "channel": 1,
+          "beginFrame": 121,
+          "expectedHz": 1045.4281542056074,
+          "dryCents": 1.6946323017465623,
+          "processedCents": 1.922400579675801
+        },
+        {
+          "channel": 1,
+          "beginFrame": 289,
+          "expectedHz": 828.5986111111112,
+          "dryCents": -0.7162023197697411,
+          "processedCents": -0.6248732984486794
+        },
+        {
+          "channel": 1,
+          "beginFrame": 457,
+          "expectedHz": 1165.216796875,
+          "dryCents": 2.231417219023331,
+          "processedCents": 1.6355765675800151
+        },
+        {
+          "channel": 1,
+          "beginFrame": 637,
+          "expectedHz": 310.72447916666664,
+          "dryCents": 4.117416155033606,
+          "processedCents": 0.3436550790153695
+        },
+        {
+          "channel": 1,
+          "beginFrame": 658,
+          "expectedHz": 369.177599009901,
+          "dryCents": 3.355836630063482,
+          "processedCents": 3.2030727365225444
+        },
+        {
+          "channel": 1,
+          "beginFrame": 721,
+          "expectedHz": 873.91259765625,
+          "dryCents": 1.2676984650253444,
+          "processedCents": 0.5451775009234885
+        },
+        {
+          "channel": 1,
+          "beginFrame": 791,
+          "expectedHz": 310.72447916666664,
+          "dryCents": 4.117416155033606,
+          "processedCents": 0.3436550790153695
+        },
+        {
+          "channel": 1,
+          "beginFrame": 812,
+          "expectedHz": 369.177599009901,
+          "dryCents": 3.355836630063482,
+          "processedCents": 3.2030727365225444
+        },
+        {
+          "channel": 1,
+          "beginFrame": 875,
+          "expectedHz": 873.91259765625,
+          "dryCents": 1.2676984650253444,
+          "processedCents": 0.5451775009234885
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1143,
+          "expectedHz": 782.2434440559441,
+          "dryCents": 1.4163032155217137,
+          "processedCents": 0.7699974759789262
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1199,
+          "expectedHz": 116.4004292403746,
+          "dryCents": 6.678449553810371,
+          "processedCents": 16.153614502641968
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1213,
+          "expectedHz": 116.4004292403746,
+          "dryCents": 7.101124719082556,
+          "processedCents": 12.41156031566258
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1227,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.056437584857906,
+          "processedCents": 0.1784254103333441
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1283,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 6.735994208927769,
+          "processedCents": 8.710444406506456
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1297,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 7.4895911465557665,
+          "processedCents": 15.99831752797346
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1311,
+          "expectedHz": 694.7876552795032,
+          "dryCents": 2.6352023941871066,
+          "processedCents": 1.0282646703803004
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1367,
+          "expectedHz": 103.67081788693234,
+          "dryCents": 8.636504740695722,
+          "processedCents": 20.723914029258896
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1381,
+          "expectedHz": 103.67081788693234,
+          "dryCents": 7.481496197812604,
+          "processedCents": 12.079988572708018
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1479,
+          "expectedHz": 782.2434440559441,
+          "dryCents": 1.4163032155217137,
+          "processedCents": 0.7699987363011452
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1535,
+          "expectedHz": 116.4004292403746,
+          "dryCents": 6.678449553810371,
+          "processedCents": 16.153614502641968
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1549,
+          "expectedHz": 116.4004292403746,
+          "dryCents": 7.101124719082556,
+          "processedCents": 12.41156031566258
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1563,
+          "expectedHz": 735.9263980263158,
+          "dryCents": 1.056437584857906,
+          "processedCents": 0.1784254103333441
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1619,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 6.735994208927769,
+          "processedCents": 8.710444406506456
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1633,
+          "expectedHz": 109.8829199410609,
+          "dryCents": 7.4895911465557665,
+          "processedCents": 15.99831752797346
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1689,
+          "expectedHz": 276.88319925742576,
+          "dryCents": 6.654985225354979,
+          "processedCents": 6.902870597171062
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1710,
+          "expectedHz": 310.72447916666664,
+          "dryCents": 13.673958195515707,
+          "processedCents": 16.633714431727068
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1773,
+          "expectedHz": 553.7663985148515,
+          "dryCents": 5.007761601063356,
+          "processedCents": 4.440838518383499
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1787,
+          "expectedHz": 621.4489583333333,
+          "dryCents": 1.3349514119782444,
+          "processedCents": 0.06119792439727705
+        },
+        {
+          "channel": 1,
+          "beginFrame": 1990,
+          "expectedHz": 1645.0119485294117,
+          "dryCents": 1.2184036461498708,
+          "processedCents": 1.0420415695920782
+        }
+      ],
+      "medianDryPitchErrorCents": 4.117416155033606,
+      "medianProcessedPitchErrorCents": 3.2030727365225444,
+      "originalReferenceAlignment": {
+        "offset": 0,
+        "matches": 265,
+        "compared": 265
+      },
+      "voiceBalanceDB": 1.785663311747061,
+      "nativeVoiceBalanceDB": 1.7853814732717712,
+      "peak": 0.8158494234085083,
+      "duration": 33.483333333333334,
+      "loopBoundaryJump": 0.001295367837883532,
+      "nonfinite": 0,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "listeningApproved": false,
+  "gameAndReleaseUnchanged": true,
+  "previousV055SevenTracksRejected": true
+}

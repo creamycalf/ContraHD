@@ -1,0 +1,6 @@
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+s=(R/'tools/run-v013-stage1.cjs').read_text(encoding='utf-8').replace("out=path.join(root,'verification-v013')","out=path.join(root,'verification-v014')").replace("let win,server;","app.setPath('userData',path.join(root,'build-cache/v014-profile-'+(process.argv.includes('--presentation')?'presentation':process.argv.includes('--weapons')?'weapons':process.argv.includes('--weapon-extra')?'extra':'stage')));let win,server;")
+s=s.replace(" }else{\n  await win.webContents.executeJavaScript", " }else if(process.argv.includes('--presentation')){\n  await win.webContents.executeJavaScript(fs.readFileSync(path.join(__dirname,'qa-v014-presentation.js'),'utf8')+';void 0;');\n  await win.webContents.executeJavaScript(`window.v014Capture=async(name,png)=>{await fetch('/v013-capture/'+name,{method:'POST',body:png})};void 0;`);\n  const result=await win.webContents.executeJavaScript('window.runPresentationVerification()');fs.writeFileSync(path.join(out,'presentation-report.json'),JSON.stringify(result,null,2));\n }else{\n  await win.webContents.executeJavaScript")
+s=s.replace("'.png':'image/png'","'.png':'image/png','.svg':'image/svg+xml'")
+(R/'tools/run-v014-stage1.cjs').write_text(s,encoding='utf-8')

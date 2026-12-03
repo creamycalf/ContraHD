@@ -1,0 +1,26 @@
+{
+  "nativeStateUnchanged": true,
+  "offIsStatic": true,
+  "maxLeaves": 3,
+  "bestTime": 11,
+  "visibleLeaves": [
+    {
+      "x": 126.63252783325754,
+      "y": 88.89999999999998
+    },
+    {
+      "x": 90.78078214225434,
+      "y": 85.09999999999997
+    },
+    {
+      "x": 161.71453655135565,
+      "y": 103.80000000000001
+    }
+  ],
+  "sourceWaterPixels": 4096,
+  "changedPixels": 239093,
+  "frames": 160,
+  "fps": 20,
+  "purpose": "frozen authentic native state; environment-only comparison; not gameplay clearance",
+  "passed": true
+}

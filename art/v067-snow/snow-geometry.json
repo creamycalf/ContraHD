@@ -1,0 +1,18 @@
+{
+  "world": [
+    5376,
+    240
+  ],
+  "scale": 2,
+  "reference": [
+    1024,
+    1440
+  ],
+  "collisionProbeToDisplay": 4,
+  "pipeJointOffset": 0,
+  "restoredMaterialSource": "v033-campaign/stage-5-clean.png",
+  "icePixels": 273088,
+  "waterPixels": 12160,
+  "railPixels": 136192,
+  "nativeRulesChanged": false
+}

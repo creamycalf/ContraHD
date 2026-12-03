@@ -1,0 +1,228 @@
+{
+  "scope": "Same native snow-stage frame; presentation scaling comparison only",
+  "settings": [
+    {
+      "requested": "wide",
+      "actual": "wide",
+      "audit": {
+        "stage": 5,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "hidden": false
+    },
+    {
+      "requested": "original",
+      "actual": "original",
+      "audit": {
+        "stage": 5,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "hidden": true
+    },
+    {
+      "requested": "wide",
+      "actual": "wide",
+      "audit": {
+        "stage": 5,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "hidden": false
+    }
+  ],
+  "snowSettings": [
+    {
+      "far": true,
+      "samePainting": true,
+      "whole": {
+        "ready": true,
+        "consistentPaintingAcrossSettings": true,
+        "optionalFarEffects": true,
+        "bakedVistaPartOfPainting": true
+      }
+    },
+    {
+      "far": false,
+      "samePainting": true,
+      "whole": {
+        "ready": true,
+        "consistentPaintingAcrossSettings": true,
+        "optionalFarEffects": true,
+        "bakedVistaPartOfPainting": true
+      }
+    },
+    {
+      "far": true,
+      "samePainting": true,
+      "whole": {
+        "ready": true,
+        "consistentPaintingAcrossSettings": true,
+        "optionalFarEffects": true,
+        "bakedVistaPartOfPainting": true
+      }
+    }
+  ],
+  "repeatedDraw": {
+    "samePixels": true
+  },
+  "glState": {
+    "restored": true
+  },
+  "nativeStateUnchanged": true,
+  "surface": {
+    "canvas": [
+      1024,
+      960
+    ],
+    "window": [
+      1920,
+      1080
+    ],
+    "stage": 5
+  },
+  "geometryMaskUnchanged": true,
+  "renderer": {
+    "ready": true,
+    "atlas": [
+      4096,
+      5760
+    ],
+    "maxTextureSize": 16384,
+    "nativeGeometryUnchanged": true
+  },
+  "webGLError": 0,
+  "wide": {
+    "stage": 5,
+    "branch": "horizontal-scene",
+    "sharedShader": true,
+    "fullWorldSimulation": false,
+    "errors": [],
+    "visibleWidth": 426.75,
+    "foregroundDifferenceOnGPU": true,
+    "glError": 0
+  },
+  "wholeSnow": {
+    "ready": true,
+    "painting": [
+      2048,
+      2880
+    ],
+    "nativeGeometryUnchanged": true
+  },
+  "frameAudit": {
+    "nativeFrames": 120,
+    "paintCpuWrites": 0,
+    "glError": 0
+  },
+  "resize": [
+    {
+      "window": [
+        1280,
+        720
+      ],
+      "output": [
+        1707,
+        960
+      ],
+      "audit": {
+        "stage": 5,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    },
+    {
+      "window": [
+        2400,
+        1080
+      ],
+      "output": [
+        2133,
+        960
+      ],
+      "audit": {
+        "stage": 5,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 533.25,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    },
+    {
+      "window": [
+        800,
+        1280
+      ],
+      "output": [
+        600,
+        960
+      ],
+      "audit": {
+        "stage": 5,
+        "branch": "narrow",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      }
+    },
+    {
+      "window": [
+        1920,
+        1080
+      ],
+      "output": [
+        1707,
+        960
+      ],
+      "audit": {
+        "stage": 5,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    }
+  ],
+  "saveAudit": {
+    "saved": true,
+    "hasSnapshot": true,
+    "stage": 4
+  },
+  "displayPersistence": [
+    {
+      "selected": "original",
+      "actual": "original",
+      "saved": "original"
+    },
+    {
+      "selected": "wide",
+      "actual": "wide",
+      "saved": "wide"
+    }
+  ],
+  "passed": true
+}

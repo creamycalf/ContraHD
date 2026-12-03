@@ -1,0 +1,1828 @@
+{
+  "nativeInputsOnly": true,
+  "contacts": [
+    {
+      "target": 80,
+      "delay": 0,
+      "aim": [],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 0,
+      "aim": [
+        4,
+        1
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 0,
+      "aim": [
+        1
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 0,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 6,
+      "aim": [],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 6,
+      "aim": [
+        4,
+        1
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 6,
+      "aim": [
+        1
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 6,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 12,
+      "aim": [],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 12,
+      "aim": [
+        4,
+        1
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 12,
+      "aim": [
+        1
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 5,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target": 80,
+      "delay": 12,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "trace": [
+        {
+          "f": 50,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 23
+            }
+          ]
+        },
+        {
+          "f": 51,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 21
+            }
+          ]
+        },
+        {
+          "f": 52,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 19
+            }
+          ]
+        },
+        {
+          "f": 53,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 17
+            }
+          ]
+        },
+        {
+          "f": 54,
+          "state": 1,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 15
+            }
+          ]
+        },
+        {
+          "f": 55,
+          "state": 2,
+          "player": [
+            81,
+            104
+          ],
+          "respawn": 0,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 4,
+              "type": 19,
+              "routine": 3,
+              "hp": 2,
+              "collision": 14,
+              "dx": 1,
+              "dy": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "damage": [
+    {
+      "target": 80,
+      "delay": 0,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 22,
+      "from": 5,
+      "to": 4,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 0,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 29,
+      "from": 4,
+      "to": 3,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 0,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 37,
+      "from": 3,
+      "to": 2,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 6,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 22,
+      "from": 5,
+      "to": 4,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 6,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 29,
+      "from": 4,
+      "to": 3,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 6,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 37,
+      "from": 3,
+      "to": 2,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 12,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 22,
+      "from": 5,
+      "to": 4,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 12,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 29,
+      "from": 4,
+      "to": 3,
+      "routine": 3
+    },
+    {
+      "target": 80,
+      "delay": 12,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 37,
+      "from": 3,
+      "to": 2,
+      "routine": 3
+    },
+    {
+      "target": 88,
+      "delay": 0,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 40,
+      "from": 5,
+      "to": 4,
+      "routine": 3
+    },
+    {
+      "target": 88,
+      "delay": 0,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 44,
+      "from": 4,
+      "to": 3,
+      "routine": 3
+    },
+    {
+      "target": 88,
+      "delay": 0,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 48,
+      "from": 3,
+      "to": 2,
+      "routine": 3
+    },
+    {
+      "target": 88,
+      "delay": 6,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 40,
+      "from": 5,
+      "to": 4,
+      "routine": 3
+    },
+    {
+      "target": 88,
+      "delay": 6,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 44,
+      "from": 4,
+      "to": 3,
+      "routine": 3
+    },
+    {
+      "target": 88,
+      "delay": 6,
+      "aim": [
+        4,
+        1,
+        "tap"
+      ],
+      "f": 48,
+      "from": 3,
+      "to": 2,
+      "routine": 3
+    }
+  ],
+  "kills": [],
+  "cases": 60,
+  "passed": true
+}

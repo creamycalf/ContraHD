@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "target": "Chrome61/Safari15 syntax",
+  "babel": "7.28.5",
+  "matchedWorldSteps": 691,
+  "compiledPoolContinuesBeyond255": true,
+  "compiledPoolSnapshotRestore": true,
+  "apkBuilt": false,
+  "deviceTested": false
+}

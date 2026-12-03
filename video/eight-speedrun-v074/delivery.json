@@ -1,0 +1,99 @@
+{
+  "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\video-eight-speedrun-v074\\ContraHD-8-stage-speedrun-60fps.mp4",
+  "bytes": 570092174,
+  "sha256": "0b5ff0076d6721d0d6666b6c21895468a1a316f7261d2febff63c83e999875c9",
+  "duration": 580.8,
+  "stages": [
+    {
+      "stage": 1,
+      "seconds": 58.416666666666664,
+      "sourceFrames": 4560,
+      "startSeconds": 0.0,
+      "endSeconds": 58.416666666666664,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "e10bf7c8b700a0f172e140a5470f4e14aa307704ae3d74bb4af9787182c3e37d"
+    },
+    {
+      "stage": 2,
+      "seconds": 45.699999999999996,
+      "sourceFrames": 4695,
+      "startSeconds": 11.733333333333333,
+      "endSeconds": 57.43333333333333,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "4d2810c5b9306ddf9f9615b647722718d45939d1cf7ce4c887925eb9c61aa7de"
+    },
+    {
+      "stage": 3,
+      "seconds": 61.983333333333334,
+      "sourceFrames": 5489,
+      "startSeconds": 11.7,
+      "endSeconds": 73.68333333333334,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "0a1465fcd338ea3b47e1a3c03680cf20e07ce77ffb667295150beb5fd77f2642"
+    },
+    {
+      "stage": 4,
+      "seconds": 68.71666666666667,
+      "sourceFrames": 6120,
+      "startSeconds": 11.55,
+      "endSeconds": 80.26666666666667,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "81ce1ccdcf557b74c999c1024bc71673cf95ee499df52a9e0a658bfc1aa3c2d3"
+    },
+    {
+      "stage": 5,
+      "seconds": 104.43333333333334,
+      "sourceFrames": 8143,
+      "startSeconds": 12.0,
+      "endSeconds": 116.43333333333334,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "15a0244c9172c7800f43bc92ce90730403a4f953a856c61c7f40c9c87791b1a9"
+    },
+    {
+      "stage": 6,
+      "seconds": 68.06666666666666,
+      "sourceFrames": 5953,
+      "startSeconds": 9.05,
+      "endSeconds": 77.11666666666666,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "e6b5bb696217bd2d638174322fa6c5e2bce25b045e9cd7e3458ef25165995ece"
+    },
+    {
+      "stage": 7,
+      "seconds": 78.21666666666667,
+      "sourceFrames": 6611,
+      "startSeconds": 9.45,
+      "endSeconds": 87.66666666666667,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "90a48f5aa339c5c90a5893cf741cd5de0a00962aa8b3577f4a036a43f0df085e"
+    },
+    {
+      "stage": 8,
+      "seconds": 95.25,
+      "sourceFrames": 6306,
+      "startSeconds": 9.85,
+      "endSeconds": 105.1,
+      "deaths": 0,
+      "completed": true,
+      "routeSHA256": "cce0735ae67eb42f983417643fe998b98dc5108d4e5dacfed3c884efdfa3a92a"
+    }
+  ],
+  "continuousNativeRoute": true,
+  "capturedInStageSegments": true,
+  "gameSpeed": 1,
+  "fps": 60,
+  "everyNativeFrameCaptured": true,
+  "controllerAssisted": true,
+  "automaticScenesOmitted": true,
+  "voiceover": false,
+  "addedOverlays": false,
+  "decodePassed": true,
+  "published": false
+}

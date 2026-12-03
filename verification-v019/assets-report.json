@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "name": "native core unchanged vs v018",
+      "passed": true
+    },
+    {
+      "name": "jsnes unchanged vs v018",
+      "passed": true
+    },
+    {
+      "name": "whole painting original unchanged",
+      "passed": true
+    },
+    {
+      "name": "clean plate original bytes",
+      "passed": true
+    },
+    {
+      "name": "old v018 zip unchanged",
+      "passed": true
+    },
+    {
+      "name": "AGENTS.md principles and UTF8",
+      "passed": true
+    },
+    {
+      "name": "HANDOFF.md principles and UTF8",
+      "passed": true
+    },
+    {
+      "name": "docs\\HANDOFF-v019-2026-11-22.md principles and UTF8",
+      "passed": true
+    },
+    {
+      "name": "paired 1865 native frames",
+      "passed": true
+    },
+    {
+      "name": "six authentic scene redraws",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "stageSevenAllMechanismsAccepted": false,
+  "fullCampaignClear": false
+}

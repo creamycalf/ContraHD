@@ -1,0 +1,618 @@
+{
+  "passed": false,
+  "fixture": true,
+  "fullCampaignClear": false,
+  "rawFallbacks": 0,
+  "paintMutations": 0,
+  "nativeMismatches": 0,
+  "glErrors": 0,
+  "deaths": [
+    {
+      "mode": "campaign",
+      "stage": 1,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": false,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": false
+    },
+    {
+      "mode": "campaign",
+      "stage": 2,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 2,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "campaign",
+      "stage": 3,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 3,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "campaign",
+      "stage": 4,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 4,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "campaign",
+      "stage": 5,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 5,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "campaign",
+      "stage": 6,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 6,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "campaign",
+      "stage": 7,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 7,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "campaign",
+      "stage": 8,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 8,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 1,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 2,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 3,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 4,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 5,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 6,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 7,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    },
+    {
+      "mode": "challenge",
+      "stage": 8,
+      "frames": 100,
+      "held": 96,
+      "baselineRaw": 1,
+      "phases": [
+        {
+          "f": 0,
+          "key": "5/4/1/1"
+        },
+        {
+          "f": 1,
+          "key": "5/11/1/1"
+        },
+        {
+          "f": 97,
+          "key": "5/5/1/1"
+        },
+        {
+          "f": 99,
+          "key": "5/6/1/1"
+        }
+      ],
+      "failureShown": true,
+      "failureMusic": true,
+      "restartTarget": 1,
+      "restartLives": 3,
+      "resumePassed": true,
+      "passed": true
+    }
+  ],
+  "ending": [
+    {
+      "f": 0,
+      "ready": true,
+      "branch": "ending",
+      "phase": 0,
+      "presentation": {}
+    },
+    {
+      "f": 180,
+      "ready": true,
+      "branch": "ending",
+      "phase": 1,
+      "presentation": {
+        "phase": "evacuation",
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      }
+    },
+    {
+      "f": 720,
+      "ready": true,
+      "branch": "ending",
+      "phase": 1,
+      "presentation": {
+        "phase": "evacuation",
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      }
+    },
+    {
+      "f": 1440,
+      "ready": true,
+      "branch": "ending",
+      "phase": 3,
+      "presentation": {
+        "phase": "island",
+        "intact": false,
+        "helicopter": null,
+        "explosions": 0,
+        "nativePosition": true
+      }
+    },
+    {
+      "f": 1800,
+      "ready": true,
+      "branch": "ending",
+      "phase": 5,
+      "presentation": {
+        "phase": "credits",
+        "card": 0,
+        "nativeLine": 5,
+        "roles": [
+          [
+            "制作人",
+            "魔杰"
+          ],
+          [
+            "游戏策划人",
+            "魔杰"
+          ]
+        ]
+      }
+    },
+    {
+      "f": 3600,
+      "ready": true,
+      "branch": "ending",
+      "phase": 5,
+      "presentation": {
+        "phase": "credits",
+        "card": 2,
+        "nativeLine": 33,
+        "roles": [
+          [
+            "程序开发",
+            "魔杰、AI"
+          ],
+          [
+            "动作与画面整合",
+            "魔杰、AI"
+          ]
+        ]
+      }
+    },
+    {
+      "f": 5760,
+      "ready": true,
+      "branch": "ending",
+      "phase": 5,
+      "presentation": {
+        "phase": "credits",
+        "card": 4,
+        "nativeLine": 70,
+        "roles": [
+          [
+            "并肩协作",
+            "魔杰、AI"
+          ],
+          [
+            "特别感谢",
+            "每一位一起长大的玩家"
+          ]
+        ]
+      }
+    }
+  ],
+  "routes": [],
+  "explicitOriginalWorks": true,
+  "noCompatibilityEntry": true,
+  "consoleErrors": []
+}

@@ -1,0 +1,9045 @@
+{
+  "passed": true,
+  "fixture": true,
+  "fullCampaignClear": false,
+  "glErrors": 0,
+  "missing": [],
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "entries": [
+    {
+      "stage": 1,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 2,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 3,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 1920
+      }
+    },
+    {
+      "stage": 4,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 5,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 6,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 7,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "stage": 8,
+      "lives": 99,
+      "hd": true,
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "routes": [
+    {
+      "stage": 5,
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 156,
+      "origin": {
+        "x": 74,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 212,
+      "origin": {
+        "x": 129,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 278,
+      "origin": {
+        "x": 194,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 333,
+      "origin": {
+        "x": 223,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 628,
+      "origin": {
+        "x": 352,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 1077,
+      "origin": {
+        "x": 608,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 3556,
+        "maxSourceShift": 1,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2083,
+      "origin": {
+        "x": 864,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 13574,
+        "maxSourceShift": 7,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2134,
+      "origin": {
+        "x": 914,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 12614,
+        "maxSourceShift": 7,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2343,
+      "origin": {
+        "x": 1120,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 11424,
+        "maxSourceShift": 7,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 2972,
+      "origin": {
+        "x": 1376,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 13120,
+        "maxSourceShift": 7,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 3155,
+      "origin": {
+        "x": 1536,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 13056,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 5,
+      "f": 3415,
+      "origin": {
+        "x": 1792,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 7,
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 8,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 0,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 206,
+      "origin": {
+        "x": 96,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 160,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 303,
+      "origin": {
+        "x": 192,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 64,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 1165,
+      "origin": {
+        "x": 384,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": []
+    },
+    {
+      "stage": 7,
+      "f": 1295,
+      "origin": {
+        "x": 512,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 240,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 248,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 192,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 2267,
+      "origin": {
+        "x": 538,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 102,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 246,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 254,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 102,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 102,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 166,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 246,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 254,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 2342,
+      "origin": {
+        "x": 612,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 252,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 252,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 252,
+          "y": 104,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 220,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 228,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 236,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 244,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 252,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 220,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 228,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 236,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 244,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 252,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 196,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 204,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 212,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 220,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 228,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 236,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 244,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 252,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 92,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 2560,
+      "origin": {
+        "x": 631,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 9,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 9,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 9,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 201,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 209,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 217,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 225,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 233,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 241,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 249,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 201,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 209,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 217,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 225,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 233,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 241,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 249,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 177,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 185,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 193,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 201,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 209,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 217,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 225,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 233,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 241,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 249,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 73,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 2610,
+      "origin": {
+        "x": 677,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 155,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 163,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 171,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 179,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 187,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 155,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 163,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 171,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 179,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 187,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 131,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 139,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 147,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 155,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 163,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 171,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 179,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 187,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 27,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 3552,
+      "origin": {
+        "x": 744,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 192,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 4300,
+      "origin": {
+        "x": 772,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 252,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 164,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 60,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 68,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 76,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 84,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 92,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 60,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 68,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 76,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 84,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 92,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 36,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 44,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 52,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 60,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 68,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 76,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 84,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 92,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 4566,
+      "origin": {
+        "x": 870,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 66,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 108,
+          "x": -6,
+          "y": 112,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 108,
+          "x": -6,
+          "y": 120,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 108,
+          "x": -6,
+          "y": 128,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 5160,
+      "origin": {
+        "x": 1024,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 224,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 232,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 240,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 248,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 24,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 32,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 224,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 232,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 240,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 248,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 32,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 224,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 232,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 240,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 248,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 32,
+          "y": 72,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 72,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 32,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 32,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 32,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 72,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 80,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 88,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 192,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 5479,
+      "origin": {
+        "x": 1137,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 239,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 247,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 255,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 239,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 247,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 255,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 239,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 247,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 255,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 79,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 5789,
+      "origin": {
+        "x": 1174,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 202,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 202,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 202,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 42,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 250,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 6516,
+      "origin": {
+        "x": 1280,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 96,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 6802,
+      "origin": {
+        "x": 1536,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 160,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 168,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 176,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 184,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 192,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 160,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 168,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 176,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 184,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 192,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 160,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 168,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 176,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 184,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 192,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 7202,
+      "origin": {
+        "x": 1728,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 0,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 0,
+          "y": 88,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 0,
+          "y": 96,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "f": 7433,
+      "origin": {
+        "x": 1815,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": []
+    },
+    {
+      "stage": 7,
+      "f": 7638,
+      "origin": {
+        "x": 1984,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": []
+    },
+    {
+      "stage": 7,
+      "f": 7898,
+      "origin": {
+        "x": 2241,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "spikes": [
+        {
+          "config": 6,
+          "id": 110,
+          "x": 191,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 255,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 191,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 255,
+          "y": 56,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 127,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 191,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 255,
+          "y": 64,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 6,
+          "id": 110,
+          "x": 127,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 8,
+      "f": 349,
+      "origin": {
+        "x": 240,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 8,
+      "f": 652,
+      "origin": {
+        "x": 352,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 8,
+      "f": 709,
+      "origin": {
+        "x": 408,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "stage": 8,
+      "f": 749,
+      "origin": {
+        "x": 448,
+        "y": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 2176,
+        "maxSourceShift": 8,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    }
+  ],
+  "ending": [
+    {
+      "f": 0,
+      "phase": 0,
+      "presentation": {},
+      "pausedStable": true
+    },
+    {
+      "f": 180,
+      "phase": 1,
+      "crew": [
+        {
+          "id": 10,
+          "index": "stage1-player/5",
+          "x": 166,
+          "y": 135
+        }
+      ],
+      "rotor": {
+        "nativeFrame": 199,
+        "angle": 231.3154670838165
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 20,
+          "y": 96,
+          "n": 93
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 360,
+      "phase": 1,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 123,
+        "angle": 142.97388166487147
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 20,
+          "y": 96,
+          "n": 93
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 540,
+      "phase": 1,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 47,
+        "angle": 54.632296245926504
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 20,
+          "y": 96,
+          "n": 93
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 720,
+      "phase": 1,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 227,
+        "angle": 263.8623669750067
+      },
+      "presentation": {
+        "phase": "evacuation",
+        "origin": {
+          "x": 19,
+          "y": 34,
+          "n": 88
+        },
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 1080,
+      "phase": 3,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 74,
+        "angle": 86.01680685528854
+      },
+      "presentation": {
+        "phase": "island",
+        "intact": true,
+        "helicopter": {
+          "x": 93,
+          "y": 106,
+          "w": 16,
+          "h": 12,
+          "angle": -0.7853981633974483
+        },
+        "explosions": 0,
+        "nativePosition": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 1260,
+      "phase": 3,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "island",
+        "intact": false,
+        "helicopter": {
+          "x": 159,
+          "y": 20,
+          "w": 48,
+          "h": 31,
+          "angle": -0.7853981633974483
+        },
+        "explosions": 4,
+        "nativePosition": true
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 1800,
+      "phase": 5,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "credits",
+        "card": 0,
+        "nativeLine": 5,
+        "roles": [
+          [
+            "\u5236\u4f5c\u4eba",
+            "\u9b54\u6770"
+          ],
+          [
+            "\u6e38\u620f\u7b56\u5212\u4eba",
+            "\u9b54\u6770"
+          ]
+        ]
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 3600,
+      "phase": 5,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "credits",
+        "card": 2,
+        "nativeLine": 33,
+        "roles": [
+          [
+            "\u7a0b\u5e8f\u5f00\u53d1",
+            "\u9b54\u6770\u3001AI"
+          ],
+          [
+            "\u52a8\u4f5c\u4e0e\u753b\u9762\u6574\u5408",
+            "\u9b54\u6770\u3001AI"
+          ]
+        ]
+      },
+      "pausedStable": true
+    },
+    {
+      "f": 5760,
+      "phase": 5,
+      "crew": [],
+      "rotor": {
+        "nativeFrame": 254,
+        "angle": 295.24687758436875
+      },
+      "presentation": {
+        "phase": "credits",
+        "card": 4,
+        "nativeLine": 70,
+        "roles": [
+          [
+            "\u5e76\u80a9\u534f\u4f5c",
+            "\u9b54\u6770\u3001AI"
+          ],
+          [
+            "\u7279\u522b\u611f\u8c22",
+            "\u6bcf\u4e00\u4f4d\u4e00\u8d77\u957f\u5927\u7684\u73a9\u5bb6"
+          ]
+        ]
+      },
+      "pausedStable": true
+    }
+  ],
+  "mechanical": [
+    {
+      "index": "energy-boss-0/0",
+      "nativeBounds": [
+        -31,
+        -37,
+        52,
+        62
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/1",
+      "nativeBounds": [
+        -31,
+        -35,
+        52,
+        61
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/2",
+      "nativeBounds": [
+        -40,
+        -37,
+        63,
+        58
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/3",
+      "nativeBounds": [
+        -8,
+        -3,
+        16,
+        11
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/4",
+      "nativeBounds": [
+        -8,
+        -3,
+        16,
+        11
+      ],
+      "material": true
+    },
+    {
+      "index": "energy-boss-0/5",
+      "nativeBounds": [
+        -40,
+        -35,
+        60,
+        60
+      ],
+      "material": true
+    }
+  ],
+  "nativeTruck": {
+    "frames": 760,
+    "visibleFrames": 629,
+    "missed": [],
+    "ramFallback": 15,
+    "maximumPositionError": 2,
+    "oldFragmentPixels": 0,
+    "coreMismatch": 0,
+    "paintMutations": 0,
+    "pausedStable": true,
+    "captures": [
+      "0",
+      "96",
+      "192",
+      "288",
+      "384",
+      "480",
+      "576",
+      "672"
+    ],
+    "jointFrames": 760,
+    "passed": true
+  },
+  "layouts": [
+    {
+      "name": "layout-stage-3-page-0",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1920
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-1",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1680
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 32,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-2",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1440
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-3",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1200
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 64,
+        "restoredTiles": 24
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-4",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 960
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-5",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 720
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 48,
+        "restoredTiles": 24
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-6",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 480
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 32,
+        "restoredTiles": 8
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-7",
+      "stage": 3,
+      "config": 14,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 240
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-3-page-8",
+      "stage": 3,
+      "config": 14,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 239,
+        "restoredTiles": 193
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "guardian": {
+          "state": 0,
+          "match": true,
+          "coherentBody": true,
+          "destroyedCells": []
+        }
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-0",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-1",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-2",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-3",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-4",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-5",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-6",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-7",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-8",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-9",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-10",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 78,
+        "restoredTiles": 18
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 64,
+          "angle": 0,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "nativeTemplate": 96
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-11",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2816,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-12",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-13",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3328,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-14",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3584,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 78,
+        "restoredTiles": 18
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 64,
+          "angle": 0,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "nativeTemplate": 96
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-15",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 3840,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-16",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4096,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-17",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4352,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 16,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-18",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4608,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-19",
+      "stage": 5,
+      "config": 15,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 4864,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-5-page-20",
+      "stage": 5,
+      "config": 15,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 5120,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": null,
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-0",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 1,
+        "restoredTiles": 175
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 8,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-1",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 24,
+        "restoredTiles": 168
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-2",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 17,
+        "restoredTiles": 127
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-3",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 4,
+        "restoredTiles": 44
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 72,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 80,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 88,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 72,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 80,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 88,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 40,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 48,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 56,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 72,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 80,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 88,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-4",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 5,
+        "restoredTiles": 187
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-5",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 32,
+        "restoredTiles": 160
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-6",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 11,
+        "restoredTiles": 181
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-7",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 31,
+        "restoredTiles": 257
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": []
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-8",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 6,
+        "restoredTiles": 122
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": []
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-9",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 20,
+        "restoredTiles": 108
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-10",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 5,
+        "restoredTiles": 171
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 144,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 152,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 144,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 152,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 144,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 152,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 144,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 152,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 144,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 152,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-11",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 2816,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 0,
+        "restoredTiles": 48
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 200,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 208,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 216,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 200,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 208,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 216,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 200,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 208,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 216,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-12",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 32,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 40,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 56,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 136,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 8,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 16,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 24,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 8,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 16,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 24,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 152,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 8,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 16,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 24,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 200,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-13",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 3328,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 224,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 64,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 72,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 88,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 104,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 72,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 80,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 88,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 144,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 152,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 160,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 168,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 176,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 184,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 192,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 232,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 240,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 248,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-7-page-14",
+      "stage": 7,
+      "config": 6,
+      "boss": false,
+      "source": {
+        "stage": 7,
+        "boss": false,
+        "origin": {
+          "x": 3584,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 7,
+        "liveTiles": 12,
+        "restoredTiles": 4
+      },
+      "states": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 24,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 40,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 24,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 40,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 24,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 128,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 136,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 32,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 40,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 32,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 8,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 112,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 120,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 8,
+            "y": 104,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 104,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 112,
+            "y": 104,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 72,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 80,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 88,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 112,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 72,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 80,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 88,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 120,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 40,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 48,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 56,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 72,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 80,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 88,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 104,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-0",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 0,
+        "restoredTiles": 208
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": []
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-1",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 256,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 0,
+        "restoredTiles": 16
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": []
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-2",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 159,
+        "restoredTiles": 177
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": []
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-3",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 32,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 73,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-4",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1024,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 64,
+        "restoredTiles": 16
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 73,
+            "x": 0,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 32,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 192,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 224,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-5",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 32,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 73,
+            "x": 192,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 224,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-6",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1536,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 48,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 73,
+            "x": 192,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 224,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 0,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-7",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 1792,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 48,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 73,
+            "x": 224,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 96,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 128,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-8",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 2048,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 48,
+        "restoredTiles": 16
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 73,
+            "x": 0,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 160,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 7,
+            "id": 73,
+            "x": 192,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-9",
+      "stage": 8,
+      "config": 17,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 2304,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 32,
+        "restoredTiles": 320
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 128,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 224,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 64,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    },
+    {
+      "name": "layout-stage-8-page-10",
+      "stage": 8,
+      "config": 17,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 123,
+        "restoredTiles": 341
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    }
+  ],
+  "erasers": [
+    {
+      "name": "layout-stage-3-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-8",
+      "pixels": 12672,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-8",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-9",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-10",
+      "pixels": 3072,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-11",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-12",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-13",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-14",
+      "pixels": 3072,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-15",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-16",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-17",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-18",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-19",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-20",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-1",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-2",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-4",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-8",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-9",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-10",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-11",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-12",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-13",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-7-page-14",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-0",
+      "pixels": 6272,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-1",
+      "pixels": 512,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-2",
+      "pixels": 7040,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-4",
+      "pixels": 512,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-6",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-7",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-8",
+      "pixels": 512,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-9",
+      "pixels": 10240,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-10",
+      "pixels": 12288,
+      "stale": 0
+    }
+  ],
+  "guardianEntrance": {
+    "fixture": true,
+    "arcs": 3,
+    "sourceReadonly": true
+  },
+  "dynamic": [
+    {
+      "name": "guardian-mouth-0",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "guardian": {
+          "state": 0,
+          "match": true,
+          "coherentBody": true,
+          "destroyedCells": []
+        }
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "guardian-mouth-1",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "guardian": {
+          "state": 1,
+          "match": true,
+          "coherentBody": true,
+          "destroyedCells": []
+        }
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "guardian-mouth-2",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "guardian": {
+          "state": 2,
+          "match": true,
+          "coherentBody": true,
+          "destroyedCells": []
+        }
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "guardian-palette-flash",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "guardian": {
+          "state": 2,
+          "match": true,
+          "coherentBody": true,
+          "destroyedCells": []
+        }
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "guardian-native-destruction",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "guardian": {
+          "state": 0,
+          "match": false,
+          "coherentBody": true,
+          "destroyedCells": [
+            {
+              "id": 96,
+              "x": 64,
+              "y": 16
+            },
+            {
+              "id": 96,
+              "x": 96,
+              "y": 16
+            },
+            {
+              "id": 96,
+              "x": 128,
+              "y": 16
+            },
+            {
+              "id": 96,
+              "x": 160,
+              "y": 16
+            },
+            {
+              "id": 97,
+              "x": 96,
+              "y": 48
+            },
+            {
+              "id": 98,
+              "x": 128,
+              "y": 48
+            },
+            {
+              "id": 99,
+              "x": 96,
+              "y": 112
+            },
+            {
+              "id": 100,
+              "x": 128,
+              "y": 112
+            },
+            {
+              "id": 101,
+              "x": 96,
+              "y": 144
+            },
+            {
+              "id": 102,
+              "x": 128,
+              "y": 144
+            },
+            {
+              "id": 109,
+              "x": 96,
+              "y": 176
+            },
+            {
+              "id": 110,
+              "x": 128,
+              "y": 176
+            }
+          ]
+        }
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-aim-96",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 64,
+          "angle": 0,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "nativeTemplate": 96
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-aim-99",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 64,
+          "angle": 0.39269908169872414,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "nativeTemplate": 99
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-aim-100",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 64,
+          "angle": 0.7853981633974483,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "nativeTemplate": 100
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-orange-palette",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 64,
+          "angle": 0.7853981633974483,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "nativeTemplate": 100
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "spike-destroyed-floor-and-shaft",
+      "stats": {
+        "stage": 7,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "spikeRestorations": [
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 8,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 64,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 114,
+            "x": 64,
+            "y": 80,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 8,
+            "y": 96,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 110,
+            "x": 0,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 115,
+            "x": 64,
+            "y": 144,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 6,
+            "id": 108,
+            "x": 64,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "wall-mouth-73",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 73,
+            "x": 64,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "wall-mouth-74",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [],
+        "heart": null,
+        "wallMouths": [
+          {
+            "config": 7,
+            "id": 74,
+            "x": 64,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-relaxed",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-contracted",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pose": 1
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-native-half-update",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "pose": 1
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-destroyed",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "pose": -1
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-spawner-105",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 105,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-spawner-106",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-spawner-107",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 107,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-spawner-109",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 109,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-spawner-110",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-spawner-111",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 111,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "heart-spawners-destroyed",
+      "stats": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 112,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    }
+  ],
+  "snowWaterMotion": {
+    "fixture": true,
+    "pixels": 9344,
+    "changed": 8538,
+    "sourceCoordinatesFixed": true,
+    "nativeClock": 11
+  },
+  "fullErasure": {
+    "fixture": true,
+    "pixels": 24576,
+    "stale": 7168,
+    "stats": {
+      "deadCells": 17,
+      "cleanedPixels": 10752,
+      "releasedNeckPixels": 0,
+      "sourceStateOnly": true
+    },
+    "survivors": {
+      "17/76": {
+        "pixels": 7168,
+        "sample": [
+          32,
+          48
+        ]
+      }
+    }
+  },
+  "layoutCoreReadonly": true,
+  "clipFixtures": [
+    {
+      "code": 104,
+      "stable": true,
+      "visible": true,
+      "hidden": true,
+      "nativePoseOnly": true
+    },
+    {
+      "code": 139,
+      "stable": true,
+      "visible": true,
+      "hidden": true,
+      "nativePoseOnly": true
+    }
+  ],
+  "consoleErrors": []
+}

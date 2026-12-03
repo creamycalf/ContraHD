@@ -1,0 +1,10 @@
+Use case: style-transfer
+Asset type: Contra HD exact original swimming-fire atlas.
+Image 1 is the exact-pose edit target, a strict 4x4 grid with NINE occupied cells: rows 1 and 2 all four occupied, row 3 ONLY first cell, all others empty. Image 2 is character identity/style only.
+Redraw each exact source pose in detailed painted HD game art: same red headband, bare muscular torso, blue pants and dark boots where visible. True transparent RGBA background.
+Cells 1-2: swimming firing RIGHT, original two recoil positions, ONLY upper body above original waterline, no legs.
+Cells 3-4: swimming firing STRAIGHT UP vertically, two original recoil positions, upper body only, original gun-tip positions.
+Cells 5-6: swimming firing DIAGONALLY UP-RIGHT at 45 degrees, two original recoil positions, upper body only, no legs.
+Cells 7-8: two original FULL-BODY run/airborne poses aimed diagonally UP-RIGHT, exact original different legs.
+Cell 9: original FULL-BODY running pose firing horizontally RIGHT, matching source feet.
+Keep the 4x4 positions, occupied cells, exact source silhouettes, gun directions, elbows, hands, torso orientation and crop at the original waterline. Do not invent extra motion, don't add submerged bodies or oversized foam rings. A few delicate water droplets only if present in the original. Smooth clean edges without white matte or red/cyan fringing; no shadows, ground, text, grid lines or extra figures. Input 1 decides pose details.

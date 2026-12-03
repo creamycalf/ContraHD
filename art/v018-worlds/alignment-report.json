@@ -1,0 +1,152 @@
+[
+  {
+    "name": "stage-1-master",
+    "width": 121,
+    "height": 121,
+    "reference": [
+      960,
+      960
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.21951707903142306,
+    "material_iou_after": 0.2299311221352138,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-2-master",
+    "width": 97,
+    "height": 61,
+    "reference": [
+      768,
+      480
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.5157189248946313,
+    "material_iou_after": 0.5461463050277765,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-2-boss",
+    "width": 33,
+    "height": 31,
+    "reference": [
+      256,
+      240
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.5859510760593504,
+    "material_iou_after": 0.6097109984933571,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-3-master",
+    "width": 97,
+    "height": 113,
+    "reference": [
+      768,
+      896
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.6595013144726067,
+    "material_iou_after": 0.6831119362068468,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-4-master",
+    "width": 97,
+    "height": 61,
+    "reference": [
+      768,
+      480
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.5133274163994503,
+    "material_iou_after": 0.5465659131869802,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-4-boss",
+    "width": 33,
+    "height": 31,
+    "reference": [
+      256,
+      240
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.5191805697423675,
+    "material_iou_after": 0.5617950563954883,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-5-master",
+    "width": 129,
+    "height": 181,
+    "reference": [
+      1024,
+      1440
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.22718031032637775,
+    "material_iou_after": 0.3106679073692459,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-6-master",
+    "width": 121,
+    "height": 121,
+    "reference": [
+      960,
+      960
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.6893592659048094,
+    "material_iou_after": 0.7167674186202716,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-7-master",
+    "width": 137,
+    "height": 121,
+    "reference": [
+      1088,
+      960
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.5966567654966936,
+    "material_iou_after": 0.6493118160768228,
+    "exact_geometry_accepted": false
+  },
+  {
+    "name": "stage-8-master",
+    "width": 135,
+    "height": 91,
+    "reference": [
+      1067,
+      720
+    ],
+    "step": 8,
+    "range": 32,
+    "maximum_displacement": 20.0,
+    "material_iou_before": 0.5590650053124698,
+    "material_iou_after": 0.6666073707896026,
+    "exact_geometry_accepted": false
+  }
+]

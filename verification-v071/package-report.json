@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "material": {
+    "poses": 6,
+    "opaquePixels": 118857,
+    "beforeLuma": 62.01385608924962,
+    "afterLuma": 89.03021059256285,
+    "alphaPreserved": true
+  },
+  "alphaMismatches": 0,
+  "glErrors": 0,
+  "paintWrites": 0,
+  "poses": [
+    {
+      "index": "energy-boss-0/0",
+      "bounds": [
+        -31,
+        -37,
+        52,
+        62
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "index": "energy-boss-0/1",
+      "bounds": [
+        -31,
+        -35,
+        52,
+        61
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "index": "energy-boss-0/2",
+      "bounds": [
+        -40,
+        -37,
+        63,
+        58
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "index": "energy-boss-0/3",
+      "bounds": [
+        -8,
+        -3,
+        16,
+        11
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "index": "energy-boss-0/4",
+      "bounds": [
+        -8,
+        -3,
+        16,
+        11
+      ],
+      "alphaPreserved": true
+    },
+    {
+      "index": "energy-boss-0/5",
+      "bounds": [
+        -40,
+        -35,
+        60,
+        60
+      ],
+      "alphaPreserved": true
+    }
+  ],
+  "layouts": [
+    {
+      "name": "layout-stage-6-page-12",
+      "stage": 6,
+      "config": 16,
+      "boss": false,
+      "source": {
+        "stage": 6,
+        "boss": false,
+        "origin": {
+          "x": 3072,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 6,
+        "liveTiles": 97,
+        "restoredTiles": 47
+      },
+      "states": {
+        "stage": 6,
+        "originalStateOnly": true,
+        "wholeSurfaces": true
+      }
+    }
+  ],
+  "erasers": [],
+  "layoutCoreReadonly": true,
+  "coreMismatch": 0,
+  "darkFlashPreserved": true,
+  "presentationFixture": true,
+  "actualBossFight": false,
+  "consoleErrors": []
+}

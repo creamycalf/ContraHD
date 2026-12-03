@@ -1,0 +1,2328 @@
+[
+  {
+    "name": "combat-0",
+    "columns": 4,
+    "rows": 4,
+    "records": [
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 30,
+        "file": "sprite-c00-1e.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 14,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              3368928633,
+              3900958194
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -2,
+          -1,
+          3,
+          3
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "3e9548be47df62559305f2134c79abf862fde046ad545dace83bd303cd8986ff",
+        "aliases": [],
+        "cell": 0,
+        "index": "combat-0/0",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 31,
+        "file": "sprite-c00-1f.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 16,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              2687004027,
+              3465590595
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -2,
+          -2,
+          5,
+          5
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "b49898cbbe5202c2c8ca228da0b300ba91084d5300ca57edc493785826f73ec8",
+        "aliases": [],
+        "cell": 1,
+        "index": "combat-0/1",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 32,
+        "file": "sprite-c00-20.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 18,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              3588867331,
+              389654652
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -3,
+          -2,
+          6,
+          6
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "54a0f6fd6219a3106859eb42124c10c3d619efd2bddb4f5f2a80c1f29123bcd0",
+        "aliases": [],
+        "cell": 2,
+        "index": "combat-0/2",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 33,
+        "file": "sprite-c00-21.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 20,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              1624770678,
+              3327464669
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -4,
+          -3,
+          8,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "97dda2e1136a4251b76231fe81098f61cc89bc1b21cedad7f8e05c85934f3d92",
+        "aliases": [],
+        "cell": 3,
+        "index": "combat-0/3",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 34,
+        "file": "sprite-c00-22.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 22,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              3108304951,
+              1895906134
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -4,
+          -3,
+          8,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "c5241cc20549c732bba565c511e3d278d2928d0d9c9340c08b763d043163c006",
+        "aliases": [],
+        "cell": 4,
+        "index": "combat-0/4",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 35,
+        "file": "sprite-c00-23.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 24,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              4267659889,
+              1324756041
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -3,
+          -7,
+          6,
+          16
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "46d86d99952906ef448a55c08de97ff23dcae455bfc4131c577f04ffc2ef7c58",
+        "aliases": [],
+        "cell": 5,
+        "index": "combat-0/5",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 36,
+        "file": "sprite-c00-24.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 146,
+            "attr": 2,
+            "x": -12,
+            "hashes": [
+              2833017727,
+              1401846294
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 146,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              2833017727,
+              1401846294
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -12,
+          -2,
+          16,
+          6
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "6abc29edad71d3de0838db2b444659482fa25af7dc7b70d0b03db954f5cedb20",
+        "aliases": [],
+        "cell": 6,
+        "index": "combat-0/6",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 37,
+        "file": "sprite-c00-25.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 144,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              3969609604,
+              2540903580
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -4,
+          -5,
+          8,
+          13
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "a085f41f5787ea0e509f3d6da6eb074dc148e0161a5f83967ead7346796e7d3f",
+        "aliases": [],
+        "cell": 7,
+        "index": "combat-0/7",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 53,
+        "file": "sprite-c00-35.png",
+        "parts": [
+          {
+            "y": -15,
+            "tile": 84,
+            "attr": 2,
+            "x": -16,
+            "hashes": [
+              1387268651,
+              961493740
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 86,
+            "attr": 2,
+            "x": -8,
+            "hashes": [
+              2416110000,
+              200739238
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 88,
+            "attr": 2,
+            "x": 0,
+            "hashes": [
+              1208734322,
+              670678884
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 90,
+            "attr": 2,
+            "x": 8,
+            "hashes": [
+              1868102476,
+              912498045
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 90,
+            "attr": 194,
+            "x": -16,
+            "hashes": [
+              1868102476,
+              912498045
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 88,
+            "attr": 194,
+            "x": -8,
+            "hashes": [
+              1208734322,
+              670678884
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 86,
+            "attr": 194,
+            "x": 0,
+            "hashes": [
+              2416110000,
+              200739238
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 84,
+            "attr": 194,
+            "x": 8,
+            "hashes": [
+              1387268651,
+              961493740
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -15,
+          -14,
+          30,
+          30
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "459c48a83fc27eae6d486664b4a9f569925f9a02b820598817008c471612056c",
+        "aliases": [],
+        "cell": 8,
+        "index": "combat-0/8",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 54,
+        "file": "sprite-c00-36.png",
+        "parts": [
+          {
+            "y": -15,
+            "tile": 86,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              2416110000,
+              200739238
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 90,
+            "attr": 2,
+            "x": 4,
+            "hashes": [
+              1868102476,
+              912498045
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 82,
+            "attr": 2,
+            "x": -12,
+            "hashes": [
+              836729824,
+              1976265386
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 86,
+            "attr": 194,
+            "x": -4,
+            "hashes": [
+              2416110000,
+              200739238
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 84,
+            "attr": 194,
+            "x": 4,
+            "hashes": [
+              1387268651,
+              961493740
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -12,
+          -13,
+          23,
+          27
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "16d91b28c83301815d1d4a3cdc124fc65bd5ecd4a08b24a67c064a5be001cbb8",
+        "aliases": [],
+        "cell": 9,
+        "index": "combat-0/9",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 55,
+        "file": "sprite-c00-37.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 82,
+            "attr": 130,
+            "x": -8,
+            "hashes": [
+              836729824,
+              1976265386
+            ],
+            "recoil": true
+          },
+          {
+            "y": -11,
+            "tile": 90,
+            "attr": 2,
+            "x": 0,
+            "hashes": [
+              1868102476,
+              912498045
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -8,
+          -9,
+          15,
+          18
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "bad6d115d54a626c2d9d0ecca9640b6df305dbcdd561c2a5f60361fbcbedaf5a",
+        "aliases": [],
+        "cell": 10,
+        "index": "combat-0/10",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 56,
+        "file": "sprite-c00-38.png",
+        "parts": [
+          {
+            "y": -15,
+            "tile": 94,
+            "attr": 2,
+            "x": -8,
+            "hashes": [
+              3857047577,
+              1405460365
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 94,
+            "attr": 66,
+            "x": 0,
+            "hashes": [
+              3857047577,
+              1405460365
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 92,
+            "attr": 2,
+            "x": -16,
+            "hashes": [
+              282129439,
+              956992731
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 92,
+            "attr": 194,
+            "x": 8,
+            "hashes": [
+              282129439,
+              956992731
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 94,
+            "attr": 130,
+            "x": -8,
+            "hashes": [
+              3857047577,
+              1405460365
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 94,
+            "attr": 194,
+            "x": 0,
+            "hashes": [
+              3857047577,
+              1405460365
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -12,
+          -11,
+          24,
+          24
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "2cf71bfbc124a904e426aaacb4bd2367ea4c22eed97b7ae42c708f56172ab286",
+        "aliases": [],
+        "cell": 11,
+        "index": "combat-0/11",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 57,
+        "file": "sprite-c00-39.png",
+        "parts": [
+          {
+            "y": -15,
+            "tile": 96,
+            "attr": 2,
+            "x": -16,
+            "hashes": [
+              845624931,
+              2689570633
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 98,
+            "attr": 2,
+            "x": -8,
+            "hashes": [
+              3210887241,
+              674031966
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 98,
+            "attr": 66,
+            "x": 0,
+            "hashes": [
+              3210887241,
+              674031966
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 96,
+            "attr": 66,
+            "x": 8,
+            "hashes": [
+              845624931,
+              2689570633
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 96,
+            "attr": 130,
+            "x": -16,
+            "hashes": [
+              845624931,
+              2689570633
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 98,
+            "attr": 130,
+            "x": -8,
+            "hashes": [
+              3210887241,
+              674031966
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 98,
+            "attr": 194,
+            "x": 0,
+            "hashes": [
+              3210887241,
+              674031966
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 96,
+            "attr": 194,
+            "x": 8,
+            "hashes": [
+              845624931,
+              2689570633
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -14,
+          -13,
+          28,
+          28
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "d79eefee468dcdf3c10a7ad5134cf8f2b1aa0264c924ce27a4b8b86e73f17ad0",
+        "aliases": [],
+        "cell": 12,
+        "index": "combat-0/12",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 58,
+        "file": "sprite-c00-3a.png",
+        "parts": [
+          {
+            "y": -15,
+            "tile": 100,
+            "attr": 2,
+            "x": -16,
+            "hashes": [
+              2724314220,
+              1735601044
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 102,
+            "attr": 2,
+            "x": -8,
+            "hashes": [
+              2637423328,
+              3755895493
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 102,
+            "attr": 66,
+            "x": 0,
+            "hashes": [
+              2637423328,
+              3755895493
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 100,
+            "attr": 66,
+            "x": 8,
+            "hashes": [
+              2724314220,
+              1735601044
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 100,
+            "attr": 130,
+            "x": -16,
+            "hashes": [
+              2724314220,
+              1735601044
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 102,
+            "attr": 130,
+            "x": -8,
+            "hashes": [
+              2637423328,
+              3755895493
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 102,
+            "attr": 194,
+            "x": 0,
+            "hashes": [
+              2637423328,
+              3755895493
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 100,
+            "attr": 194,
+            "x": 8,
+            "hashes": [
+              2724314220,
+              1735601044
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -16,
+          -15,
+          32,
+          32
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "042c2f9c685ae1d493570cc3828ce37c621a2ae02f0aa73b7cf4ff3c807c108a",
+        "aliases": [],
+        "cell": 13,
+        "index": "combat-0/13",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 0,
+        "stage": 1,
+        "code": 71,
+        "file": "sprite-c00-47.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 12,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              399165474,
+              714683850
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -3,
+          -1,
+          7,
+          7
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          6,
+          7,
+          68,
+          69,
+          70,
+          71
+        ],
+        "rgbaHash": "03a21423e87c3133d9fcbc14217353e5ae5ca74f69d946fdfc64ebaf2033945f",
+        "aliases": [],
+        "cell": 14,
+        "index": "combat-0/14",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      },
+      {
+        "config": 1,
+        "stage": 2,
+        "code": 130,
+        "file": "sprite-c01-82.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 162,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              2702849912,
+              1615624327
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -4,
+          -5,
+          8,
+          13
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          8,
+          9,
+          72,
+          73,
+          74,
+          75
+        ],
+        "rgbaHash": "e2d24b395315a74ba8c447b5ec9b4d01a219b87350de7105233c405399d43ac7",
+        "aliases": [
+          {
+            "config": 1,
+            "code": 132,
+            "stage": 2
+          }
+        ],
+        "cell": 15,
+        "index": "combat-0/15",
+        "combat": true,
+        "alphaBoundsThreshold": 16
+      }
+    ],
+    "image": "v032-combat/combat-0.png"
+  },
+  {
+    "name": "combat-1",
+    "columns": 4,
+    "rows": 4,
+    "records": [
+      {
+        "config": 1,
+        "stage": 2,
+        "code": 131,
+        "file": "sprite-c01-83.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 160,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              613796153,
+              1885616894
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -4,
+          -5,
+          8,
+          12
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          8,
+          9,
+          72,
+          73,
+          74,
+          75
+        ],
+        "rgbaHash": "f5b33213a29ea226ce4df43233757c54b0a68c83e0217be93605b6f53401a91f",
+        "aliases": [
+          {
+            "config": 1,
+            "code": 146,
+            "stage": 2
+          }
+        ],
+        "cell": 0,
+        "index": "combat-1/0",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 1,
+        "stage": 2,
+        "code": 157,
+        "file": "sprite-c01-9d.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 200,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              3411686318,
+              584067019
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -3,
+          -2,
+          6,
+          6
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          8,
+          9,
+          72,
+          73,
+          74,
+          75
+        ],
+        "rgbaHash": "da02515c3dda3257ccdc86d5fbb6729eb2a112bcbcb261d661ebb4d35450b9ce",
+        "aliases": [],
+        "cell": 1,
+        "index": "combat-1/1",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 1,
+        "stage": 2,
+        "code": 158,
+        "file": "sprite-c01-9e.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 202,
+            "attr": 2,
+            "x": -8,
+            "hashes": [
+              2389689330,
+              129761614
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 202,
+            "attr": 194,
+            "x": 0,
+            "hashes": [
+              2389689330,
+              129761614
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -5,
+          -4,
+          10,
+          10
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          8,
+          9,
+          72,
+          73,
+          74,
+          75
+        ],
+        "rgbaHash": "3a500b64f6aa864aa94e91e29853c8bf7e2912803917745e1bf51e2105ffa3fc",
+        "aliases": [],
+        "cell": 2,
+        "index": "combat-1/2",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 1,
+        "stage": 2,
+        "code": 159,
+        "file": "sprite-c01-9f.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 204,
+            "attr": 2,
+            "x": -8,
+            "hashes": [
+              2155816246,
+              763819810
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 204,
+            "attr": 194,
+            "x": 0,
+            "hashes": [
+              2155816246,
+              763819810
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -7,
+          -6,
+          14,
+          14
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          8,
+          9,
+          72,
+          73,
+          74,
+          75
+        ],
+        "rgbaHash": "1ac468ec70fc326d3cf2db2fd12bb09fdf60e714884d313df99409a3b29c1729",
+        "aliases": [],
+        "cell": 3,
+        "index": "combat-1/3",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 2,
+        "stage": 3,
+        "code": 121,
+        "file": "sprite-c02-79.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 244,
+            "attr": 2,
+            "x": -8,
+            "hashes": [
+              2363653781,
+              3233735488
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 246,
+            "attr": 2,
+            "x": 0,
+            "hashes": [
+              2640299717,
+              1308978978
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -8,
+          -7,
+          16,
+          16
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          10,
+          11,
+          96,
+          97,
+          70,
+          99
+        ],
+        "rgbaHash": "daf8bce2e7fa3bf7b329c5fae802205b13c727e40d653fc6a5900d9abebb9a40",
+        "aliases": [],
+        "cell": 4,
+        "index": "combat-1/4",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 2,
+        "stage": 3,
+        "code": 122,
+        "file": "sprite-c02-7a.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 248,
+            "attr": 3,
+            "x": -8,
+            "hashes": [
+              2537795322,
+              720628970
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 248,
+            "attr": 67,
+            "x": 0,
+            "hashes": [
+              2537795322,
+              720628970
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -8,
+          -7,
+          16,
+          16
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          10,
+          11,
+          96,
+          97,
+          70,
+          99
+        ],
+        "rgbaHash": "09ad234feb5f1270491fb50e9ceed09c299e8d66a2aabe766af7e7094cdb3538",
+        "aliases": [],
+        "cell": 5,
+        "index": "combat-1/5",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 2,
+        "stage": 3,
+        "code": 123,
+        "file": "sprite-c02-7b.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 250,
+            "attr": 1,
+            "x": -8,
+            "hashes": [
+              3896091884,
+              3418478440
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 250,
+            "attr": 65,
+            "x": 0,
+            "hashes": [
+              3896091884,
+              3418478440
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -8,
+          -7,
+          16,
+          16
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          5395026,
+          0
+        ],
+        "banks": [
+          1,
+          4,
+          10,
+          11,
+          96,
+          97,
+          70,
+          99
+        ],
+        "rgbaHash": "a876343c645dc9286bfb4b89ecb9f76ae7e3d3704bde576299b4a7e7fd3f83de",
+        "aliases": [],
+        "cell": 6,
+        "index": "combat-1/6",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 8,
+        "stage": 2,
+        "code": 100,
+        "file": "sprite-c08-64.png",
+        "parts": [
+          {
+            "y": -15,
+            "tile": 180,
+            "attr": 3,
+            "x": -16,
+            "hashes": [
+              1280468378,
+              2559476270
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 182,
+            "attr": 3,
+            "x": -8,
+            "hashes": [
+              3860767942,
+              3202057503
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 184,
+            "attr": 3,
+            "x": 0,
+            "hashes": [
+              1677494062,
+              3755895493
+            ],
+            "recoil": true
+          },
+          {
+            "y": -15,
+            "tile": 186,
+            "attr": 3,
+            "x": 8,
+            "hashes": [
+              151872351,
+              738615384
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 188,
+            "attr": 3,
+            "x": -16,
+            "hashes": [
+              410387785,
+              2801135215
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 190,
+            "attr": 3,
+            "x": -8,
+            "hashes": [
+              2502903134,
+              2704737976
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 192,
+            "attr": 3,
+            "x": 0,
+            "hashes": [
+              3327878877,
+              2753047271
+            ],
+            "recoil": true
+          },
+          {
+            "y": 1,
+            "tile": 194,
+            "attr": 3,
+            "x": 8,
+            "hashes": [
+              2885004805,
+              1047742233
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -16,
+          -14,
+          31,
+          31
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          12,
+          13,
+          76,
+          77,
+          78,
+          79
+        ],
+        "rgbaHash": "4c106233dda3c61ad35121f22744913f4dd1129c478aa21e4c344e026e37b1c7",
+        "aliases": [],
+        "cell": 7,
+        "index": "combat-1/7",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 9,
+        "stage": 4,
+        "code": 109,
+        "file": "sprite-c09-6d.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 232,
+            "attr": 3,
+            "x": -8,
+            "hashes": [
+              1681223402,
+              2737623727
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 230,
+            "attr": 2,
+            "x": -2,
+            "hashes": [
+              1631332020,
+              1300226880
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -5,
+          -3,
+          11,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          28,
+          13,
+          76,
+          77,
+          78,
+          79
+        ],
+        "rgbaHash": "3c91dfc1148b5ee6a73150cd4965f043ba14ab430cb31311ae616bf38c51eb42",
+        "aliases": [],
+        "cell": 8,
+        "index": "combat-1/8",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 9,
+        "stage": 4,
+        "code": 110,
+        "file": "sprite-c09-6e.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 236,
+            "attr": 3,
+            "x": -6,
+            "hashes": [
+              3699682793,
+              1155070771
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 234,
+            "attr": 2,
+            "x": 1,
+            "hashes": [
+              2740876369,
+              550560072
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -6,
+          -3,
+          11,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          28,
+          13,
+          76,
+          77,
+          78,
+          79
+        ],
+        "rgbaHash": "a02333c65a5071520a2eaf488fc06e4d5a8d271431695a64ae0fe4c23ab195ff",
+        "aliases": [],
+        "cell": 9,
+        "index": "combat-1/9",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 9,
+        "stage": 4,
+        "code": 111,
+        "file": "sprite-c09-6f.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 236,
+            "attr": 3,
+            "x": -4,
+            "hashes": [
+              3699682793,
+              1155070771
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -4,
+          -3,
+          8,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          28,
+          13,
+          76,
+          77,
+          78,
+          79
+        ],
+        "rgbaHash": "411db78352174a55f479634b4dcf82f9bf043e6aa89153f62c64591c8614a950",
+        "aliases": [],
+        "cell": 10,
+        "index": "combat-1/10",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 9,
+        "stage": 4,
+        "code": 112,
+        "file": "sprite-c09-70.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 234,
+            "attr": 66,
+            "x": -9,
+            "hashes": [
+              2740876369,
+              550560072
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 236,
+            "attr": 67,
+            "x": -2,
+            "hashes": [
+              3699682793,
+              1155070771
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -5,
+          -3,
+          11,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          28,
+          13,
+          76,
+          77,
+          78,
+          79
+        ],
+        "rgbaHash": "d54d3fff476c72674aa417347c7e06072369eee332b1ca5446811cd1dc351385",
+        "aliases": [],
+        "cell": 11,
+        "index": "combat-1/11",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 9,
+        "stage": 4,
+        "code": 113,
+        "file": "sprite-c09-71.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 230,
+            "attr": 66,
+            "x": -6,
+            "hashes": [
+              1631332020,
+              1300226880
+            ],
+            "recoil": true
+          },
+          {
+            "y": -7,
+            "tile": 232,
+            "attr": 67,
+            "x": 0,
+            "hashes": [
+              1681223402,
+              2737623727
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -6,
+          -3,
+          11,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          28,
+          13,
+          76,
+          77,
+          78,
+          79
+        ],
+        "rgbaHash": "fb6f3fa5cd533ea7c030e4df408e12d09019ace22992c3a40a71a423570f3591",
+        "aliases": [],
+        "cell": 12,
+        "index": "combat-1/12",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      },
+      {
+        "config": 9,
+        "stage": 4,
+        "code": 114,
+        "file": "sprite-c09-72.png",
+        "parts": [
+          {
+            "y": -7,
+            "tile": 236,
+            "attr": 2,
+            "x": -4,
+            "hashes": [
+              3699682793,
+              1155070771
+            ],
+            "recoil": true
+          }
+        ],
+        "bounds": [
+          -4,
+          -3,
+          8,
+          8
+        ],
+        "palette": [
+          0,
+          10148607,
+          14421538,
+          0,
+          0,
+          13095423,
+          6588,
+          0,
+          0,
+          16316664,
+          4681215,
+          6588,
+          0,
+          16316664,
+          2918400,
+          0
+        ],
+        "banks": [
+          1,
+          5,
+          28,
+          13,
+          76,
+          77,
+          78,
+          79
+        ],
+        "rgbaHash": "d7f7353dc94bb3dc1defd8cdb83e9cc074ac9ada85a3f13b03f74f5a79b672cd",
+        "aliases": [],
+        "cell": 13,
+        "index": "combat-1/13",
+        "combat": true,
+        "alphaBoundsThreshold": 180
+      }
+    ],
+    "image": "v012-combat/combat-1.png"
+  }
+]

@@ -1,0 +1,7 @@
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+s=(R/'tools/run-v014-stage1.cjs').read_text(encoding='utf-8').replace("out=path.join(root,'verification-v014')","out=path.join(root,'verification-v015')").replace("'build-cache/v014-profile-'","'build-cache/v015-profile-'")
+s=s.replace("process.argv.includes('--presentation')?'presentation':","process.argv.includes('--continuity')?'continuity':process.argv.includes('--presentation')?'presentation':")
+s=s.replace(" }else if(process.argv.includes('--presentation')){"," }else if(process.argv.includes('--continuity')){\n  await win.webContents.executeJavaScript(fs.readFileSync(path.join(__dirname,'qa-v015-continuity.js'),'utf8')+';void 0;');\n  await win.webContents.executeJavaScript(`window.v015Capture=async(name,png)=>{await fetch('/v013-capture/'+name,{method:'POST',body:png})};void 0;`);\n  const result=await win.webContents.executeJavaScript('window.runContinuityVerification()');fs.writeFileSync(path.join(out,'continuity-report.json'),JSON.stringify(result,null,2));\n }else if(process.argv.includes('--presentation')){")
+s=s.replace('blocks:renderer.blocksDrawn}',"blocks:renderer.blocksDrawn,actors:actors.enemiesDrawn,columns:[220,224,228,230,232,236,240,244,248].map(x=>({x,rows:[80,84,92,100,108].map(y=>({y,sem:[...renderer.semantic.slice((y*256+x)*4,(y*256+x)*4+4)],meta:[...renderer.meta.slice((y*256+x)*4,(y*256+x)*4+4)],owner:nes.ppu.entityOwners[nes.ppu.pixrendered[y*256+x]&255]}))}))}")
+(R/'tools/run-v015-stage1.cjs').write_text(s,encoding='utf-8')

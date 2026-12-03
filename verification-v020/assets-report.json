@@ -1,0 +1,344 @@
+{
+  "checks": [
+    {
+      "name": "routes native parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "routes observed HD coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actions native parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actions observed HD coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "two-player native parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "two-player observed HD coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "snapshots native parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "snapshots observed HD coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "settings native parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "settings observed HD coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "presentation native parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mechanisms native parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "mechanisms observed HD coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "paired native frame count",
+      "passed": true,
+      "details": 24062
+    },
+    {
+      "name": "original missing-actors.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "original energy-flame.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "original clear-portrait.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "original falling-enemy.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native source unchanged playtest/jp-core.js",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native source unchanged playtest/vendor/jsnes.js",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "old v019 ZIP unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "old v018 ZIP unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file two-before/two-player-move-jump-180-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/two-player/two-player-move-jump-180-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/two-player/two-player-move-jump-180-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file legacy/snapshots/missing-actor-3-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-actor-3-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-actor-3-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file legacy/snapshots/missing-actor-4-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-actor-4-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-actor-4-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file legacy/snapshots/missing-actor-1-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-actor-1-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-actor-1-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file legacy/snapshots/missing-background-1-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-background-1-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/missing-background-1-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file legacy/snapshots/falling-enemy-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/falling-enemy-1-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/snapshots/falling-enemy-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file before/stage1-full-route-5400-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/presentation/clear-5400.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file before/stage1-full-route-5400-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/mechanisms/hangar-sidewalls-1000-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/mechanisms/hangar-sidewalls-1000-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/routes/stage1-full-route-4800-hd.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "review file final/routes/stage1-full-route-4800-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison falling-enemy-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-1-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-10-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-2-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-3-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-4-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-5-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-6-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-7-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-8-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-actor-9-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison missing-background-1-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison stage-5-1142-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison stage-6-1453-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison stage-7-1138-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison stage-7-1139-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identical native comparison stage-8-894-1-original.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "UTF8/principles AGENTS.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "UTF8/principles HANDOFF.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "UTF8/principles docs/HANDOFF-v020-2026-11-23.md",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "passed": true,
+  "pairedFrames": 24062,
+  "fullCampaignClear": false,
+  "allBossStatesAccepted": false,
+  "exactMapGeometryAccepted": false
+}

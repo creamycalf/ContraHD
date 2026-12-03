@@ -1,0 +1,42 @@
+{
+  "status": "generated concept; not integrated; geometry and resolution require validation",
+  "reason": "User rejected v081 snow scene as pasted blocks and inconsistent with other stages",
+  "date": "2026-12-02",
+  "layoutReference": "../v068-repair/stage-5-native-clean.png",
+  "styleReference": "../v033-campaign/stage-1-clean.png",
+  "requestedAtlas": [
+    2048,
+    2880
+  ],
+  "strips": 6,
+  "stripReferenceNative": [
+    1024,
+    240
+  ],
+  "world": [
+    5376,
+    240
+  ],
+  "nativeGeometryMayChange": false,
+  "oldPackagesRetained": true,
+  "requirements": [
+    "single coherent authored level painting",
+    "no repeating rock texture stamps or cloned tree rows",
+    "consistent lighting and visual scale",
+    "wide view uses world sampling rather than horizontal image stretch",
+    "platform contacts, gaps, pillars, pipes and gate fixed"
+  ],
+  "validationNeeded": [
+    "actual output dimensions and decode",
+    "all six layout strips present",
+    "geometry alignment and native guard masks",
+    "joined strip continuity",
+    "in-game normal/wide same-state render",
+    "CPU and controls verification before new trial build"
+  ],
+  "actualOutput": [
+    748,
+    2103
+  ],
+  "validationIssue": "Output aspect ratio does not match requested engineering atlas; concept only, not suitable for runtime without redraw/alignment validation"
+}

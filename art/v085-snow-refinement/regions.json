@@ -1,0 +1,68 @@
+[
+  {
+    "index": 0,
+    "left": 0,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-00.png"
+  },
+  {
+    "index": 1,
+    "left": 448,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-01.png"
+  },
+  {
+    "index": 2,
+    "left": 960,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-02.png"
+  },
+  {
+    "index": 3,
+    "left": 1472,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-03.png"
+  },
+  {
+    "index": 4,
+    "left": 1984,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-04.png"
+  },
+  {
+    "index": 5,
+    "left": 2496,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-05.png"
+  },
+  {
+    "index": 6,
+    "left": 3008,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-06.png"
+  },
+  {
+    "index": 7,
+    "left": 3520,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-07.png"
+  },
+  {
+    "index": 8,
+    "left": 4032,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-08.png"
+  },
+  {
+    "index": 9,
+    "left": 4544,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-09.png"
+  },
+  {
+    "index": 10,
+    "left": 4736,
+    "width": 640,
+    "guide": "art\\v085-snow-refinement\\guide-10.png"
+  }
+]

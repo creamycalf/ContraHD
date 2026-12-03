@@ -1,0 +1,33 @@
+{
+  "mobileEmulation": true,
+  "physicalAndroidTested": false,
+  "fault": "depth-tree-missing",
+  "checks": [
+    {
+      "name": "core ready enables start independently of HD",
+      "passed": true
+    },
+    {
+      "name": "HD resources complete",
+      "passed": true
+    },
+    {
+      "name": "real input starts native campaign with 99 total lives",
+      "passed": true
+    },
+    {
+      "name": "missing optional snow tree keeps existing HD trees and playable campaign",
+      "passed": true
+    },
+    {
+      "name": "game advances after startup",
+      "passed": true
+    },
+    {
+      "name": "save/load preserves remaining lives",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

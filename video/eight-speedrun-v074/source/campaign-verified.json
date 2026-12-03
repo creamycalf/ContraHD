@@ -1,0 +1,96 @@
+{
+  "controllerOnly": true,
+  "continuousCampaign": true,
+  "normalInitialLives": 3,
+  "stateComparison": "native serialized CPU/PPU/APU/mapper/controllers; scanline Tile cache normalized through its public pix/opaque storage fields",
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "samples": 3642100,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 19,
+      "finalStage": 1,
+      "gameOver": 0,
+      "routeSHA256": "e10bf7c8b700a0f172e140a5470f4e14aa307704ae3d74bb4af9787182c3e37d"
+    },
+    {
+      "stage": 2,
+      "frames": 4695,
+      "samples": 3749926,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 19,
+      "finalStage": 2,
+      "gameOver": 0,
+      "routeSHA256": "4d2810c5b9306ddf9f9615b647722718d45939d1cf7ce4c887925eb9c61aa7de"
+    },
+    {
+      "stage": 3,
+      "frames": 5489,
+      "samples": 4384099,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 19,
+      "finalStage": 3,
+      "gameOver": 0,
+      "routeSHA256": "0a1465fcd338ea3b47e1a3c03680cf20e07ce77ffb667295150beb5fd77f2642"
+    },
+    {
+      "stage": 4,
+      "frames": 6120,
+      "samples": 4888082,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 19,
+      "finalStage": 4,
+      "gameOver": 0,
+      "routeSHA256": "81ce1ccdcf557b74c999c1024bc71673cf95ee499df52a9e0a658bfc1aa3c2d3"
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "samples": 6503865,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 19,
+      "finalStage": 5,
+      "gameOver": 0,
+      "routeSHA256": "15a0244c9172c7800f43bc92ce90730403a4f953a856c61c7f40c9c87791b1a9"
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "samples": 4754698,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 19,
+      "finalStage": 6,
+      "gameOver": 0,
+      "routeSHA256": "e6b5bb696217bd2d638174322fa6c5e2bce25b045e9cd7e3458ef25165995ece"
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "samples": 5280247,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 19,
+      "finalStage": 7,
+      "gameOver": 0,
+      "routeSHA256": "90a48f5aa339c5c90a5893cf741cd5de0a00962aa8b3577f4a036a43f0df085e"
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "samples": 5036641,
+      "completed": true,
+      "deaths": 0,
+      "weapon": 0,
+      "finalStage": 8,
+      "gameOver": 0,
+      "routeSHA256": "cce0735ae67eb42f983417643fe998b98dc5108d4e5dacfed3c884efdfa3a92a"
+    }
+  ]
+}

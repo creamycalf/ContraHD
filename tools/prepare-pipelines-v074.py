@@ -1,0 +1,23 @@
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+s=(R/'tools/audit-speedrun-v073.cjs').read_text('utf8')
+s=s.replace("const {fs,path,O,core,step}=require('./speedrun-core-v073.cjs')","const {fs,path,R,core,step}=require('./speedrun-core-v073.cjs'),O=path.join(R,'video/eight-speedrun-v074/source')")
+s=s.replace("function differences(", "function storedState(value){const state=JSON.parse(JSON.stringify(value));if(state.ppu.scantile)state.ppu.scantile=state.ppu.scantile.map(t=>t?{pix:t.pix,opaque:t.opaque}:t);return state;}\nfunction differences(",1)
+s=s.replace('differences(n.toJSON(),seed)', 'differences(storedState(n.toJSON()),storedState(seed))')
+s=s.replace('const state=n.toJSON(),diff=differences(state,route.state)', 'const state=storedState(n.toJSON()),diff=differences(state,storedState(route.state))')
+s=s.replace("continuousCampaign:true,normalInitialLives:3,", "continuousCampaign:true,normalInitialLives:3,stateComparison:'native serialized CPU/PPU/APU/mapper/controllers; scanline Tile cache normalized through its public pix/opaque storage fields',")
+s=s.replace("fs.writeFileSync(path.join(O,`audio-native-gain-${stage}.json`),JSON.stringify(row));", "fs.writeFileSync(path.join(O,`audio-native-gain-${stage}.json.tmp`),JSON.stringify(row));fs.renameSync(path.join(O,`audio-native-gain-${stage}.json.tmp`),path.join(O,`audio-native-gain-${stage}.json`));")
+(R/'tools/audit-speedrun-v074.cjs').write_text(s,encoding='utf8')
+s=(R/'tools/compose-speedrun-v073.py').read_text('utf8').replace('eight-speedrun-v073','eight-speedrun-v074').replace('stage{stage}-v073.mp4','stage{stage}-v074.mp4')
+s=s.replace('start=math.ceil(start/2)/30;end=min(whole,math.ceil(end/2)/30);T=end-start','start=start/60;end=min(whole,end/60);T=end-start\n assert r["fps"]==60 and r["encodedPackets"]==r["outputFrames"] and r["nativeCpuMatched"] and abs(T-r["outputFrames"]/60)<.02')
+a=s.index("  run(['-ss',max(0,start-");b=s.index('\n',a)
+s=s[:a]+"  run(['-i',S/f'stage{stage}-v074.mp4','-i',W/f'audio-{stage}.wav','-map','0:v:0','-map','1:a:0','-t',T,'-c:v','copy','-c:a','aac','-b:a','192k','-ar',SR,'-movflags','+faststart',out],f'scene-{stage}')"+s[b:]
+s=s.replace('ContraHD-8-stage-speedrun.mp4','ContraHD-8-stage-speedrun-60fps.mp4')
+s=s.replace("meta['fps']==30","meta['fps']==60")
+s=s.replace('Continuous native controller route, captured in stage segments. Normal game speed; only automatic entry/exit scenes omitted.','Controller-assisted native route, captured in stage segments at 60fps without dropping native frames. Earlier visible opening shot. Normal game speed; only automatic entry/exit scenes omitted.')
+s=s.replace("'gameSpeed':1,","'gameSpeed':1,'fps':60,'everyNativeFrameCaptured':True,'controllerAssisted':True,")
+s=s.replace("movie=D/", "audio_concat=W/'audio-concat.txt';audio_concat.write_text('\\n'.join(\"file '\"+(W/f'audio-{s}.wav').as_posix()+\"'\" for s in range(1,9)),encoding='utf8')\nmovie=D/",1)
+s=s.replace("'-i',concat,'-c','copy'", "'-i',concat,'-f','concat','-safe','0','-i',audio_concat,'-map','0:v:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','192k','-ar',SR")
+s=s.replace("run(['-v','error','-i',movie", "assert 'Non-monotonic DTS' not in (W/'final.log').read_text('utf8')\nrun(['-v','error','-i',movie",1)
+(R/'tools/compose-speedrun-v074.py').write_text(s,encoding='utf8')
+print('Prepared continuous replay auditor and lossless-video-remux composition pipeline.')

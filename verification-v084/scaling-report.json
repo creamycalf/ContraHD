@@ -1,0 +1,54 @@
+{
+  "scope": "Same native snow-stage frame; presentation scaling comparison only",
+  "nativeStateUnchanged": true,
+  "surface": {
+    "canvas": [
+      1024,
+      960
+    ],
+    "window": [
+      1920,
+      1080
+    ],
+    "stage": 5
+  },
+  "horizontalStretchRelativeToVertical": 1.6666666666666667,
+  "geometryMaskUnchanged": true,
+  "renderer": {
+    "ready": true,
+    "atlas": [
+      4096,
+      5760
+    ],
+    "maxTextureSize": 16384,
+    "nativeGeometryUnchanged": true
+  },
+  "webGLError": 0,
+  "wide": {
+    "stage": 5,
+    "sharedShader": true,
+    "visibleWidth": 426.75,
+    "foregroundDifferenceOnGPU": true,
+    "errors": [],
+    "glError": 0
+  },
+  "wholeSnow": {
+    "ready": true,
+    "painting": [
+      2048,
+      2880
+    ],
+    "nativeGeometryUnchanged": true
+  },
+  "frameAudit": {
+    "nativeFrames": 120,
+    "paintCpuWrites": 0,
+    "glError": 0
+  },
+  "saveAudit": {
+    "saved": true,
+    "hasSnapshot": true,
+    "stage": 4
+  },
+  "passed": true
+}

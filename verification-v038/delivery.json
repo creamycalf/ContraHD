@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "build": "v038",
+  "video": {
+    "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\verification-v038\\stage1-depth-comparison.mp4",
+    "duration": 20.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30.0,
+    "frames": 600,
+    "silent": true,
+    "decode_errors": "",
+    "sha256": "eb1b474e62d14ea46a9177af8d179cab34f561bee124f7916b2d81619d9e9f27"
+  },
+  "nativePairedFrames": 6803,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "baselinePixelChanges": 0,
+  "firstStageRouteCompleted": true,
+  "effectRaster": {
+    "tested": 2,
+    "frameBoundsLeaks": 0,
+    "invisibleRowLeaks": 0,
+    "restoredCapacityPixels": 2081
+  },
+  "uiStartPassed": true,
+  "packageUIStartPassed": true,
+  "optionalAssetFallback": {
+    "baseHDReady": true,
+    "optionalReady": false,
+    "startEnabled": true,
+    "checkboxDisabled": true
+  },
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v038",
+  "launcher": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\launch-playtest.cmd",
+  "cases": [
+    {
+      "f": 180,
+      "title": "河岸与平台",
+      "file": "comparison-180.jpg",
+      "before": "capture-record-180-before.png",
+      "after": "capture-record-180-after.png"
+    },
+    {
+      "f": 1100,
+      "title": "桥梁与滚动",
+      "file": "comparison-1100.jpg",
+      "before": "capture-record-1100-before.png",
+      "after": "capture-record-1100-after.png"
+    },
+    {
+      "f": 2800,
+      "title": "丛林连续场景",
+      "file": "comparison-2800.jpg",
+      "before": "capture-record-2800-before.png",
+      "after": "capture-record-2800-after.png"
+    },
+    {
+      "f": 4500,
+      "title": "Boss 与场景材质",
+      "file": "comparison-4500.jpg",
+      "before": "capture-record-4500-before.png",
+      "after": "capture-record-4500-after.png"
+    },
+    {
+      "f": 4884,
+      "title": "Boss 中弹与连爆",
+      "file": "comparison-4884.jpg",
+      "before": "capture-record-4884-before.png",
+      "after": "capture-record-4884-after.png"
+    },
+    {
+      "f": 4980,
+      "title": "爆炸方孔与裁切修整",
+      "file": "comparison-4980.jpg",
+      "before": "capture-record-4980-before.png",
+      "after": "capture-record-4980-after.png"
+    }
+  ],
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "userArtAccepted": false,
+  "visually_reviewed": true,
+  "review_scope": "Actual same-frame Boss and explosion comparison, plus the exported movie poster; technical full decode is separate from user art acceptance.",
+  "default_launcher_updated": true,
+  "android_built": false
+}

@@ -1,0 +1,139 @@
+{
+  "stage": 1,
+  "file": "stage-1-driven-rock.ogg",
+  "musicCodes": [
+    70,
+    70,
+    70,
+    70
+  ],
+  "sampleRate": 44100,
+  "duration": 54.583333333333336,
+  "loopStart": 4.983333333333333,
+  "loopEnd": 54.583333333333336,
+  "loopMatch": 0.9760928961748634,
+  "loopExact": false,
+  "cycleFrames": 2976,
+  "events": 2870,
+  "sourceSHA256": "c128b9ae936a17eec96804cb6affd8adabd271747c3fca86c7fb44cf4ce3eee4",
+  "sha256": "df628d3861a459f9d7a8ec3ed04323799309d709ca4331a439f2686702e73014",
+  "bytes": 1072162,
+  "subdivisionFrames": 6,
+  "quarterFrames": 24,
+  "noiseTriggeredDrums": 0,
+  "newRockBackbeat": true,
+  "sourceEntryNativeFrame": 621,
+  "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+  "stemsRMS": {
+    "lead": 0.06383673699280674,
+    "harmony": 0.018854894494189506,
+    "rhythm-0": 0.048767046269476554,
+    "rhythm-1": 0.04880132739827321,
+    "bass": 0.07061800007258166,
+    "drums": 0.1683959511663085
+  },
+  "stats": {
+    "guitar-0-0": {
+      "attacks": 288,
+      "firstFrame": 0
+    },
+    "guitar-1-2": {
+      "attacks": 252,
+      "firstFrame": 0
+    },
+    "rhythm-0": {
+      "attacks": 293
+    },
+    "rhythm-1": {
+      "attacks": 293
+    },
+    "drumHits": {
+      "kick": 316,
+      "snare": 66,
+      "bottom": 61,
+      "rim": 27,
+      "hat": 245,
+      "crash": 18,
+      "open": 28,
+      "mid": 17,
+      "low": 24,
+      "high": 8
+    }
+  },
+  "referenceRecordingsUsed": false,
+  "peak": 0.8292790651321411,
+  "nonfinite": 0,
+  "instrumentSources": {
+    "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+    "bass": "GeneralUser GS pick bass 34",
+    "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+  },
+  "mixChanges": {
+    "stage": 1,
+    "duration": 54.583333333333336,
+    "peak": 0.8292790651321411,
+    "nonfinite": 0,
+    "loopJump": 0.007091878913342953,
+    "normalizationRecovered": 0.5961494696385274,
+    "reconstructionRelativeError": 0.00018781669874987422,
+    "recoveredDrumStemPeakSamples": 215,
+    "stemChanges": {
+      "lead": {
+        "gainDB": -1.8,
+        "beforeRMS": 0.07853634395281361,
+        "afterRMS": 0.06383673699280674,
+        "highBandChangeDB": -10.370349797480385,
+        "sourceSHA256": "be43b957ab5868b30efc09e83d5a2ac555b0ca580c8794e0df127c4cb3c817c6"
+      },
+      "harmony": {
+        "gainDB": -1.8,
+        "beforeRMS": 0.02319658787316366,
+        "afterRMS": 0.018854894494189506,
+        "highBandChangeDB": -9.873650129219898,
+        "sourceSHA256": "2b44723245284a6c1211b16a4499ba1caf23e144566be073b76e516670b5ad77"
+      },
+      "rhythm-0": {
+        "gainDB": -3.0,
+        "beforeRMS": 0.06888528379599067,
+        "afterRMS": 0.048767046269476554,
+        "highBandChangeDB": -13.121366520954915,
+        "sourceSHA256": "9860f99957cd058da31b185e7d78993bb7f1c2273e7801de2526569ac0a74c39"
+      },
+      "rhythm-1": {
+        "gainDB": -3.0,
+        "beforeRMS": 0.068933707177488,
+        "afterRMS": 0.04880132739827321,
+        "highBandChangeDB": -11.82299800346895,
+        "sourceSHA256": "aaa7964d5591a97eab3a2b30a4b4870d4c80296751c9c15a05837cbdccaeece0"
+      },
+      "bass": {
+        "gainDB": 0,
+        "beforeRMS": 0.07061800007258166,
+        "afterRMS": 0.07061800007258166,
+        "highBandChangeDB": 0.0,
+        "sourceSHA256": "53ce8ebba7b8c2ca54fec8e4df12f241e4035fbc591cb0e4e8c4501e50ee73d1"
+      },
+      "drums": {
+        "gainDB": 1.3,
+        "beforeRMS": 0.14498786184737472,
+        "afterRMS": 0.1683959511663085,
+        "highBandChangeDB": 1.3000000000000012,
+        "sourceSHA256": "8c6cb31c40469d2ae264f91cb6b8788d7452d85466a07ee7aceaec3f6e7ead5b"
+      }
+    },
+    "foldedTail": "existing shared release bus retained at -0.5dB",
+    "drumToMelodyChangeDB": 3.1,
+    "drumToRhythmChangeDB": 4.3,
+    "passed": true
+  },
+  "drumCheck058": {
+    "stage": 1,
+    "peak": 0.818697988986969,
+    "loopJump": 0.002904504304751754,
+    "nonfinite": 0,
+    "duration": 54.583333333333336,
+    "drumsAdditionalDB": 1.2,
+    "preMasterReconstructionError": 0.00011981047796602308,
+    "passed": true
+  }
+}

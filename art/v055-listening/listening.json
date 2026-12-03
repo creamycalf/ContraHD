@@ -1,0 +1,85 @@
+{
+  "tracks": [
+    {
+      "stage": 1,
+      "name": "丛林",
+      "file": "01-丛林-新版摇滚.mp3",
+      "duration": 54.583333333333336,
+      "compilationStart": 0.0,
+      "sourceSHA256": "c2703bd0d12f37010aa9ac7daa0b85bb254635bfeef69b5a07a30475fcc516b0",
+      "sha256": "3cc5f67fc1dcb7f5a906b66e7fc093380c7251565ea21d00fe403e7af3ee25ce"
+    },
+    {
+      "stage": 2,
+      "name": "基地一",
+      "file": "02-基地一-新版摇滚.mp3",
+      "duration": 49.2,
+      "compilationStart": 54.983333333333334,
+      "sourceSHA256": "a474616380e4d9bcd2544010c105319f8deed431e26cf014cdbc480beebc3727",
+      "sha256": "ed870554d9bc774f10ff5f374fb752d0646accf79d52ffcdd0a31d68f27ed6bd"
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "file": "03-瀑布-新版摇滚.mp3",
+      "duration": 41.083333333333336,
+      "compilationStart": 104.58333333333333,
+      "sourceSHA256": "22b0694439f54f215069f61feb0bc69d32c9033f5ebf7d3f1e30bbefdb0f90e0",
+      "sha256": "a96949a1e412ffe6454a5dba6d1fd575c94071936618d9cfa9cb12e59c48d306"
+    },
+    {
+      "stage": 4,
+      "name": "基地二",
+      "file": "04-基地二-新版摇滚.mp3",
+      "duration": 49.2,
+      "compilationStart": 146.06666666666666,
+      "sourceSHA256": "c5817b2d9a92584cdfa66fb466a37cf73c68e2d3af78fb442d1a20385dc9cb62",
+      "sha256": "ed870554d9bc774f10ff5f374fb752d0646accf79d52ffcdd0a31d68f27ed6bd"
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "file": "05-雪原-新版摇滚.mp3",
+      "duration": 36.083333333333336,
+      "compilationStart": 195.66666666666666,
+      "sourceSHA256": "c5ae212ed0617a7e5de232c1e362c7cdd5a405e5b1062914447743c401b89ca3",
+      "sha256": "652ac7d10d1c23045230c0bd85b4d97f176beeec7a97c353697053957da6b9a3"
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "file": "06-能源区-新版摇滚.mp3",
+      "duration": 25.783333333333335,
+      "compilationStart": 232.15,
+      "sourceSHA256": "c61ba190e609f2a473ab078017e6723623443953a7dc9fdb8fbea155adfeada6",
+      "sha256": "8c3b95262bdc30cd1975db4551a2a036d3485d3d048a82f27a38ba1f770ed5bd"
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "file": "07-机库-新版摇滚.mp3",
+      "duration": 54.583333333333336,
+      "compilationStart": 258.3333333333333,
+      "sourceSHA256": "1d2bdf74817359d18aec4d45a8bafc4b3c5ded281a8646aa909652e6d643000c",
+      "sha256": "3cc5f67fc1dcb7f5a906b66e7fc093380c7251565ea21d00fe403e7af3ee25ce"
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "file": "08-异形巢穴-新版摇滚.mp3",
+      "duration": 33.483333333333334,
+      "compilationStart": 313.31666666666666,
+      "sourceSHA256": "c24c61209b52c79eeae6d69d3e1313627c013127c2f2f04c15e2656e4a862dda",
+      "sha256": "844ee98de9faf6cd93614ccf08bb9534c63f8cc6d1c04d51547850993b491155"
+    }
+  ],
+  "compilation": {
+    "file": "八关新版摇滚-完整串听-v055.mp3",
+    "duration": 346.8,
+    "peak": 0.8374301195144653,
+    "sha256": "3567db9966de7f63fe68c34ff96147ce790066c65b039a325cd8404e661310e5"
+  },
+  "gameAndReleaseUnchanged": true,
+  "scope": "Eight stage BGM only; Boss/death/clear/ending remixes not completed",
+  "listeningOnlyEndFadeSeconds": 0.25
+}

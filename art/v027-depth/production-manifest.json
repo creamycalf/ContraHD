@@ -1,0 +1,64 @@
+{
+  "source": "built-in image_gen, previously authorized fallback after AutoDoubao connection refused",
+  "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-44dec20b-e3c1-420f-ba2b-179e36f0895e.png",
+  "path": "environment-atlas.png",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "sha256": "0013b312a3ed1277afd1b6f16aad40111af967a44e2067814a30ad156c33e255",
+  "originalBytesPreserved": true,
+  "layout": {
+    "jungle": [
+      0,
+      0,
+      0.5,
+      0.5
+    ],
+    "snow": [
+      0.5,
+      0,
+      0.5,
+      0.5
+    ],
+    "industrial": [
+      0,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "alien": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "review": "Four clean equal quadrants, no text/actors/UI. Continuous jungle valley, snow forest, machine hall and organic cavern. Background only: no intended playable geometry; existing platforms and mechanisms remain separate. Runtime Canvas crops quadrants; original image unchanged.",
+  "prompt": "Create production background artwork for a modern AAA quality 2.5D side scrolling action game, NOT pixel art, NOT a flat illustrated mockup. OUTPUT ONE 3072x2048 high resolution image arranged as an EXACT 2 by 2 atlas, four edge-to-edge RECTANGULAR panels of equal size 1536x1024, NO BORDER OR GUTTER OR LABEL. Each panel is a complete cinematic environment panorama viewed straight from the side, a background behind gameplay. TOP LEFT: humid tropical jungle at luminous blue hour, a broad deep river valley receding through giant rainforest trees, tall palms and layered canopies, distant craggy mountains, a small natural waterfall hundreds of metres away, rich moss and realistic vegetation, warm sun shafts from upper left piercing cool teal mist, deep sense of volume and far space. TOP RIGHT: snow covered alpine forest valley at blue hour, substantial mountain massif, layered distant snow-laden conifers, soft blue atmospheric perspective, drifting wisps of cold mist, subtle warm light grazing snowy peaks. BOTTOM LEFT: vast futuristic military machine hall viewed side-on, huge open chamber, distant steel gantries and support columns with realistic perspective receding far back, suspended pipework, machinery banks in the far background, steel with controlled cool reflections and distant amber practical lights, no walkway at foreground height. BOTTOM RIGHT: immense alien organic cavern, sculpted glossy chitin ribs arching into distant space, shadowy distant chambers, small amber bioluminescent pores, cool violet mist between large rib layers, realistic physically based wet material reflections. Every environment has three readable depth planes: distant vista in upper third, volumetric middle ground spanning full height, and shadowy lower background. Use cinematic physically based 3D rendering, detailed natural textures, strong but elegant dimensional lighting, varied organic silhouettes, atmospheric scattering. Important composition: no solid foreground, no hard floor line, no flat horizontal shelf across any panel, no playable ledges or platforms, no player/enemies/bosses, no weapons, no UI, no lettering, no moon or large artificial celestial objects. These are environments BEHIND separately rendered unchanged original game geometry; all apparent surfaces must read as far away, NO foreground rock clumps or tree trunk blocking the central view. Clear dark silhouettes behind a small gameplay character; do not make the central area overexposed. Make the environment depth and high end modern rendering unmistakable at a glance. Avoid cartoon rendering, blurry low detail artwork, repeated tiny triangles or tiled sprites. The four compositions and colors must match each specified biome exactly; do not blend panels into one continuous scene. Respect the exact quadrant layout.",
+  "requested_dimensions": [
+    3072,
+    2048
+  ],
+  "delivered_dimensions": [
+    1536,
+    1024
+  ],
+  "resolution_note": "Actual original is 1536x1024; each quadrant 768x512. Runtime filtered sampling, not native 4K. No programmatically upscaled asset is represented as original HD.",
+  "snow_conifer": {
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-cb1e7b27-90dd-4dfe-a79f-6cb8de29b3cb.png",
+    "path": "snow-conifer.png",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      254
+    ],
+    "sha256": "98181c10aa8a0078968e0219846d28011ebe733a8edc0dac8f612795e773b7a6",
+    "prompt": "Production game asset: ONE entire tall alpine conifer tree heavily laden with fresh snow, isolated on a truly transparent RGBA background. Modern realistic physically based 3D rendering appropriate for a cinematic 2.5D side scrolling game, very high detail, beautiful layered snow on continuous dark green needle branches, a single continuous brown trunk visible through the lower branches and down to its foot. Cool blue ambient dusk light and soft warm rim light from upper left; match a snowy mountain valley at blue hour. Straight-on side view, no perspective ground plane. Full tree is completely in frame including pointed crown, outer branch tips and bottom of trunk, with generous transparent margin. The silhouette must be one connected natural tree: do not separate the snow masses from the supporting evergreen branches. Broad dense lower canopy, narrow pointed crown; visible bare lower trunk is about 18% of full tree height. Tree total width about 50% of its height. Crisp clean antialiased alpha edges, natural airy gaps between branches. No backdrop, no mist on the background, no floor, no snow mound or rock at its foot, no cast ground shadow, no other trees, no people, no text, no icon border. Render at 1024x1536 portrait if supported. This will be drawn at original decorative tree coordinates behind the actors and in front of a distant forest panorama.",
+    "originalBytesPreserved": true
+  }
+}

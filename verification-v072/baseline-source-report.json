@@ -1,0 +1,540 @@
+{
+  "passed": true,
+  "glErrors": 0,
+  "differences": [
+    {
+      "name": "contracted",
+      "pixels": 0
+    },
+    {
+      "name": "half-update",
+      "pixels": 0
+    },
+    {
+      "name": "spawn-middle",
+      "pixels": 15533
+    },
+    {
+      "name": "spawn-open",
+      "pixels": 15579
+    },
+    {
+      "name": "spawn-erased",
+      "pixels": 13908
+    },
+    {
+      "name": "heart-erased",
+      "pixels": 44371
+    }
+  ],
+  "states": [
+    {
+      "name": "relaxed",
+      "heart": {
+        "x": 160,
+        "y": 80,
+        "w": 64,
+        "h": 64,
+        "quadrants": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pose": 0
+      },
+      "mouths": [
+        {
+          "config": 17,
+          "id": 106,
+          "x": 160,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 106,
+          "x": 192,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 109,
+          "x": 160,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 192,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 73,
+          "x": 32,
+          "y": 208,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "name": "contracted",
+      "heart": {
+        "x": 160,
+        "y": 80,
+        "w": 64,
+        "h": 64,
+        "quadrants": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "pose": 1
+      },
+      "mouths": [
+        {
+          "config": 17,
+          "id": 106,
+          "x": 160,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 106,
+          "x": 192,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 109,
+          "x": 160,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 192,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 73,
+          "x": 32,
+          "y": 208,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "name": "half-update",
+      "heart": {
+        "x": 160,
+        "y": 80,
+        "w": 64,
+        "h": 64,
+        "quadrants": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "pose": 1
+      },
+      "mouths": [
+        {
+          "config": 17,
+          "id": 106,
+          "x": 160,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 106,
+          "x": 192,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 109,
+          "x": 160,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 192,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 73,
+          "x": 32,
+          "y": 208,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "name": "spawn-middle",
+      "heart": {
+        "x": 160,
+        "y": 80,
+        "w": 64,
+        "h": 64,
+        "quadrants": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pose": 0
+      },
+      "mouths": [
+        {
+          "config": 17,
+          "id": 106,
+          "x": 160,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 106,
+          "x": 192,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 160,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 192,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 73,
+          "x": 32,
+          "y": 208,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "name": "spawn-open",
+      "heart": {
+        "x": 160,
+        "y": 80,
+        "w": 64,
+        "h": 64,
+        "quadrants": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pose": 0
+      },
+      "mouths": [
+        {
+          "config": 17,
+          "id": 106,
+          "x": 160,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 106,
+          "x": 192,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 111,
+          "x": 160,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 192,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 73,
+          "x": 32,
+          "y": 208,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "name": "spawn-erased",
+      "heart": {
+        "x": 160,
+        "y": 80,
+        "w": 64,
+        "h": 64,
+        "quadrants": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pose": 0
+      },
+      "mouths": [
+        {
+          "config": 17,
+          "id": 106,
+          "x": 160,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 106,
+          "x": 192,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 192,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 73,
+          "x": 32,
+          "y": 208,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    },
+    {
+      "name": "heart-erased",
+      "heart": {
+        "x": 160,
+        "y": 80,
+        "w": 64,
+        "h": 64,
+        "quadrants": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "pose": -1
+      },
+      "mouths": [
+        {
+          "config": 17,
+          "id": 106,
+          "x": 160,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 106,
+          "x": 192,
+          "y": 48,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 110,
+          "x": 192,
+          "y": 176,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "config": 17,
+          "id": 73,
+          "x": 32,
+          "y": 208,
+          "w": 32,
+          "h": 32
+        }
+      ]
+    }
+  ],
+  "presentationFixture": true,
+  "actualBossFight": false,
+  "layouts": [
+    {
+      "name": "layout-stage-8-page-10",
+      "stage": 8,
+      "config": 17,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 123,
+        "restoredTiles": 341
+      },
+      "states": {
+        "stage": 8,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "wallDestroyed": [
+          {
+            "config": 17,
+            "id": 108,
+            "x": 64,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 160,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 108,
+            "x": 192,
+            "y": 224,
+            "w": 32,
+            "h": 32
+          }
+        ],
+        "heart": {
+          "x": 160,
+          "y": 80,
+          "w": 64,
+          "h": 64,
+          "quadrants": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pose": 0
+        },
+        "wallMouths": [
+          {
+            "config": 17,
+            "id": 106,
+            "x": 160,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 106,
+            "x": 192,
+            "y": 48,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 160,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 110,
+            "x": 192,
+            "y": 176,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 17,
+            "id": 73,
+            "x": 32,
+            "y": 208,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      }
+    }
+  ],
+  "erasers": [],
+  "layoutCoreReadonly": true,
+  "consoleErrors": []
+}

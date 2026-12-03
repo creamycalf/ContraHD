@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "preservedFiles": 720,
+  "gameArtMusicROMAndStoresPreserved": true,
+  "foliagePreviewIncluded": false,
+  "sourceHashes": {
+    "preview-v063.html": "f199045bd0460fc1053d184ee63580c63a52b01876ae8c130de041d69afd19b8",
+    "game-modern-v063.js": "92093b5dad2a7d3dfaa64f7d1e4385ba3511d03da6cccbbb7eac0b9e04907b89",
+    "campaign-v063.js": "162956610ab205adff4029d5babd9851ce576068e9b5494f0edad1c070c5d451",
+    "boot-v063.js": "05990b574e990238c93b8f60a256746680e41937ef14a3b167b12f0020a2ee09"
+  }
+}

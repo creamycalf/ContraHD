@@ -1,0 +1,1440 @@
+{
+  "ms": 9446.400000095367,
+  "timings": [
+    {
+      "name": "ActorPresenter",
+      "ms": 500.19999980926514
+    },
+    {
+      "name": "CampaignActorPresenter",
+      "ms": 2045.3999998569489
+    },
+    {
+      "name": "installBaseMechanisms",
+      "ms": 23
+    },
+    {
+      "name": "installBaseStateArt",
+      "ms": 498.09999990463257
+    },
+    {
+      "name": "installAuditedFlames",
+      "ms": 615
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.7999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.5999999046325684
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.39999985694885254
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.19999980926513672
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.5
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.19999980926513672
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.19999980926513672
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 1.8000001907348633
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.19999980926513672
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.19999980926513672
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.19999980926513672
+    },
+    {
+      "name": "makeSource",
+      "ms": 1
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.19999980926513672
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.3000001907348633
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.5999999046325684
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.8999998569488525
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.10000014305114746
+    },
+    {
+      "name": "makeSource",
+      "ms": 0
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.09999990463256836
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.20000004768371582
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.39999985694885254
+    },
+    {
+      "name": "makeSource",
+      "ms": 0.2999999523162842
+    },
+    {
+      "name": "setupWholePass",
+      "ms": 2093
+    },
+    {
+      "name": "WholeCampaignRenderer",
+      "ms": 6303.799999952316
+    },
+    {
+      "name": "DetailedCampaignRenderer",
+      "ms": 7707.400000095367
+    },
+    {
+      "name": "CorrectedCampaignRenderer",
+      "ms": 7980.5
+    }
+  ],
+  "metrics": {
+    "started": 568,
+    "ready": 9443.400000095367,
+    "hd": true,
+    "rendererMs": 8870.199999809265
+  },
+  "fast": {
+    "imageRequests": 64,
+    "imageReuse": 0,
+    "maxActive": 6,
+    "jsonReuse": 1,
+    "reads": 31,
+    "failures": 3
+  },
+  "prepared": {
+    "ready": true,
+    "ms": 2521.899999856949,
+    "canvases": 32
+  },
+  "guardian": {
+    "ready": false,
+    "error": "TypeError: Failed to execute 'drawImage' on 'CanvasRenderingContext2D': The provided value is not of type '(CSSImageValue or HTMLCanvasElement or HTMLImageElement or HTMLVideoElement or ImageBitmap or OffscreenCanvas or SVGImageElement or VideoFrame)'."
+  },
+  "resources": [
+    {
+      "url": "/pc-app/style.css",
+      "ms": 9.700000047683716,
+      "bytes": 4892
+    },
+    {
+      "url": "/pc-app/runtime-assets.js",
+      "ms": 11.700000047683716,
+      "bytes": 1769
+    },
+    {
+      "url": "/pc-app/fast-assets-v047.js",
+      "ms": 11.399999856948853,
+      "bytes": 1916
+    },
+    {
+      "url": "/pc-app/runtime-fast-v046.js",
+      "ms": 13.599999904632568,
+      "bytes": 1232
+    },
+    {
+      "url": "/pc-app/startup-ui-v025.js",
+      "ms": 12.300000190734863,
+      "bytes": 825
+    },
+    {
+      "url": "/playtest/vendor/jsnes.js",
+      "ms": 16.800000190734863,
+      "bytes": 399149
+    },
+    {
+      "url": "/playtest/jp-core.js",
+      "ms": 13.700000047683716,
+      "bytes": 8947
+    },
+    {
+      "url": "/pc-app/materials-v010.js",
+      "ms": 14.600000143051147,
+      "bytes": 7930
+    },
+    {
+      "url": "/pc-app/campaign-materials-v011.js",
+      "ms": 14.900000095367432,
+      "bytes": 8250
+    },
+    {
+      "url": "/pc-app/stage1-materials-v013.js",
+      "ms": 15.399999856948853,
+      "bytes": 4262
+    },
+    {
+      "url": "/pc-app/stage1-surface-v016.js",
+      "ms": 18.399999856948853,
+      "bytes": 15104
+    },
+    {
+      "url": "/pc-app/campaign-whole-v020.js",
+      "ms": 16.90000009536743,
+      "bytes": 32380
+    },
+    {
+      "url": "/pc-app/depth-preview-v037.js",
+      "ms": 17.100000143051147,
+      "bytes": 5758
+    },
+    {
+      "url": "/pc-app/unified-preview-v038.js",
+      "ms": 17.299999952316284,
+      "bytes": 5709
+    },
+    {
+      "url": "/pc-app/scene-materials-v040.js",
+      "ms": 17.899999856948853,
+      "bytes": 7241
+    },
+    {
+      "url": "/pc-app/atmosphere-v041.js",
+      "ms": 18.200000047683716,
+      "bytes": 13807
+    },
+    {
+      "url": "/pc-app/waterfall-v042.js",
+      "ms": 19,
+      "bytes": 4804
+    },
+    {
+      "url": "/pc-app/audio.js",
+      "ms": 20.399999856948853,
+      "bytes": 3063
+    },
+    {
+      "url": "/pc-app/world.js",
+      "ms": 20.09999990463257,
+      "bytes": 1960
+    },
+    {
+      "url": "/pc-app/native-actors.js",
+      "ms": 21.90000009536743,
+      "bytes": 5418
+    },
+    {
+      "url": "/pc-app/combat-actors-v012.js",
+      "ms": 21.399999856948853,
+      "bytes": 966
+    },
+    {
+      "url": "/pc-app/campaign-actors-v011.js",
+      "ms": 21.5,
+      "bytes": 9996
+    },
+    {
+      "url": "/pc-app/stage1-actors-v013.js",
+      "ms": 21.700000047683716,
+      "bytes": 811
+    },
+    {
+      "url": "/pc-app/campaign-actors-v018.js",
+      "ms": 22,
+      "bytes": 1323
+    },
+    {
+      "url": "/pc-app/particles.js",
+      "ms": 23.199999809265137,
+      "bytes": 1074
+    },
+    {
+      "url": "/pc-app/campaign-actors-v020.js",
+      "ms": 22.399999856948853,
+      "bytes": 3289
+    },
+    {
+      "url": "/pc-app/environment-v025.js",
+      "ms": 23.40000009536743,
+      "bytes": 1567
+    },
+    {
+      "url": "/pc-app/campaign-atmosphere-v043.js",
+      "ms": 24.40000009536743,
+      "bytes": 11412
+    },
+    {
+      "url": "/pc-app/surface-detail-v044.js",
+      "ms": 24.800000190734863,
+      "bytes": 12485
+    },
+    {
+      "url": "/pc-app/stage1-presentation-v014.js",
+      "ms": 25.299999952316284,
+      "bytes": 5671
+    },
+    {
+      "url": "/pc-app/campaign-presentation-v018.js",
+      "ms": 24.90000009536743,
+      "bytes": 2300
+    },
+    {
+      "url": "/pc-app/campaign-presentation-v020.js",
+      "ms": 25.90000009536743,
+      "bytes": 298
+    },
+    {
+      "url": "/pc-app/combat-soft-v038.js",
+      "ms": 26.700000047683716,
+      "bytes": 5408
+    },
+    {
+      "url": "/pc-app/combat-shapes-v039.js",
+      "ms": 27.699999809265137,
+      "bytes": 3240
+    },
+    {
+      "url": "/pc-app/corrections-v045.js",
+      "ms": 27.899999856948853,
+      "bytes": 26324
+    },
+    {
+      "url": "/pc-app/loading-v047.js",
+      "ms": 28.200000047683716,
+      "bytes": 13726
+    },
+    {
+      "url": "/pc-app/refinements-v046.js",
+      "ms": 28.5,
+      "bytes": 15144
+    },
+    {
+      "url": "/pc-app/game-loading-v047.js",
+      "ms": 29.700000047683716,
+      "bytes": 15173
+    },
+    {
+      "url": "/pc-app/practice-ready-v031.js",
+      "ms": 30,
+      "bytes": 3514
+    },
+    {
+      "url": "/art/v001/accepted/title-menu-v001.png",
+      "ms": 72,
+      "bytes": 2182806
+    },
+    {
+      "url": "/local-game.nes",
+      "ms": 3.200000047683716,
+      "bytes": 262160
+    },
+    {
+      "url": "/art/v047-runtime/atlas-state.json",
+      "ms": 37.5,
+      "bytes": 6344492
+    },
+    {
+      "url": "/art/v010-complete/reference/actor-sheets.json",
+      "ms": 14.700000047683716,
+      "bytes": 55280
+    },
+    {
+      "url": "/art/v014-presentation/reference/cinematic-states.json",
+      "ms": 10.5,
+      "bytes": 10533
+    },
+    {
+      "url": "/art/v014-presentation/reference/hud-signature.json",
+      "ms": 10.300000190734863,
+      "bytes": 37
+    },
+    {
+      "url": "/art/v014-presentation/reference/cinematic-glyphs.json",
+      "ms": 10.299999952316284,
+      "bytes": 4598
+    },
+    {
+      "url": "/art/v014-presentation/stage1-clear-portrait.png",
+      "ms": 21.09999990463257,
+      "bytes": 2134086
+    },
+    {
+      "url": "/art/v014-presentation/life-medal.svg",
+      "ms": 16.90000009536743,
+      "bytes": 1177
+    },
+    {
+      "url": "/art/v018-worlds/reference/snow-signature.json",
+      "ms": 1.4000000953674316,
+      "bytes": 60
+    },
+    {
+      "url": "/art/v009-faithful/player-source-poses-v009.png",
+      "ms": 4,
+      "bytes": 696632
+    },
+    {
+      "url": "/art/v009-faithful/enemy-source-poses-v009.png",
+      "ms": 8.700000047683716,
+      "bytes": 444740
+    },
+    {
+      "url": "/art/v010-complete/player-ground-0.png",
+      "ms": 5.099999904632568,
+      "bytes": 697787
+    },
+    {
+      "url": "/art/v010-complete/player-special-fixed-0.png",
+      "ms": 6,
+      "bytes": 512492
+    },
+    {
+      "url": "/art/v010-complete/player-water-0.png",
+      "ms": 6.8999998569488525,
+      "bytes": 488944
+    },
+    {
+      "url": "/art/v010-complete/player-final-0.png",
+      "ms": 7.200000047683716,
+      "bytes": 306342
+    },
+    {
+      "url": "/art/v010-complete/player-terminal.png",
+      "ms": 8.300000190734863,
+      "bytes": 67369
+    },
+    {
+      "url": "/art/v047-runtime/canvas-1.png",
+      "ms": 162.40000009536743,
+      "bytes": 6600092
+    },
+    {
+      "url": "/art/v047-runtime/canvas-2.png",
+      "ms": 22.5,
+      "bytes": 45402
+    },
+    {
+      "url": "/art/v047-runtime/canvas-3.png",
+      "ms": 15.700000047683716,
+      "bytes": 1194271
+    },
+    {
+      "url": "/art/v047-runtime/canvas-4.png",
+      "ms": 14.400000095367432,
+      "bytes": 15558
+    },
+    {
+      "url": "/art/v047-runtime/canvas-6.png",
+      "ms": 22.09999990463257,
+      "bytes": 31051
+    },
+    {
+      "url": "/art/v047-runtime/canvas-5.png",
+      "ms": 94.19999980926514,
+      "bytes": 5770409
+    },
+    {
+      "url": "/art/v011-campaign/reference/actor-sheets.json",
+      "ms": 1.9000000953674316,
+      "bytes": 104711
+    },
+    {
+      "url": "/art/v047-runtime/canvas-7.png",
+      "ms": 3.799999952316284,
+      "bytes": 848449
+    },
+    {
+      "url": "/art/v047-runtime/canvas-8.png",
+      "ms": 2.3000001907348633,
+      "bytes": 10513
+    },
+    {
+      "url": "/art/v047-runtime/canvas-9.png",
+      "ms": 94.59999990463257,
+      "bytes": 7014156
+    },
+    {
+      "url": "/art/v047-runtime/canvas-10.png",
+      "ms": 7.5,
+      "bytes": 63188
+    },
+    {
+      "url": "/art/v047-runtime/canvas-11.png",
+      "ms": 72.10000014305115,
+      "bytes": 2215055
+    },
+    {
+      "url": "/art/v047-runtime/canvas-12.png",
+      "ms": 2.799999952316284,
+      "bytes": 33519
+    },
+    {
+      "url": "/art/v020-audit/clear-portrait.png",
+      "ms": 21.40000009536743,
+      "bytes": 2276073
+    },
+    {
+      "url": "/art/v047-runtime/canvas-13.png",
+      "ms": 29.600000143051147,
+      "bytes": 5539855
+    },
+    {
+      "url": "/art/v047-runtime/canvas-14.png",
+      "ms": 20.899999856948853,
+      "bytes": 29542
+    },
+    {
+      "url": "/art/v047-runtime/canvas-15.png",
+      "ms": 20.600000143051147,
+      "bytes": 840395
+    },
+    {
+      "url": "/art/v047-runtime/canvas-16.png",
+      "ms": 16.799999952316284,
+      "bytes": 10521
+    },
+    {
+      "url": "/art/v047-runtime/canvas-17.png",
+      "ms": 66.80000019073486,
+      "bytes": 3670283
+    },
+    {
+      "url": "/art/v047-runtime/canvas-18.png",
+      "ms": 1.6000001430511475,
+      "bytes": 33592
+    },
+    {
+      "url": "/art/v047-runtime/canvas-19.png",
+      "ms": 3.299999952316284,
+      "bytes": 833562
+    },
+    {
+      "url": "/art/v047-runtime/canvas-20.png",
+      "ms": 1.7000000476837158,
+      "bytes": 12096
+    },
+    {
+      "url": "/art/v047-runtime/canvas-21.png",
+      "ms": 14.799999952316284,
+      "bytes": 4686370
+    },
+    {
+      "url": "/art/v047-runtime/canvas-22.png",
+      "ms": 1.7999999523162842,
+      "bytes": 26791
+    },
+    {
+      "url": "/art/v047-runtime/canvas-23.png",
+      "ms": 3.1000001430511475,
+      "bytes": 379085
+    },
+    {
+      "url": "/art/v011-campaign/soldiers-fixed-0.png",
+      "ms": 3.9000000953674316,
+      "bytes": 886213
+    },
+    {
+      "url": "/art/v011-campaign/weapons-effects-fixed-1.png",
+      "ms": 5.8999998569488525,
+      "bytes": 543855
+    },
+    {
+      "url": "/art/v011-campaign/weapons-effects-0.png",
+      "ms": 9.599999904632568,
+      "bytes": 512315
+    },
+    {
+      "url": "/art/v011-campaign/waterfall-hazards-fixed-0.png",
+      "ms": 6.300000190734863,
+      "bytes": 457602
+    },
+    {
+      "url": "/art/v011-campaign/base-hall-clean-0.png",
+      "ms": 8.400000095367432,
+      "bytes": 459683
+    },
+    {
+      "url": "/art/v011-campaign/base-hall-1.png",
+      "ms": 7.5,
+      "bytes": 114894
+    },
+    {
+      "url": "/art/v011-campaign/base1-boss-0.png",
+      "ms": 12.099999904632568,
+      "bytes": 1286232
+    },
+    {
+      "url": "/art/v011-campaign/base2-boss-0.png",
+      "ms": 9.900000095367432,
+      "bytes": 923602
+    },
+    {
+      "url": "/art/v011-campaign/energy-boss-0.png",
+      "ms": 13.799999952316284,
+      "bytes": 475365
+    },
+    {
+      "url": "/art/v011-campaign/alien-creatures-0.png",
+      "ms": 13.5,
+      "bytes": 856277
+    },
+    {
+      "url": "/art/v011-campaign/campaign-details.png",
+      "ms": 19.899999856948853,
+      "bytes": 608474
+    },
+    {
+      "url": "/art/v011-campaign/cold-heat-hazards.png",
+      "ms": 21,
+      "bytes": 542911
+    },
+    {
+      "url": "/art/v011-campaign/mechanism-supplement-clean.png",
+      "ms": 26.200000047683716,
+      "bytes": 172229
+    },
+    {
+      "url": "/art/v047-runtime/canvas-24.png",
+      "ms": 19.799999952316284,
+      "bytes": 4267
+    },
+    {
+      "url": "/art/v047-runtime/canvas-25.png",
+      "ms": 29,
+      "bytes": 2944158
+    },
+    {
+      "url": "/art/v047-runtime/canvas-26.png",
+      "ms": 10,
+      "bytes": 19468
+    },
+    {
+      "url": "/art/v047-runtime/canvas-27.png",
+      "ms": 2.299999952316284,
+      "bytes": 504253
+    },
+    {
+      "url": "/art/v047-runtime/canvas-28.png",
+      "ms": 2,
+      "bytes": 6257
+    },
+    {
+      "url": "/art/v047-runtime/canvas-29.png",
+      "ms": 167.30000019073486,
+      "bytes": 5708041
+    },
+    {
+      "url": "/art/v047-runtime/canvas-30.png",
+      "ms": 2,
+      "bytes": 49086
+    },
+    {
+      "url": "/art/v047-runtime/canvas-31.png",
+      "ms": 4.3999998569488525,
+      "bytes": 1301207
+    },
+    {
+      "url": "/art/v033-campaign/actor-sheets.json",
+      "ms": 1.7999999523162842,
+      "bytes": 47263
+    },
+    {
+      "url": "/art/v047-runtime/canvas-32.png",
+      "ms": 2,
+      "bytes": 19972
+    },
+    {
+      "url": "/art/v013-stage1/water.png",
+      "ms": 4.700000047683716,
+      "bytes": 1572171
+    },
+    {
+      "url": "/art/v032-combat/combat-0.png",
+      "ms": 4.1000001430511475,
+      "bytes": 996653
+    },
+    {
+      "url": "/art/v033-campaign/combat-1.png",
+      "ms": 5.700000047683716,
+      "bytes": 853414
+    },
+    {
+      "url": "/art/v018-worlds/campaign.json",
+      "ms": 2,
+      "bytes": 40088
+    },
+    {
+      "url": "/art/v018-worlds/source-topology.json",
+      "ms": 3.5999999046325684,
+      "bytes": 336725
+    },
+    {
+      "url": "/art/v033-campaign/layers.json",
+      "ms": 3.799999952316284,
+      "bytes": 35988
+    },
+    {
+      "url": "/art/v013-stage1/reference/actor-sheets.json",
+      "ms": 1.5,
+      "bytes": 600
+    },
+    {
+      "url": "/art/v046-runtime/04-base-patches.json",
+      "ms": 1.7999999523162842,
+      "bytes": 169057
+    },
+    {
+      "url": "/art/v018-worlds/base-mechanisms.png",
+      "ms": 4.200000047683716,
+      "bytes": 994277
+    },
+    {
+      "url": "/art/v013-stage1/native-18.png",
+      "ms": 1.6000001430511475,
+      "bytes": 91739
+    },
+    {
+      "url": "/art/v013-stage1/reference/player-sheets.json",
+      "ms": 2,
+      "bytes": 52721
+    },
+    {
+      "url": "/art/v035-audit/frames.json",
+      "ms": 2,
+      "bytes": 42890
+    },
+    {
+      "url": "/art/v035-audit/base-states.png",
+      "ms": 6.6000001430511475,
+      "bytes": 1952978
+    },
+    {
+      "url": "/art/v018-worlds/reference/actor-sheets.json",
+      "ms": 727.4000000953674,
+      "bytes": 20364
+    },
+    {
+      "url": "/art/v020-audit/reference/flame-tiles.json",
+      "ms": 502,
+      "bytes": 15809
+    },
+    {
+      "url": "/art/v020-audit/energy-flame.png",
+      "ms": 502.39999985694885,
+      "bytes": 428029
+    },
+    {
+      "url": "/art/v018-worlds/base-player.png",
+      "ms": 4.299999952316284,
+      "bytes": 402387
+    },
+    {
+      "url": "/art/v018-worlds/stage-1-master-uv.bin",
+      "ms": 2.8999998569488525,
+      "bytes": 58564
+    },
+    {
+      "url": "/art/v018-worlds/stage-2-master-uv.bin",
+      "ms": 4.799999952316284,
+      "bytes": 23668
+    },
+    {
+      "url": "/art/v018-worlds/stage-3-master-uv.bin",
+      "ms": 5.6000001430511475,
+      "bytes": 43844
+    },
+    {
+      "url": "/art/v018-worlds/stage-4-master-uv.bin",
+      "ms": 4.6000001430511475,
+      "bytes": 23668
+    },
+    {
+      "url": "/art/v018-worlds/stage-5-master-uv.bin",
+      "ms": 8,
+      "bytes": 93396
+    },
+    {
+      "url": "/art/v018-worlds/stage-6-master-uv.bin",
+      "ms": 9.100000143051147,
+      "bytes": 58564
+    },
+    {
+      "url": "/art/v018-worlds/stage-7-master-uv.bin",
+      "ms": 10.299999952316284,
+      "bytes": 66308
+    },
+    {
+      "url": "/art/v018-worlds/stage-8-master-uv.bin",
+      "ms": 11.5,
+      "bytes": 49140
+    },
+    {
+      "url": "/art/v018-worlds/stage-1-master.png",
+      "ms": 83.39999985694885,
+      "bytes": 3281048
+    },
+    {
+      "url": "/art/v018-worlds/stage-2-master.png",
+      "ms": 87.59999990463257,
+      "bytes": 3179527
+    },
+    {
+      "url": "/art/v018-worlds/stage-3-master.png",
+      "ms": 84,
+      "bytes": 3691852
+    },
+    {
+      "url": "/art/v018-worlds/stage-4-master.png",
+      "ms": 77.70000004768372,
+      "bytes": 2864020
+    },
+    {
+      "url": "/art/v018-worlds/stage-5-master.png",
+      "ms": 79.20000004768372,
+      "bytes": 2273536
+    },
+    {
+      "url": "/art/v018-worlds/stage-6-master.png",
+      "ms": 81,
+      "bytes": 2845296
+    },
+    {
+      "url": "/art/v018-worlds/reference/combat-aliases.json",
+      "ms": 6.700000047683716,
+      "bytes": 5097
+    },
+    {
+      "url": "/art/v018-worlds/stage-7-master.png",
+      "ms": 10.700000047683716,
+      "bytes": 2822782
+    },
+    {
+      "url": "/art/v018-worlds/stage-8-master.png",
+      "ms": 33.90000009536743,
+      "bytes": 3078394
+    },
+    {
+      "url": "/art/v033-campaign/stage-1-clean.png",
+      "ms": 16.09999990463257,
+      "bytes": 2904672
+    },
+    {
+      "url": "/art/v033-campaign/stage-2-clean.png",
+      "ms": 17,
+      "bytes": 2956319
+    },
+    {
+      "url": "/art/v033-campaign/stage-4-clean.png",
+      "ms": 26.40000009536743,
+      "bytes": 2647013
+    },
+    {
+      "url": "/art/v033-campaign/stage-3-clean.png",
+      "ms": 29.699999809265137,
+      "bytes": 3075586
+    },
+    {
+      "url": "/art/v020-audit/reference/actor-records.json",
+      "ms": 27.299999952316284,
+      "bytes": 4693
+    },
+    {
+      "url": "/art/v020-audit/missing-actors.png",
+      "ms": 24.200000047683716,
+      "bytes": 337816
+    },
+    {
+      "url": "/art/v033-campaign/stage-5-clean.png",
+      "ms": 17.100000143051147,
+      "bytes": 2100952
+    },
+    {
+      "url": "/art/v033-campaign/stage-6-clean.png",
+      "ms": 11.099999904632568,
+      "bytes": 2571035
+    },
+    {
+      "url": "/art/v033-campaign/stage-7-clean.png",
+      "ms": 10.400000095367432,
+      "bytes": 2498219
+    },
+    {
+      "url": "/art/v033-campaign/stage-2-boss-clean.png",
+      "ms": 6.3999998569488525,
+      "bytes": 1838426
+    },
+    {
+      "url": "/art/v033-campaign/stage-4-boss-clean.png",
+      "ms": 18.200000047683716,
+      "bytes": 2130789
+    },
+    {
+      "url": "/art/v033-campaign/stage-8-clean.png",
+      "ms": 15.400000095367432,
+      "bytes": 2848884
+    },
+    {
+      "url": "/art/v018-worlds/stage-2-boss.png",
+      "ms": 64.29999995231628,
+      "bytes": 2097545
+    },
+    {
+      "url": "/art/v020-audit/falling-enemy.png",
+      "ms": 4.299999952316284,
+      "bytes": 1610934
+    },
+    {
+      "url": "/art/v018-worlds/stage-4-boss.png",
+      "ms": 88.70000004768372,
+      "bytes": 2318330
+    },
+    {
+      "url": "/art/v018-worlds/stage-2-boss-uv.bin",
+      "ms": 1.9000000953674316,
+      "bytes": 4092
+    },
+    {
+      "url": "/art/v035-audit/actor-aliases.json",
+      "ms": 1.7999999523162842,
+      "bytes": 1535
+    },
+    {
+      "url": "/art/v018-worlds/stage-4-boss-uv.bin",
+      "ms": 5.799999952316284,
+      "bytes": 4092
+    },
+    {
+      "url": "/art/v038-unified/stage-1-clean.png",
+      "ms": 8.099999904632568,
+      "bytes": 3090820
+    },
+    {
+      "url": "/art/v038-unified/stage-1-master.png",
+      "ms": 19.700000047683716,
+      "bytes": 3282580
+    },
+    {
+      "url": "/art/v038-unified/stage-1-destroyed.png",
+      "ms": 17,
+      "bytes": 2937638
+    },
+    {
+      "url": "/art/v041-atmosphere/stage-1-distant.png",
+      "ms": 605.6000001430511,
+      "bytes": 0
+    },
+    {
+      "url": "/art/v041-atmosphere/stage-5-distant.png",
+      "ms": 606.2999999523163,
+      "bytes": 0
+    },
+    {
+      "url": "/art/v046-runtime/05-animated-tile-records.json",
+      "ms": 2.5,
+      "bytes": 250710
+    },
+    {
+      "url": "/art/v044-surfaces/material-detail-atlas.png",
+      "ms": 1.6999998092651367,
+      "bytes": 0
+    },
+    {
+      "url": "/art/v045-corrections/stage-3-material-original.png",
+      "ms": 8.700000047683716,
+      "bytes": 3324404
+    },
+    {
+      "url": "/art/v046-guardian/stage-3-guardian-original.png",
+      "ms": 8.400000095367432,
+      "bytes": 3173894
+    }
+  ],
+  "ready": {
+    "coreReady": true,
+    "hdReady": true,
+    "hdError": null
+  }
+}

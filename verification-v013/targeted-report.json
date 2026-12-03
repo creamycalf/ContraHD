@@ -1,0 +1,527 @@
+{
+  "version": "0.13.0",
+  "checks": [
+    {
+      "name": "target-1-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-1",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-1-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-1-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-2-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-2",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-2-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-2-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-3-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-3",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-3-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-3-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-4-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-4",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-4-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-4-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-5-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-5",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-5-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-5-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-6-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-6",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-6-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-6-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-7-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-7",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-7-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-7-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-8-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-8",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-8-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-8-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-9-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-9",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-9-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-9-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-10-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-10",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-10-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-10-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-11-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-11",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-11-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-11-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-12-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-12",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-12-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-12-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-13-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-13",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-13-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-13-hd-actors",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-14-native-parity",
+      "passed": true,
+      "details": {
+        "name": "target-14",
+        "frames": 2,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "playerMissing": 0,
+        "actorMissing": 0
+      }
+    },
+    {
+      "name": "target-14-hd-player",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "target-14-hd-actors",
+      "passed": true,
+      "details": 0
+    }
+  ],
+  "sequences": [
+    {
+      "name": "target-1",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-2",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-3",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-4",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-5",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-6",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-7",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-8",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-9",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-10",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-11",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-12",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-13",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    },
+    {
+      "name": "target-14",
+      "frames": 2,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "playerMissing": 0,
+      "actorMissing": 0
+    }
+  ],
+  "actors": {
+    "player/9": {
+      "visible": 6,
+      "hd": 6,
+      "source": [
+        "v009-faithful/player-source-poses-v009.png"
+      ]
+    },
+    "player-bullet/30": {
+      "visible": 4,
+      "hd": 4,
+      "source": [
+        "v012-combat/combat-0.png"
+      ]
+    },
+    "player/8": {
+      "visible": 6,
+      "hd": 6,
+      "source": [
+        "v009-faithful/player-source-poses-v009.png"
+      ]
+    },
+    "player-bullet/0": {
+      "visible": 1,
+      "hd": 1,
+      "source": [
+        "v012-combat/combat-0.png"
+      ]
+    },
+    "player/2": {
+      "visible": 4,
+      "hd": 4,
+      "source": [
+        "v009-faithful/player-source-poses-v009.png"
+      ]
+    },
+    "player/3": {
+      "visible": 2,
+      "hd": 2,
+      "source": [
+        "v009-faithful/player-source-poses-v009.png"
+      ]
+    },
+    "player/4": {
+      "visible": 2,
+      "hd": 2,
+      "source": [
+        "v009-faithful/player-source-poses-v009.png"
+      ]
+    },
+    "player/5": {
+      "visible": 2,
+      "hd": 2,
+      "source": [
+        "v009-faithful/player-source-poses-v009.png"
+      ]
+    },
+    "player/6": {
+      "visible": 2,
+      "hd": 2,
+      "source": [
+        "v009-faithful/player-source-poses-v009.png"
+      ]
+    }
+  },
+  "missingActors": [],
+  "missingBackground": [],
+  "screens": [],
+  "weapons": [],
+  "fullStage1Complete": false,
+  "frames": 28,
+  "passed": true
+}

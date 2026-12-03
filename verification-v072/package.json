@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "preservedFiles": 931,
+  "sourceFiles": {
+    "preview-v072.html": "6007530a9d03637f2a2842a0b452499b4662b3411d11cb6831723525dafc7071",
+    "campaign-v072-test99.js": "629ca91f917b6f756592db3b8a28eae05cfc2e8294037b55acbad2507fc19b57",
+    "states-v072.js": "ea26e6761dd1570c26f4024d3abedb5ed560462f733fc37b2595e80a4e91140f",
+    "game-modern-v072.js": "db2a91c579ec82813b5d362ce8ba6e1ff9685f38b00851b2bf3ffbe51827db70"
+  },
+  "previousZIP": "5605878b0aff92a7b675ebbdec963e333d9ff8ee175de2847d2d7ae9a8623a6e",
+  "saveProfile": "ContraHD-99Life-Test-v064"
+}

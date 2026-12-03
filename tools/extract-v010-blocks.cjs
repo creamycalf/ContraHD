@@ -1,0 +1,9 @@
+/* Read original JP supertile tables and CHR; never borrow US map geometry. */
+const fs=require('node:fs'),path=require('node:path'),jsnes=require('../playtest/vendor/jsnes.js');require('../playtest/jp-core.js');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'art/v010-complete/reference'),rom=fs.readFileSync(path.resolve(root,'../contra80s/local-roms/Contra-Japan-source.nes'));
+const signature=Buffer.from([2,3,4,5,18,19,20,21,14,15,59,57,28,29,30,31]),paletteSig=Buffer.from([0x50,0xcc,0xff,0xaa,5,0xff,0xff,0x55,0xf5,0xf5,0xf5,0xf5]);
+const offset=rom.indexOf(signature),paletteOffset=rom.indexOf(paletteSig);if(offset<0||paletteOffset<0)throw Error('Original JP tables not found');
+const n=new jsnes.NES({emulateSound:false,onFrame:()=>{}});ContraJP.loadJapan(n,rom);ContraJP.restoreState(n,JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures-v006/run.json'))));n.frame();const ppu=n.ppu,base=ppu.f_bgPatternTable?256:0,records=[];
+for(let id=0;id<(paletteOffset-offset)/16;id++){const tiles=Array.from(rom.subarray(offset+id*16,offset+(id+1)*16)),palette=rom[paletteOffset+id],data=Buffer.alloc(32*32*4);for(let y=0;y<32;y++)for(let x=0;x<32;x++){const col=x>>3,row=y>>3,t=tiles[row*4+col],q=(row>=2?2:0)+(col>=2?1:0),pal=(palette>>(q*2)&3)*4,v=ppu.ptTile[base+t].pix[(y&7)*8+(x&7)],c=ppu.imgPalette[pal+v],i=(y*32+x)*4;data[i]=c&255;data[i+1]=c>>8&255;data[i+2]=c>>16&255;data[i+3]=255;}const file=`block-${id.toString(16).padStart(2,'0')}.rgba`;fs.writeFileSync(path.join(out,file),data);records.push({id,file,tiles,palette});}
+const patterns=Array.from({length:256},(_,id)=>{let hash=2166136261;for(const v of ppu.ptTile[base+id].pix)hash=Math.imul(hash^v,16777619)>>>0;return hash});
+fs.writeFileSync(path.join(out,'blocks.json'),JSON.stringify({offset,paletteOffset,records,patterns,palette:Array.from(ppu.imgPalette)},null,2));console.log({offset,paletteOffset,count:records.length});

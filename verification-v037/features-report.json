@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "stage": 1,
+      "enabled": true,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    },
+    {
+      "stage": 2,
+      "enabled": false,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    },
+    {
+      "stage": 3,
+      "enabled": false,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    },
+    {
+      "stage": 4,
+      "enabled": false,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    },
+    {
+      "stage": 5,
+      "enabled": false,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    },
+    {
+      "stage": 6,
+      "enabled": false,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    },
+    {
+      "stage": 7,
+      "enabled": false,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    },
+    {
+      "stage": 8,
+      "enabled": false,
+      "baselineChanges": 0,
+      "restoreChanges": 0
+    }
+  ],
+  "nativePairedFrames": 6803,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "baselinePixelChanges": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "firstStageRouteCompleted": true
+}

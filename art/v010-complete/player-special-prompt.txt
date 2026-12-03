@@ -1,0 +1,14 @@
+Use case: style-transfer
+Asset type: original-frame-faithful Contra HD swimming, death and transition atlas.
+Image 1 is the EDIT TARGET, strict 4x4 grid with 11 occupied cells: first two rows all 4; third row only columns 1,2,3; all remaining cells empty. Image 2 is commando character identity/style reference.
+Render each original sprite at the same grid position and original silhouette, in crisp detailed hand-painted 2D art, genuinely transparent alpha 0 outside. The commando has short dark hair, red headband, muscular bare torso, blue combat pants and black boots matching image 2.
+Cell order row-major, EXACTLY:
+1: original full upright commando, original gun angle and leg stance.
+2: ONLY the original small beige/white V-shaped water entry splash. NO human in this cell.
+3: ONLY original small flat oval water surface splash/ripple, pale foam and subtle red/skin-coloured reflection. NO human body added.
+4: original swimming firing pose, ONLY visible bare shoulders, head, arms and rifle with a few water droplets; lower body cropped at original waterline, no legs.
+5,6,7,8: four different original death tumble phases, same head/hand/boot positions, compact rotated body orientation and leg extension as the source. Include inverted/upside down poses where indicated. No replacement generic crouches.
+9: original horizontal lying death pose, exact torso and boots orientation.
+10: original other swimming shooting pose, ONLY visible upper torso/arms/head/gun above the waterline; no lower body or legs.
+11: original full upright airborne/landing commando with exact original weapon angle and legs.
+Preserve distinct poses and source scale relationship, no new body parts below any cropped waterline. Follow image 1, never verbal assumptions, for pose and facing. Match the detailed clean art of image 2, smooth edge alpha with no coloured fringe or white matte. No background, no grid, no text, no extra figures or shadows.

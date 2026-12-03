@@ -1,0 +1,28 @@
+{
+  "started": true,
+  "booting": false,
+  "lives": 98,
+  "stage": 0,
+  "depth": true,
+  "far": false,
+  "settings": {
+    "farFallback": true,
+    "detailFallback": true,
+    "weatherOff": true,
+    "weatherOn": true,
+    "effectsOff": true,
+    "effectsOn": true,
+    "versionLabel": true,
+    "pauseFreezesClock": true
+  },
+  "passed": true,
+  "fastMetadata": {
+    "mapped": 2,
+    "originalFallback": 0
+  },
+  "prepared": {
+    "ready": true,
+    "ms": 2521.899999856949,
+    "canvases": 32
+  }
+}

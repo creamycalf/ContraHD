@@ -1,0 +1,1 @@
+Remove ALL background including the white/gray gradient, shadows, haze and colored fringe from this existing 4x4 game sprite atlas. Keep every solid soldier, weapon and projectile intact, same dimensions and exact locations. All empty background must have alpha EXACTLY ZERO across the whole sheet. No white halo or gray shadow. Do not alter any poses. True transparent cutouts.

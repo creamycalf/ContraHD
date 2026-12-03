@@ -1,0 +1,308 @@
+{
+  "passed": true,
+  "build": "v040",
+  "stages": [
+    {
+      "stage": 1,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 1,
+        "relief": {
+          "enabled": true,
+          "stage": 1,
+          "profile": "jungle",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 916854,
+        "meanMaxChannel": 16.971625773111978,
+        "max": 119
+      },
+      "protectedChanges": 0,
+      "drawMs": 9.574999988079071
+    },
+    {
+      "stage": 2,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 2,
+        "relief": {
+          "enabled": true,
+          "stage": 2,
+          "profile": "base-one",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 919739,
+        "meanMaxChannel": 21.444610595703125,
+        "max": 164
+      },
+      "protectedChanges": 0,
+      "drawMs": 31.549999982118607
+    },
+    {
+      "stage": 3,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 3,
+        "relief": {
+          "enabled": true,
+          "stage": 3,
+          "profile": "waterfall",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 977196,
+        "meanMaxChannel": 28.039078776041666,
+        "max": 116
+      },
+      "protectedChanges": 0,
+      "drawMs": 6.5
+    },
+    {
+      "stage": 4,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 4,
+        "relief": {
+          "enabled": true,
+          "stage": 4,
+          "profile": "base-two",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 1,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 920649,
+        "meanMaxChannel": 18.694099934895835,
+        "max": 159
+      },
+      "protectedChanges": 0,
+      "drawMs": 18.11250001192093
+    },
+    {
+      "stage": 5,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 5,
+        "relief": {
+          "enabled": true,
+          "stage": 5,
+          "profile": "snow",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 914999,
+        "meanMaxChannel": 13.27017822265625,
+        "max": 117
+      },
+      "protectedChanges": 0,
+      "drawMs": 3.7874999940395355
+    },
+    {
+      "stage": 6,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 6,
+        "relief": {
+          "enabled": true,
+          "stage": 6,
+          "profile": "energy",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 895746,
+        "meanMaxChannel": 19.062727864583334,
+        "max": 159
+      },
+      "protectedChanges": 0,
+      "drawMs": 21.087500005960464
+    },
+    {
+      "stage": 7,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 7,
+        "relief": {
+          "enabled": true,
+          "stage": 7,
+          "profile": "hangar",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 904899,
+        "meanMaxChannel": 18.627190144856772,
+        "max": 153
+      },
+      "protectedChanges": 0,
+      "drawMs": 4.925000011920929
+    },
+    {
+      "stage": 8,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 8,
+        "relief": {
+          "enabled": true,
+          "stage": 8,
+          "profile": "alien",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        }
+      },
+      "predecessor": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "meanMaxChannel": 0,
+        "max": 0
+      },
+      "materialChange": {
+        "pixels": 913917,
+        "meanMaxChannel": 15.97132059733073,
+        "max": 119
+      },
+      "protectedChanges": 0,
+      "drawMs": 3.9749999940395355
+    }
+  ],
+  "nativeFrames": 768,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false
+}

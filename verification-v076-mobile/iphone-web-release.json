@@ -1,0 +1,10 @@
+{
+  "file": "ContraHD-iPhone-Web-v076.zip",
+  "bytes": 425672558,
+  "sha256": "a72442018b7b4f6fc8bbb34050c841c7bc5c5414fc987b7999909ba7f7b13257",
+  "server": "Windows .NET Framework TCP HTTP read-only",
+  "port": 8766,
+  "physicalIPhoneTested": false,
+  "requiresPCOnSameLAN": true,
+  "nativeIPA": false
+}

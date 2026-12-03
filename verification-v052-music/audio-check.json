@@ -1,0 +1,56 @@
+{
+  "audio": [
+    {
+      "file": "第一关-音箱建模摇滚试听-v052.wav",
+      "duration": 36.0,
+      "peak": 0.7955322265625,
+      "rms": 0.15261465311050415,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.0024695899337530136
+    },
+    {
+      "file": "第一关-音箱建模摇滚试听-v052.mp3",
+      "duration": 36.0,
+      "peak": 0.7992944717407227,
+      "rms": 0.15262699127197266,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.0024724502582103014
+    }
+  ],
+  "nativeMelodyGates": [
+    {
+      "channel": 0,
+      "missingFrames": 0,
+      "extraFrames": 0
+    },
+    {
+      "channel": 1,
+      "missingFrames": 0,
+      "extraFrames": 0
+    }
+  ],
+  "neuralInferenceMaxAbsoluteError": 8.326672684688674e-16,
+  "cabinetIRs": [
+    {
+      "file": "4x12_straight.wav",
+      "samples": 832,
+      "peakSample": 26,
+      "finite": true
+    },
+    {
+      "file": "4x12_slant.wav",
+      "samples": 800,
+      "peakSample": 13,
+      "finite": true
+    }
+  ],
+  "referenceRecordingUsed": false,
+  "referenceAudioHeard": false,
+  "gameModified": false,
+  "fullLoopTested": false,
+  "listeningApproved": false,
+  "oldReleaseRetained": true,
+  "passed": true
+}

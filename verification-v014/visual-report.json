@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "body-identical-through-hand-state-1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "head-identical-outside-source-hand-region-1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "body-identical-through-hand-state-2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "head-identical-outside-source-hand-region-2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "body-identical-through-hand-state-3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "head-identical-outside-source-hand-region-3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "body-identical-through-hand-state-4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "head-identical-outside-source-hand-region-4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native-progressive-reveal-height-64",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native-fade-darkens-portrait",
+      "passed": true,
+      "details": 0.3991246867188073
+    },
+    {
+      "name": "generated-original-bytes-preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual-png-dimensions",
+      "passed": true,
+      "details": [
+        2076,
+        757
+      ]
+    }
+  ],
+  "generated_png_sha256": "df48778446212bcb6f439a7827296d49b63248cdbeda2cc69873db53f078252c"
+}

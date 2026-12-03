@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "checks": {
+    "previousMenuAndLifeChecks": true,
+    "settingsRebind": true,
+    "musicSettingKeepsKeys": true,
+    "escapeCancels": true,
+    "reservedRejected": true,
+    "duplicateSwaps": true,
+    "defaultsRestored": true,
+    "invalidSavedMapSafe": true,
+    "settingsCodeIgnored": true,
+    "repeatNotCounted": true,
+    "wrongCodeIgnored": true,
+    "timeoutClearsPrefix": true,
+    "titleCodeWorks": true,
+    "cheatThirty": true,
+    "continueNoRefill": true,
+    "scoreBonusWorks": true,
+    "sameStageThirtyRetry": true,
+    "challengeThree": true,
+    "challengeNoBonus": true,
+    "challengeRestartFirst": true,
+    "defaultGameButtonsCode": true,
+    "customButtonsCode": true,
+    "allMappedNativeButtons": true,
+    "oldFireInactive": true,
+    "keydownActuallyFires": true,
+    "keyupReleases": true,
+    "menuReleasesHeld": true,
+    "codeDoesNotRefillSave": true,
+    "controlsSaved": true
+  },
+  "previous": {
+    "version": "0.73.0-test99",
+    "passed": true,
+    "checks": {
+      "boot": true,
+      "noCompatibilityEntry": true,
+      "allStagesOpenOnFreshProfile": true,
+      "stageSelectionWorks": true,
+      "unlockDoesNotFakeClears": true,
+      "eightStages99": true,
+      "nativeDeathConsumesOne": true,
+      "continuePreservesRemaining": true,
+      "normalBonusRetained": true,
+      "normalRetry99": true,
+      "challengeStill3": true,
+      "challengeBonusSuppressed": true,
+      "challengeRetryStage1": true
+    },
+    "stages": [
+      {
+        "stage": 1,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 232445
+      },
+      {
+        "stage": 2,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 82871
+      },
+      {
+        "stage": 3,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 266083
+      },
+      {
+        "stage": 4,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 74572
+      },
+      {
+        "stage": 5,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 130391
+      },
+      {
+        "stage": 6,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 218544
+      },
+      {
+        "stage": 7,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 147197
+      },
+      {
+        "stage": 8,
+        "reserves": 98,
+        "remaining": 99,
+        "readOnly": true,
+        "colors": 148319
+      }
+    ],
+    "fixture": true,
+    "fullCampaignClear": false
+  },
+  "fixture": true,
+  "restart": {
+    "passed": true,
+    "checks": {
+      "savedKeyMap": true,
+      "sessionCheatResets": true,
+      "savedThirtyAttempt": true,
+      "restartContinueNoRefill": true,
+      "restartRetryThirty": true
+    }
+  },
+  "consoleErrors": []
+}

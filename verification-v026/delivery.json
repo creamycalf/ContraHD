@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "physicalAndroidTested": false,
+  "allStagesFullPlaythrough": false,
+  "sameStateChecks": [
+    {
+      "stage": 1,
+      "changed": 235025,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 1,
+        "pixels": 34457,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "guardPixels": 6
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 5,
+      "changed": 338299,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 5,
+        "pixels": 44372,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "guardPixels": 6
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 6,
+      "changed": 187658,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 6,
+        "pixels": 47374,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "guardPixels": 6
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 7,
+      "changed": 291959,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 7,
+        "pixels": 37266,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "guardPixels": 6
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 8,
+      "changed": 3574,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 8,
+        "pixels": 42285,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "guardPixels": 6
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 2,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 2,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 3,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 3,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 4,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 4,
+        "pixels": 0
+      },
+      "webglError": 0
+    }
+  ],
+  "startupTests": [
+    "pc-normal",
+    "mobile-normal",
+    "pc-depth-fail",
+    "mobile-depth-fail"
+  ],
+  "scroll": [
+    {
+      "stage": 1,
+      "frames": 120,
+      "firstOrigin": 0,
+      "lastOrigin": 391,
+      "presentationStateUnchanged": true
+    },
+    {
+      "stage": 5,
+      "frames": 120,
+      "firstOrigin": 0,
+      "lastOrigin": 223,
+      "presentationStateUnchanged": true
+    }
+  ],
+  "video": {
+    "width": 1280,
+    "height": 660,
+    "fps": 15.0,
+    "frames": 240
+  },
+  "artifacts": [
+    {
+      "path": "dist\\ContraHD-PC-v026.zip",
+      "bytes": 373013485,
+      "sha256": "5487a3220c8c7292473b6a946d233c37c15359d497541f65bffe3109f88042d2"
+    },
+    {
+      "path": "dist\\ContraHD-Android-v026-99Lives.apk",
+      "bytes": 187439014,
+      "sha256": "b1e20415da6d9d4e5a5bf5ee4b55b58a289a761b0bb4fd257693a853ed3f6e1d"
+    },
+    {
+      "path": "dist\\v026-previews\\depth-before-after.mp4",
+      "bytes": 2272151,
+      "sha256": "68991214416e4d8995988edcbac1c449a249503018e9ba7784a9b4d7082f720b"
+    }
+  ]
+}

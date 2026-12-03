@@ -1,0 +1,152 @@
+package local.contrahd.playtest;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.graphics.Color;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.View;
+import android.view.WindowManager;
+import android.webkit.ConsoleMessage;
+import android.webkit.WebChromeClient;
+import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.util.Collections;
+
+public final class MainActivity extends Activity {
+    private static final String HOST = "appassets.androidplatform.net";
+    private WebView web;
+    private TextView startupStatus;
+    private final Handler startupHandler = new Handler(Looper.getMainLooper());
+    private final Runnable startupPoll = new Runnable() {
+        @Override public void run() {
+            if (web == null || isFinishing()) return;
+            web.evaluateJavascript("JSON.stringify({ready:!!(window.mobileBoot&&window.mobileBoot.ready),text:(document.getElementById('mobile-start-status')||document.getElementById('loading')||{}).textContent||'正在加载游戏程序…'})", result -> {
+                try {
+                    String value = new org.json.JSONTokener(result).nextValue().toString();
+                    org.json.JSONObject data = new org.json.JSONObject(value);
+                    startupStatus.setText(data.optString("text", "正在加载游戏程序…"));
+                    startupStatus.setVisibility(data.optBoolean("ready") ? View.GONE : View.VISIBLE);
+                } catch (Exception ignored) { startupStatus.setText("正在加载游戏程序，请稍候…"); }
+            });
+            startupHandler.postDelayed(this, 750);
+        }
+    };
+
+    @Override public void onCreate(Bundle state) {
+        super.onCreate(state);
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN, WindowManager.LayoutParams.FLAG_FULLSCREEN);
+        if (android.os.Build.VERSION.SDK_INT >= 28) {
+            WindowManager.LayoutParams attrs = getWindow().getAttributes();
+            attrs.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+            getWindow().setAttributes(attrs);
+        }
+        setVolumeControlStream(android.media.AudioManager.STREAM_MUSIC);
+        web = new WebView(this);
+        web.setBackgroundColor(Color.rgb(7, 11, 16));
+        WebSettings settings = web.getSettings();
+        settings.setJavaScriptEnabled(true);
+        settings.setDomStorageEnabled(true);
+        settings.setBlockNetworkLoads(false);
+        settings.setAllowFileAccess(false);
+        settings.setAllowContentAccess(false);
+        settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
+        settings.setMediaPlaybackRequiresUserGesture(false);
+        settings.setSupportZoom(false);
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onConsoleMessage(ConsoleMessage message) {
+                if (message.messageLevel() == ConsoleMessage.MessageLevel.ERROR)
+                    android.util.Log.e("ContraHD", message.message());
+                return true;
+            }
+        });
+        web.setWebViewClient(new WebViewClient() {
+            @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                Uri uri = request.getUrl();
+                if (!"https".equals(uri.getScheme()) || !HOST.equals(uri.getHost())) return empty(403);
+                String path = uri.getPath();
+                if (path == null || path.contains("..") || path.contains("\\")) return empty(403);
+                if (path.endsWith("/")) path += "index.html";
+                try {
+                    return new WebResourceResponse(mime(path), "UTF-8", 200, "OK",
+                        Collections.singletonMap("Cache-Control", "no-store"), getAssets().open("www" + path));
+                } catch (IOException error) { return empty(404); }
+            }
+            @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                return !HOST.equals(request.getUrl().getHost());
+            }
+        });
+        LinearLayout layout = new LinearLayout(this);
+        layout.setOrientation(LinearLayout.VERTICAL);
+        layout.setBackgroundColor(Color.rgb(7,11,16));
+        startupStatus = new TextView(this);
+        startupStatus.setText("v0.25 正在加载游戏程序…");
+        startupStatus.setTextColor(Color.rgb(243,208,146));
+        startupStatus.setTextSize(13);
+        int padding = Math.round(8 * getResources().getDisplayMetrics().density);
+        startupStatus.setPadding(padding,padding,padding,padding);
+        layout.addView(startupStatus, new LinearLayout.LayoutParams(-1,-2));
+        layout.addView(web, new LinearLayout.LayoutParams(-1,0,1));
+        setContentView(layout);
+        immersive();
+        web.loadUrl("https://" + HOST + "/pc-app/index.html");
+        startupHandler.post(startupPoll);
+    }
+
+    private static WebResourceResponse empty(int code) {
+        return new WebResourceResponse("text/plain", "UTF-8", code, code == 404 ? "Not Found" : "Forbidden",
+            Collections.emptyMap(), new ByteArrayInputStream(new byte[0]));
+    }
+    private static String mime(String path) {
+        if (path.endsWith(".html")) return "text/html";
+        if (path.endsWith(".js")) return "text/javascript";
+        if (path.endsWith(".css")) return "text/css";
+        if (path.endsWith(".json")) return "application/json";
+        if (path.endsWith(".png")) return "image/png";
+        if (path.endsWith(".svg")) return "image/svg+xml";
+        return "application/octet-stream";
+    }
+    private void immersive() {
+        getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_FULLSCREEN
+            | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
+            | View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
+            | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION);
+    }
+    @Override public void onWindowFocusChanged(boolean focused) {
+        super.onWindowFocusChanged(focused);
+        if (focused) immersive();
+    }
+    @Override protected void onPause() {
+        startupHandler.removeCallbacks(startupPoll);
+        if (web != null) {
+            web.evaluateJavascript("window.mobilePause && window.mobilePause()", null);
+            web.onPause();
+        }
+        super.onPause();
+    }
+    @Override protected void onResume() {
+        super.onResume();
+        if (web != null) { web.onResume(); startupHandler.removeCallbacks(startupPoll); startupHandler.post(startupPoll); }
+    }
+    @Override public void onBackPressed() {
+        web.evaluateJavascript("Boolean(window.mobileBack && window.mobileBack())", value -> {
+            if (!"true".equals(value)) new AlertDialog.Builder(this).setMessage("退出测试版？")
+                .setNegativeButton("继续", null).setPositiveButton("退出", (dialog, which) -> finish()).show();
+        });
+    }
+    @Override protected void onDestroy() {
+        startupHandler.removeCallbacks(startupPoll);
+        if (web != null) { web.stopLoading(); web.destroy(); web = null; }
+        super.onDestroy();
+    }
+}

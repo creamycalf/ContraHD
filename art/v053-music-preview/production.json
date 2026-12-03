@@ -1,0 +1,589 @@
+{
+  "version": "v053-drum-kit-audition",
+  "duration": 36,
+  "sampleRate": 44100,
+  "channels": 2,
+  "sourceSHA256": "c128b9ae936a17eec96804cb6affd8adabd271747c3fca86c7fb44cf4ce3eee4",
+  "unchangedBandStems": {
+    "lead": "f1e118994f53980605be7d21f16ac484106878fa5f5e999822a9efbe0edb8817",
+    "harmony": "f2b637849d53d0ae28dcb2687a21641b91d7ee0f3a61e4e57caf6c598f70fe2d",
+    "rhythm-0": "4f5f1226315b059b201808ec1d217869825a5a5951bf86e1cf9bdfc3d965adb2",
+    "rhythm-1": "3c60a34fd88fb1c1f06e68c409d077fb0dc91e666a499c54164c24270d682fe5",
+    "bass": "e14a7514e4f6daae8910f381300f2d8f6b4f56284b071690c624ad1b615265bb"
+  },
+  "stemRMS": {
+    "lead": 0.07894511938681753,
+    "harmony": 0.023290735811726814,
+    "rhythm-0": 0.06682666262265209,
+    "rhythm-1": 0.06681346220398345,
+    "bass": 0.0709140112833975,
+    "drums": 0.14
+  },
+  "drumGainRelativeToV052DB": 3.718784056896161,
+  "drumHits": {
+    "kick": 176,
+    "snare": 38,
+    "bottom": 45,
+    "rim": 22,
+    "hat": 171,
+    "crash": 13,
+    "open": 10,
+    "high": 11,
+    "mid": 11,
+    "low": 15
+  },
+  "recordedDrumSource": {
+    "repository": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums",
+    "commit": "f07ce00df34a46b6b08375be56fe116cf15782bc",
+    "files": [
+      {
+        "file": "LICENSE",
+        "bytes": 7048,
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      {
+        "file": "Samples/kick_24/kick/kick/k_vl14_rr1.flac",
+        "bytes": 41674,
+        "sha256": "3b2a6a82ab1faa9ef97f87fbc4f9dcbace81ea18149f6d7c1438da8b64f20ec3"
+      },
+      {
+        "file": "Samples/kick_24/kick/kick/k_vl14_rr2.flac",
+        "bytes": 41746,
+        "sha256": "1515faafb66ff9be22a9726d0a754cc7d5d68e6cc6928f941b726795ad5585ce"
+      },
+      {
+        "file": "Samples/kick_24/kick/kick/k_vl14_rr3.flac",
+        "bytes": 41728,
+        "sha256": "c2956fe4b4ae8930f75af4531d49ff0f63cf22e2d4a1bfd12e67786b294ed0f9"
+      },
+      {
+        "file": "Samples/kick_24/kick/kick/k_vl7_rr1.flac",
+        "bytes": 39003,
+        "sha256": "a2ec22a813e71a53660438fdafa83c649886ffaaccb6bbff4f49853b0146c115"
+      },
+      {
+        "file": "Samples/kick_24/kick/kick/k_vl7_rr2.flac",
+        "bytes": 39106,
+        "sha256": "df76e9b5cd8131d14e85263a8353697c7798bbdd7248b3af4135a8d19780e736"
+      },
+      {
+        "file": "Samples/kick_24/kick/kick/k_vl7_rr3.flac",
+        "bytes": 38942,
+        "sha256": "168c309206db0ed76ed826363e9c4cdd9fdd01d107b7c5533d476dcf2fe7384a"
+      },
+      {
+        "file": "Samples/snare_14/center/top/sn_center_vl10_rr1.flac",
+        "bytes": 46798,
+        "sha256": "9b13c55f8804ec5d14a6a84c4f9fb47aaee2a83a546ae5b1914a8fdd858e05f5"
+      },
+      {
+        "file": "Samples/snare_14/center/top/sn_center_vl10_rr2.flac",
+        "bytes": 46940,
+        "sha256": "23f971376ef0ddad37b42ac829be11e293aa89db5514873816da124f283f780a"
+      },
+      {
+        "file": "Samples/snare_14/center/top/sn_center_vl10_rr3.flac",
+        "bytes": 46879,
+        "sha256": "b7c2af14aa3d546b131fcf8264cb3b86888b2dc61f3f4b91e874f09a1f7b8d79"
+      },
+      {
+        "file": "Samples/snare_14/center/top/sn_center_vl5_rr1.flac",
+        "bytes": 44340,
+        "sha256": "73c19a6ba6baeab21dfca21136bd32b89adb80ef4182bb662556086f20c03ca8"
+      },
+      {
+        "file": "Samples/snare_14/center/top/sn_center_vl5_rr2.flac",
+        "bytes": 44113,
+        "sha256": "8c27048750733c88e471aac7d253df3a27873059dc67f9174425a22f6b4754f7"
+      },
+      {
+        "file": "Samples/snare_14/center/top/sn_center_vl5_rr3.flac",
+        "bytes": 44145,
+        "sha256": "b11278c6cef7c6f6bc40252dc7863439183c21d92d75e439278a11804dc11af0"
+      },
+      {
+        "file": "Samples/snare_14/center/btm/sn_center_vl10_rr1.flac",
+        "bytes": 47692,
+        "sha256": "d6e9b2276a5c06513fccfc22f8584c910979077792edd191ef467c6ae1ef41f5"
+      },
+      {
+        "file": "Samples/snare_14/center/btm/sn_center_vl10_rr2.flac",
+        "bytes": 47913,
+        "sha256": "391a0b6400aeaa79703154a137baa6b205b2cb8a24c1b2ba0f7dbe1f9d53f125"
+      },
+      {
+        "file": "Samples/snare_14/center/btm/sn_center_vl10_rr3.flac",
+        "bytes": 47993,
+        "sha256": "6614e97267b3d34103989a867a72052243e844f2ff312abe710eb1b827f75301"
+      },
+      {
+        "file": "Samples/snare_14/center/btm/sn_center_vl5_rr1.flac",
+        "bytes": 44749,
+        "sha256": "7a5d39a7d84d13e022a6ede26876dd8482ecd0121a445189927205eb8eb535a8"
+      },
+      {
+        "file": "Samples/snare_14/center/btm/sn_center_vl5_rr2.flac",
+        "bytes": 44693,
+        "sha256": "eb4d2ea97473b27bef7ef6f365791a8c7c4618f329a5bc7e27fd641f528f7315"
+      },
+      {
+        "file": "Samples/snare_14/center/btm/sn_center_vl5_rr3.flac",
+        "bytes": 44778,
+        "sha256": "afc5cc3c76cb1fd49de90ea44ded68db4e8cf467b000a0c92be813ce399a919a"
+      },
+      {
+        "file": "Samples/snare_14/rimshot/top/sn_rims_vl3_rr1.flac",
+        "bytes": 39738,
+        "sha256": "db6c208aa4bdb51cee22e23ba3f64ca5c1218c353f805c7ad9c8e421a26959b5"
+      },
+      {
+        "file": "Samples/snare_14/rimshot/top/sn_rims_vl3_rr2.flac",
+        "bytes": 40626,
+        "sha256": "146cbad98f430db93ae3aa248ddf7be9d20c083f11cb9a2e1f35204beaada344"
+      },
+      {
+        "file": "Samples/snare_14/rimshot/top/sn_rims_vl3_rr3.flac",
+        "bytes": 39897,
+        "sha256": "5028c9795aa0619d2351f9054ce55ca3a0e9622843664f8d6ef719b4932fffe0"
+      },
+      {
+        "file": "Samples/snare_14/rimshot/top/sn_rims_vl6_rr1.flac",
+        "bytes": 41601,
+        "sha256": "8e6bc770239c31e4c0545ae6147abf2cf396923283ff5ebeecaf02318cf3c1c8"
+      },
+      {
+        "file": "Samples/snare_14/rimshot/top/sn_rims_vl6_rr2.flac",
+        "bytes": 40998,
+        "sha256": "2d5aac175ff581aba367455261c23401a63af32a397fcceecd013b797c6ad9b6"
+      },
+      {
+        "file": "Samples/snare_14/rimshot/top/sn_rims_vl6_rr3.flac",
+        "bytes": 40767,
+        "sha256": "7f6b2a29daa88265280720373a413388cabf9663fe3893d3d02c033c8ea29af1"
+      },
+      {
+        "file": "Samples/hihat_14/cl/cl/ht_cl_vl3_rr1.flac",
+        "bytes": 37971,
+        "sha256": "ce3d062d8de07cb3f273e84fbb8b9387fe951e21284cdceb8a0ec1e71cbc6bdc"
+      },
+      {
+        "file": "Samples/hihat_14/cl/cl/ht_cl_vl3_rr2.flac",
+        "bytes": 37381,
+        "sha256": "bc4661e4178f068a6a5dfc623a591761da1f98a9041e36d7ad0a8d2bac246ad8"
+      },
+      {
+        "file": "Samples/hihat_14/cl/cl/ht_cl_vl3_rr3.flac",
+        "bytes": 37941,
+        "sha256": "72eb162b27af1c25d771885cb224a24b507b0d59446a21758b47391f365618c0"
+      },
+      {
+        "file": "Samples/hihat_14/cl/cl/ht_cl_vl6_rr1.flac",
+        "bytes": 41254,
+        "sha256": "c51da9e592588bf5402627d9939521a69d5a178cd4d9dbbcc4d53e8195c60c30"
+      },
+      {
+        "file": "Samples/hihat_14/cl/cl/ht_cl_vl6_rr2.flac",
+        "bytes": 40377,
+        "sha256": "8ddcb7b8a13309f75acc85982ad74f953d21629e4fc028028bfb5b6074f825b6"
+      },
+      {
+        "file": "Samples/hihat_14/cl/cl/ht_cl_vl6_rr3.flac",
+        "bytes": 41548,
+        "sha256": "50276e80230b7c2543845bb25134217c002bad232708d655dec6a17c6af0c8f4"
+      },
+      {
+        "file": "Samples/hihat_14/open/cl/ht_open_vl3_rr1.flac",
+        "bytes": 210497,
+        "sha256": "d4a380fc54b9cc724fb567c7d5c3abb4dbd2999340367925f7b7e41100f6ed27"
+      },
+      {
+        "file": "Samples/hihat_14/open/cl/ht_open_vl3_rr2.flac",
+        "bytes": 212564,
+        "sha256": "17d7798883b01a9a93dc65041ace93b1ffc0c804f74f95e43224f3bb7a2b4a99"
+      },
+      {
+        "file": "Samples/hihat_14/open/cl/ht_open_vl3_rr3.flac",
+        "bytes": 207830,
+        "sha256": "5b3e3746833c25c67871b1ea115ec45e5ab9ff3c1b83be3cf59633f6d035a6c7"
+      },
+      {
+        "file": "Samples/hihat_14/open/cl/ht_open_vl6_rr1.flac",
+        "bytes": 229144,
+        "sha256": "3d86d6cec08969ea5982387c624214743f2b0a6ff6630ea7fed0ffccd44d50b8"
+      },
+      {
+        "file": "Samples/hihat_14/open/cl/ht_open_vl6_rr2.flac",
+        "bytes": 226848,
+        "sha256": "e1ab0dc1e18876f88657a77ab95b1527838d136b3587a605b82407c053ba8881"
+      },
+      {
+        "file": "Samples/hihat_14/open/cl/ht_open_vl6_rr3.flac",
+        "bytes": 228714,
+        "sha256": "7960c7a73a01708a75e5ce527b4dc6c0f1b03dd0c1190555c83a3b02bfe4c1be"
+      },
+      {
+        "file": "Samples/crash_17/cr/oh/cr_vl2_rr1.flac",
+        "bytes": 568758,
+        "sha256": "c77f42d1eb9a596ec7c8b10a2223ad967a30cf4d190d5a301ebad4cbdd4d18f4"
+      },
+      {
+        "file": "Samples/crash_17/cr/oh/cr_vl2_rr2.flac",
+        "bytes": 630355,
+        "sha256": "0b1c917f7a1697f3b072524e69899803c54fed6506e6dab1e3a36f5279052a8b"
+      },
+      {
+        "file": "Samples/crash_17/cr/oh/cr_vl2_rr3.flac",
+        "bytes": 531552,
+        "sha256": "7bb71e7d5f7a7aa2163ce4dcf5210b52970e326776d9d4029382f53c89c888b3"
+      },
+      {
+        "file": "Samples/crash_17/cr/oh/cr_vl5_rr1.flac",
+        "bytes": 707073,
+        "sha256": "511907df68befff63a39df0693868ca8026f46bbd5d0c8e4d1b9cdfedea65504"
+      },
+      {
+        "file": "Samples/crash_17/cr/oh/cr_vl5_rr2.flac",
+        "bytes": 682038,
+        "sha256": "cdf24a74429f440e349dad04cdba58067906e6230da28c4b9e4338e74ceb012e"
+      },
+      {
+        "file": "Samples/crash_17/cr/oh/cr_vl5_rr3.flac",
+        "bytes": 656910,
+        "sha256": "8ff1f48e433e0a3355758adf73faae035aa9e573c7eb02d04599e34cc9e07280"
+      },
+      {
+        "file": "Samples/tom_14/center/cl/t14_vl3_rr1.flac",
+        "bytes": 49303,
+        "sha256": "cb59527327ec38d3ce4afd0723d18d848e64f625b98a393d10c423c6dfbb6f83"
+      },
+      {
+        "file": "Samples/tom_14/center/cl/t14_vl3_rr2.flac",
+        "bytes": 49373,
+        "sha256": "9ee5f0674b58494a42081b53ff7be96f6c645f5bd9479ba7957eeb1631f6f515"
+      },
+      {
+        "file": "Samples/tom_14/center/cl/t14_vl3_rr3.flac",
+        "bytes": 49328,
+        "sha256": "41de54c43bb0f20ba1c94888cfef63cf57e446fe411cdfa97294da21137d868b"
+      },
+      {
+        "file": "Samples/tom_14/center/cl/t14_vl6_rr1.flac",
+        "bytes": 53850,
+        "sha256": "eaf3adf05ee8a9d6bfc307608a59f13cd4991413bc18176517d6e9a00697d853"
+      },
+      {
+        "file": "Samples/tom_14/center/cl/t14_vl6_rr2.flac",
+        "bytes": 54861,
+        "sha256": "8b2a8767bbb6a3390e921f652cbf5a0393f3bc47d9c9ff31c6b8d8f90b648fb2"
+      },
+      {
+        "file": "Samples/tom_14/center/cl/t14_vl6_rr3.flac",
+        "bytes": 54789,
+        "sha256": "ab3f4dc5f1b812ee43750883b0ac169ae0373ccf7f5e4a66d81fa7bfeecb7230"
+      },
+      {
+        "file": "Samples/tom_15/center/cl/t15_vl3_rr1.flac",
+        "bytes": 46205,
+        "sha256": "e8f26493cb62ac3a17cf9ba923cb6cb51caec9c9f0f3e044df24071f95d916ed"
+      },
+      {
+        "file": "Samples/tom_15/center/cl/t15_vl3_rr2.flac",
+        "bytes": 45977,
+        "sha256": "0cd3657cd05147c640977f3a2a0b671252325d92a92f1e39959af6439157a4b4"
+      },
+      {
+        "file": "Samples/tom_15/center/cl/t15_vl3_rr3.flac",
+        "bytes": 46128,
+        "sha256": "6c2ddf28c6305edb8a5a187e0fcbcb23e841475ca1a9acb7624b70f9ca50c032"
+      },
+      {
+        "file": "Samples/tom_15/center/cl/t15_vl7_rr1.flac",
+        "bytes": 49892,
+        "sha256": "abb1d7d04d4d1641eb0839ea908ee0bccfbdf77c62e0239bdc47ab21d83ad463"
+      },
+      {
+        "file": "Samples/tom_15/center/cl/t15_vl7_rr2.flac",
+        "bytes": 49306,
+        "sha256": "339558c2d2c9ec8f688dc3e5b6aefcb58d83d1765d865b4f081d973a2ac4a7b9"
+      },
+      {
+        "file": "Samples/tom_15/center/cl/t15_vl7_rr3.flac",
+        "bytes": 50058,
+        "sha256": "d73f0e34123722138ca5a6d3fe2b96fda197b276966e8350f839bb1962b2a4c7"
+      },
+      {
+        "file": "Samples/tom_18/center/cl/t18_vl4_rr1.flac",
+        "bytes": 48056,
+        "sha256": "e1594020fdea85b03fd208837c626e4a511206227bf952cedd758100a6eca67e"
+      },
+      {
+        "file": "Samples/tom_18/center/cl/t18_vl4_rr2.flac",
+        "bytes": 47968,
+        "sha256": "840200ed9a962f43c6ba7e268404c56edb2be5566f15ab3c0bd1d5cdd730adf6"
+      },
+      {
+        "file": "Samples/tom_18/center/cl/t18_vl4_rr3.flac",
+        "bytes": 48249,
+        "sha256": "284d1493fabe9d316357012299d6f24426b5ddb9e71006eaa1fee9988952fb31"
+      },
+      {
+        "file": "Samples/tom_18/center/cl/t18_vl8_rr1.flac",
+        "bytes": 51674,
+        "sha256": "5ea672c055632d3aa3f7b9100477db64d95653960fd63985083b236b3e22ef18"
+      },
+      {
+        "file": "Samples/tom_18/center/cl/t18_vl8_rr2.flac",
+        "bytes": 51513,
+        "sha256": "88211caa8377c292fb4a3899d26c22ae71f9eb889d4dd520b81e26edb30ceaaf"
+      },
+      {
+        "file": "Samples/tom_18/center/cl/t18_vl8_rr3.flac",
+        "bytes": 51663,
+        "sha256": "8695044d6d7428f9eb2a028afe982cfa88cc3a49797c3d40be41c4fa73232418"
+      }
+    ],
+    "mapping": {
+      "kick_24/kick/kick": [
+        "Samples/kick_24/kick/kick/k_vl14_rr1.flac",
+        "Samples/kick_24/kick/kick/k_vl14_rr2.flac",
+        "Samples/kick_24/kick/kick/k_vl14_rr3.flac",
+        "Samples/kick_24/kick/kick/k_vl7_rr1.flac",
+        "Samples/kick_24/kick/kick/k_vl7_rr2.flac",
+        "Samples/kick_24/kick/kick/k_vl7_rr3.flac"
+      ],
+      "snare_14/center/top": [
+        "Samples/snare_14/center/top/sn_center_vl10_rr1.flac",
+        "Samples/snare_14/center/top/sn_center_vl10_rr2.flac",
+        "Samples/snare_14/center/top/sn_center_vl10_rr3.flac",
+        "Samples/snare_14/center/top/sn_center_vl5_rr1.flac",
+        "Samples/snare_14/center/top/sn_center_vl5_rr2.flac",
+        "Samples/snare_14/center/top/sn_center_vl5_rr3.flac"
+      ],
+      "snare_14/center/btm": [
+        "Samples/snare_14/center/btm/sn_center_vl10_rr1.flac",
+        "Samples/snare_14/center/btm/sn_center_vl10_rr2.flac",
+        "Samples/snare_14/center/btm/sn_center_vl10_rr3.flac",
+        "Samples/snare_14/center/btm/sn_center_vl5_rr1.flac",
+        "Samples/snare_14/center/btm/sn_center_vl5_rr2.flac",
+        "Samples/snare_14/center/btm/sn_center_vl5_rr3.flac"
+      ],
+      "snare_14/rimshot/top": [
+        "Samples/snare_14/rimshot/top/sn_rims_vl3_rr1.flac",
+        "Samples/snare_14/rimshot/top/sn_rims_vl3_rr2.flac",
+        "Samples/snare_14/rimshot/top/sn_rims_vl3_rr3.flac",
+        "Samples/snare_14/rimshot/top/sn_rims_vl6_rr1.flac",
+        "Samples/snare_14/rimshot/top/sn_rims_vl6_rr2.flac",
+        "Samples/snare_14/rimshot/top/sn_rims_vl6_rr3.flac"
+      ],
+      "hihat_14/cl/cl": [
+        "Samples/hihat_14/cl/cl/ht_cl_vl3_rr1.flac",
+        "Samples/hihat_14/cl/cl/ht_cl_vl3_rr2.flac",
+        "Samples/hihat_14/cl/cl/ht_cl_vl3_rr3.flac",
+        "Samples/hihat_14/cl/cl/ht_cl_vl6_rr1.flac",
+        "Samples/hihat_14/cl/cl/ht_cl_vl6_rr2.flac",
+        "Samples/hihat_14/cl/cl/ht_cl_vl6_rr3.flac"
+      ],
+      "hihat_14/open/cl": [
+        "Samples/hihat_14/open/cl/ht_open_vl3_rr1.flac",
+        "Samples/hihat_14/open/cl/ht_open_vl3_rr2.flac",
+        "Samples/hihat_14/open/cl/ht_open_vl3_rr3.flac",
+        "Samples/hihat_14/open/cl/ht_open_vl6_rr1.flac",
+        "Samples/hihat_14/open/cl/ht_open_vl6_rr2.flac",
+        "Samples/hihat_14/open/cl/ht_open_vl6_rr3.flac"
+      ],
+      "crash_17/cr/oh": [
+        "Samples/crash_17/cr/oh/cr_vl2_rr1.flac",
+        "Samples/crash_17/cr/oh/cr_vl2_rr2.flac",
+        "Samples/crash_17/cr/oh/cr_vl2_rr3.flac",
+        "Samples/crash_17/cr/oh/cr_vl5_rr1.flac",
+        "Samples/crash_17/cr/oh/cr_vl5_rr2.flac",
+        "Samples/crash_17/cr/oh/cr_vl5_rr3.flac"
+      ],
+      "tom_14/center/cl": [
+        "Samples/tom_14/center/cl/t14_vl3_rr1.flac",
+        "Samples/tom_14/center/cl/t14_vl3_rr2.flac",
+        "Samples/tom_14/center/cl/t14_vl3_rr3.flac",
+        "Samples/tom_14/center/cl/t14_vl6_rr1.flac",
+        "Samples/tom_14/center/cl/t14_vl6_rr2.flac",
+        "Samples/tom_14/center/cl/t14_vl6_rr3.flac"
+      ],
+      "tom_15/center/cl": [
+        "Samples/tom_15/center/cl/t15_vl3_rr1.flac",
+        "Samples/tom_15/center/cl/t15_vl3_rr2.flac",
+        "Samples/tom_15/center/cl/t15_vl3_rr3.flac",
+        "Samples/tom_15/center/cl/t15_vl7_rr1.flac",
+        "Samples/tom_15/center/cl/t15_vl7_rr2.flac",
+        "Samples/tom_15/center/cl/t15_vl7_rr3.flac"
+      ],
+      "tom_18/center/cl": [
+        "Samples/tom_18/center/cl/t18_vl4_rr1.flac",
+        "Samples/tom_18/center/cl/t18_vl4_rr2.flac",
+        "Samples/tom_18/center/cl/t18_vl4_rr3.flac",
+        "Samples/tom_18/center/cl/t18_vl8_rr1.flac",
+        "Samples/tom_18/center/cl/t18_vl8_rr2.flac",
+        "Samples/tom_18/center/cl/t18_vl8_rr3.flac"
+      ]
+    }
+  },
+  "usedDrumSamples": [
+    {
+      "file": "Samples/crash_17/cr/oh/cr_vl5_rr1.flac",
+      "sha256": "511907df68befff63a39df0693868ca8026f46bbd5d0c8e4d1b9cdfedea65504"
+    },
+    {
+      "file": "Samples/crash_17/cr/oh/cr_vl5_rr2.flac",
+      "sha256": "cdf24a74429f440e349dad04cdba58067906e6230da28c4b9e4338e74ceb012e"
+    },
+    {
+      "file": "Samples/crash_17/cr/oh/cr_vl5_rr3.flac",
+      "sha256": "8ff1f48e433e0a3355758adf73faae035aa9e573c7eb02d04599e34cc9e07280"
+    },
+    {
+      "file": "Samples/hihat_14/cl/cl/ht_cl_vl3_rr1.flac",
+      "sha256": "ce3d062d8de07cb3f273e84fbb8b9387fe951e21284cdceb8a0ec1e71cbc6bdc"
+    },
+    {
+      "file": "Samples/hihat_14/cl/cl/ht_cl_vl3_rr2.flac",
+      "sha256": "bc4661e4178f068a6a5dfc623a591761da1f98a9041e36d7ad0a8d2bac246ad8"
+    },
+    {
+      "file": "Samples/hihat_14/cl/cl/ht_cl_vl3_rr3.flac",
+      "sha256": "72eb162b27af1c25d771885cb224a24b507b0d59446a21758b47391f365618c0"
+    },
+    {
+      "file": "Samples/hihat_14/cl/cl/ht_cl_vl6_rr1.flac",
+      "sha256": "c51da9e592588bf5402627d9939521a69d5a178cd4d9dbbcc4d53e8195c60c30"
+    },
+    {
+      "file": "Samples/hihat_14/cl/cl/ht_cl_vl6_rr2.flac",
+      "sha256": "8ddcb7b8a13309f75acc85982ad74f953d21629e4fc028028bfb5b6074f825b6"
+    },
+    {
+      "file": "Samples/hihat_14/cl/cl/ht_cl_vl6_rr3.flac",
+      "sha256": "50276e80230b7c2543845bb25134217c002bad232708d655dec6a17c6af0c8f4"
+    },
+    {
+      "file": "Samples/hihat_14/open/cl/ht_open_vl3_rr1.flac",
+      "sha256": "d4a380fc54b9cc724fb567c7d5c3abb4dbd2999340367925f7b7e41100f6ed27"
+    },
+    {
+      "file": "Samples/hihat_14/open/cl/ht_open_vl3_rr2.flac",
+      "sha256": "17d7798883b01a9a93dc65041ace93b1ffc0c804f74f95e43224f3bb7a2b4a99"
+    },
+    {
+      "file": "Samples/hihat_14/open/cl/ht_open_vl3_rr3.flac",
+      "sha256": "5b3e3746833c25c67871b1ea115ec45e5ab9ff3c1b83be3cf59633f6d035a6c7"
+    },
+    {
+      "file": "Samples/kick_24/kick/kick/k_vl14_rr1.flac",
+      "sha256": "3b2a6a82ab1faa9ef97f87fbc4f9dcbace81ea18149f6d7c1438da8b64f20ec3"
+    },
+    {
+      "file": "Samples/kick_24/kick/kick/k_vl14_rr2.flac",
+      "sha256": "1515faafb66ff9be22a9726d0a754cc7d5d68e6cc6928f941b726795ad5585ce"
+    },
+    {
+      "file": "Samples/kick_24/kick/kick/k_vl14_rr3.flac",
+      "sha256": "c2956fe4b4ae8930f75af4531d49ff0f63cf22e2d4a1bfd12e67786b294ed0f9"
+    },
+    {
+      "file": "Samples/snare_14/center/btm/sn_center_vl10_rr1.flac",
+      "sha256": "d6e9b2276a5c06513fccfc22f8584c910979077792edd191ef467c6ae1ef41f5"
+    },
+    {
+      "file": "Samples/snare_14/center/btm/sn_center_vl10_rr2.flac",
+      "sha256": "391a0b6400aeaa79703154a137baa6b205b2cb8a24c1b2ba0f7dbe1f9d53f125"
+    },
+    {
+      "file": "Samples/snare_14/center/btm/sn_center_vl10_rr3.flac",
+      "sha256": "6614e97267b3d34103989a867a72052243e844f2ff312abe710eb1b827f75301"
+    },
+    {
+      "file": "Samples/snare_14/center/top/sn_center_vl10_rr1.flac",
+      "sha256": "9b13c55f8804ec5d14a6a84c4f9fb47aaee2a83a546ae5b1914a8fdd858e05f5"
+    },
+    {
+      "file": "Samples/snare_14/center/top/sn_center_vl10_rr2.flac",
+      "sha256": "23f971376ef0ddad37b42ac829be11e293aa89db5514873816da124f283f780a"
+    },
+    {
+      "file": "Samples/snare_14/center/top/sn_center_vl10_rr3.flac",
+      "sha256": "b7c2af14aa3d546b131fcf8264cb3b86888b2dc61f3f4b91e874f09a1f7b8d79"
+    },
+    {
+      "file": "Samples/snare_14/center/top/sn_center_vl5_rr1.flac",
+      "sha256": "73c19a6ba6baeab21dfca21136bd32b89adb80ef4182bb662556086f20c03ca8"
+    },
+    {
+      "file": "Samples/snare_14/center/top/sn_center_vl5_rr2.flac",
+      "sha256": "8c27048750733c88e471aac7d253df3a27873059dc67f9174425a22f6b4754f7"
+    },
+    {
+      "file": "Samples/snare_14/center/top/sn_center_vl5_rr3.flac",
+      "sha256": "b11278c6cef7c6f6bc40252dc7863439183c21d92d75e439278a11804dc11af0"
+    },
+    {
+      "file": "Samples/snare_14/rimshot/top/sn_rims_vl6_rr1.flac",
+      "sha256": "8e6bc770239c31e4c0545ae6147abf2cf396923283ff5ebeecaf02318cf3c1c8"
+    },
+    {
+      "file": "Samples/snare_14/rimshot/top/sn_rims_vl6_rr2.flac",
+      "sha256": "2d5aac175ff581aba367455261c23401a63af32a397fcceecd013b797c6ad9b6"
+    },
+    {
+      "file": "Samples/snare_14/rimshot/top/sn_rims_vl6_rr3.flac",
+      "sha256": "7f6b2a29daa88265280720373a413388cabf9663fe3893d3d02c033c8ea29af1"
+    },
+    {
+      "file": "Samples/tom_14/center/cl/t14_vl6_rr1.flac",
+      "sha256": "eaf3adf05ee8a9d6bfc307608a59f13cd4991413bc18176517d6e9a00697d853"
+    },
+    {
+      "file": "Samples/tom_14/center/cl/t14_vl6_rr2.flac",
+      "sha256": "8b2a8767bbb6a3390e921f652cbf5a0393f3bc47d9c9ff31c6b8d8f90b648fb2"
+    },
+    {
+      "file": "Samples/tom_14/center/cl/t14_vl6_rr3.flac",
+      "sha256": "ab3f4dc5f1b812ee43750883b0ac169ae0373ccf7f5e4a66d81fa7bfeecb7230"
+    },
+    {
+      "file": "Samples/tom_15/center/cl/t15_vl7_rr1.flac",
+      "sha256": "abb1d7d04d4d1641eb0839ea908ee0bccfbdf77c62e0239bdc47ab21d83ad463"
+    },
+    {
+      "file": "Samples/tom_15/center/cl/t15_vl7_rr2.flac",
+      "sha256": "339558c2d2c9ec8f688dc3e5b6aefcb58d83d1765d865b4f081d973a2ac4a7b9"
+    },
+    {
+      "file": "Samples/tom_15/center/cl/t15_vl7_rr3.flac",
+      "sha256": "d73f0e34123722138ca5a6d3fe2b96fda197b276966e8350f839bb1962b2a4c7"
+    },
+    {
+      "file": "Samples/tom_18/center/cl/t18_vl8_rr1.flac",
+      "sha256": "5ea672c055632d3aa3f7b9100477db64d95653960fd63985083b236b3e22ef18"
+    },
+    {
+      "file": "Samples/tom_18/center/cl/t18_vl8_rr2.flac",
+      "sha256": "88211caa8377c292fb4a3899d26c22ae71f9eb889d4dd520b81e26edb30ceaaf"
+    },
+    {
+      "file": "Samples/tom_18/center/cl/t18_vl8_rr3.flac",
+      "sha256": "8695044d6d7428f9eb2a028afe982cfa88cc3a49797c3d40be41c4fa73232418"
+    }
+  ],
+  "inheritedBandProduction": "art/v052-music-preview/production.json",
+  "referenceRecordingsUsed": false,
+  "referenceAudioAuditioned": false,
+  "gameModified": false,
+  "listeningStatus": "Pending user; stronger acoustic drum kit requested",
+  "outputs": {
+    "第一关-架子鼓加强摇滚试听-v053.wav": {
+      "bytes": 6350444,
+      "sha256": "c4258ca1cebe783dbc201c61f04054746e56378a1104dff86f20ec5ba47e24b9"
+    },
+    "第一关-架子鼓加强摇滚试听-v053.mp3": {
+      "bytes": 1060356,
+      "sha256": "1c6d438c9debdd172de314b1e135591c375c3033d720e10a56ff3539425e4996"
+    }
+  }
+}

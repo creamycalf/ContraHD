@@ -1,0 +1,8 @@
+{
+  "loading": "游戏已就绪，高清资源准备中；可先兼容启动（原版画面）。",
+  "booting": false,
+  "started": false,
+  "frame": 0,
+  "level": 0,
+  "audio": "running"
+}

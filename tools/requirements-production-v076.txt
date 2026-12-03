@@ -1,0 +1,6 @@
+# Optional art/music production only; ordinary portable game builds use stdlib.
+numpy
+scipy
+Pillow
+imageio-ffmpeg
+tinysoundfont

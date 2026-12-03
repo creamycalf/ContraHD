@@ -1,0 +1,3666 @@
+{
+  "babel": "7.28.5",
+  "transformed": 140,
+  "files": [
+    {
+      "path": "art/v001/accepted/title-menu-v001.png",
+      "bytes": 2182806,
+      "sha256": "c1afc7473bcd8ad8d2bc62c6affcd9cfb19fccc75de8c5c75f8326269021c700"
+    },
+    {
+      "path": "art/v005-campaign/campaign-design-v005.png",
+      "bytes": 3239753,
+      "sha256": "eb27aa8221cfc95cbe7420b65ff5ca1a9dd89ade1084fd5f852e05f69bad9a3d"
+    },
+    {
+      "path": "art/v009-faithful/enemy-source-poses-v009.png",
+      "bytes": 444740,
+      "sha256": "a851c60e41f23c6c2725f24a24766bc09367ef04306d61e950747a65a302e39a"
+    },
+    {
+      "path": "art/v009-faithful/jungle-source-redraw-v009.png",
+      "bytes": 2148017,
+      "sha256": "267d151a75d77085b3099554c335f4af1cbdad725cfd50ae9f2bf0291443becf"
+    },
+    {
+      "path": "art/v009-faithful/player-source-poses-v009.png",
+      "bytes": 696632,
+      "sha256": "14b52483e08ec86400edf193467aa5b0caf506adb1f04dcfb092102ce09bd804"
+    },
+    {
+      "path": "art/v009-faithful/reference/enemy-pose-map.json",
+      "bytes": 13941,
+      "sha256": "9865859c7c01946d6a3604478fb20c3435b0753184c7c3883e6d730f4f8ee19e"
+    },
+    {
+      "path": "art/v009-faithful/reference/player-pose-map.json",
+      "bytes": 15098,
+      "sha256": "7820f27a9c8fc9728b2f596200524eec6c9458fd89df425f017efa17037f8c29"
+    },
+    {
+      "path": "art/v009-faithful/reference/stage1-opening-original.png",
+      "bytes": 17058,
+      "sha256": "2b26d24c49a54bc1bc9998b6cb4e55f81de59dcff25c11f5328d3ed5f577a9a2"
+    },
+    {
+      "path": "art/v009-faithful/reference/stage1-tiles.json",
+      "bytes": 364472,
+      "sha256": "e37926b410047b1cc94908831857b89618d7e7b489272d5ee22340c0a1afccec"
+    },
+    {
+      "path": "art/v010-complete/fixed-guns.png",
+      "bytes": 1986629,
+      "sha256": "20a0492eec6bda147e68f7e009cdccefa8d66420378b4fd1ee56a1a2de90b0d8"
+    },
+    {
+      "path": "art/v010-complete/forest.png",
+      "bytes": 2131935,
+      "sha256": "f2f967ec57d390b65f10c4cace37ecf04a4276149be5a212edd7a1ead2311750"
+    },
+    {
+      "path": "art/v010-complete/mountains.png",
+      "bytes": 462340,
+      "sha256": "100698e9b1ad94197d757342e3bf17b9d19309fe739e687932cfe81c8922084d"
+    },
+    {
+      "path": "art/v010-complete/player-final-0.png",
+      "bytes": 306342,
+      "sha256": "27ee4962f067b3550d4458573db3dcf415c97676b235366956f5ab937000e1bd"
+    },
+    {
+      "path": "art/v010-complete/player-ground-0.png",
+      "bytes": 697787,
+      "sha256": "485aee0f78f611b511342977ae8b9188173c7ebe473a5cd8f8364a40b73cd525"
+    },
+    {
+      "path": "art/v010-complete/player-special-fixed-0.png",
+      "bytes": 512492,
+      "sha256": "f0678d56465133ba3c91269e3430fa5b8b48a80ca5e42aa386fe38922ea3004e"
+    },
+    {
+      "path": "art/v010-complete/player-terminal.png",
+      "bytes": 67369,
+      "sha256": "b5bc52fe0012f47b3f0447d5ce224bedd659d6e5c4c951bd21495195026144d6"
+    },
+    {
+      "path": "art/v010-complete/player-water-0.png",
+      "bytes": 488944,
+      "sha256": "579ca242a769d16a9315c465e3b5c73cb90c3c09e41fe1e2fc87973ed8bd7bab"
+    },
+    {
+      "path": "art/v010-complete/reference/actor-sheets.json",
+      "bytes": 55280,
+      "sha256": "a4df9073d47850bcb8943dda20b7aeca3f7cd43396817b6efa199f0abe053c47"
+    },
+    {
+      "path": "art/v010-complete/reference/block-pages.json",
+      "bytes": 45308,
+      "sha256": "07d84c41140bcbeecfe3dd4fe034561065b18841f8d130fe91d8956bfbfb956a"
+    },
+    {
+      "path": "art/v010-complete/reference/blocks.json",
+      "bytes": 37099,
+      "sha256": "baad8abe020bce658e7b244b81846d705e09f3d2260fe8fa37b728408cc5ce76"
+    },
+    {
+      "path": "art/v010-complete/structures-0.png",
+      "bytes": 2199883,
+      "sha256": "3bd49889ebe4253e3681211d9b64f472ed64335575d8571eda1776015f7a0551"
+    },
+    {
+      "path": "art/v010-complete/structures-1.png",
+      "bytes": 2088816,
+      "sha256": "c2ec92a676b49fb6655d8f29deab5a0972c690e4b8f102bf8c4790e48942b1b7"
+    },
+    {
+      "path": "art/v010-complete/terrain-extra.png",
+      "bytes": 2288296,
+      "sha256": "feac5a91379f9479b06260ee1310976d00b9c97e2c64f45af028c869d7f4ee62"
+    },
+    {
+      "path": "art/v010-complete/terrain.png",
+      "bytes": 2505050,
+      "sha256": "4b4af8b24e934f154dc70cbfbb3ed1511ef384411b68ff423e98a92c91ac1bfe"
+    },
+    {
+      "path": "art/v010-complete/wall-guns.png",
+      "bytes": 2112788,
+      "sha256": "dcde5935aada5f972bae2ac758d6bf0ebfff5c98b191c15fc4cdf8b21465b517"
+    },
+    {
+      "path": "art/v010-complete/water.png",
+      "bytes": 1802090,
+      "sha256": "ffc4daa224a5c0b9038d84ab02c5db55d5677992d987cec27ed7983492fd42da"
+    },
+    {
+      "path": "art/v011-campaign/alien-creatures-0.png",
+      "bytes": 856277,
+      "sha256": "62f64f7cc496d581cd911f6a88c0f62ba87af14d385a0d7b759bf580af1531b4"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-0.png",
+      "bytes": 1774318,
+      "sha256": "9114b11ffa0b0e1a8f89905447c7744c88d6f7e91716e12cf6a4867562c1fb23"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-1.png",
+      "bytes": 2191503,
+      "sha256": "9fa2f758f66881178546250554b07a77f80863d17959a6393e7263485d41683b"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-10.png",
+      "bytes": 1916732,
+      "sha256": "1082c7078a74b7f136974cdb14df146c946366e60fe7c0d01b8cdb77e9bcc467"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-11.png",
+      "bytes": 653639,
+      "sha256": "0dc4ad6672bfa94d5350d9f7be4414df0caa058c2dd553159825a391c24830e8"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-2.png",
+      "bytes": 2487231,
+      "sha256": "f0f0a96e34e6106f55cdafe183534e9e79ef798cf1c4c05e28b37e3ac4dc7206"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-3.png",
+      "bytes": 2321400,
+      "sha256": "c7e6ef2e59f9cc0fc8c28a18ef99a1848c41cd7a8c6361aa45d0224986905ce1"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-4.png",
+      "bytes": 2304980,
+      "sha256": "6c0610a3213f5833ae5de94a49a616ff1d1fb40b1689301f2dfad1fc444cb29b"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-5.png",
+      "bytes": 2369415,
+      "sha256": "3e191bc767980b20cccb74710de437e3bce087dfde1cf76d500ffe97359e4d01"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-6.png",
+      "bytes": 2305207,
+      "sha256": "ab15418fe035cd97454861c4f017304338d3951fccc577010faf4d67c9022b9d"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-7.png",
+      "bytes": 2284582,
+      "sha256": "6bea47b7a4e9acaa6dd31298d7d9205a494ffce75cecae9e662a6920ad7366d4"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-8.png",
+      "bytes": 2010464,
+      "sha256": "7e9b4f1884f28eb5558efc53613ed92219342f9151c6620532b4c2eed2a49880"
+    },
+    {
+      "path": "art/v011-campaign/animated-tiles-9.png",
+      "bytes": 1926366,
+      "sha256": "d3f2f596ec918eb055b92113b9206ff58fe1063e54d613ac58285fb2441990d1"
+    },
+    {
+      "path": "art/v011-campaign/base-hall-1.png",
+      "bytes": 114894,
+      "sha256": "d8f85b0cf6173db19456fdeea9ae5ec0f51c8aa92612f47346214fca85b03f1f"
+    },
+    {
+      "path": "art/v011-campaign/base-hall-clean-0.png",
+      "bytes": 459683,
+      "sha256": "0b549449068a0dd043e7f8a58cfba107dc9172f641454e491ae012e11b0ace8b"
+    },
+    {
+      "path": "art/v011-campaign/base1-boss-0.png",
+      "bytes": 1286232,
+      "sha256": "b59606dbaa94aa538044134340ef15d58e7e8802d756eba16cb4e33af901f320"
+    },
+    {
+      "path": "art/v011-campaign/base2-boss-0.png",
+      "bytes": 923602,
+      "sha256": "798ea118bcfe33665e4f6041676eff998dd3d5c1347f495a93c93e2121af63e0"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-1-boss-0.png",
+      "bytes": 2665928,
+      "sha256": "b26d82f7326981eea78d2079f170ef6dfbd3fc71f9688a8537134892f0f74108"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-1-boss-1.png",
+      "bytes": 1270752,
+      "sha256": "a15061547b4a3ed1912deefaf66051d7ea6a93ff528429c468fe8b44c41a6603"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-2-0.png",
+      "bytes": 1988236,
+      "sha256": "fef53504c1b244358ec74000c7ea3bcee62a9f13ec94b361acef7d1a15bbd232"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-2-1.png",
+      "bytes": 2124217,
+      "sha256": "43d58b171bf54d7a9e2c9d44931c350359a4e4385dffaafa29111173670c7ca4"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-2-boss-0.png",
+      "bytes": 1770740,
+      "sha256": "bf98e09bdab4825cb271af11e38a3648dc4d4347ee21df1341ab99434ea1fd3b"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-2-boss-1.png",
+      "bytes": 2082083,
+      "sha256": "a6f29205f132421ca53ed2ce3e88135806350188a65453a981a415519311d315"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-3-0.png",
+      "bytes": 2729047,
+      "sha256": "0091ed8b1af7aa7f4cea9a18464b84081eb95a32dcbc27745f4f69c9a41cb354"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-3-1.png",
+      "bytes": 2306820,
+      "sha256": "0c0a9d4691105e2587cd9abd7dc83a680267830f319f422d0ef1cf3a3e8dd408"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-3-boss-0.png",
+      "bytes": 2622916,
+      "sha256": "d8be0072bb345f9dbacf4d94d2e6cd8112d5ac924a3fc004d629c6cd5d7a982e"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-3-boss-1.png",
+      "bytes": 1913604,
+      "sha256": "f158f7b88e7262fb6dc4be1f84d94e495a1b4694479131f355cd9fafc09325ac"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-4-0.png",
+      "bytes": 2135334,
+      "sha256": "4caff3805efabd5eccba47971e2550356e720646692c0822f7762bcf13c9e38c"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-4-1.png",
+      "bytes": 1801986,
+      "sha256": "0b38ad4e778b574b980f5c9eac22f851b58102b540a4c420bd1381a0be8e89b5"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-4-boss-0.png",
+      "bytes": 1627139,
+      "sha256": "e6bd27baa36d60315ffa1fa6ffb3a09ce13f07d622c7e05fb4a7ea8cc9c9c266"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-4-boss-1.png",
+      "bytes": 1984349,
+      "sha256": "b805f8ee2aace53ff27244f9be736b309042e0adcafaa7bcf5bd9b34868aa69b"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-5-0.png",
+      "bytes": 2434814,
+      "sha256": "2e10dda83760cd9ed19af422d4673061372a654268f1c02cbef4f40a1b3339da"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-5-1.png",
+      "bytes": 1722855,
+      "sha256": "a01331a2cb74e27819ef5faedac585c2f2741da0a2b76a92210ee0fb3d0c6f8d"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-5-boss-0.png",
+      "bytes": 1382112,
+      "sha256": "968e8295843fad04e7c0e6d10628dacacdeea03d50ab26a4e5001bfcb4a22fc9"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-6-0.png",
+      "bytes": 1779543,
+      "sha256": "fea7a82f55d175c91510b6b868e1d617aeb92765a575cdcf76350d33be207014"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-6-1.png",
+      "bytes": 1407916,
+      "sha256": "c7bb3315578e9344770c41c72d4a4a67d6b890d3f1d4e9e8a430aae32bc848f7"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-6-boss-0.png",
+      "bytes": 1803200,
+      "sha256": "8798fb16ef6809f28ce6afeebf78b22ebed73af545f7c54f087770d9a0b74299"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-6-boss-1.png",
+      "bytes": 1404317,
+      "sha256": "d1d4c386591d87924d09d5a2e94f9feff119504757e137ec0f3e5aba171e7e9b"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-7-0.png",
+      "bytes": 1853454,
+      "sha256": "0194a0881aa4f2aac3250bdd1f69e2a882886ad7ed4857e49fe85101502facf9"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-7-1.png",
+      "bytes": 1924610,
+      "sha256": "0d5fd0bd24fc6bd6582f9b077be058e573d1d0f89fdd2fc310040dbb76a1b1dd"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-8-0.png",
+      "bytes": 2490423,
+      "sha256": "de33bf372624243ffdf314f9edbf7577c89598163c24f0d616b6047f100b0abf"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-8-1.png",
+      "bytes": 2158113,
+      "sha256": "68dec380750267f8f5d776531261b6ae700a7e5f220a995359cac9e37b06bd1b"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-8-boss-0.png",
+      "bytes": 2470711,
+      "sha256": "8791f4069ef9da0c01435049589ecf8992c24d24ca75e38f91c609976cdef087"
+    },
+    {
+      "path": "art/v011-campaign/bg-stage-8-boss-1.png",
+      "bytes": 855861,
+      "sha256": "9fe2d126a9656e20189630e826eab198cdb4e706615ea8d4f77cd07ae5cf18bd"
+    },
+    {
+      "path": "art/v011-campaign/campaign-details.png",
+      "bytes": 608474,
+      "sha256": "40685171e33fcd486a50ca0e8d15f18d5df823ff8d202962b5c1d1dd75855e9b"
+    },
+    {
+      "path": "art/v011-campaign/cold-heat-hazards.png",
+      "bytes": 542911,
+      "sha256": "0411a30ab80a6192a14ff9066da1abfcd7d2621c63905f3edd45618e803c03c6"
+    },
+    {
+      "path": "art/v011-campaign/energy-boss-0.png",
+      "bytes": 475365,
+      "sha256": "d03bdcd1ec5339b63d40af51704d2def72950d534bc6e59086bbae78217eaa16"
+    },
+    {
+      "path": "art/v011-campaign/mechanism-supplement-clean.png",
+      "bytes": 172229,
+      "sha256": "e5b80a49f3cc159bbced2f5610ebc5950ac15df6c261280353d6dc8e10d521db"
+    },
+    {
+      "path": "art/v011-campaign/reference/actor-sheets.json",
+      "bytes": 104711,
+      "sha256": "44dbb6926ba066f2f04ade70a5993dde5d2c5d89a82dfaa53b917967a1df53be"
+    },
+    {
+      "path": "art/v011-campaign/reference/animated-tile-pages.json",
+      "bytes": 319860,
+      "sha256": "c094cf643ae7725c1c17af4947dce036cc7146ad4739715579ebd115e73c8377"
+    },
+    {
+      "path": "art/v011-campaign/reference/animated-tile-records.json",
+      "bytes": 319629,
+      "sha256": "34ff1547d067628af7c7555d29ebd33f5618da4ec5c52675ec777cbef36fc500"
+    },
+    {
+      "path": "art/v011-campaign/reference/background-pages.json",
+      "bytes": 25942992,
+      "sha256": "8e4798099be6efc9b9c1673ced095a354d2352ae9ea1cdb664dc25ba75806569"
+    },
+    {
+      "path": "art/v011-campaign/reference/background-records.json",
+      "bytes": 23429529,
+      "sha256": "f02befb06fda35efd976f8d2b5d9cdc2f7c9c69a92dfb726e81f7ca30698b1f4"
+    },
+    {
+      "path": "art/v011-campaign/soldiers-fixed-0.png",
+      "bytes": 886213,
+      "sha256": "f25e4faf0c264f63db089996187afe5e798fc60d5cee03bb1f6e7e6d7ba83103"
+    },
+    {
+      "path": "art/v011-campaign/waterfall-hazards-fixed-0.png",
+      "bytes": 457602,
+      "sha256": "f1cc3af53808914ac18c9b483f8bd14560fbb47971f4320d30ca8b67300c6489"
+    },
+    {
+      "path": "art/v011-campaign/weapons-effects-0.png",
+      "bytes": 512315,
+      "sha256": "e55e96183339885f877f8c397351cb94c7894d131be8b68777c123a5ecf5a64f"
+    },
+    {
+      "path": "art/v011-campaign/weapons-effects-fixed-1.png",
+      "bytes": 543855,
+      "sha256": "9b2a3c946d23c320ff4676ff6f8c7c3e2ae788cbdbc121663723b254187b24be"
+    },
+    {
+      "path": "art/v012-combat/combat-0.png",
+      "bytes": 910954,
+      "sha256": "aed4c1f9105b3beac2223feab149953411e20dda84c891dcc079cd8261e6f63c"
+    },
+    {
+      "path": "art/v012-combat/combat-1.png",
+      "bytes": 782891,
+      "sha256": "46fc090ab363bf78ea8740e21d23045b2fa49bc0694ff73b22fa8b97dd91a46d"
+    },
+    {
+      "path": "art/v012-combat/reference/actor-sheets.json",
+      "bytes": 18172,
+      "sha256": "20a68edecdb5cced828d9fe1e6aec07413106a5460ad6f82bd8a0118d49de47d"
+    },
+    {
+      "path": "art/v013-stage1/forest.png",
+      "bytes": 2221522,
+      "sha256": "f75e3caada0482db0ea6f71948caf40fef16ce7f592aaf9578c3fde04022d437"
+    },
+    {
+      "path": "art/v013-stage1/mountains.png",
+      "bytes": 542327,
+      "sha256": "ca8c778ab52eb0f2805aaee8e17378bb99c219a36b5a9465cae7ba59fa22173d"
+    },
+    {
+      "path": "art/v013-stage1/native-18.png",
+      "bytes": 91739,
+      "sha256": "ebc40f4431dc5e807a8a58b0ff49e05c2dbc25d5824a0efa13339947d19d030a"
+    },
+    {
+      "path": "art/v013-stage1/reference/actor-sheets.json",
+      "bytes": 600,
+      "sha256": "3c6c24e49d2f49384fcd2cc6b83cf4323069c2cf20b12d98bbac5e13dd578520"
+    },
+    {
+      "path": "art/v013-stage1/reference/foliage-variants.json",
+      "bytes": 128385,
+      "sha256": "693f433947a1da4a1b56dde2d253704a55d85da5b2b34cb420ca24024e279313"
+    },
+    {
+      "path": "art/v013-stage1/reference/player-sheets.json",
+      "bytes": 52721,
+      "sha256": "64f03c9d1e62c3d85db95d3fec756e7453e6eeae22d2c0d9e9c96ff7f190d53c"
+    },
+    {
+      "path": "art/v013-stage1/terrain-extra.png",
+      "bytes": 2213018,
+      "sha256": "61c50e87ff5e350959c115e75666efb4fa637c25969b8e816845a6951471d1cd"
+    },
+    {
+      "path": "art/v013-stage1/terrain.png",
+      "bytes": 2094370,
+      "sha256": "f4b171c33426f2a02322a10063bbfa3eab14a88a8435bb2b364c3c4286be45d8"
+    },
+    {
+      "path": "art/v013-stage1/water.png",
+      "bytes": 1572171,
+      "sha256": "f526813c3e47271369c9ae20d002957829ee8818cece6133ef1c9aa7fba89524"
+    },
+    {
+      "path": "art/v014-presentation/life-medal.svg",
+      "bytes": 1177,
+      "sha256": "331d4209f81c8ac0254fc9ec35c8a80c73a54b6d8332f0d53d76afc85a0912dc"
+    },
+    {
+      "path": "art/v014-presentation/reference/cinematic-glyphs.json",
+      "bytes": 4598,
+      "sha256": "cad4afc8d44fcff5ba038c13b9702890c64ac7dd50ce6a08fabaed7c097feb99"
+    },
+    {
+      "path": "art/v014-presentation/reference/cinematic-states.json",
+      "bytes": 10533,
+      "sha256": "4f35a363f6187b0cfcaec9c9362d87824c76b3bb0c1744a2b21bdee8f71374f7"
+    },
+    {
+      "path": "art/v014-presentation/reference/hud-signature.json",
+      "bytes": 37,
+      "sha256": "f06266d11a2fc1301af0366141bca1d53b47df355b382fb77f98c2fdf09cfe39"
+    },
+    {
+      "path": "art/v014-presentation/stage1-clear-portrait.png",
+      "bytes": 2134086,
+      "sha256": "df48778446212bcb6f439a7827296d49b63248cdbeda2cc69873db53f078252c"
+    },
+    {
+      "path": "art/v015-continuity/fixed-guns.png",
+      "bytes": 2056501,
+      "sha256": "2e08bbde68fb1fcc63aff492b01db574f643a4f0c619c2088d400af79de85ccb"
+    },
+    {
+      "path": "art/v015-continuity/forest.png",
+      "bytes": 2796962,
+      "sha256": "15167ddb7fd01c109c236f769fecc4198dd7bde35c5a2a81314f0cdfe42c1ae7"
+    },
+    {
+      "path": "art/v015-continuity/grass.png",
+      "bytes": 1798249,
+      "sha256": "aefe46ff2b14880bc9864b8f054bba90c25466d17b68f3df38a3d810b4d4bf3d"
+    },
+    {
+      "path": "art/v015-continuity/mountain.png",
+      "bytes": 3228553,
+      "sha256": "acf4501da95d374692c536392d2f11c049b5c5f0cb68784c762e8379a2280183"
+    },
+    {
+      "path": "art/v015-continuity/rock.png",
+      "bytes": 3231809,
+      "sha256": "1c3b52ad15edd9d3c916cda15d1884d6e1fb2588ad30bc7083df5bd94f67de9c"
+    },
+    {
+      "path": "art/v015-continuity/wall-guns.png",
+      "bytes": 2566391,
+      "sha256": "6624b8770b23451366d0021060cfeb3f494a7e79c47d9688200acffa40f67023"
+    },
+    {
+      "path": "art/v016-scene/grass-rock.png",
+      "bytes": 3173604,
+      "sha256": "9348e63ec3a8dd5561e0e1826c766e796ae706cbfc2c2ce612d4fd54fb586d8e"
+    },
+    {
+      "path": "art/v018-worlds/alignment-report.json",
+      "bytes": 3335,
+      "sha256": "ff01b756a8bfcb047b75ab67735ae6157902e6394372954ff9ba6b880536b157"
+    },
+    {
+      "path": "art/v018-worlds/base-mechanisms-prompt.txt",
+      "bytes": 1864,
+      "sha256": "b1438b0f41ad8e68d7590cca77c3f9f89142a9bb76f894d9dc5fa691585401fe"
+    },
+    {
+      "path": "art/v018-worlds/base-mechanisms.png",
+      "bytes": 994277,
+      "sha256": "fc86b7fed1e86d03d31121cd8aa72e493c2c3ffc2b07a5bc1659cc89fd3b96dc"
+    },
+    {
+      "path": "art/v018-worlds/base-player-prompt.txt",
+      "bytes": 1537,
+      "sha256": "c252d71ea2d36f20d7f0b9db4c30420d81f4c0030c65dab77e2c0fec5e2d2683"
+    },
+    {
+      "path": "art/v018-worlds/base-player.png",
+      "bytes": 402387,
+      "sha256": "f1169de12c96887b9365883f6439f45634e6656cf83c1becd89847cf881c57a3"
+    },
+    {
+      "path": "art/v018-worlds/campaign.json",
+      "bytes": 40088,
+      "sha256": "6779f97280ce2a2810b954c6b43dfcdc6756002d520471324ba64ed10f3fe150"
+    },
+    {
+      "path": "art/v018-worlds/generation-plan.json",
+      "bytes": 22886,
+      "sha256": "a501566305be1297e73e289678bf2fe2bf87044290f4baf33a2f24f24a89a43d"
+    },
+    {
+      "path": "art/v018-worlds/ledge-registration.json",
+      "bytes": 455696,
+      "sha256": "e67b2ebd29cc1c4b3458f392bfd6787933121d3fb3f6464ee925728ddf29de4d"
+    },
+    {
+      "path": "art/v018-worlds/production-manifest.json",
+      "bytes": 8066,
+      "sha256": "54bcf6bc59ae3546da9cdabca0c77ea89b4f92132136bdf2955798a299a371c9"
+    },
+    {
+      "path": "art/v018-worlds/reference/actor-sheets.json",
+      "bytes": 20364,
+      "sha256": "d137fb81b3c626590a2636d6f88b6744d0bc4263a7d130ac3a52ee4f91796716"
+    },
+    {
+      "path": "art/v018-worlds/reference/base-patches-source.png",
+      "bytes": 16227,
+      "sha256": "a0c85eecf32f60e0149a225b96a92af3e7f3a9b254c8a654568ca6439709e718"
+    },
+    {
+      "path": "art/v018-worlds/reference/base-patches.json",
+      "bytes": 234144,
+      "sha256": "15b0f81c37253717590a8036b4510aa596816639dcb140e9e27bcbb08017210d"
+    },
+    {
+      "path": "art/v018-worlds/reference/base-player-records.json",
+      "bytes": 16241,
+      "sha256": "f6918614ea951d8ad521116d6a15f5e36197a65c783d71cbe55609e5aae959ad"
+    },
+    {
+      "path": "art/v018-worlds/reference/base-player-source.png",
+      "bytes": 15959,
+      "sha256": "d728b4862c6adde9ea7c12ac2e74fd87422868394e677ad03c489be1b50772da"
+    },
+    {
+      "path": "art/v018-worlds/reference/campaign-layout.json",
+      "bytes": 165518,
+      "sha256": "91fe1976fb60932a56dfbcee0fcd15db75f1bb4a9a5aeac546e155cf7e554b4a"
+    },
+    {
+      "path": "art/v018-worlds/reference/combat-aliases.json",
+      "bytes": 5097,
+      "sha256": "8bf4968ec6b444d61f01ef8be8e291fcbcfd5b6a7e3c5d9e84531c659684538f"
+    },
+    {
+      "path": "art/v018-worlds/reference/decoder-equivalence.json",
+      "bytes": 21372,
+      "sha256": "15ee8c4d25ea88d04a66edec8dc75d7cff3151059d2b45fc82c3e5bedff89367"
+    },
+    {
+      "path": "art/v018-worlds/reference/entry-alignment.json",
+      "bytes": 4462,
+      "sha256": "e7634176552872b824edb7924bfd13f9763d5f0936da51f4c9753c689dae9d19"
+    },
+    {
+      "path": "art/v018-worlds/reference/snow-signature.json",
+      "bytes": 60,
+      "sha256": "b31131fac16ba6e1ef563ee39db7a47784f0ec642d4435a5aa1d382703a0a410"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-1-complete-native.png",
+      "bytes": 41845,
+      "sha256": "c2165bc889c8a3f4e2f5d95ac40a41fb258a853456725410f7ed996ffecbd8da"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-1-layout.png",
+      "bytes": 61623,
+      "sha256": "bab6349e98556cdf35cebcd408e301726629de2d1cf09a401146b257cd3022f7"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-2-boss-layout.png",
+      "bytes": 3962,
+      "sha256": "136b99778ea71fe069af4055407f5f23feaf7b23f6d46a07c72cf5c3d75526b1"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-2-layout.png",
+      "bytes": 30972,
+      "sha256": "98b639675da31074e6a0a04c4613b4619b46bb04b873b5d853bc32ab0ef63ee6"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-3-complete-native.png",
+      "bytes": 83730,
+      "sha256": "7d189bf5ff05315618837a12750aac084d133243ef3c72e023bf0c3621e2c86e"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-3-layout.png",
+      "bytes": 110400,
+      "sha256": "041ad77b26bd43aa6844e6dc74272f1fdb7e5e526d7d9b18f9aa4008b449a1ef"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-4-boss-layout.png",
+      "bytes": 4314,
+      "sha256": "300fcd5c034d28f5a689ffde11470b36d21a25ff4965d04cc3dab162f178751a"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-4-layout.png",
+      "bytes": 24350,
+      "sha256": "f4445d4bb107e2141cda170c7ec19bacc646f74f06570267cb7b53dfec7e618c"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-5-complete-native.png",
+      "bytes": 48809,
+      "sha256": "7ee341a1c17e5bd238398b1865281729520d010d9ace698d2772bfed13da08c6"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-5-layout.png",
+      "bytes": 81231,
+      "sha256": "fa8e3915315c11f44b61fdbe8a7770f4ca2a3cd86601d2d43d4d2889e4446b51"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-6-complete-native.png",
+      "bytes": 28957,
+      "sha256": "08ce57a526693ce105388103864b94e734bb2e5f1762cbf08ec77744b08a52a7"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-6-layout.png",
+      "bytes": 40624,
+      "sha256": "750a27a4ed8f1f30afd19271280a31e2817f4a7ea36c3baeaffedeaeff757104"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-7-complete-native.png",
+      "bytes": 42453,
+      "sha256": "94452ee4768368ba7d359e7fe68174b4f4a08cdbaec45dae4d6b905b436752c0"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-7-layout.png",
+      "bytes": 52574,
+      "sha256": "24a4483a7181a797f91d1d0f5efe8fd0ea60a8cff66fcd0efec50746e5b41224"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-8-complete-native.png",
+      "bytes": 56004,
+      "sha256": "0adc5d67e22ecb3b56a76019c896c82643192327f2b178863b179ac3bd5be6a8"
+    },
+    {
+      "path": "art/v018-worlds/reference/stage-8-layout.png",
+      "bytes": 79020,
+      "sha256": "396e738123f7e654093c5d2ecf4032b2d048af6cdcb669631ec59726e9685cce"
+    },
+    {
+      "path": "art/v018-worlds/review.html",
+      "bytes": 10659,
+      "sha256": "6f7525f8e3fc945e419ed5af5b8e28621b50476978028a454105dbee7a28315e"
+    },
+    {
+      "path": "art/v018-worlds/selected-originals.json",
+      "bytes": 2415,
+      "sha256": "b0e415a845306667349b18d5c72cb9ef875da397c526683a276ce3d8882f2acb"
+    },
+    {
+      "path": "art/v018-worlds/source-topology.json",
+      "bytes": 336725,
+      "sha256": "019eddd50a71477d8f5978d724b907a76720a93fbdeff2a19a21a4fade721f07"
+    },
+    {
+      "path": "art/v018-worlds/stage-1-master-prompt.txt",
+      "bytes": 2185,
+      "sha256": "a082b8c82554b010e8ffff0f62f112c815fcf61501b5003020c5d94d10786ddb"
+    },
+    {
+      "path": "art/v018-worlds/stage-1-master-uv.bin",
+      "bytes": 58564,
+      "sha256": "fc4b550fff3c446092ee78b514669574ef54c93c974e85f180ceb35b5b0e47c2"
+    },
+    {
+      "path": "art/v018-worlds/stage-1-master.png",
+      "bytes": 3281048,
+      "sha256": "73722ae802d3a9faf3f0b1121f028cf86bf6ad1dfd4b3d809cc5d03a07d5ce46"
+    },
+    {
+      "path": "art/v018-worlds/stage-2-boss-prompt.txt",
+      "bytes": 1825,
+      "sha256": "4e922c29a401b52c270c33c742b0cbf58c9c27a246fffd04c63d8535258b3bb1"
+    },
+    {
+      "path": "art/v018-worlds/stage-2-boss-uv.bin",
+      "bytes": 4092,
+      "sha256": "ea376f4d150b5e7ae4d9619a33094a1e6edfb9113ea14dc4339c743916d290b3"
+    },
+    {
+      "path": "art/v018-worlds/stage-2-boss.png",
+      "bytes": 2097545,
+      "sha256": "2ddcc5dec6c8cb258be1b2346763587a89ad94f8b0828fae43c59ab2e14f3f4b"
+    },
+    {
+      "path": "art/v018-worlds/stage-2-master-prompt.txt",
+      "bytes": 2075,
+      "sha256": "2b8ae199eae6fda3b5e02bcb02dadeedf7ee0a10607a7dc0acb9a68e6d6da655"
+    },
+    {
+      "path": "art/v018-worlds/stage-2-master-uv.bin",
+      "bytes": 23668,
+      "sha256": "167f3072794647e7b0a925386f76fee7952c5a17b00f18f20bd17699895896fa"
+    },
+    {
+      "path": "art/v018-worlds/stage-2-master.png",
+      "bytes": 3179527,
+      "sha256": "5dcce712d37329b5409a3d884ed8fc683e115618d8dc27737f8ac25c48b883a4"
+    },
+    {
+      "path": "art/v018-worlds/stage-3-master-prompt.txt",
+      "bytes": 2203,
+      "sha256": "bfad638347300445bd8af8457ad09d39b01b76266d383fb2a3e4fe2c2b6f5220"
+    },
+    {
+      "path": "art/v018-worlds/stage-3-master-uv.bin",
+      "bytes": 43844,
+      "sha256": "d6e229ade14df6e15ede1be287ca2531e255fd2bf540d7aeeb9c8319891be165"
+    },
+    {
+      "path": "art/v018-worlds/stage-3-master.png",
+      "bytes": 3691852,
+      "sha256": "6a8fc387876d6a4ebcea34e617906bbfb966625034d974888379d6897ac622be"
+    },
+    {
+      "path": "art/v018-worlds/stage-4-boss-prompt.txt",
+      "bytes": 1864,
+      "sha256": "027782b6ce6389f615ceaa3eada56de0291673dfb49d65366905e0e437bce959"
+    },
+    {
+      "path": "art/v018-worlds/stage-4-boss-uv.bin",
+      "bytes": 4092,
+      "sha256": "ea376f4d150b5e7ae4d9619a33094a1e6edfb9113ea14dc4339c743916d290b3"
+    },
+    {
+      "path": "art/v018-worlds/stage-4-boss.png",
+      "bytes": 2318330,
+      "sha256": "ae14a58bfc8ca73de5ed5281c3f58b68b9a9cc83f43d3e3b161a19697b95832a"
+    },
+    {
+      "path": "art/v018-worlds/stage-4-master-prompt.txt",
+      "bytes": 1918,
+      "sha256": "6ad3cbb535214af3983b5a1a7384f42629f4b8c8caf72da8fce2726969bdc43c"
+    },
+    {
+      "path": "art/v018-worlds/stage-4-master-uv.bin",
+      "bytes": 23668,
+      "sha256": "167f3072794647e7b0a925386f76fee7952c5a17b00f18f20bd17699895896fa"
+    },
+    {
+      "path": "art/v018-worlds/stage-4-master.png",
+      "bytes": 2864020,
+      "sha256": "752ed6d0afd01b19e274882cf3f91c7a9ef263d9a46f6dfd947f704a0ed1191e"
+    },
+    {
+      "path": "art/v018-worlds/stage-5-correction-prompt.txt",
+      "bytes": 1075,
+      "sha256": "7c0260a67457b580bc5a9d085c42ac2d0bb242fc983a855dc2340d367d278a52"
+    },
+    {
+      "path": "art/v018-worlds/stage-5-first-pass.png",
+      "bytes": 2573338,
+      "sha256": "1fcdbbe62f1cafed46f13ed112f8fe789e91f4e727557e3ac7de33b7e78b13ae"
+    },
+    {
+      "path": "art/v018-worlds/stage-5-master-prompt.txt",
+      "bytes": 2174,
+      "sha256": "e48a3ab038c40e8b182944d72525e0d93c6d3454dc1301c4ff637da12139ab5f"
+    },
+    {
+      "path": "art/v018-worlds/stage-5-master-uv.bin",
+      "bytes": 93396,
+      "sha256": "962dc0ae986e030690f5621de1d92fc0bd988364af1c1875d947b5cf19207ad0"
+    },
+    {
+      "path": "art/v018-worlds/stage-5-master.png",
+      "bytes": 2273536,
+      "sha256": "93a0cc4099b61411c8c4c0eb3ce76605126fdd6bfbff9349d6bdfe18592260a3"
+    },
+    {
+      "path": "art/v018-worlds/stage-6-master-prompt.txt",
+      "bytes": 2166,
+      "sha256": "feed559e643692d6f4cd0f8d9f29167863103b580fefaeed6748b14e8f54cbd4"
+    },
+    {
+      "path": "art/v018-worlds/stage-6-master-uv.bin",
+      "bytes": 58564,
+      "sha256": "fa6ee31c20fb29d4665007e550f993a7e1e81622a4500ab0bdb041728a48e769"
+    },
+    {
+      "path": "art/v018-worlds/stage-6-master.png",
+      "bytes": 2845296,
+      "sha256": "ae0bfec0e58d53ac168c686f0cc3c9a02f4f04100a3f62b70bb8a595bfc8c010"
+    },
+    {
+      "path": "art/v018-worlds/stage-7-master-prompt.txt",
+      "bytes": 2063,
+      "sha256": "70c36bb741411ad79e21ef663ffbeb934512fbf0ca8639c5b0972ad179b2853a"
+    },
+    {
+      "path": "art/v018-worlds/stage-7-master-uv.bin",
+      "bytes": 66308,
+      "sha256": "2681559996ab4c3a4741a21487f318ff8a9ac26e266da906bace1a9daa05e473"
+    },
+    {
+      "path": "art/v018-worlds/stage-7-master.png",
+      "bytes": 2822782,
+      "sha256": "c4bfbb850efabec55248b727023f386e5541fb927efaa7526dd4fc7296cd5fd2"
+    },
+    {
+      "path": "art/v018-worlds/stage-8-master-prompt.txt",
+      "bytes": 2171,
+      "sha256": "27bb6f377c77739b623985e1659e43306073e9920c28e9e7b611c4616dca062b"
+    },
+    {
+      "path": "art/v018-worlds/stage-8-master-uv.bin",
+      "bytes": 49140,
+      "sha256": "9489800cb6631a5dcb97839d1fa0f4988099f31a20aff82387b65c85cae2ef4f"
+    },
+    {
+      "path": "art/v018-worlds/stage-8-master.png",
+      "bytes": 3078394,
+      "sha256": "e3c4d41e574d2878c822558b5d573cbea48b85196a8432aa2d1734440009b9ad"
+    },
+    {
+      "path": "art/v019-hangar/production-manifest.json",
+      "bytes": 2824,
+      "sha256": "6231f7a88aa58beb13a674fc262fe67d05b500457431ecfd20e3617830b76eb8"
+    },
+    {
+      "path": "art/v019-hangar/review.html",
+      "bytes": 2098,
+      "sha256": "0df15e13f2d5971ece8e40427f0743558559d538566cba7836eaf6286b04a506"
+    },
+    {
+      "path": "art/v019-hangar/stage-7-clean.png",
+      "bytes": 2599633,
+      "sha256": "b767ed32c91d81dc52857e5562d51496b67f47cc4c7774cf809d9f76d1c1912b"
+    },
+    {
+      "path": "art/v020-audit/clear-portrait.png",
+      "bytes": 2276073,
+      "sha256": "f5a650111b49e936043b29d73e3d56fb5c7f8d0ecaad83970ce3c9d8c158b456"
+    },
+    {
+      "path": "art/v020-audit/energy-flame.png",
+      "bytes": 428029,
+      "sha256": "13c4fe6f6aa5c55edd5ce90a2a95143944511f89db7b03beac4168085f870013"
+    },
+    {
+      "path": "art/v020-audit/falling-enemy.png",
+      "bytes": 1610934,
+      "sha256": "e627241200d1a5a6f56de64bd082a3831a7fcf6caddb43396356f18ac2eccebf"
+    },
+    {
+      "path": "art/v020-audit/missing-actors.png",
+      "bytes": 337816,
+      "sha256": "ce6360d18c0b4d353dd5b687c13ab442deb691f36b742cd6e94ee36b22afa610"
+    },
+    {
+      "path": "art/v020-audit/production-manifest.json",
+      "bytes": 8028,
+      "sha256": "8201d2884cf58c19677d2ff3725fba194480d2741f9cdf220501344dbaa9adfe"
+    },
+    {
+      "path": "art/v020-audit/reference/actor-records.json",
+      "bytes": 4693,
+      "sha256": "b77b4a4b6524a5c80420b9dbc386f8e74aa6ada33b9c95404cff963bb4e5b3d8"
+    },
+    {
+      "path": "art/v020-audit/reference/energy-flame-reference.png",
+      "bytes": 3228,
+      "sha256": "82a7f9673febc25a803bb8670995e169564ec2b96a3da0687c369e148453d646"
+    },
+    {
+      "path": "art/v020-audit/reference/energy-flame-screen.png",
+      "bytes": 4114,
+      "sha256": "ebff26c83b50ff558fdff81ced9e16afe5269039daed87ecfdc7e6474f19f9c4"
+    },
+    {
+      "path": "art/v020-audit/reference/energy-flame-source.png",
+      "bytes": 708,
+      "sha256": "61df768555ca982920cf0a76830e09e122368c9851196e36efd18c8c31458440"
+    },
+    {
+      "path": "art/v020-audit/reference/falling-enemy-native.png",
+      "bytes": 330,
+      "sha256": "f9ce8793e4410b008f358f6b62aa2119a2fa60f3c82ca4e258d2f4fc62f68aaa"
+    },
+    {
+      "path": "art/v020-audit/reference/falling-enemy-reference.png",
+      "bytes": 2426,
+      "sha256": "83d1687010b63182d1b7c394585e071709b1a13e1f28ddfae55c2c751bf63086"
+    },
+    {
+      "path": "art/v020-audit/reference/flame-tiles.json",
+      "bytes": 15809,
+      "sha256": "a90f444bcd7c0a0d338efb2b29eef35216a02e65a93a49afc2ba9495e2b1f890"
+    },
+    {
+      "path": "art/v020-audit/reference/missing-poses-native.png",
+      "bytes": 4177,
+      "sha256": "c3d07552447ab393c13baa1a1430ce10c2d4f1956de020b121edcd64cb6e761a"
+    },
+    {
+      "path": "art/v020-audit/reference/missing-sources.json",
+      "bytes": 386,
+      "sha256": "8dd2e07d17ded095b664eaeeefe91ce85febbb4e7136e2b1e318612fc63cf528"
+    },
+    {
+      "path": "art/v020-audit/reference/small-bullet.png",
+      "bytes": 83,
+      "sha256": "fe2a1a3e23117708d8c0371870213186e7130fc4efc9f2fbc872f10e52c1ba21"
+    },
+    {
+      "path": "art/v020-audit/reference/soldier-horizontal.png",
+      "bytes": 378,
+      "sha256": "8c657af107305064f88fdd15cbe7fcf2a20708ee8ba8afff267fda70b0d1961d"
+    },
+    {
+      "path": "art/v020-audit/reference/soldier-upward.png",
+      "bytes": 362,
+      "sha256": "69d772a6bd4d8085e6d00d641f5789f080b47db81856d827ff8f822c3d43557d"
+    },
+    {
+      "path": "art/v020-audit/review-index.json",
+      "bytes": 3032,
+      "sha256": "81f7def33c4d7163bc44c5e756aeeef4dae2153f8ac853013661bbeb88e570ce"
+    },
+    {
+      "path": "art/v020-audit/review.html",
+      "bytes": 7830,
+      "sha256": "8a94df36519a66d2a3226df099712cc1becb05bad548697ebc2117b2786bde09"
+    },
+    {
+      "path": "art/v032-combat/actor-sheets.json",
+      "bytes": 47275,
+      "sha256": "ecd610ae7ffd8217f0d6ae757e5b65120bb13ff95780ef4cbad446e41f2d5b8c"
+    },
+    {
+      "path": "art/v032-combat/clean-plate-prompt.txt",
+      "bytes": 1220,
+      "sha256": "9d5e346a8528b7d8e7fdb49190f26fbad70e8d8168d22acbb81ad230ec093ce2"
+    },
+    {
+      "path": "art/v032-combat/combat-0.png",
+      "bytes": 996653,
+      "sha256": "8635e830a54605e77ec0308f5e425a16e79b6de8759131ef7d877579a68fe005"
+    },
+    {
+      "path": "art/v032-combat/production-manifest.json",
+      "bytes": 1529,
+      "sha256": "55e5f2dde2848bc3271de752ac37eb9a5e1097e5aecbea8f1c16e3a88fb9962b"
+    },
+    {
+      "path": "art/v032-combat/prompt.txt",
+      "bytes": 2009,
+      "sha256": "52b62b4bbe883fd2ec34a38c4bafae87af10424e84f10b819f227873b9ab5e32"
+    },
+    {
+      "path": "art/v032-combat/stage-1-clean.png",
+      "bytes": 2963549,
+      "sha256": "9caefd76793be7c1847d298a8045aefca9bdf527de03f3dbd8d2485389489f86"
+    },
+    {
+      "path": "art/v033-campaign/actor-sheets.json",
+      "bytes": 47263,
+      "sha256": "d2b8c5da58ce86b09d5d7d29e71363d649e116723a189ce5d159b239236c9461"
+    },
+    {
+      "path": "art/v033-campaign/combat-1.png",
+      "bytes": 853414,
+      "sha256": "d7e58ae711f0ecf01dcc867ae67cedbe35f8d10e03954e1be555992146882a3d"
+    },
+    {
+      "path": "art/v033-campaign/layers.json",
+      "bytes": 35988,
+      "sha256": "3b45b0ee816b17ed47870a787a43bf3d0291cb862f85150a167f306ee6885fa7"
+    },
+    {
+      "path": "art/v033-campaign/production-manifest.json",
+      "bytes": 4918,
+      "sha256": "81174a3766e4a8c6d98ddd753eee7e2ba9c3aae13ba1cf7ee075d814edf14981"
+    },
+    {
+      "path": "art/v033-campaign/prompts.json",
+      "bytes": 4899,
+      "sha256": "9a11560059f10bb8a5baf98d439bfbbaa97704d398d6e6e43a823fda6bf39f78"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-1-native-cells.png",
+      "bytes": 49824,
+      "sha256": "f872dee302f365efaafac67e9f6a2411fb7c41af081a21ea5ff712b4cfa6f216"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-2-native-cells.png",
+      "bytes": 63796,
+      "sha256": "3d04728a978d25b04bdb513532c896c986b6768a285d5f04bc66f35b373b63fe"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-3-native-cells.png",
+      "bytes": 58668,
+      "sha256": "d0ef69003ce0d613bc6cc766a59121234c3b5770612e0ce81bee6b978d9b8850"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-4-native-cells.png",
+      "bytes": 66079,
+      "sha256": "c8aa4e765a251c7ceb9c8590a1ee0a5e04488f0ea8000ecd8b2c5a07cf5a1c41"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-5-native-cells.png",
+      "bytes": 58623,
+      "sha256": "af46de54584f6a333d67a57f6bc0ae20dd49180556730e3e3a7c4b35a6fe78f2"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-6-native-cells.png",
+      "bytes": 49066,
+      "sha256": "11a0ce4fb2ca1c82241e0b9665f22fbbc47838db9be722c8a2011a414e2972ee"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-7-native-cells.png",
+      "bytes": 52458,
+      "sha256": "4a35cb1325139659cb4b1057941bfd5b14282403bd5766fea93ce201102dd920"
+    },
+    {
+      "path": "art/v033-campaign/reference/stage-8-native-cells.png",
+      "bytes": 77984,
+      "sha256": "194db8e9756e8985afdc66b7eab09f72d9360240d43b9d71f89731ec91834d0d"
+    },
+    {
+      "path": "art/v033-campaign/selected-originals.json",
+      "bytes": 214,
+      "sha256": "9de61b52dd38f6523c966ee9793e2159da133c4fea3f4a5e32a91f4d094a9c0c"
+    },
+    {
+      "path": "art/v033-campaign/stage-1-clean.png",
+      "bytes": 2904672,
+      "sha256": "fe4d1fd65497e67ad831404a26e983f8735377e1929575bca55b78d1ec1a7aed"
+    },
+    {
+      "path": "art/v033-campaign/stage-2-boss-clean.png",
+      "bytes": 1838426,
+      "sha256": "ae6ddf154db7e3aed49c1c8f6d2853fa2bd4ea3987a5058ba5ebc9bdc7931b3e"
+    },
+    {
+      "path": "art/v033-campaign/stage-2-clean.png",
+      "bytes": 2956319,
+      "sha256": "eee37b9b6a922a1ebecc9d03d0fccd1c328a4199afad4f661e033236cd16ebcd"
+    },
+    {
+      "path": "art/v033-campaign/stage-3-clean.png",
+      "bytes": 3075586,
+      "sha256": "b812f16f3b5fdf7a3bf1e4ed477f25f57bc792bff04392327d7144dcc0ac0d49"
+    },
+    {
+      "path": "art/v033-campaign/stage-4-boss-clean.png",
+      "bytes": 2130789,
+      "sha256": "23ead5217c89477730760a9cef1654e418b11ae907095f83981ddba590e5a71c"
+    },
+    {
+      "path": "art/v033-campaign/stage-4-clean.png",
+      "bytes": 2647013,
+      "sha256": "8fd1051172a8644d3ff58e324d56c95f224c5f4dfb37941d3d2338884844e13a"
+    },
+    {
+      "path": "art/v033-campaign/stage-5-clean.png",
+      "bytes": 2100952,
+      "sha256": "66e3a5e085a633777a34e1fb13d9f80c5c535526ddfb300cefe428e1f241784b"
+    },
+    {
+      "path": "art/v033-campaign/stage-6-clean.png",
+      "bytes": 2571035,
+      "sha256": "6286f8d5729d377d52b637428af8c6d070c5343b9412ff18964cf2f963c5b69e"
+    },
+    {
+      "path": "art/v033-campaign/stage-7-clean.png",
+      "bytes": 2498219,
+      "sha256": "acd43b70cf1a0abd9d4284d07478eebdc2d350da17f6d32e7fb39d25d7111a3b"
+    },
+    {
+      "path": "art/v033-campaign/stage-8-clean.png",
+      "bytes": 2848884,
+      "sha256": "887351a14fbe4e77141e03baa9f98d3372640d9d45ea2e98c7922874fedcc3ab"
+    },
+    {
+      "path": "art/v035-audit/actor-aliases.json",
+      "bytes": 1535,
+      "sha256": "ab16305d6e873c6bb129cdd4eba165b09168f5e180f69bcaacb04a222b46633b"
+    },
+    {
+      "path": "art/v035-audit/base-states.png",
+      "bytes": 1952978,
+      "sha256": "ac9182a84aceb7f637b6beb3085b0f48cdf85bed6957e2d267106ae94480c0c8"
+    },
+    {
+      "path": "art/v035-audit/frames.json",
+      "bytes": 42890,
+      "sha256": "613304db709cc59a527fcb9e63e4eaf148c3492cbba3472e98b67008456838e3"
+    },
+    {
+      "path": "art/v035-audit/native-reference.png",
+      "bytes": 9931,
+      "sha256": "c173504199c9ac0731ecc6782729e65100978c33e7525ab5568863c62e21b18d"
+    },
+    {
+      "path": "art/v035-audit/production-manifest.json",
+      "bytes": 743,
+      "sha256": "ea3e5ab13a4c1f60a711c051c0ccbfbe977c3d75995ad075990a73f17f94d6a8"
+    },
+    {
+      "path": "art/v035-audit/prompt.txt",
+      "bytes": 2282,
+      "sha256": "8b8b4a39bdba96a37a96c88536a6452d9a92f4141ad23d0a845178fa417d3de0"
+    },
+    {
+      "path": "art/v038-unified/damage-production.json",
+      "bytes": 2392,
+      "sha256": "35cbf83cb90dc5af840f367bdd8fe6906e79d5ae5219e6eca340eca17d5e8d64"
+    },
+    {
+      "path": "art/v038-unified/originals.json",
+      "bytes": 1337,
+      "sha256": "85e1243dbcfecc03babdd7addc0e6628af84090212da6a2743001cc667fba3f7"
+    },
+    {
+      "path": "art/v038-unified/production.json",
+      "bytes": 4120,
+      "sha256": "bd9de6d6f7b4099aa36f2afdeb78a1132f42e701cda96102d88ddddb2edfc783"
+    },
+    {
+      "path": "art/v038-unified/stage-1-clean.png",
+      "bytes": 3090820,
+      "sha256": "7c390433bc4e84a2963c97f5b4f0f1129e1e199294b4a432077b6ca23279339b"
+    },
+    {
+      "path": "art/v038-unified/stage-1-destroyed.png",
+      "bytes": 2937638,
+      "sha256": "0d45834d9d2fcefb2d27563247c330f9a9b4080962454865569618520eb0ea4f"
+    },
+    {
+      "path": "art/v038-unified/stage-1-master.png",
+      "bytes": 3282580,
+      "sha256": "a23c34def7c8620f8cfb505c3eedf2c0399db701485810f53a99ee9b0bcbe697"
+    },
+    {
+      "path": "art/v041-atmosphere/originals.json",
+      "bytes": 783,
+      "sha256": "eda49cec8ad2c02105fca100762dd95ae0cfd21d620cc9c7c962b7f80454d60e"
+    },
+    {
+      "path": "art/v041-atmosphere/production.json",
+      "bytes": 4332,
+      "sha256": "7d2785ce25fe6096d468479cbc012a928dd3325aba9f3f920782bb7c61a35036"
+    },
+    {
+      "path": "art/v041-atmosphere/snow-production.json",
+      "bytes": 1553,
+      "sha256": "3b459241e9f9eb2e87e589bc3504649ee1f8f6d2203503d5df49a4631c0676b6"
+    },
+    {
+      "path": "art/v041-atmosphere/stage-1-distant.png",
+      "bytes": 2244841,
+      "sha256": "afb72ba1544a9ee9064369bd291cc6c4390fcc75b86660265b82317366e3a392"
+    },
+    {
+      "path": "art/v041-atmosphere/stage-5-distant.png",
+      "bytes": 1714303,
+      "sha256": "2b3cffd697dbcffa08f57c83510c8e14a38a6a67d476809b5a7a8cfda7c4c8d6"
+    },
+    {
+      "path": "art/v044-surfaces/material-detail-atlas.png",
+      "bytes": 3442819,
+      "sha256": "a525512531d542749bf9ac74bcab06701e45a4f1c85ac74a4ef14e787e2f6b29"
+    },
+    {
+      "path": "art/v044-surfaces/production.json",
+      "bytes": 2793,
+      "sha256": "abc61de9c1663c1141572160259d5be630eb8296225fa95490033a82c20da650"
+    },
+    {
+      "path": "art/v045-corrections/production.json",
+      "bytes": 743,
+      "sha256": "ccff1007ec7937055a2571698e9faa6b8c00f8b78d7b45d319defc6e3f401252"
+    },
+    {
+      "path": "art/v045-corrections/prompt.txt",
+      "bytes": 1605,
+      "sha256": "fca1e54a21db9924613e169b78535384ef251525bb1de514b38fba31a985bcd9"
+    },
+    {
+      "path": "art/v045-corrections/stage-3-material-original.png",
+      "bytes": 3324404,
+      "sha256": "247be8f016be1bc6b84c54c9b681f84f0ae7bbe15a2eb864ccea0e7f4d5aed64"
+    },
+    {
+      "path": "art/v046-guardian/production.json",
+      "bytes": 713,
+      "sha256": "62344f7f823fef4ec4bf6c3eba6632a461357b0882ae0bdc9befb6a7a9d7c440"
+    },
+    {
+      "path": "art/v046-guardian/prompt.txt",
+      "bytes": 2111,
+      "sha256": "cb04cfc04428180a74d01cbaacc86c8f7efb03e522379013324e3fe4f52e6e02"
+    },
+    {
+      "path": "art/v046-guardian/stage-3-guardian-original.png",
+      "bytes": 3173894,
+      "sha256": "1d324a1d835d1e44a1395ffdb0fb10c8c4568a935d74fb19944546bee52e1562"
+    },
+    {
+      "path": "art/v046-runtime/00-background-pages.json",
+      "bytes": 3582714,
+      "sha256": "3fe23de6be1ccff0a374440127acf51ac5ff84e2a220da870ad5ba2bd2fa9600"
+    },
+    {
+      "path": "art/v046-runtime/01-animated-tile-pages.json",
+      "bytes": 251017,
+      "sha256": "3f1e97c203d78e3d0eb6fbc760c2ac33da4b12c68447fad8ec9094618925f737"
+    },
+    {
+      "path": "art/v046-runtime/02-background-records.json",
+      "bytes": 4302685,
+      "sha256": "f19c2d3b1f12a0a9895c85564fc1e575b4ed6b52a7b57fbdbebd83ff2cc274a7"
+    },
+    {
+      "path": "art/v046-runtime/03-animated-tile-records.json",
+      "bytes": 250710,
+      "sha256": "26c2a99edf4a0a00950097382cf03cf8dcd606a068d489555d4590993ad27155"
+    },
+    {
+      "path": "art/v046-runtime/04-base-patches.json",
+      "bytes": 169057,
+      "sha256": "2edeaa02aae52ca6bc7fedcdfe76de8977d3d64c1e8a82173dbe41c9ba7ad94f"
+    },
+    {
+      "path": "art/v046-runtime/05-animated-tile-records.json",
+      "bytes": 250710,
+      "sha256": "26c2a99edf4a0a00950097382cf03cf8dcd606a068d489555d4590993ad27155"
+    },
+    {
+      "path": "art/v046-runtime/manifest.json",
+      "bytes": 2582,
+      "sha256": "74f9aafcc5cf3fdae8da8ea182af04c9b9955ed79b0b0813e4d522168aa96401"
+    },
+    {
+      "path": "art/v047-runtime/atlas-state.json",
+      "bytes": 6344492,
+      "sha256": "d02613a34a70ddc031ccc66184ecf44879e25a5128552902055ddcdbe51b74ef"
+    },
+    {
+      "path": "art/v047-runtime/canvas-1.png",
+      "bytes": 6600092,
+      "sha256": "fad654839cb2bcbe6cda79d9ddad3219787e0b34cf638cd191349d5f1229eeba"
+    },
+    {
+      "path": "art/v047-runtime/canvas-10.png",
+      "bytes": 63188,
+      "sha256": "f74ddd7b1b11221075397a01d4d23349efaf9057580d85dda7476737379c82cc"
+    },
+    {
+      "path": "art/v047-runtime/canvas-11.png",
+      "bytes": 2215055,
+      "sha256": "3a1d26ca2d2d51751b4b65cec3de43970b2f69cd2ae28b602154ef5b1f007cfd"
+    },
+    {
+      "path": "art/v047-runtime/canvas-12.png",
+      "bytes": 33519,
+      "sha256": "a015e715041f986da997efc752124ca1fa067d2902f067a844f155d548fae3b4"
+    },
+    {
+      "path": "art/v047-runtime/canvas-13.png",
+      "bytes": 5539855,
+      "sha256": "ce0200b98632af2bec78dbc2475c2b302ede362c1a21ef70b7438eb062c1b5c6"
+    },
+    {
+      "path": "art/v047-runtime/canvas-14.png",
+      "bytes": 29542,
+      "sha256": "7fd7515c1e6e608f7ca153ba84df7a8fa5db243b0cfedf1a202808af59aabdf1"
+    },
+    {
+      "path": "art/v047-runtime/canvas-15.png",
+      "bytes": 840395,
+      "sha256": "5fae5d5480a774a2449f552e1b1b204f9463b264b2d09fa2c0198eb4ae45806d"
+    },
+    {
+      "path": "art/v047-runtime/canvas-16.png",
+      "bytes": 10521,
+      "sha256": "45750bc4a182e749fe7ea87c9e3b3a537c23897f7eb9d8620526bfbd8c6da901"
+    },
+    {
+      "path": "art/v047-runtime/canvas-17.png",
+      "bytes": 3670283,
+      "sha256": "178611924a17ddba461822101f583d30f9200fb649697685f5ae3430205e09af"
+    },
+    {
+      "path": "art/v047-runtime/canvas-18.png",
+      "bytes": 33592,
+      "sha256": "c3cbec04ac55a238e2354c5005465dd7dd90bafeafb5fc3c3117c505e9fe6a19"
+    },
+    {
+      "path": "art/v047-runtime/canvas-19.png",
+      "bytes": 833562,
+      "sha256": "3af4cac3e7f2d6eb9e3b10d1548509e290c9e7a1f92bd8d288d0f98b8426f328"
+    },
+    {
+      "path": "art/v047-runtime/canvas-2.png",
+      "bytes": 45402,
+      "sha256": "b8306ebc4c9c6d49e4656fd1c986836e83ea3583d5cfba121840bbef4a6e0df8"
+    },
+    {
+      "path": "art/v047-runtime/canvas-20.png",
+      "bytes": 12096,
+      "sha256": "6cbfc01f4319b21e94a758e2c7290de1489c069dcbbaddc4d9dbdc380d8f4da8"
+    },
+    {
+      "path": "art/v047-runtime/canvas-21.png",
+      "bytes": 4686370,
+      "sha256": "6e5dd75be63c4966b62a52bcc3dfe4c78a235a8ce9b6cb0c5f4e78ea284e4727"
+    },
+    {
+      "path": "art/v047-runtime/canvas-22.png",
+      "bytes": 26791,
+      "sha256": "c648452aceb8b8d8ecb891927391f626c0083d40c0ad2e348a6ef122d36be1da"
+    },
+    {
+      "path": "art/v047-runtime/canvas-23.png",
+      "bytes": 379085,
+      "sha256": "94cb03d98e84734bf0e86212e19b37cebeaf24fd94ec38522714e8ac4596859a"
+    },
+    {
+      "path": "art/v047-runtime/canvas-24.png",
+      "bytes": 4267,
+      "sha256": "eabf1ec00b3bc370996e7412f8eca2e444883e2b24f6df515294ac748db0c427"
+    },
+    {
+      "path": "art/v047-runtime/canvas-25.png",
+      "bytes": 2944158,
+      "sha256": "e143f29724e7e5d970ba6a8c23759fbe176e6a778c7d5042a6e4ae361b70ff2f"
+    },
+    {
+      "path": "art/v047-runtime/canvas-26.png",
+      "bytes": 19468,
+      "sha256": "cd429f27ea3590bc561b7afe098fb0f9f6a042d492f814cecbf036568065365b"
+    },
+    {
+      "path": "art/v047-runtime/canvas-27.png",
+      "bytes": 504253,
+      "sha256": "8b5c87cd63a9fe96945c0f1054433c946d7da75ca54b9514814dd3e9e22fece4"
+    },
+    {
+      "path": "art/v047-runtime/canvas-28.png",
+      "bytes": 6257,
+      "sha256": "39108ab8d3bc26e7478195b3b0212637bfc5a74658df014a57ea93a6f1948a65"
+    },
+    {
+      "path": "art/v047-runtime/canvas-29.png",
+      "bytes": 5708041,
+      "sha256": "a94ffb6ba0b826eba356c5353bc0f84c88c27c59a5f5ce821f04d40ab80caa77"
+    },
+    {
+      "path": "art/v047-runtime/canvas-3.png",
+      "bytes": 1194271,
+      "sha256": "244836242eeb263223a973d80dbf2da452d06e764da4069ef4b3b441d077fd47"
+    },
+    {
+      "path": "art/v047-runtime/canvas-30.png",
+      "bytes": 49086,
+      "sha256": "a428f7d02827d67d1afdd8904727c23979b8d7a0ebebe02ba51976d19016a2f7"
+    },
+    {
+      "path": "art/v047-runtime/canvas-31.png",
+      "bytes": 1301207,
+      "sha256": "4b7c37f1a026b06c863f0c12b7b6af8d5b341bfaa83653c19c85cb0f097a8842"
+    },
+    {
+      "path": "art/v047-runtime/canvas-32.png",
+      "bytes": 19972,
+      "sha256": "36d133e158d0dbe9e5aa1b9851ad78ee64e9e0ad173bcbef1d2226b296e032fe"
+    },
+    {
+      "path": "art/v047-runtime/canvas-4.png",
+      "bytes": 15558,
+      "sha256": "235dcf72d72b46923f683dd5255a3fcab826ba35b881fc417914c488f0a39455"
+    },
+    {
+      "path": "art/v047-runtime/canvas-5.png",
+      "bytes": 5770409,
+      "sha256": "e7aeb79d6d9129be41805077a139e0f9a5ea5d043dde16c442dd7819d6680d1e"
+    },
+    {
+      "path": "art/v047-runtime/canvas-6.png",
+      "bytes": 31051,
+      "sha256": "6dd91a62da7390f578302deb01bc27a513a7abf60b0a20ad10f130fb204b7724"
+    },
+    {
+      "path": "art/v047-runtime/canvas-7.png",
+      "bytes": 848449,
+      "sha256": "048453d8becf8331c288c4516809be2c74c9797ca2b457b4d62b17f41c17ae39"
+    },
+    {
+      "path": "art/v047-runtime/canvas-8.png",
+      "bytes": 10513,
+      "sha256": "559f3bf3755af54159dec03e89f8b6b009b1befcf511f12f4d1a50376c0b4ceb"
+    },
+    {
+      "path": "art/v047-runtime/canvas-9.png",
+      "bytes": 7014156,
+      "sha256": "67bd62253817169bf400375fd85a250ec2526605311634cbf9aff1e63d9187d2"
+    },
+    {
+      "path": "art/v047-runtime/manifest.json",
+      "bytes": 8620,
+      "sha256": "47b37998e53de7e4ca463ac26d1d3d751c7fefe35c653b1d2c0242f5ea6d1890"
+    },
+    {
+      "path": "art/v048-ending/ending-atlas-original.png",
+      "bytes": 1481568,
+      "sha256": "ce6d6d376355cc21631780cd0425fa723ad5770596c932c73d01665c87b00b72"
+    },
+    {
+      "path": "art/v048-ending/ending-local-patches-original.png",
+      "bytes": 1822786,
+      "sha256": "999199a809f1d82a431b874c1280d5838b92896ac5bb3331c94d0f3912b5ee7f"
+    },
+    {
+      "path": "art/v048-ending/patch-prompt.txt",
+      "bytes": 1080,
+      "sha256": "0b96c3abf38a5142c102d96274ff3044f9ea24f933331b36148a72ba67c6f2a6"
+    },
+    {
+      "path": "art/v048-ending/production.json",
+      "bytes": 15917,
+      "sha256": "10c33c837533e088f9c58c356bfe98092425166992361e160ff590ffa3584200"
+    },
+    {
+      "path": "art/v048-ending/prompt.txt",
+      "bytes": 2089,
+      "sha256": "351203797164446da668eed1e4433c6c5369747acc1008a3563eb6e5beb7fdf9"
+    },
+    {
+      "path": "art/v048-entries/entry-1.json.gz",
+      "bytes": 134076,
+      "sha256": "6d4dea198870604c5e643bdfb29161f53838792c125760902f70dc7fc727ad4b"
+    },
+    {
+      "path": "art/v048-entries/entry-2.json.gz",
+      "bytes": 127360,
+      "sha256": "9396d856bde021dfb0bd948085eb09c50b1637c455a58960d22cd47c63a5d777"
+    },
+    {
+      "path": "art/v048-entries/entry-3.json.gz",
+      "bytes": 140110,
+      "sha256": "d8c718fcb85910261e1afdcaf05b81d5c2568d4d3a5de2313f92e49600596db7"
+    },
+    {
+      "path": "art/v048-entries/entry-4.json.gz",
+      "bytes": 126969,
+      "sha256": "0ca004a541fbd9dfc1c9c8465de5ea57dafa48e0cdf4bc30f87ffbc8029fae9a"
+    },
+    {
+      "path": "art/v048-entries/entry-5.json.gz",
+      "bytes": 127545,
+      "sha256": "10d0e9ced0dd97deb3b431cbb8de3529f6e73df5a521be14aa3aaa3587db74fd"
+    },
+    {
+      "path": "art/v048-entries/entry-6.json.gz",
+      "bytes": 123415,
+      "sha256": "c84ed0816cbc8013b1e799ac5c1785ce4ae34e64d57be96926a2f9ab9cd9e9ae"
+    },
+    {
+      "path": "art/v048-entries/entry-7.json.gz",
+      "bytes": 126934,
+      "sha256": "c7a8e73cad66542322372e28d402bf64398f88927d86bc3a44b81263332b2507"
+    },
+    {
+      "path": "art/v048-entries/entry-8.json.gz",
+      "bytes": 136206,
+      "sha256": "f476f73917351dd0583ed35842346953aba1abd21e891a396c327d3078323d1d"
+    },
+    {
+      "path": "art/v048-entries/manifest.json",
+      "bytes": 3091,
+      "sha256": "df3ae02fddef327a9f359eebaaf5a87d8ade1e56ef78d2c0c0acb6fabe98df9b"
+    },
+    {
+      "path": "art/v048-music/manifest.json",
+      "bytes": 7107,
+      "sha256": "3f362cf52c88d8755af6ea81eacb427776176bb07a2b564c8c90c7c82848ffc5"
+    },
+    {
+      "path": "art/v048-music/stage-1-rock.ogg",
+      "bytes": 909561,
+      "sha256": "0f55376980b25bc09a578b925ddddf7897f5667e9064017edf3acfd6009e8c33"
+    },
+    {
+      "path": "art/v048-music/stage-2-rock.ogg",
+      "bytes": 830627,
+      "sha256": "3f1e8fae78f7c8210c9ae78f3425453ab9c260d1d9f1c2ca3b534aa54ce584e5"
+    },
+    {
+      "path": "art/v048-music/stage-3-rock.ogg",
+      "bytes": 701198,
+      "sha256": "22feb7f1ac1bcdca02d8156b574b238b7f9424edc6f70a4dcdbb0b842eb78281"
+    },
+    {
+      "path": "art/v048-music/stage-4-rock.ogg",
+      "bytes": 832501,
+      "sha256": "5e958a0af7366b23616b3c2282b2242b189770a61df5191b51dcc38b415a69c9"
+    },
+    {
+      "path": "art/v048-music/stage-5-rock.ogg",
+      "bytes": 612449,
+      "sha256": "868c5a12225a9771df667cb7e42999100580b6a1beb453f2019c16e997dac61e"
+    },
+    {
+      "path": "art/v048-music/stage-6-rock.ogg",
+      "bytes": 443023,
+      "sha256": "f383bc994b69a32edbc64618bc7ea81fb7f5cf6f64c35dd3bf59fe65f736a553"
+    },
+    {
+      "path": "art/v048-music/stage-7-rock.ogg",
+      "bytes": 910397,
+      "sha256": "0b81a53f1e2f208703fdb5ade3482595326f94e4ef70004827529f813d5b7cac"
+    },
+    {
+      "path": "art/v048-music/stage-8-rock.ogg",
+      "bytes": 573884,
+      "sha256": "c9731afbadf2b3a90ebd60c539bf1e38e327fa2bce4887992b4ca74658fd8d5a"
+    },
+    {
+      "path": "art/v048-music/第一关-电子摇滚试听.mp3",
+      "bytes": 507500,
+      "sha256": "542a56f9880e3977a47dcb717bf82e0e661858859399b36c293a7b4a9c93f6a4"
+    },
+    {
+      "path": "art/v048-runtime/atlas-state.json",
+      "bytes": 6344556,
+      "sha256": "1573e20abde6f85653d977b6b131af530d5fe257be4ee0fa095330d5a1de0a0a"
+    },
+    {
+      "path": "art/v048-runtime/canvas-1.webp",
+      "bytes": 4673720,
+      "sha256": "2d06629ab5c37b3e90b5ff5adf453d4fb87fff16986ee20f5c6c0ca64c78ab64"
+    },
+    {
+      "path": "art/v048-runtime/canvas-10.webp",
+      "bytes": 23268,
+      "sha256": "ae7e69c51eb2ed36c711c850280b42989aded3386392e02bef2bd500da891e3b"
+    },
+    {
+      "path": "art/v048-runtime/canvas-11.webp",
+      "bytes": 1586194,
+      "sha256": "8ec5e4f8ee501387eeb2cf893a38b842e530e2acdf871bd6ade8f38da204f6d9"
+    },
+    {
+      "path": "art/v048-runtime/canvas-12.webp",
+      "bytes": 14184,
+      "sha256": "440642b92547d1677f104f08846e45d71a1db31492e445e70f7cc7debec15da4"
+    },
+    {
+      "path": "art/v048-runtime/canvas-13.webp",
+      "bytes": 3813786,
+      "sha256": "918c3f3ab5645f8b07b8b4bb16e161005825ed03bd099679fb9c57e29cd6ad38"
+    },
+    {
+      "path": "art/v048-runtime/canvas-14.webp",
+      "bytes": 13230,
+      "sha256": "49647cf55fb4bd59d2cac0e385c6a7cb2fcb437d92e0018c09188c63fe03d9c3"
+    },
+    {
+      "path": "art/v048-runtime/canvas-15.webp",
+      "bytes": 574632,
+      "sha256": "b6ac2d03de724c334fbf29bf875d708f3238b4b510a0deb569a98ca5a6ead288"
+    },
+    {
+      "path": "art/v048-runtime/canvas-16.webp",
+      "bytes": 4548,
+      "sha256": "15591cefdeeadfaf3ad1df75c1ca9beba4e503ff5c31c88b437679c4472af1e6"
+    },
+    {
+      "path": "art/v048-runtime/canvas-17.webp",
+      "bytes": 2490236,
+      "sha256": "d0d21e360277d3b99b4a086ca9ed035a02ab08d70df1023cc8b8649e1cc0ea28"
+    },
+    {
+      "path": "art/v048-runtime/canvas-18.webp",
+      "bytes": 12650,
+      "sha256": "5b2e98b11f9f43e204ffcdb174d5c35c18ca149ff2fd3030f6c788e860e516c8"
+    },
+    {
+      "path": "art/v048-runtime/canvas-19.webp",
+      "bytes": 563038,
+      "sha256": "e8c8a9a241eb77ba464d97ed182f3168bd65fe0ef7e446d49694933067f51d6e"
+    },
+    {
+      "path": "art/v048-runtime/canvas-2.webp",
+      "bytes": 16846,
+      "sha256": "cfe909f78bfe160850451d0f053f808e1a921888ecd7b1c9c9b62a986093ceeb"
+    },
+    {
+      "path": "art/v048-runtime/canvas-20.webp",
+      "bytes": 4988,
+      "sha256": "9d3f5d725e1f5c753d4f4578f7fe827aec6ba22acf97775ce5bd25eb1eed2e89"
+    },
+    {
+      "path": "art/v048-runtime/canvas-21.webp",
+      "bytes": 3189092,
+      "sha256": "0dbab4514e4c6ebd21766d45150b2ff09495ff4dc0f26dddad71f7b75ea81b6e"
+    },
+    {
+      "path": "art/v048-runtime/canvas-22.webp",
+      "bytes": 11082,
+      "sha256": "9030934bc877544e8311c74e90d440deadb3ca2cb8af72b2da8eef73a672f303"
+    },
+    {
+      "path": "art/v048-runtime/canvas-23.webp",
+      "bytes": 255096,
+      "sha256": "3bda2a0f2a80ec488ff4b514e4a48c2054f33e557d66f40ef3d55e4ec225dc64"
+    },
+    {
+      "path": "art/v048-runtime/canvas-24.webp",
+      "bytes": 1764,
+      "sha256": "b578f7d853994f66fb7026e1b947f63ec01044358e00953905fa6b497b6fd74c"
+    },
+    {
+      "path": "art/v048-runtime/canvas-25.webp",
+      "bytes": 2075942,
+      "sha256": "363c53329ab00be12857a3d775ed86a599335e0a1b8ce76a0aab70a0991fe223"
+    },
+    {
+      "path": "art/v048-runtime/canvas-26.webp",
+      "bytes": 8166,
+      "sha256": "384cf29dafa3ca75f27abe03b02d9416771c85bb69ae6e0996c874a745b75b7c"
+    },
+    {
+      "path": "art/v048-runtime/canvas-27.webp",
+      "bytes": 347284,
+      "sha256": "37125edcd266aa2dde7247843c5292b9bf75840f4379d8ed5031702f1e18f664"
+    },
+    {
+      "path": "art/v048-runtime/canvas-28.webp",
+      "bytes": 2800,
+      "sha256": "117dba7a7373a0327389051c2adde68251e67abc32bcda8d8c39187629719b53"
+    },
+    {
+      "path": "art/v048-runtime/canvas-29.webp",
+      "bytes": 3853262,
+      "sha256": "bfcd361f932f789a2bf7875c48344696cd29270fffa320eb673fa937689a58da"
+    },
+    {
+      "path": "art/v048-runtime/canvas-3.webp",
+      "bytes": 844446,
+      "sha256": "80b0784c29884dce83b804eb88d7a77204e828b9395e35a90f0ffe9747f0da4b"
+    },
+    {
+      "path": "art/v048-runtime/canvas-30.webp",
+      "bytes": 20244,
+      "sha256": "32cf6af0a05e975caa80bf3e073eaee0e55ca696ad02b05fac2b7ff0c2659dc6"
+    },
+    {
+      "path": "art/v048-runtime/canvas-31.webp",
+      "bytes": 884730,
+      "sha256": "c1646831635252f307b8af4dd649c1b14abd2cb4b1c65f0a8bde48bbcba1f27a"
+    },
+    {
+      "path": "art/v048-runtime/canvas-32.webp",
+      "bytes": 8340,
+      "sha256": "8ccdc36438fab045d8fba4d48f11c1564b07e1b40f9110097285fa118263db6b"
+    },
+    {
+      "path": "art/v048-runtime/canvas-4.webp",
+      "bytes": 7118,
+      "sha256": "e8ae5612748e04fada8d9a5c0683cc583779ed1b9e9e0fcd8369c30c88deeae9"
+    },
+    {
+      "path": "art/v048-runtime/canvas-5.webp",
+      "bytes": 3808308,
+      "sha256": "6ffdc0b63e249778fa4f0f516ed26321c2028fd34bc9f13b774c4e45acc16604"
+    },
+    {
+      "path": "art/v048-runtime/canvas-6.webp",
+      "bytes": 14034,
+      "sha256": "ce6393c89ffde340e9193321d9a0616821019649e976eaeadc857a804d6b8eb4"
+    },
+    {
+      "path": "art/v048-runtime/canvas-7.webp",
+      "bytes": 555874,
+      "sha256": "6b02a340468d7b306d7ca71d85bb7a8ba18625ccc7e62478982c49465b0f8472"
+    },
+    {
+      "path": "art/v048-runtime/canvas-8.webp",
+      "bytes": 4550,
+      "sha256": "6f534af38388365a99c0df233faa9f2ee93d50219f763ab6676afc824e6b8f64"
+    },
+    {
+      "path": "art/v048-runtime/canvas-9.webp",
+      "bytes": 4910798,
+      "sha256": "862b6254a934639ae7d8b06a6dd9887bee926410e46ca278bf1ee119e505045c"
+    },
+    {
+      "path": "art/v048-runtime/manifest.json",
+      "bytes": 10381,
+      "sha256": "52a2719e10e1380617fdc5fd615c23a00ccfd118e114fc82df095222a4179c9a"
+    },
+    {
+      "path": "art/v049-music/manifest.json",
+      "bytes": 9160,
+      "sha256": "6ec6df6e3800bcb4db1b6938891905566f6fc24ba7dd6068e099344652806c58"
+    },
+    {
+      "path": "art/v049-music/stage-1-symphonic-rock.ogg",
+      "bytes": 975239,
+      "sha256": "846abb9a8988b8bdf172b4f9f13fb34a8b015f794e70f248c5b3ebb63c29a4dc"
+    },
+    {
+      "path": "art/v049-music/stage-2-symphonic-rock.ogg",
+      "bytes": 794217,
+      "sha256": "fae442e41e0ecb4fc37a9f52652e80e6e3195ee55c0fbdea7c4fd4cad8d785e2"
+    },
+    {
+      "path": "art/v049-music/stage-3-symphonic-rock.ogg",
+      "bytes": 724500,
+      "sha256": "2c24e6a8e1b22871cd39f1cf037d0614a7441ca9c99f15dd18b017c362fcab71"
+    },
+    {
+      "path": "art/v049-music/stage-4-symphonic-rock.ogg",
+      "bytes": 796585,
+      "sha256": "c91e3d6e38b2d8a78f041260f4c45b30ceff3a8954eb5acf65542b3c971cd70d"
+    },
+    {
+      "path": "art/v049-music/stage-5-symphonic-rock.ogg",
+      "bytes": 610774,
+      "sha256": "7b5eb328e1b9328e2ff51ca0f9e5e955d9bf3428d70add277a3a7280e7168a7b"
+    },
+    {
+      "path": "art/v049-music/stage-6-symphonic-rock.ogg",
+      "bytes": 457984,
+      "sha256": "e11bb2e891717d42fb89000153bb357ca178b6734a47c2e0142936912f4aa103"
+    },
+    {
+      "path": "art/v049-music/stage-7-symphonic-rock.ogg",
+      "bytes": 971969,
+      "sha256": "f2365c7af3838441d4bce27e72da6ff98aa9071a771382af92c05f59fbd43a85"
+    },
+    {
+      "path": "art/v049-music/stage-8-symphonic-rock.ogg",
+      "bytes": 566556,
+      "sha256": "ec480969cd1147bd444fd7859114a3b61ec8cc322c6626f8dfe4adedad839a71"
+    },
+    {
+      "path": "art/v049-music/第一关-热血交响摇滚试听.mp3",
+      "bytes": 674396,
+      "sha256": "cc62398fde7bfc83a4a7bfb739ccfe260865cabc53428b97319414822723bb57"
+    },
+    {
+      "path": "art/v050-music/GeneralUser-GS-LICENSE.txt",
+      "bytes": 2317,
+      "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+    },
+    {
+      "path": "art/v050-music/manifest.json",
+      "bytes": 11404,
+      "sha256": "0a8cb1aee43c3b1e82d83d3b46eadb41debf3a42c62848ed26a56604ada6c733"
+    },
+    {
+      "path": "art/v050-music/stage-1-guitar-rock.ogg",
+      "bytes": 1038192,
+      "sha256": "1ccc2b5757877f2a5de95745492363e2da9273c11bd0341bbad43a18a792adf7"
+    },
+    {
+      "path": "art/v050-music/stage-2-guitar-rock.ogg",
+      "bytes": 939879,
+      "sha256": "1101f62dfd514ba991719dd1d5e63c8b0e8d71fd5e249c92feab7f4979959bf5"
+    },
+    {
+      "path": "art/v050-music/stage-3-guitar-rock.ogg",
+      "bytes": 781695,
+      "sha256": "adabd94cc7186ec39e763a410b84f29ab6ca0dee0f1fdd531c985c663efc3ef7"
+    },
+    {
+      "path": "art/v050-music/stage-4-guitar-rock.ogg",
+      "bytes": 940151,
+      "sha256": "ecb1c51a22633965c0cfc57c04732beff00d1462bb7f9d9e8cc545156be22fd2"
+    },
+    {
+      "path": "art/v050-music/stage-5-guitar-rock.ogg",
+      "bytes": 695351,
+      "sha256": "cf19f0ffbfa40486b9dd0a8eee9dd87794657bbebc98922f05c91830c24eb384"
+    },
+    {
+      "path": "art/v050-music/stage-6-guitar-rock.ogg",
+      "bytes": 487503,
+      "sha256": "cab8958a5318bb18b99b6aa9b37a7636f305b79ef36c3b448b30d12bef327364"
+    },
+    {
+      "path": "art/v050-music/stage-7-guitar-rock.ogg",
+      "bytes": 1037904,
+      "sha256": "24eeb1d66be63aad0f01cdb441811c10389b1a861a1a506770af5665f2c2fc1a"
+    },
+    {
+      "path": "art/v050-music/stage-8-guitar-rock.ogg",
+      "bytes": 637794,
+      "sha256": "6f2469578ce696dcddf0f49b074f396f881f9279871c1f9bd65a25180c74a6d4"
+    },
+    {
+      "path": "art/v050-music/第一关-热血吉他摇滚试听.mp3",
+      "bytes": 679231,
+      "sha256": "025c9ff9286c751bbccad8764dde208c3b87b3b0413aa388642e3a71c30dfb90"
+    },
+    {
+      "path": "art/v055-music/amp-provenance.json",
+      "bytes": 3356,
+      "sha256": "5bc80a47fa476e2cbe63a0d456a45615ccaf116a389ba775d60c7d60aea5bfd2"
+    },
+    {
+      "path": "art/v055-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "bytes": 2317,
+      "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+    },
+    {
+      "path": "art/v055-music/BigRustyDrums-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v055-music/Cabinet-IR-SOURCE.md",
+      "bytes": 912,
+      "sha256": "fdd493c6cc41eb373708c7d548809d5cdce215cb9af4b37bf2470b45f75c8905"
+    },
+    {
+      "path": "art/v055-music/Chameleon-GPL-3-LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "art/v055-music/Emilyguitar-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v055-music/manifest.json",
+      "bytes": 17278,
+      "sha256": "9daa61c58280d2f3740be70e409551f6afc3654b183801d20f9e76f6f96a32ee"
+    },
+    {
+      "path": "art/v055-music/stage-1-driven-rock.ogg",
+      "bytes": 1083777,
+      "sha256": "c2703bd0d12f37010aa9ac7daa0b85bb254635bfeef69b5a07a30475fcc516b0"
+    },
+    {
+      "path": "art/v055-music/stage-1.json",
+      "bytes": 1767,
+      "sha256": "9fb54ab3dd817d270557d5c3fa9c3c935a4f58310f2f48ab79cebe296d486424"
+    },
+    {
+      "path": "art/v055-music/stage-2-driven-rock.ogg",
+      "bytes": 980945,
+      "sha256": "a474616380e4d9bcd2544010c105319f8deed431e26cf014cdbc480beebc3727"
+    },
+    {
+      "path": "art/v055-music/stage-2.json",
+      "bytes": 1722,
+      "sha256": "1481c903c1b9ee6d42d7cb3941d55d3002a89d0f51fe11a86c20b473299a2369"
+    },
+    {
+      "path": "art/v055-music/stage-3-driven-rock.ogg",
+      "bytes": 816555,
+      "sha256": "22b0694439f54f215069f61feb0bc69d32c9033f5ebf7d3f1e30bbefdb0f90e0"
+    },
+    {
+      "path": "art/v055-music/stage-3.json",
+      "bytes": 1766,
+      "sha256": "d718a7d34300c895276ba1dbcde0a8458d3ef4405f39cb536f51d2bf08cfb6d6"
+    },
+    {
+      "path": "art/v055-music/stage-4-driven-rock.ogg",
+      "bytes": 980945,
+      "sha256": "c5817b2d9a92584cdfa66fb466a37cf73c68e2d3af78fb442d1a20385dc9cb62"
+    },
+    {
+      "path": "art/v055-music/stage-4.json",
+      "bytes": 1722,
+      "sha256": "5d1331d436c62d5d5a3c31fb16955a3f7dd5c489e3c3414dcddb4cf93035f8b7"
+    },
+    {
+      "path": "art/v055-music/stage-5-driven-rock.ogg",
+      "bytes": 728005,
+      "sha256": "c5ae212ed0617a7e5de232c1e362c7cdd5a405e5b1062914447743c401b89ca3"
+    },
+    {
+      "path": "art/v055-music/stage-5.json",
+      "bytes": 1749,
+      "sha256": "922f0ed35d3eabc86f0f0f54f15b280a525261f2ffed809b83407ae2d57b0f35"
+    },
+    {
+      "path": "art/v055-music/stage-6-driven-rock.ogg",
+      "bytes": 514785,
+      "sha256": "c61ba190e609f2a473ab078017e6723623443953a7dc9fdb8fbea155adfeada6"
+    },
+    {
+      "path": "art/v055-music/stage-6.json",
+      "bytes": 1765,
+      "sha256": "46e8c2c3040f3f153c2643a949edbb1e67d1a3c16e927b3d29693a4c67acf8aa"
+    },
+    {
+      "path": "art/v055-music/stage-7-driven-rock.ogg",
+      "bytes": 1083777,
+      "sha256": "1d2bdf74817359d18aec4d45a8bafc4b3c5ded281a8646aa909652e6d643000c"
+    },
+    {
+      "path": "art/v055-music/stage-7.json",
+      "bytes": 1767,
+      "sha256": "b71f91f2442481e1d3b8149b8be0ff7aa9c9c547374daf654a49b36385665342"
+    },
+    {
+      "path": "art/v055-music/stage-8-driven-rock.ogg",
+      "bytes": 678280,
+      "sha256": "c24c61209b52c79eeae6d69d3e1313627c013127c2f2f04c15e2656e4a862dda"
+    },
+    {
+      "path": "art/v055-music/stage-8.json",
+      "bytes": 1766,
+      "sha256": "2f7c7482dbe9a53a6eb9a56b367fe7398779c387b517574462c39ef02bed881d"
+    },
+    {
+      "path": "art/v055-music/第一关-正式摇滚版试听-v055.mp3",
+      "bytes": 1052433,
+      "sha256": "af8ed7ac4e42efa24f8093ebe8f4a6051ba27864d07e3d7459ca71477aa30126"
+    },
+    {
+      "path": "art/v056-music/amp-provenance.json",
+      "bytes": 3356,
+      "sha256": "5bc80a47fa476e2cbe63a0d456a45615ccaf116a389ba775d60c7d60aea5bfd2"
+    },
+    {
+      "path": "art/v056-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "bytes": 2317,
+      "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+    },
+    {
+      "path": "art/v056-music/BigRustyDrums-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v056-music/Cabinet-IR-SOURCE.md",
+      "bytes": 912,
+      "sha256": "fdd493c6cc41eb373708c7d548809d5cdce215cb9af4b37bf2470b45f75c8905"
+    },
+    {
+      "path": "art/v056-music/Chameleon-GPL-3-LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "art/v056-music/Emilyguitar-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v056-music/manifest.json",
+      "bytes": 18103,
+      "sha256": "c5be4d44d7437a56726537dcb317fe63bdc6c580d77ff1b3967196cb95677520"
+    },
+    {
+      "path": "art/v056-music/stage-1-driven-rock.ogg",
+      "bytes": 1083777,
+      "sha256": "c2703bd0d12f37010aa9ac7daa0b85bb254635bfeef69b5a07a30475fcc516b0"
+    },
+    {
+      "path": "art/v056-music/stage-1.json",
+      "bytes": 1767,
+      "sha256": "9fb54ab3dd817d270557d5c3fa9c3c935a4f58310f2f48ab79cebe296d486424"
+    },
+    {
+      "path": "art/v056-music/stage-2-driven-rock.ogg",
+      "bytes": 981999,
+      "sha256": "922819e33a284bb91197efe3a49c23283d7598e21ec78234fa6d129774225b03"
+    },
+    {
+      "path": "art/v056-music/stage-2.json",
+      "bytes": 1852,
+      "sha256": "eefd908b828c49873f2c9d0dc1ef4747edbdda58c304b638b1c706314d5264da"
+    },
+    {
+      "path": "art/v056-music/stage-3-driven-rock.ogg",
+      "bytes": 815958,
+      "sha256": "f89c4853cea6bfe2b3fb78a93006d46924b37d59d2a07d27f035bd5449ddc258"
+    },
+    {
+      "path": "art/v056-music/stage-3.json",
+      "bytes": 1896,
+      "sha256": "9be5849edfacecc151e72f196ed635c7d527247dae5ed909ed7b1e0cca22fc31"
+    },
+    {
+      "path": "art/v056-music/stage-4-driven-rock.ogg",
+      "bytes": 981999,
+      "sha256": "24ba0f427c6d5d50d3f84009dd561220fe6dab7b752285008c000ef1a3bfcb63"
+    },
+    {
+      "path": "art/v056-music/stage-4.json",
+      "bytes": 1852,
+      "sha256": "cd50c12ccf75e4ed72b6393ceff129caa8871853ea4ee55eaf9ed6955a5f96c8"
+    },
+    {
+      "path": "art/v056-music/stage-5-driven-rock.ogg",
+      "bytes": 729422,
+      "sha256": "ecb8a99507b9dea077eaa181714a7ae89dc4c90522972c1ae0ed7d008a406d3c"
+    },
+    {
+      "path": "art/v056-music/stage-5.json",
+      "bytes": 1878,
+      "sha256": "bda5ecdcc89537af8afd0a54f36d55bc2329a711cafffb1898853ec1cf5eca79"
+    },
+    {
+      "path": "art/v056-music/stage-6-driven-rock.ogg",
+      "bytes": 514736,
+      "sha256": "154d851941767cc9cdf8a186c489eba0122ef1693ade0b466376409eadc83704"
+    },
+    {
+      "path": "art/v056-music/stage-6.json",
+      "bytes": 1891,
+      "sha256": "5aa51ab2ab72e7f7926c7b2cab40af141f38994fea5ad2a6d9a11a5e3c89b6b9"
+    },
+    {
+      "path": "art/v056-music/stage-7-driven-rock.ogg",
+      "bytes": 1093140,
+      "sha256": "a56453d4019bc53244d7c999db5677aec1007f390d446a5d5e811b99c0e820bc"
+    },
+    {
+      "path": "art/v056-music/stage-7.json",
+      "bytes": 1896,
+      "sha256": "d493356eb5aa81ebc3522e5821e0bc49c7d05a9c5833a41417cdffd2c35c9a62"
+    },
+    {
+      "path": "art/v056-music/stage-8-driven-rock.ogg",
+      "bytes": 676835,
+      "sha256": "ae856293e72fe672a662198302ecdfa22fdf1998744f2412706a8664681ba8f5"
+    },
+    {
+      "path": "art/v056-music/stage-8.json",
+      "bytes": 1893,
+      "sha256": "8da5bdf3080141d6c7ce68a7e249ca1a5aa214822f714edacf085b82e24a4586"
+    },
+    {
+      "path": "art/v057-music/amp-provenance.json",
+      "bytes": 3356,
+      "sha256": "5bc80a47fa476e2cbe63a0d456a45615ccaf116a389ba775d60c7d60aea5bfd2"
+    },
+    {
+      "path": "art/v057-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "bytes": 2317,
+      "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+    },
+    {
+      "path": "art/v057-music/BigRustyDrums-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v057-music/Cabinet-IR-SOURCE.md",
+      "bytes": 912,
+      "sha256": "fdd493c6cc41eb373708c7d548809d5cdce215cb9af4b37bf2470b45f75c8905"
+    },
+    {
+      "path": "art/v057-music/Chameleon-GPL-3-LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "art/v057-music/Emilyguitar-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v057-music/manifest.json",
+      "bytes": 37344,
+      "sha256": "dc519323f9c1f64225554f4e39c2f91d1a26244c008161169efbc22680661f99"
+    },
+    {
+      "path": "art/v057-music/stage-1-driven-rock.ogg",
+      "bytes": 1072738,
+      "sha256": "2977490abd745ffb288ed502ddc087f1a2ddd830f8f3268fcc1d8a0dac90989c"
+    },
+    {
+      "path": "art/v057-music/stage-1.json",
+      "bytes": 3964,
+      "sha256": "7bb0d638910cf37707ed60672771a19970577e840d70e639273004d4e8d965e1"
+    },
+    {
+      "path": "art/v057-music/stage-2-driven-rock.ogg",
+      "bytes": 964992,
+      "sha256": "aa968eecb9ef389648d197cfd9fb149234f34bd6a9059606e4702605ebb874e1"
+    },
+    {
+      "path": "art/v057-music/stage-2.json",
+      "bytes": 4011,
+      "sha256": "1630abcd41bcd70f965c56ddbf79e3395151d6fdd53350867ce60a4e309bfca3"
+    },
+    {
+      "path": "art/v057-music/stage-3-driven-rock.ogg",
+      "bytes": 805472,
+      "sha256": "f92b0ac0d96d7460b91ededb79a86f7d1f1d71922076f8d669ed10f3e6bec54d"
+    },
+    {
+      "path": "art/v057-music/stage-3.json",
+      "bytes": 4087,
+      "sha256": "7b9fe28e1ec5c30fdd1ec487716ce444b9b2a23de607804ed547cf26d88566bd"
+    },
+    {
+      "path": "art/v057-music/stage-4-driven-rock.ogg",
+      "bytes": 964992,
+      "sha256": "780c231cafbdb6f1ed89cb24282060c29ae71c1c15fc6ebb361b16f84cabb89d"
+    },
+    {
+      "path": "art/v057-music/stage-4.json",
+      "bytes": 4011,
+      "sha256": "f581b677c80c041e2e1e9de24cc6ae733ceb830471d41f709cef38290b92150d"
+    },
+    {
+      "path": "art/v057-music/stage-5-driven-rock.ogg",
+      "bytes": 717495,
+      "sha256": "68c5262ac668b59f32f8f73d07bb54fe823f78e078ae6c185720a1ef80bdb2a0"
+    },
+    {
+      "path": "art/v057-music/stage-5.json",
+      "bytes": 4068,
+      "sha256": "aebef0523f363a2ed386f39c5beea2f0638d2b6510f89d7678b5718a911904b6"
+    },
+    {
+      "path": "art/v057-music/stage-6-driven-rock.ogg",
+      "bytes": 507688,
+      "sha256": "484b4477a068222c887b427281b27cf0562c4df211859ab51e415f60f065bfe9"
+    },
+    {
+      "path": "art/v057-music/stage-6.json",
+      "bytes": 4085,
+      "sha256": "7c6229ca57cbd707635e94af9b9fbabddabee04ec2342f76b9f7cd0d643d5515"
+    },
+    {
+      "path": "art/v057-music/stage-7-driven-rock.ogg",
+      "bytes": 1074966,
+      "sha256": "84ea9117146b30111d6a7a8e652788190950751b28e3ee95bf715182f61094ec"
+    },
+    {
+      "path": "art/v057-music/stage-7.json",
+      "bytes": 4078,
+      "sha256": "bc206ea113e9c392c93f1fc2309f9b09b8ae987d84756a694f331320432fbf2f"
+    },
+    {
+      "path": "art/v057-music/stage-8-driven-rock.ogg",
+      "bytes": 666815,
+      "sha256": "b5d287a8a199f4bb2265ccbbd02d722e8b06b5d856d3d7c42d5ef6719f096450"
+    },
+    {
+      "path": "art/v057-music/stage-8.json",
+      "bytes": 4087,
+      "sha256": "840373055498fe6a05218227fd39d121a5cd43e4a1c5f9a0b46aa1a1b281c9a8"
+    },
+    {
+      "path": "art/v058-music/amp-provenance.json",
+      "bytes": 3356,
+      "sha256": "5bc80a47fa476e2cbe63a0d456a45615ccaf116a389ba775d60c7d60aea5bfd2"
+    },
+    {
+      "path": "art/v058-music/base-boss.json",
+      "bytes": 1835,
+      "sha256": "e6abe5352953fd932be9fe50160a3f14647f2f6bc9e6f12f85cdd21310cd43c1"
+    },
+    {
+      "path": "art/v058-music/base-boss.ogg",
+      "bytes": 687083,
+      "sha256": "b594c6acb04e05cf1c61104fb510ba98651bda7d34519306c4a4b6203abb8ddc"
+    },
+    {
+      "path": "art/v058-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "bytes": 2317,
+      "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+    },
+    {
+      "path": "art/v058-music/BigRustyDrums-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v058-music/Cabinet-IR-SOURCE.md",
+      "bytes": 912,
+      "sha256": "fdd493c6cc41eb373708c7d548809d5cdce215cb9af4b37bf2470b45f75c8905"
+    },
+    {
+      "path": "art/v058-music/Chameleon-GPL-3-LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "art/v058-music/Emilyguitar-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v058-music/ending.json",
+      "bytes": 1869,
+      "sha256": "7c3c5d0ff0febbe88ffe41d1cc55829de67f83a073e500d36e7f393cb4a8c969"
+    },
+    {
+      "path": "art/v058-music/ending.ogg",
+      "bytes": 1524398,
+      "sha256": "7f940a1823db4ca08002d261ea82afbcf882f24d9e1c015061ca7dae2edf82a8"
+    },
+    {
+      "path": "art/v058-music/failure.json",
+      "bytes": 1849,
+      "sha256": "e84ab309c767a02cd75cda920a90248e2d976e8ff66b8935d2462ed0100dc91c"
+    },
+    {
+      "path": "art/v058-music/failure.ogg",
+      "bytes": 117889,
+      "sha256": "4fee174f000d367818e2d7d97c7ff495bd82af314a55115341976b56f097dacf"
+    },
+    {
+      "path": "art/v058-music/final-victory.json",
+      "bytes": 1861,
+      "sha256": "c10d0db9b2176b9b9bbbb356d5a034a78a0d6537ae5f7e2c7d026cf9c6f8500e"
+    },
+    {
+      "path": "art/v058-music/final-victory.ogg",
+      "bytes": 157017,
+      "sha256": "65c2de8057cc11eea9a5fbe5107a866bc26c6cc5bd4e0eb86af2a78b3ee3140d"
+    },
+    {
+      "path": "art/v058-music/manifest.json",
+      "bytes": 53996,
+      "sha256": "fef74ad49fa47c5760596b3d9ef2d56124c74e8059f40c69d16e06accd58d3ad"
+    },
+    {
+      "path": "art/v058-music/stage-1-driven-rock.ogg",
+      "bytes": 1072162,
+      "sha256": "df628d3861a459f9d7a8ec3ed04323799309d709ca4331a439f2686702e73014"
+    },
+    {
+      "path": "art/v058-music/stage-1.json",
+      "bytes": 4260,
+      "sha256": "437edb59bf40fb140eba9d9e237f8c89f957dd233605a4148d2f6f5754ae253a"
+    },
+    {
+      "path": "art/v058-music/stage-2-driven-rock.ogg",
+      "bytes": 963674,
+      "sha256": "da24cfa15b907e244919bed66c08d7253d3774067e260b40715cedb29bc17479"
+    },
+    {
+      "path": "art/v058-music/stage-2.json",
+      "bytes": 4294,
+      "sha256": "85f10df083471398dda629b7698f1701add4bdf42b8ec778bb96f369eca26150"
+    },
+    {
+      "path": "art/v058-music/stage-3-driven-rock.ogg",
+      "bytes": 804938,
+      "sha256": "8a2ad9705f26bc16098133d002753c7f83f3ff55bd8a3cb6019ff2a255761bbe"
+    },
+    {
+      "path": "art/v058-music/stage-3.json",
+      "bytes": 4382,
+      "sha256": "0a43f20ca4fb4553a6132a2c3decad568e4cc11dd14a88f3360702c7f4e55594"
+    },
+    {
+      "path": "art/v058-music/stage-4-driven-rock.ogg",
+      "bytes": 963674,
+      "sha256": "cc8546d34c82a8ad525344c98dbd07d85a415712686b99e4d1c5b95e2e4622ec"
+    },
+    {
+      "path": "art/v058-music/stage-4.json",
+      "bytes": 4294,
+      "sha256": "3585d25f3060b03d8877ae8c86d8b877be0672e008c3b374b4601f7c15a7b946"
+    },
+    {
+      "path": "art/v058-music/stage-5-driven-rock.ogg",
+      "bytes": 715681,
+      "sha256": "19a9343bc5459cd6bb72294a0210a3327322d78acdc3b16242b65d444e543341"
+    },
+    {
+      "path": "art/v058-music/stage-5.json",
+      "bytes": 4366,
+      "sha256": "23f667da1ed85441dfb47b7a24d3b1d7ef50bafa870277ac078b25b08c7c4863"
+    },
+    {
+      "path": "art/v058-music/stage-6-driven-rock.ogg",
+      "bytes": 507003,
+      "sha256": "7407a9ec11fef6a3e8149a3f80ca0180b49ef6fa2821e71018974ce453e4b8cb"
+    },
+    {
+      "path": "art/v058-music/stage-6.json",
+      "bytes": 4383,
+      "sha256": "3c343694654e5396308e4c2e5e918a3f16b57536883d0d7e201d8a7f3f56551b"
+    },
+    {
+      "path": "art/v058-music/stage-7-driven-rock.ogg",
+      "bytes": 1074614,
+      "sha256": "1eaa8d2a643538224a17ff633901eb21816f52359923530f4d1be949ccb947cd"
+    },
+    {
+      "path": "art/v058-music/stage-7.json",
+      "bytes": 4374,
+      "sha256": "b3f83605cceb56a0f67b5ddb04060e9a8332d7056462b538531cfb696153bc30"
+    },
+    {
+      "path": "art/v058-music/stage-8-driven-rock.ogg",
+      "bytes": 665830,
+      "sha256": "549991891db9252a57263267fd8f76be72cffbde5d3a683070caaab98f599667"
+    },
+    {
+      "path": "art/v058-music/stage-8.json",
+      "bytes": 4385,
+      "sha256": "143485d02b15cb310dd7975643410ddfbf4bd4f746fb0e6a370249dec1059315"
+    },
+    {
+      "path": "art/v058-music/title-fanfare.json",
+      "bytes": 1853,
+      "sha256": "75f0062c48ea371bf074ffc838450cc46f13c3f5ea06b5e20e35beb665e89f88"
+    },
+    {
+      "path": "art/v058-music/title-fanfare.ogg",
+      "bytes": 102093,
+      "sha256": "56b37dd18d647f9346a1d56a80cde8eb4fbde2e66425ae3ad8017093e5a3ffb8"
+    },
+    {
+      "path": "art/v058-music/title-original.json",
+      "bytes": 361,
+      "sha256": "e05baa14aec49d7e0714855d6e3b27bf2e2c5167242609115c857c60c9989839"
+    },
+    {
+      "path": "art/v058-music/title-original.ogg",
+      "bytes": 99616,
+      "sha256": "6f28aff1da89ccefa977e19aaafaf411852049f001e53f6d1dfa440b65889cef"
+    },
+    {
+      "path": "art/v058-music/title.json",
+      "bytes": 397,
+      "sha256": "4af4d1074467041d559849bcc1fad8ec25177716d319a94c1181fb71b9c923aa"
+    },
+    {
+      "path": "art/v058-music/title.ogg",
+      "bytes": 1170314,
+      "sha256": "aa535a7ea3e9d44bd1ed7a7152ba830d7eeddd275c855155033c3ae66ae5d8e8"
+    },
+    {
+      "path": "art/v058-music/victory.json",
+      "bytes": 1847,
+      "sha256": "8beb7c1b6990c2a8dd4098bc885b9c651e0370c23e5b90b7f3117cd3a761e168"
+    },
+    {
+      "path": "art/v058-music/victory.ogg",
+      "bytes": 81129,
+      "sha256": "0a23f90d8a4751155e51afa492c6aa4cf9f6e06e82fbf18329f2f4b18d2121b0"
+    },
+    {
+      "path": "art/v059-ui/boot-plan.json",
+      "bytes": 11231,
+      "sha256": "cad935ffc6999c0f86810c673140181546050a065b903d7e3ae65726c7cbd663"
+    },
+    {
+      "path": "art/v060-music/base-boss.m4a",
+      "bytes": 908923,
+      "sha256": "b83bb78f013486d040c5eb453c899164a67c41e6930050a2c5bcd55a11cb05bf"
+    },
+    {
+      "path": "art/v060-music/BigRustyDrums-CC0-LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "art/v060-music/ending.m4a",
+      "bytes": 2010945,
+      "sha256": "7ce31496b43dee4c93c0a22ad8bc9fbad594b7d4fd17784c56b34a5323b327ef"
+    },
+    {
+      "path": "art/v060-music/failure.m4a",
+      "bytes": 147207,
+      "sha256": "b2c080da8db42224680692f693fa6beb6769898f981770bf0d4c0206be040c6c"
+    },
+    {
+      "path": "art/v060-music/final-victory.m4a",
+      "bytes": 199920,
+      "sha256": "1a26d109ffac8e1011d8c03560298e730c75dc9956f21d7029c9602be3cb7959"
+    },
+    {
+      "path": "art/v060-music/GeneralUser-GS-LICENSE.txt",
+      "bytes": 2317,
+      "sha256": "7b32efefdf95ce38a043799f0659853ddc00fbaa14d8c50f0aca16b9b8b405be"
+    },
+    {
+      "path": "art/v060-music/manifest.json",
+      "bytes": 54118,
+      "sha256": "2421e08804de1fb070483b1e223a9a4602f999a734e97b780535fc4b980f2a85"
+    },
+    {
+      "path": "art/v060-music/stage-1-driven-rock.m4a",
+      "bytes": 1415369,
+      "sha256": "eb60bbfe14ccf44e10c518b9638ec68479854dbd7c977c0d0031dc20d691a6a4"
+    },
+    {
+      "path": "art/v060-music/stage-2-driven-rock.m4a",
+      "bytes": 1282634,
+      "sha256": "36ec305183c815060837b0c9a9a9c8392295c68a730668dfa71ce5432802a656"
+    },
+    {
+      "path": "art/v060-music/stage-3-driven-rock.m4a",
+      "bytes": 1055837,
+      "sha256": "77593a4ebe281d37f67325c629b9fb0017a55533c6c8e2442cbf6cf5dbc1f5b8"
+    },
+    {
+      "path": "art/v060-music/stage-4-driven-rock.m4a",
+      "bytes": 1282634,
+      "sha256": "36ec305183c815060837b0c9a9a9c8392295c68a730668dfa71ce5432802a656"
+    },
+    {
+      "path": "art/v060-music/stage-5-driven-rock.m4a",
+      "bytes": 930700,
+      "sha256": "add7fb7ea3cba583e874a8d580447443a5866531accedb9c2c97bc081061d6d9"
+    },
+    {
+      "path": "art/v060-music/stage-6-driven-rock.m4a",
+      "bytes": 671452,
+      "sha256": "ef56f721c6b6b30b84f1ac99493899b9ee0db451d30a95581fe2c025651ece3d"
+    },
+    {
+      "path": "art/v060-music/stage-7-driven-rock.m4a",
+      "bytes": 1409744,
+      "sha256": "b9c96aa3a5f1b8b241142ae282915714f35e6eef23e9f59c7d5f39c3ce85a6e6"
+    },
+    {
+      "path": "art/v060-music/stage-8-driven-rock.m4a",
+      "bytes": 866743,
+      "sha256": "2ea938671f49b6e8de06915ac72b4c542ca83d6cbf07c4bfb18d369439f2e7bd"
+    },
+    {
+      "path": "art/v060-music/title-fanfare.m4a",
+      "bytes": 132677,
+      "sha256": "1f036ec70e3b4088ed7afdc1358bb9a1140e10a0d7898b156a875b410dfc4b5c"
+    },
+    {
+      "path": "art/v060-music/title-original.m4a",
+      "bytes": 126882,
+      "sha256": "429f65a38becbc4cb69f9a0521b26fa498ecd1713eeb1e21c4c13e31ee2b92bc"
+    },
+    {
+      "path": "art/v060-music/title.json",
+      "bytes": 483,
+      "sha256": "48d9d8680aa9fade2b132ea3c2c1f7d20659b3b816ebb4f18b1a41ac7cedd994"
+    },
+    {
+      "path": "art/v060-music/title.m4a",
+      "bytes": 129304,
+      "sha256": "3edca806d99eb985cda68aedf11f8a497835805f786c4b77f525ffdeb4b77d88"
+    },
+    {
+      "path": "art/v060-music/title.ogg",
+      "bytes": 102419,
+      "sha256": "27416a885e5d8210674b8b147a7f2155bc50d1639fce77af2d11180160e5ce84"
+    },
+    {
+      "path": "art/v060-music/victory.m4a",
+      "bytes": 98437,
+      "sha256": "417b987a57a4d95714875c5647c8fdc39055d87df5dcd92e9707ea08bb48c064"
+    },
+    {
+      "path": "art/v060-ui/boot-plan.json",
+      "bytes": 10535,
+      "sha256": "864ff252b4d81df35366257eb03561b5eb35acfb01760a98c9ebef6cf3c8575f"
+    },
+    {
+      "path": "art/v061-ui/boot-plan.json",
+      "bytes": 10587,
+      "sha256": "0235d0cdb8739f7b59ef2a2d50ff9fe7d65d02d363c5b2e4df5e839e005362b9"
+    },
+    {
+      "path": "art/v062-ui/boot-plan.json",
+      "bytes": 10646,
+      "sha256": "54483e9612b23994e6ef76c2776f12a8e50c27b0d7e4aac20d404b39100a2053"
+    },
+    {
+      "path": "art/v063-ui/boot-plan.json",
+      "bytes": 10646,
+      "sha256": "f92000419d0257168316320ec0c62c47d28674ec4452dee37c0af45281dbde75"
+    },
+    {
+      "path": "art/v065-repair/guardian-atlas-original.png",
+      "bytes": 3317550,
+      "sha256": "513cc3b8a150d94c1203c2796eb3899137e02768733d5b556a413100c5b361dc"
+    },
+    {
+      "path": "art/v065-repair/ice-material-original.png",
+      "bytes": 3586156,
+      "sha256": "d7e215195f2ad23c2e50b7f7478ddc23d959ebe8922372358f0880bca4521d6f"
+    },
+    {
+      "path": "art/v065-repair/production.json",
+      "bytes": 1439,
+      "sha256": "ed084b6ffd31ca47fbfec83907c4c162d8ec3493efbac47eb1e1909bd44b11ce"
+    },
+    {
+      "path": "art/v065-repair/prompts.txt",
+      "bytes": 2491,
+      "sha256": "e5d6f0b0a2e734173e30e3e3ad251d6a059d62e60fe6c5e01ff5da87218918e5"
+    },
+    {
+      "path": "art/v065-repair/robot-sheet-original.png",
+      "bytes": 778314,
+      "sha256": "285d5d4cd9d3161f832167c6c86aa4b3c368456fbb0ebd5df1e74185bdb80e87"
+    },
+    {
+      "path": "art/v065-repair/snow-geometry.json",
+      "bytes": 242,
+      "sha256": "2bc5748da0ba44cfd5783b33fb54e6fb9e4ff475b3d4a122df234309dec1f80b"
+    },
+    {
+      "path": "art/v065-repair/stage-5-floor.bin",
+      "bytes": 1290240,
+      "sha256": "009cdfaa37819dfdd25e5e93fe50acf18602334678e728cdd4213511ae2a325a"
+    },
+    {
+      "path": "art/v065-repair/stage-5-materials.bin",
+      "bytes": 1290240,
+      "sha256": "3c6a07255eafabe86c0f55236a8e67d95e56d7fb9f4b87ad0904fd39b71b01c7"
+    },
+    {
+      "path": "art/v065-repair/stage-5-native-clean.webp",
+      "bytes": 543214,
+      "sha256": "d87e3206a84a34de776be302a95685c5284ee8943495351cc693de9b191e6cb0"
+    },
+    {
+      "path": "art/v065-repair/stage-5-native-far.webp",
+      "bytes": 675530,
+      "sha256": "23a95a250dd70d2de62b22d7ee2064cb1af74234147b5e600c945e3b4cb2dd00"
+    },
+    {
+      "path": "art/v066-states/arteries-original.png",
+      "bytes": 2056765,
+      "sha256": "b5c0c914a6bca740209d4b7242aa77d5c6992f6acbdaef087b28614c4c7693ad"
+    },
+    {
+      "path": "art/v066-states/guardian-cave-original.png",
+      "bytes": 3097725,
+      "sha256": "40b63c0916d6b611a2f215420dc25bc7751964b0b126095dd25ce7ad803dfa83"
+    },
+    {
+      "path": "art/v066-states/guardian-half-original.png",
+      "bytes": 3183873,
+      "sha256": "c59189fe3b274c11f3f35b1087b8411e55ad3e14cd2f9962151374a4c581d2c8"
+    },
+    {
+      "path": "art/v066-states/guardian-open-original.png",
+      "bytes": 3156341,
+      "sha256": "bbef7e847dfe1018c5edbf7af4b741140fb53faedcab33b3ce27aa5d7bb7a55e"
+    },
+    {
+      "path": "art/v066-states/heart-poses-original.png",
+      "bytes": 1692905,
+      "sha256": "34e35a890647ff0e7c6b91c12e737ed42e6fa2d03d61dca92d391d093d3a9a45"
+    },
+    {
+      "path": "art/v066-states/production.json",
+      "bytes": 3264,
+      "sha256": "37877f1e52a551784213588efa46d10661137ecdda35e23a845e5d65cc0a399f"
+    },
+    {
+      "path": "art/v066-states/prompts.txt",
+      "bytes": 3561,
+      "sha256": "d1add34ea5a8aac04f1aef62ba9eee82214068a4e64d81834a79046f54be2e99"
+    },
+    {
+      "path": "art/v066-states/snow-geometry.json",
+      "bytes": 242,
+      "sha256": "0c6b2b39710a8addc1d87f90145d7f0ece3fc04d3df13a0ef329d3cf6d4e23c7"
+    },
+    {
+      "path": "art/v066-states/snow-material-original.png",
+      "bytes": 3089835,
+      "sha256": "7653140319a8a3e1325098d6383116cea35e9981a1f17f972394e7db57e0ba28"
+    },
+    {
+      "path": "art/v066-states/stage-5-floor.bin",
+      "bytes": 1290240,
+      "sha256": "009cdfaa37819dfdd25e5e93fe50acf18602334678e728cdd4213511ae2a325a"
+    },
+    {
+      "path": "art/v066-states/stage-5-materials.bin",
+      "bytes": 1290240,
+      "sha256": "5b097c884691997b74fbc84bf81f4be3f8c702786562b1c9186bd07b5c93321d"
+    },
+    {
+      "path": "art/v066-states/stage-5-native-clean.webp",
+      "bytes": 654430,
+      "sha256": "3e2f7be3e327c83305dd4da46c8884a5188d4ac29221b8e816cabe5ca238bd83"
+    },
+    {
+      "path": "art/v066-states/stage-5-native-far.webp",
+      "bytes": 801592,
+      "sha256": "d170b5c2518a2f3fbc10b6f458a265fcd2cfd3a97a8ff778e32173acfbda6f24"
+    },
+    {
+      "path": "art/v066-states/truck-body-original.png",
+      "bytes": 2457691,
+      "sha256": "a4fcd2f2c093e4e253668734a923ce3841f2e7fa5da6dde3856ff35593c9e1a4"
+    },
+    {
+      "path": "art/v066-states/truck-complete.png",
+      "bytes": 2367449,
+      "sha256": "6f0e4647a90f9ee9414b51c40eb7786e1b185d133569c3dc6207febbfc7da792"
+    },
+    {
+      "path": "art/v067-snow/landform-matches.json",
+      "bytes": 6079,
+      "sha256": "8896c7154374ebb05a0701fa75ae7c4103269ceb87ae37a06bc0e198190750eb"
+    },
+    {
+      "path": "art/v067-snow/restoration.json",
+      "bytes": 1369,
+      "sha256": "40f62b35692a38408b84a6c22fe937d06dc9da13a912891b82465e08030503a7"
+    },
+    {
+      "path": "art/v067-snow/snow-geometry.json",
+      "bytes": 331,
+      "sha256": "e10918b4a95789cf0469193cf2e7ff2673a915b5f587a9703206800a300d9fe9"
+    },
+    {
+      "path": "art/v067-snow/stage-5-floor.bin",
+      "bytes": 1290240,
+      "sha256": "009cdfaa37819dfdd25e5e93fe50acf18602334678e728cdd4213511ae2a325a"
+    },
+    {
+      "path": "art/v067-snow/stage-5-materials.bin",
+      "bytes": 1290240,
+      "sha256": "4fb2e46510e0317f8eda9243687f8d65826db630d6d2e031e70b130ccaddded9"
+    },
+    {
+      "path": "art/v067-snow/stage-5-native-clean.webp",
+      "bytes": 503376,
+      "sha256": "89ab1c012b3de54c8d253f14f154ca0f75c1f23fbcd9fb66c41a194947607e6a"
+    },
+    {
+      "path": "art/v067-snow/stage-5-native-far.webp",
+      "bytes": 694322,
+      "sha256": "3652b1967d72a71671ad82d7998202369010b5744c936bd273fde4ea23a790f5"
+    },
+    {
+      "path": "art/v068-repair/geometry.json",
+      "bytes": 2156,
+      "sha256": "3b8aa31d100d84dce128a672e7caef47742e537b6b9542457c43bc6ee730ef20"
+    },
+    {
+      "path": "art/v068-repair/stage-5-floor.bin",
+      "bytes": 1290240,
+      "sha256": "d8d2ce689b1c613f9ae5b2b1e7195ef03c8f454a8f7f7ac2c80acd8730ac102f"
+    },
+    {
+      "path": "art/v068-repair/stage-5-materials.bin",
+      "bytes": 1290240,
+      "sha256": "a8dfa90ae8323f9ca54a34def38d03d00e9dc77edded835e7bea0f6328ce9ea0"
+    },
+    {
+      "path": "art/v068-repair/stage-5-native-clean.webp",
+      "bytes": 657644,
+      "sha256": "c6d66012e16207b2f659ec870128c7836ed7ac0bc035545e8dcd62aba09568cd"
+    },
+    {
+      "path": "art/v068-repair/stage-5-native-far.webp",
+      "bytes": 871244,
+      "sha256": "3d372d75ccbf3cdbf28e5eac754a6dde167456750ec8ba576530cc7b1fb93580"
+    },
+    {
+      "path": "art/v077-app-icon/contrahd.ico",
+      "bytes": 213921,
+      "sha256": "69d532607dfca45a954c0f7511b947597ff0140e19acfafe6421401572442e05"
+    },
+    {
+      "path": "art/v077-app-icon/icon-1024.png",
+      "bytes": 2053181,
+      "sha256": "cf1e843ec46a22b9e0e21b8416c5201e12eab95f1ad96d9041d9609f7c3f82ea"
+    },
+    {
+      "path": "art/v077-app-icon/provenance.json",
+      "bytes": 292,
+      "sha256": "6128770307e566ab45d4f4ba31628aaf4fbb595f4efd00acba3bfffce2f21836"
+    },
+    {
+      "path": "art/v077-app-icon/source.png",
+      "bytes": 3010212,
+      "sha256": "1db96c94c9e2a3c56e6f8bc6e649695fba6c63125039e78f42254b7ab0035fc7"
+    },
+    {
+      "path": "local-game.nes",
+      "bytes": 262160,
+      "sha256": "6ba53139fa88b8de1ae527c438bda6f1541d1ee7df26d63dec5164a32d166bfe"
+    },
+    {
+      "path": "pc-app/actors.js",
+      "bytes": 17432,
+      "sha256": "f14bbb74ae9fae6e5839d9d26adec4f967b3b7de914b09fb30fa968531e9c985"
+    },
+    {
+      "path": "pc-app/atmosphere-v041.js",
+      "bytes": 18474,
+      "sha256": "216c35c501fb989dc6fff70dc41bcd12c6ad11362702cc0a60d57d57adaf5ada"
+    },
+    {
+      "path": "pc-app/audio.js",
+      "bytes": 3936,
+      "sha256": "0cbaa88b77faf76292f0d6ec71d37b6e10dda7d5f7eb36dd15e6698572813098"
+    },
+    {
+      "path": "pc-app/boot-phases-v059.js",
+      "bytes": 469,
+      "sha256": "63105298c6dd5fcd6f8fc5474678fd321a68443215c4c3e69d7e44b51f330ab3"
+    },
+    {
+      "path": "pc-app/boot-v059.js",
+      "bytes": 2307,
+      "sha256": "a0e99bcaaf3bca00acd3bb293bdf668b36a05556a60ce27021c5aaa88013862d"
+    },
+    {
+      "path": "pc-app/boot-v060.js",
+      "bytes": 2307,
+      "sha256": "b6413d49bfa1594cc1391722925397a8075b95809e21b0cdb58ae82b61a96a85"
+    },
+    {
+      "path": "pc-app/boot-v061.js",
+      "bytes": 2307,
+      "sha256": "60353f455f9e6f6f26e2b771ed1d2b3be8b227ccaa3d34d95fd2f5164c552eca"
+    },
+    {
+      "path": "pc-app/boot-v062.js",
+      "bytes": 2307,
+      "sha256": "8d79bf38c66d5ec83268b5c11ceefd8c4528c6cfdf7a6e02d01d2c3ade82bf5c"
+    },
+    {
+      "path": "pc-app/boot-v063.js",
+      "bytes": 2014,
+      "sha256": "c74169ee969f389bfc216c2f3dbd23bbe923279187d8954d294965ad99ef5686"
+    },
+    {
+      "path": "pc-app/campaign-actors-v011.js",
+      "bytes": 14335,
+      "sha256": "94e99ea8267f635e30f116e666a5d46e8243c9b3b7addf005e95a551851200a6"
+    },
+    {
+      "path": "pc-app/campaign-actors-v018.js",
+      "bytes": 1644,
+      "sha256": "e4e563b5d2193ba0b225f4a62ec4d5fef6e039c98de8c5ec7694480c5279b77a"
+    },
+    {
+      "path": "pc-app/campaign-actors-v020.js",
+      "bytes": 4435,
+      "sha256": "a83064690f33a8ae19af1d3cda060fead1cee2c07e109cd0a80f15e700af194d"
+    },
+    {
+      "path": "pc-app/campaign-atmosphere-v043.js",
+      "bytes": 14888,
+      "sha256": "160afeee2cf1d2379d3e0df53057fc5a5ae6347933573cb244686e6bcb1c167a"
+    },
+    {
+      "path": "pc-app/campaign-materials-v011.js",
+      "bytes": 11451,
+      "sha256": "4c2c952cd81848d9287afc0768928e93144717e20c3ef620457b9e513bd4195d"
+    },
+    {
+      "path": "pc-app/campaign-mobile-v076.js",
+      "bytes": 28221,
+      "sha256": "c08b25a5d440401a8fa836fa476fd2ca9b643fa8f9094b31f1beb72e815f3151"
+    },
+    {
+      "path": "pc-app/campaign-presentation-v018.js",
+      "bytes": 3125,
+      "sha256": "0ee2db18cb268f297b5f1ae9197e2e5aed01b1f2b4bf801ded29b00420c7d254"
+    },
+    {
+      "path": "pc-app/campaign-presentation-v020.js",
+      "bytes": 333,
+      "sha256": "8fe3e8086eabb7b103cdc868d80b28558fac3391fd62d24b794eb8001ce5d040"
+    },
+    {
+      "path": "pc-app/campaign-v059.css",
+      "bytes": 5195,
+      "sha256": "d7bed3ce855c2e0d31d3b6b0c8b69b931af3af495ceb5b77ca319f63f89da1ea"
+    },
+    {
+      "path": "pc-app/campaign-v059.js",
+      "bytes": 24726,
+      "sha256": "34250a7fc6a699b1f65c0058c23cdad0c55f6f7228fc5cb79379b32b63eab50b"
+    },
+    {
+      "path": "pc-app/campaign-v060.js",
+      "bytes": 25198,
+      "sha256": "757ad18575eb6d0fa595dab8240b6011e3a1d300b1efe1c834586cfb80d126cc"
+    },
+    {
+      "path": "pc-app/campaign-v061.js",
+      "bytes": 25198,
+      "sha256": "69b5bedb60e10ec8103e39c9dcfdec38c1a1cbf03a8fec1c69125cb0a2170561"
+    },
+    {
+      "path": "pc-app/campaign-v062.js",
+      "bytes": 25198,
+      "sha256": "73924273a2096dd3a984f075b95c96743c4e03a9404f27acbadbe6e72c8a5432"
+    },
+    {
+      "path": "pc-app/campaign-v063.js",
+      "bytes": 25232,
+      "sha256": "360a2ac02fe34a6f78ab74da381688892a1428e784aace8af86ac4bee284af91"
+    },
+    {
+      "path": "pc-app/campaign-v064-test99.js",
+      "bytes": 27283,
+      "sha256": "b1f99feea91b2e12508c7f4bee8676e43662fda1b5f60441a1e831d5637d1fcb"
+    },
+    {
+      "path": "pc-app/campaign-v065-test99.js",
+      "bytes": 27283,
+      "sha256": "fa0c1e1050595b17d15dadbd6f9a93b7b1d7ebbee1f30d5dbc4a66dc3f17567f"
+    },
+    {
+      "path": "pc-app/campaign-v066-test99.js",
+      "bytes": 27283,
+      "sha256": "187d0b7fd1916de290eaf05a6691b5cf26134ce877c8fe4c13e7ae5d1c82c5f2"
+    },
+    {
+      "path": "pc-app/campaign-v067-test99.js",
+      "bytes": 27283,
+      "sha256": "bb580197fe58dae353d67f4525b965f125b72457d89f407c57899f2cddaafb09"
+    },
+    {
+      "path": "pc-app/campaign-v068-test99.js",
+      "bytes": 27283,
+      "sha256": "0901a9e0f9ce540def080e69f6e9d1683b58d87e609e361969a8806e7a33aa9c"
+    },
+    {
+      "path": "pc-app/campaign-v069-test99.js",
+      "bytes": 27945,
+      "sha256": "ab9a261fe896448e647cb4ae8e590803cd06cc0cd1941e7da5d1d38b19618a59"
+    },
+    {
+      "path": "pc-app/campaign-v070-test99.js",
+      "bytes": 27945,
+      "sha256": "d51f16979adce28ac92ffbc22dba772c8bcddab020a7da9c3fe26cf1e9b6ec0e"
+    },
+    {
+      "path": "pc-app/campaign-v071-test99.js",
+      "bytes": 27945,
+      "sha256": "4569ebc1ce603e083ebf65b9c7886f85e2ad834a1e69edeaa827129a4f08a8c4"
+    },
+    {
+      "path": "pc-app/campaign-v072-test99.js",
+      "bytes": 27945,
+      "sha256": "d73c589fd0df503dcfe3f755ffcf4a7f1d2993e78adcde4c22f0c9cd78adb99f"
+    },
+    {
+      "path": "pc-app/campaign-v073-test99.js",
+      "bytes": 28168,
+      "sha256": "f97d95c134bba1fca8a1fcbeed846ed5e58b8b3bdda46553945291549d809f55"
+    },
+    {
+      "path": "pc-app/campaign-whole-v018.js",
+      "bytes": 19609,
+      "sha256": "b8add133d21c2344a76e9835eadeb0880c26a550ead213b9e4eb836c82ab527e"
+    },
+    {
+      "path": "pc-app/campaign-whole-v019.js",
+      "bytes": 23387,
+      "sha256": "ff8a6bc318c3069cf084694998ed980f2eae53daeec901ade1e2bde941a51480"
+    },
+    {
+      "path": "pc-app/campaign-whole-v020.js",
+      "bytes": 43358,
+      "sha256": "2101e5b54db89be6d166ed8ccd80b987a418886935894aa9120057cb4055ecaf"
+    },
+    {
+      "path": "pc-app/combat-actors-v012.js",
+      "bytes": 1021,
+      "sha256": "f0cbaaf30cd301085e6330848560c7c972ea36f1cf2468dee054108036164a6a"
+    },
+    {
+      "path": "pc-app/combat-shapes-v039.js",
+      "bytes": 4022,
+      "sha256": "c261f899b7a446af8f0e3ca217e8dbd15cdad41f77a18d66248a67e0db1d0b63"
+    },
+    {
+      "path": "pc-app/combat-soft-v038.js",
+      "bytes": 7097,
+      "sha256": "c5a630fab7619eb2adf0e8e81a5b9da83c3ccce6d463cca8c04408871ab64ed6"
+    },
+    {
+      "path": "pc-app/compat-v076.js",
+      "bytes": 1374,
+      "sha256": "f74afdc7541588903f4e94cd15ca18974e9edaae57b8aac3406abf87adceaa66"
+    },
+    {
+      "path": "pc-app/controls-core-v073.js",
+      "bytes": 3608,
+      "sha256": "6edc18a4861c3e6e318b90a5294ed0af715cccfbf9694ab1562dbaaf998d5b07"
+    },
+    {
+      "path": "pc-app/controls-mobile-v076.js",
+      "bytes": 5596,
+      "sha256": "721965470fb5d270b5425f1c4bd4785ad3aed579a3211522364c732545ba4b2b"
+    },
+    {
+      "path": "pc-app/controls-ui-v073.js",
+      "bytes": 5595,
+      "sha256": "8ad8863394aa9f411a3221ce44980e1a979e359e1e7b75315d605bd0a4e0ae8d"
+    },
+    {
+      "path": "pc-app/controls-v073.css",
+      "bytes": 889,
+      "sha256": "83ef0e2b033aa576274d67daa4a0c62b7e257b1f6bcb5c168efba4e0b7e0a933"
+    },
+    {
+      "path": "pc-app/corrections-v045.js",
+      "bytes": 38841,
+      "sha256": "4960184d816dfd7df109cf1da1b60d5475591eddfecc2a6708b84f8e14030138"
+    },
+    {
+      "path": "pc-app/depth-preview-v037.js",
+      "bytes": 7218,
+      "sha256": "6f3add354326696bca18cee094c22585aed9262f30c6710a66686987cd675d16"
+    },
+    {
+      "path": "pc-app/ending-v048.js",
+      "bytes": 9382,
+      "sha256": "4f1ae5a3ec48bf277fee31d2ba9763b93fa97ac0416773576bd30900ea557123"
+    },
+    {
+      "path": "pc-app/ending-v077.js",
+      "bytes": 9572,
+      "sha256": "426b29644116fa5c3faa74ee62b9b0d01ed964861247abe74a92c89899586bfc"
+    },
+    {
+      "path": "pc-app/environment-v025.js",
+      "bytes": 2072,
+      "sha256": "4ffa0521560da97afa87994d4eacc2572b1be714fb65f30c60b2c71eb7e56484"
+    },
+    {
+      "path": "pc-app/faithful-renderer.js",
+      "bytes": 8888,
+      "sha256": "310d42f475f96e2a536e487504c938f538d16b19478303c952f52c99ce6e7679"
+    },
+    {
+      "path": "pc-app/fast-assets-v047.js",
+      "bytes": 2499,
+      "sha256": "3a24c6c1dde4a02bf11d71d8ef587573bd9e748240e8a3d39cd82dc018598322"
+    },
+    {
+      "path": "pc-app/flow-v048.js",
+      "bytes": 7562,
+      "sha256": "4923b8cec10b0053dc25a4d790694712cfa5ae9935c971dee0d2dad710182e1c"
+    },
+    {
+      "path": "pc-app/flow-v049.js",
+      "bytes": 7563,
+      "sha256": "bbb3eeac1e573b7cdbadb6d53c95a5c2fd2536cbd7078e0d6ae83d33b6ca0066"
+    },
+    {
+      "path": "pc-app/flow-v050.js",
+      "bytes": 7563,
+      "sha256": "31cd99da167580c7b046a5e0db93eefb41cfb41cc6680d001ea57795dd8ad0ab"
+    },
+    {
+      "path": "pc-app/flow-v055.js",
+      "bytes": 8868,
+      "sha256": "4e819934638ea700e68a31a03c0429565e23ad333a80fc325ed80d83e75ab10d"
+    },
+    {
+      "path": "pc-app/flow-v056.js",
+      "bytes": 8868,
+      "sha256": "4e819934638ea700e68a31a03c0429565e23ad333a80fc325ed80d83e75ab10d"
+    },
+    {
+      "path": "pc-app/flow-v057.js",
+      "bytes": 8868,
+      "sha256": "4e819934638ea700e68a31a03c0429565e23ad333a80fc325ed80d83e75ab10d"
+    },
+    {
+      "path": "pc-app/flow-v058.js",
+      "bytes": 9620,
+      "sha256": "e7c3f9629c6eb7ce86366471bfb1858513c528a782ee960c362a2899f2d42485"
+    },
+    {
+      "path": "pc-app/game-atmosphere-v041.js",
+      "bytes": 18423,
+      "sha256": "634530516e5ccaf3240754b2c8d1dad59d66769eae1406f5e47cf91927792b32"
+    },
+    {
+      "path": "pc-app/game-atmosphere-v043.js",
+      "bytes": 18419,
+      "sha256": "7898b02f993ad7d5b51df819247b19514337a6b3ccc6c48c0b73d03e01d1eab0"
+    },
+    {
+      "path": "pc-app/game-combat-v039.js",
+      "bytes": 18423,
+      "sha256": "7f28ed31d08b84760e437d92cc790089c53d855408eaf86206b0786c4bce72cb"
+    },
+    {
+      "path": "pc-app/game-corrections-v045.js",
+      "bytes": 18422,
+      "sha256": "606296592228f0a788fddf50a0a827db3e5c5804e1933b33861fb99521896853"
+    },
+    {
+      "path": "pc-app/game-loading-v047.js",
+      "bytes": 18938,
+      "sha256": "0bd0cde5edd0be653f43b08e7449dc9989d74939d9d236a612e028588ecb8fb8"
+    },
+    {
+      "path": "pc-app/game-modern-v048.js",
+      "bytes": 19069,
+      "sha256": "fb292d6c8e8c296be19ea54d3300eb41a9f9f06ee27e71d18127e4ccf4f30e2b"
+    },
+    {
+      "path": "pc-app/game-modern-v049.js",
+      "bytes": 19069,
+      "sha256": "b51bf43bdf2a4b80f518472d2e9b4118f8738cdd653ad1b1d0463939edad83d9"
+    },
+    {
+      "path": "pc-app/game-modern-v050.js",
+      "bytes": 19069,
+      "sha256": "d669ccf50bc906b534f475e03854548f456b23c34cd311b534f8dfce7acd7d17"
+    },
+    {
+      "path": "pc-app/game-modern-v055.js",
+      "bytes": 19069,
+      "sha256": "2fbf2e5f7dbc387cfa54639fdc405ca64adf4f5a0eae0453501f1a17b2b89fc4"
+    },
+    {
+      "path": "pc-app/game-modern-v056.js",
+      "bytes": 19069,
+      "sha256": "8c73267972bf29dd9541a2078d344fd8d11b070c03e74954a6c80d9e3ec3736a"
+    },
+    {
+      "path": "pc-app/game-modern-v057.js",
+      "bytes": 19069,
+      "sha256": "df3b150117181b91fc5ea729ad6dd3911e916490801d005de82d5b873fa7f2f9"
+    },
+    {
+      "path": "pc-app/game-modern-v058.js",
+      "bytes": 19069,
+      "sha256": "3b7d880ed21bfd7841d9240499a15d9883a19a808a64999c33c2c5cc585098ec"
+    },
+    {
+      "path": "pc-app/game-modern-v059.js",
+      "bytes": 19068,
+      "sha256": "e099f0da4adca79f44b65f1feeae57493ae931a8bcf4167f1312c529aca52d7d"
+    },
+    {
+      "path": "pc-app/game-modern-v060.js",
+      "bytes": 19068,
+      "sha256": "5d1761d470d326b5a4598565c9989667f16bc0209cf1c66fe55739ae1fff4613"
+    },
+    {
+      "path": "pc-app/game-modern-v061.js",
+      "bytes": 19072,
+      "sha256": "9365911de0976f68dfc59ad81c1179fefe9aa7c678141ad91e685d3f7579f7ac"
+    },
+    {
+      "path": "pc-app/game-modern-v062.js",
+      "bytes": 19080,
+      "sha256": "59be65424ad44bfc48395607bd56da54a3dc2d138481774aeb951d026c592b92"
+    },
+    {
+      "path": "pc-app/game-modern-v063.js",
+      "bytes": 19990,
+      "sha256": "51ee09c65924c144245d21571d2be01e18bd496e6393a186231399dd52f8cf17"
+    },
+    {
+      "path": "pc-app/game-modern-v065.js",
+      "bytes": 19988,
+      "sha256": "6153d68b3fa1409e8c8132078b4ce2bc55c2446a5f69aa715058872804b20b86"
+    },
+    {
+      "path": "pc-app/game-modern-v066.js",
+      "bytes": 19984,
+      "sha256": "9d9bced39ea6ff25f230a1be40eaf6c329d99bf7af33c03ebd9aba5ab4307d4e"
+    },
+    {
+      "path": "pc-app/game-modern-v067.js",
+      "bytes": 19984,
+      "sha256": "0450227416b67257cff839b63d41d2844cf576b67dac55ec6659dc722d6f4efc"
+    },
+    {
+      "path": "pc-app/game-modern-v068.js",
+      "bytes": 19984,
+      "sha256": "1fb24f872344717f9f2c0a8bdcba8f7de79ba9f28d454f957f11eb467c78379f"
+    },
+    {
+      "path": "pc-app/game-modern-v070.js",
+      "bytes": 19984,
+      "sha256": "d5e808675bdd1bf04662ac3b3eac40408d09cb5aeed1f6aecdea4b615a71f4b7"
+    },
+    {
+      "path": "pc-app/game-modern-v071.js",
+      "bytes": 19988,
+      "sha256": "9db85fa83c530849602454c735c1622c42a483bc5efc4026628e1ea2be44b4ee"
+    },
+    {
+      "path": "pc-app/game-modern-v072.js",
+      "bytes": 19988,
+      "sha256": "3546678323a96641d03cac774bb92a5c9dd1dc7d2606ada764bc9a5a8186cc13"
+    },
+    {
+      "path": "pc-app/game-modern-v073.js",
+      "bytes": 19880,
+      "sha256": "6d17b3d9eebfeac8d17dd05c2d064b69ae79fcd01af3b0a6c1b1f2130b4479d2"
+    },
+    {
+      "path": "pc-app/game-modern-v075.js",
+      "bytes": 19867,
+      "sha256": "b9d90dd1f5c230d38c0af9364d6b38da37dc173dcd664c945c0f5f9544777035"
+    },
+    {
+      "path": "pc-app/game-refinements-v046.js",
+      "bytes": 18938,
+      "sha256": "41e2a9f77d381d653355037971f4fecfe20b6568aeeada422082f2a7de1976a1"
+    },
+    {
+      "path": "pc-app/game-scene-v040.js",
+      "bytes": 18423,
+      "sha256": "a756c9dbc77993702651152cd7de90551a0911431091fe6b30ff164973d5a440"
+    },
+    {
+      "path": "pc-app/game-surfaces-v044.js",
+      "bytes": 18418,
+      "sha256": "fb0d5a6e7e1f3ab0758b12ca087d8f1164bbf8ca5b1ae5e4a65caf54254995ed"
+    },
+    {
+      "path": "pc-app/game-unified-v038.js",
+      "bytes": 18417,
+      "sha256": "aaf26ae8eaeb4b32c0aff35f87f47f6afd9c569891e8e70f3ffff0c37d7493eb"
+    },
+    {
+      "path": "pc-app/game-waterfall-v042.js",
+      "bytes": 18416,
+      "sha256": "10a63dc6a10d83240483549323ef73096c880d9b32cd330eb289433a067010f4"
+    },
+    {
+      "path": "pc-app/game.js",
+      "bytes": 18421,
+      "sha256": "1b1e09fd8e6c61211b6c919f02452a966838fb669e7fec7f642bae8343f53279"
+    },
+    {
+      "path": "pc-app/index.html",
+      "bytes": 8310,
+      "sha256": "be35aba61f5e49767b75023ec2622f3ac2997e129a8829f4a1badbf5c6a3daaa"
+    },
+    {
+      "path": "pc-app/interface-v077.js",
+      "bytes": 5673,
+      "sha256": "62296cdab386ba080386892f3f19e8b83ac46761f8432d919554eb4dd7b73ade"
+    },
+    {
+      "path": "pc-app/loading-v047.js",
+      "bytes": 16579,
+      "sha256": "bd4a33cb548e2e83bd9f26ac0a5d4ab8bff71922ba9cfa3dd4818541f31c6c3a"
+    },
+    {
+      "path": "pc-app/materials-v010.js",
+      "bytes": 9881,
+      "sha256": "dd8e426eac082d4dfe05ea36f6c0f4fc6a07decd8363a1653fb24e7b588fdcfa"
+    },
+    {
+      "path": "pc-app/materials.js",
+      "bytes": 8938,
+      "sha256": "b41ebf8147d1acd02626c9f2656a43e8e09c7d5bf89e050c4bc5f5eca5766e69"
+    },
+    {
+      "path": "pc-app/mechanical-v071.js",
+      "bytes": 2545,
+      "sha256": "387b1fd602256274a67e5b0cdf3c305ee87e614db2a1d1f8dda29d3430d380f5"
+    },
+    {
+      "path": "pc-app/mobile-compat.js",
+      "bytes": 1330,
+      "sha256": "303f9db75ed0da4690d95f4c432837f4a5cdaf88f7d9ce3859010e70a12869dc"
+    },
+    {
+      "path": "pc-app/mobile-v076.css",
+      "bytes": 4259,
+      "sha256": "49a4dd7a6283e1929d1115fed4de975f01ca5c7994bf8ea6754b9e14eff95ab2"
+    },
+    {
+      "path": "pc-app/mobile-v076.js",
+      "bytes": 6629,
+      "sha256": "af9a44699bc924e34163e2dab63893cdee5d75c1f544a62e41d0bbffc842d37c"
+    },
+    {
+      "path": "pc-app/mobile-worklet.js",
+      "bytes": 970,
+      "sha256": "0abbbac4ff46ddd0587741af7ce1a723c0d661a27e8a95c58ae779a66fe4daec"
+    },
+    {
+      "path": "pc-app/modern-v048.css",
+      "bytes": 231,
+      "sha256": "2a7d9c471e4d092de5870f15e3e3b4e76c03b74199bb7638c488a2b7239a8f99"
+    },
+    {
+      "path": "pc-app/music-v048.js",
+      "bytes": 5222,
+      "sha256": "9b8e5fd007a4af340f3269af6bd3bee9e707ebc6fcc17d415cfe196493e9a320"
+    },
+    {
+      "path": "pc-app/music-v049.js",
+      "bytes": 5223,
+      "sha256": "8be9c08ea30db499ec38ac89185954d37fee205f60fd8a99afec7fb110919798"
+    },
+    {
+      "path": "pc-app/music-v050.js",
+      "bytes": 5228,
+      "sha256": "5e89b3e5fcd76cbe44c6f265a6d46de1429376fa08e2efb3742de0cf9a968e79"
+    },
+    {
+      "path": "pc-app/music-v055.js",
+      "bytes": 5249,
+      "sha256": "77d549d9828a74ecf55fa07df9a77a37a610276e93d820ee9c8cb694bed8c4da"
+    },
+    {
+      "path": "pc-app/music-v056.js",
+      "bytes": 5249,
+      "sha256": "4b66a3e08a34e685d14b6f6eecbfdb90833089b1c7bc48c9e2970c91f810e0ba"
+    },
+    {
+      "path": "pc-app/music-v057.js",
+      "bytes": 5249,
+      "sha256": "2d0f0f48e13f8f2a525f9a3ce1ce9f371c84e74a810f0ee870241e814c759de0"
+    },
+    {
+      "path": "pc-app/music-v058.js",
+      "bytes": 10239,
+      "sha256": "fb6e6b18edbcdb7f777eaf9f77c3cfb5fbde6fef8a4720797131c383e024e1cc"
+    },
+    {
+      "path": "pc-app/music-v060.js",
+      "bytes": 10373,
+      "sha256": "52fd118bf2b2670fb7aa76b1933cf2d01f5e9923961aff6cfd2333938813df44"
+    },
+    {
+      "path": "pc-app/native-actors.js",
+      "bytes": 7566,
+      "sha256": "3259244a59a3fdd8ad1d058314e6bd53f92b3049a1f80a4a8516842d021401f0"
+    },
+    {
+      "path": "pc-app/particles.js",
+      "bytes": 1591,
+      "sha256": "94048b5fa5ae8e393b9fd58a03adf2db1be1c9145516b6511092ddca120e8cc0"
+    },
+    {
+      "path": "pc-app/performance-v048.js",
+      "bytes": 32459,
+      "sha256": "0fb3d708b333f93df6db6f15c2c0e254ffa221339f975af94232209504724096"
+    },
+    {
+      "path": "pc-app/practice-ready-v031.js",
+      "bytes": 4236,
+      "sha256": "798a36473f05d438136b57ef63a11ce061f35adcb5c6ae8f4e4d10bfa7bc421b"
+    },
+    {
+      "path": "pc-app/preview-v038.html",
+      "bytes": 4061,
+      "sha256": "f79fc9e5e1ea2726e89bdd4f77bed9df0c9fdfc8cbb894e69463e05d01f95a8d"
+    },
+    {
+      "path": "pc-app/preview-v039.html",
+      "bytes": 4102,
+      "sha256": "e54e73a61350613d367952ca5caaa1c8b529dfdc5ea6dc3628d72e7d446862f0"
+    },
+    {
+      "path": "pc-app/preview-v040.html",
+      "bytes": 4128,
+      "sha256": "0e81344f92307781f6431a27b4d8f9b72bb29e48bee1e0df921d177d552bbdd0"
+    },
+    {
+      "path": "pc-app/preview-v041.html",
+      "bytes": 4260,
+      "sha256": "f5d9942b7032affc7f15e36cfd3607241993d2818515347d54abed9f9345cf9e"
+    },
+    {
+      "path": "pc-app/preview-v042.html",
+      "bytes": 4306,
+      "sha256": "714442976669fd723671e7c7983ee02f1063d1fe2321ffa737aa8434de8175e9"
+    },
+    {
+      "path": "pc-app/preview-v043.html",
+      "bytes": 4487,
+      "sha256": "ca2a96d9bb9bf2fa1d40455c4561fac80edf32102591833c84bc072fe2077b98"
+    },
+    {
+      "path": "pc-app/preview-v044.html",
+      "bytes": 4628,
+      "sha256": "cf0ffb99fc16f9e1e28c18690cb7dd07363fdc23b3d64350a8458642aa5920eb"
+    },
+    {
+      "path": "pc-app/preview-v045.html",
+      "bytes": 4674,
+      "sha256": "0d75ca4b99fe9e8e52283eb230f91f28b1ff7d3fd3044ee003cca08feaad5c10"
+    },
+    {
+      "path": "pc-app/preview-v046.html",
+      "bytes": 4761,
+      "sha256": "0e8e00127ce7ce406c8734143e00fbee3a9e75217f329ef7894a71ee808856dc"
+    },
+    {
+      "path": "pc-app/preview-v047.html",
+      "bytes": 4836,
+      "sha256": "1af53c1f533be493176a8bfb84655fe0f3be9ae1b2eb5a423afb8c1c93d4a612"
+    },
+    {
+      "path": "pc-app/preview-v048.html",
+      "bytes": 5032,
+      "sha256": "109f1939d482db4a856d26e2569d73c714ab377d13595c69904ed50f05372d65"
+    },
+    {
+      "path": "pc-app/preview-v049.html",
+      "bytes": 5029,
+      "sha256": "1eff39aab91ae5a2c0f45a56ba8b73311e75a2dd349fb624e827c2f91bd3f82d"
+    },
+    {
+      "path": "pc-app/preview-v050.html",
+      "bytes": 5029,
+      "sha256": "12e4d2126fe56220cc16d5969384a97f885e4a060d22e04ff00aefa1abf9ac32"
+    },
+    {
+      "path": "pc-app/preview-v055.html",
+      "bytes": 5038,
+      "sha256": "81bb702bc24b90557a1508c57f816feca22d1fab3696e3ddce009e9829cc2930"
+    },
+    {
+      "path": "pc-app/preview-v056.html",
+      "bytes": 5038,
+      "sha256": "4bd4c0fc5acab8851c574729744d78e71cd3323660c7869ae4d33e663b9f2194"
+    },
+    {
+      "path": "pc-app/preview-v057.html",
+      "bytes": 5038,
+      "sha256": "13246fcf49de326f7b52608443609de320084f53d9814cafc4104c399cb68888"
+    },
+    {
+      "path": "pc-app/preview-v058.html",
+      "bytes": 5038,
+      "sha256": "cf5672b93f3cb56663955647565643b50275fbade091831bf095df5666344ef0"
+    },
+    {
+      "path": "pc-app/preview-v059.html",
+      "bytes": 7629,
+      "sha256": "a842bf45416b7a651f010112bed641fcc5093dae8ebf4fcde78430f1e1996cac"
+    },
+    {
+      "path": "pc-app/preview-v060.html",
+      "bytes": 7629,
+      "sha256": "9fe081ae9f4cc9159b94b59331a20721f749b31b963c282f8a9fb64c7ca0130c"
+    },
+    {
+      "path": "pc-app/preview-v061.html",
+      "bytes": 7663,
+      "sha256": "60c62300de011821445906c87a642512c7cc90db765b9adb1287ad3306a37b40"
+    },
+    {
+      "path": "pc-app/preview-v062.html",
+      "bytes": 7721,
+      "sha256": "e38408fdb978b5e55df31a40c857ed700eba847c346908100cf50b10037dddd9"
+    },
+    {
+      "path": "pc-app/preview-v063.html",
+      "bytes": 7652,
+      "sha256": "f199045bd0460fc1053d184ee63580c63a52b01876ae8c130de041d69afd19b8"
+    },
+    {
+      "path": "pc-app/preview-v064-test99.html",
+      "bytes": 7675,
+      "sha256": "80591bb59070898abc453b6d534805810839404acbb4ccfb8b11aa21f9c49403"
+    },
+    {
+      "path": "pc-app/preview-v065.html",
+      "bytes": 7714,
+      "sha256": "cf8af2504affc12fa49df05dec39848b596afcc116beb88dd8f2b4a7dd16f52b"
+    },
+    {
+      "path": "pc-app/preview-v066.html",
+      "bytes": 7752,
+      "sha256": "47ca1024efdfd67a7733d41f8b18b11de4c701146e6dbadd88f787724bcdfeb0"
+    },
+    {
+      "path": "pc-app/preview-v067.html",
+      "bytes": 7752,
+      "sha256": "c38b1942acce48d65119c5cada28600e132d735f2ec2c4de6885614f079713fc"
+    },
+    {
+      "path": "pc-app/preview-v068.html",
+      "bytes": 7752,
+      "sha256": "1a7b1e8c024ae816caafac70734d01e6be8609c1f731dc1caa4114e266861294"
+    },
+    {
+      "path": "pc-app/preview-v069.html",
+      "bytes": 7752,
+      "sha256": "ec4aa14f67c14eded04ffd11d534340481738bcbdecdf6b7b878c87dc3f12ba5"
+    },
+    {
+      "path": "pc-app/preview-v070.html",
+      "bytes": 7752,
+      "sha256": "b67108495f78aa30ae1c87cb6ddca32bf8f394782fb8057cc15ed0fc0c6a8aa9"
+    },
+    {
+      "path": "pc-app/preview-v071.html",
+      "bytes": 7794,
+      "sha256": "a3ca9c6e9cbe30dbcd8fe12b2eeb51e7fdf7e679e41f04317a3d11e71013edc0"
+    },
+    {
+      "path": "pc-app/preview-v072.html",
+      "bytes": 7794,
+      "sha256": "6007530a9d03637f2a2842a0b452499b4662b3411d11cb6831723525dafc7071"
+    },
+    {
+      "path": "pc-app/preview-v073.html",
+      "bytes": 7930,
+      "sha256": "847adc16efa0bbaac6ad6312688762952069bc8cf936aef588909c51d364d373"
+    },
+    {
+      "path": "pc-app/preview-v075.html",
+      "bytes": 7968,
+      "sha256": "7018260d3d58f836c6fd78274765ee8e218f7bf3b80dc63a907b1d532cb8fdd0"
+    },
+    {
+      "path": "pc-app/qa-actions-v007.js",
+      "bytes": 6807,
+      "sha256": "f9960d18e8ed2938076be9382422b47161d8919245d6ddf672984974190b9ed7"
+    },
+    {
+      "path": "pc-app/qa-actions-v008.js",
+      "bytes": 11444,
+      "sha256": "39fdc323ccb1d06ff7b8d9e499fa33ec3307c7975df9948f2547464348c4a957"
+    },
+    {
+      "path": "pc-app/qa-actions.js",
+      "bytes": 3961,
+      "sha256": "803eea37b5b5399ffab282cf691b425797617a7597c716b5d1fd7af107ec7975"
+    },
+    {
+      "path": "pc-app/qa-complete-v010.js",
+      "bytes": 6423,
+      "sha256": "fc795f6565cb537b26eaebce696105e1d449e975a5deaa26bbcb4cdc3a9d2c03"
+    },
+    {
+      "path": "pc-app/qa-faithful-v009.js",
+      "bytes": 5255,
+      "sha256": "3d42cf0b8adca3e17a3ef803474ad595343a3bec61fcda5a72e40cf40ab04d03"
+    },
+    {
+      "path": "pc-app/qa-stage1-v013.js",
+      "bytes": 11424,
+      "sha256": "d734ccf00d181aa8b5b59ee1d23c270923416c934be23f2b17bac5fafecfb417"
+    },
+    {
+      "path": "pc-app/refinements-v046.js",
+      "bytes": 21684,
+      "sha256": "95bc2f5574a6d411fd15781524f0d746d3c994a761504edbd8edb52ccf9ecb55"
+    },
+    {
+      "path": "pc-app/repairs-v065.js",
+      "bytes": 17657,
+      "sha256": "eb7a1e754e1480591a61c1c081a4e45fe9d19de080640d41d59ded2caf127be5"
+    },
+    {
+      "path": "pc-app/rig.js",
+      "bytes": 5937,
+      "sha256": "905aebbaf25f6dbe3d89f1e813ee6e71566bb0198f9ae03d7437f96158614d0c"
+    },
+    {
+      "path": "pc-app/runtime-assets.js",
+      "bytes": 2283,
+      "sha256": "caf1ecf1a080502173e66ed80e2055536190168ad1f9a3e62a89ad7d2f1887f9"
+    },
+    {
+      "path": "pc-app/runtime-fast-v046.js",
+      "bytes": 1416,
+      "sha256": "f81fa847f01f38bfa0c8b9f1f209a96bd2f07f1b1ce4d8b885e9c68cd5f2df42"
+    },
+    {
+      "path": "pc-app/scene-fixes-v061.js",
+      "bytes": 12571,
+      "sha256": "b7273429ba246988f960170dfd9697a20096a06e723b287b0d5cd1649ef97d3b"
+    },
+    {
+      "path": "pc-app/scene-integration-v062.js",
+      "bytes": 18964,
+      "sha256": "25219d2b121a3bfb3139cdfd999f63ce6828876f0cabbed54461c9ee5597285c"
+    },
+    {
+      "path": "pc-app/scene-materials-v040.js",
+      "bytes": 8462,
+      "sha256": "c278177a16875778dadd0315c0f13ea1b78c66ad03104dfb910b4791c58a69de"
+    },
+    {
+      "path": "pc-app/stage1-actors-v013.js",
+      "bytes": 942,
+      "sha256": "61fa4eb98dbc2ff05ba2a2a09c7c594a6455a5fdf6c16b0709d0e0e0ce11c208"
+    },
+    {
+      "path": "pc-app/stage1-continuity-v015.js",
+      "bytes": 14329,
+      "sha256": "669d0a49b6d1f2999e4e6cf36d0de21e6b919d3696bf91991487ec6473e5066a"
+    },
+    {
+      "path": "pc-app/stage1-materials-v013.js",
+      "bytes": 5570,
+      "sha256": "211b55f598b3cae5845a3a60ce4b7883b9f9c694acd60de2a7f1f42087ff0137"
+    },
+    {
+      "path": "pc-app/stage1-presentation-v014.js",
+      "bytes": 7522,
+      "sha256": "dbf8e86235c9b8f6714236b75ba5cd757f2735574136e77b2be568226f0a4447"
+    },
+    {
+      "path": "pc-app/stage1-surface-v016.js",
+      "bytes": 18746,
+      "sha256": "fcd3ae0afedc2daef846da801647780b070fda87c75241f77b10b3af9fd07735"
+    },
+    {
+      "path": "pc-app/startup-ui-v025.js",
+      "bytes": 925,
+      "sha256": "3950d95ef4a233cf70b667f8a3f6c99aa6e099670feac47240b54495970f3144"
+    },
+    {
+      "path": "pc-app/states-v066.js",
+      "bytes": 23481,
+      "sha256": "cd9d6f776a94efa695eebc306d5daa78769f2c4a90dfb702988f04d9e0cb533b"
+    },
+    {
+      "path": "pc-app/states-v067.js",
+      "bytes": 25830,
+      "sha256": "6129db0318a966223a86c03709c0016469ac3b8e9f6cf5a88600f2ba2bb2ea69"
+    },
+    {
+      "path": "pc-app/states-v068.js",
+      "bytes": 29277,
+      "sha256": "676f28cec75ad323cd7bf3d6cf195e5fc59666427336299f0c44fa6969467456"
+    },
+    {
+      "path": "pc-app/states-v070.js",
+      "bytes": 31746,
+      "sha256": "fe2093f518d80ae57c53a3580d00ed3a02eea426d371a12b1133fa7617adce19"
+    },
+    {
+      "path": "pc-app/states-v072.js",
+      "bytes": 31701,
+      "sha256": "70171041b61ae19e33d20611134392626d3d5a1778912fd54340ff77fff6c5eb"
+    },
+    {
+      "path": "pc-app/style.css",
+      "bytes": 4892,
+      "sha256": "9b5e9b72fe2762792811ea822cf5463b68a40629a7ed56fdd849012fa8de443a"
+    },
+    {
+      "path": "pc-app/surface-detail-v044.js",
+      "bytes": 15456,
+      "sha256": "0b32339e54aa2f1243bb1b161a07b9bd4ca176c83989b7ef0f2d39d3a02898ef"
+    },
+    {
+      "path": "pc-app/unified-preview-v038.js",
+      "bytes": 7123,
+      "sha256": "e52dfd232d23e210ca2ccc5c7394cc8e521d6670e7a3bc756a6d0ea4fd899379"
+    },
+    {
+      "path": "pc-app/viewport-v077.css",
+      "bytes": 2247,
+      "sha256": "bf09ccbe6f112f51caa49286a62e5fc51410ad21f7cb985b2504c9c9e1ff4a3e"
+    },
+    {
+      "path": "pc-app/visual-v075.js",
+      "bytes": 5625,
+      "sha256": "e56726767e840dd8d708b61d9d6c302c427064d4d07d95fea4510ddbce96eaa2"
+    },
+    {
+      "path": "pc-app/waterfall-v042.js",
+      "bytes": 5113,
+      "sha256": "5eef2e423c215df325e6316c49cd4765b3f661c3d80fd369711a3218c18ec8c7"
+    },
+    {
+      "path": "pc-app/world.js",
+      "bytes": 2704,
+      "sha256": "b146ba679c82c65d839b150435a8a6f1773ce5c2198949e10a9bff6fbcd9b4e8"
+    },
+    {
+      "path": "playtest/jp-core.js",
+      "bytes": 11388,
+      "sha256": "82ca39aa3f208ed43045f26f05906e0792a2cb4a273f3e90028abcde00ba5987"
+    },
+    {
+      "path": "playtest/vendor/jsnes.js",
+      "bytes": 447947,
+      "sha256": "10ff853951ca0f397ab6b385de51ce8383e87b7e9e1a616905c848225b2862e5"
+    },
+    {
+      "path": "playtest/vendor/LICENSE-jsnes",
+      "bytes": 10758,
+      "sha256": "530136cec696ac1fcdeb792a77472cb273f9f814ad0ed795dccdc95db7423e0a"
+    }
+  ]
+}

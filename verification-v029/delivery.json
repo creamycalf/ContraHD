@@ -1,0 +1,243 @@
+{
+  "passed": true,
+  "firstStageNewBackgroundIntegrated": true,
+  "otherStagesNewBackgroundIntegrated": false,
+  "physicalAndroidTested": false,
+  "fullPlaythrough": false,
+  "sameStateChecks": [
+    {
+      "stage": 1,
+      "changed": 333266,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 1,
+        "pixels": 25600,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 5,
+      "changed": 518626,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 5,
+        "pixels": 32552,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 6,
+      "changed": 774455,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 6,
+        "pixels": 48866,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 7,
+      "changed": 425436,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 7,
+        "pixels": 42168,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 8,
+      "changed": 671815,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 8,
+        "pixels": 48312,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 2,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 2,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 3,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 3,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": 4,
+      "changed": 0,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 4,
+        "pixels": 0
+      },
+      "webglError": 0
+    },
+    {
+      "stage": "1-boss",
+      "changed": 4334,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 1,
+        "pixels": 512,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    },
+    {
+      "stage": "5-pines",
+      "changed": 522843,
+      "unsafe": 0,
+      "unchanged": true,
+      "reversible": true,
+      "depth": {
+        "stage": 5,
+        "pixels": 32768,
+        "farRate": 0.18,
+        "middleRate": 0.42,
+        "foreground": "native contact + source material silhouettes"
+      },
+      "webglError": 0
+    }
+  ],
+  "startupTests": [
+    "pc-normal",
+    "pc-stage-one-missing",
+    "pc-depth-fail"
+  ],
+  "scroll": {
+    "presentationStateUnchanged": true,
+    "transitionPresentationUnchanged": true,
+    "firstStageRouteCompleted": true,
+    "finalNativeStage": 2,
+    "protectedPixelChanges": 0,
+    "missingBackground": 0,
+    "frames": 360,
+    "fps": 15,
+    "effects": true,
+    "route": "verification-v013/source/final-replay.json",
+    "inputFrames": 6035,
+    "oldSaveReplay": true,
+    "fullPlaythrough": false,
+    "segments": [
+      {
+        "name": "entry",
+        "label": "丛林河岸",
+        "start": 0,
+        "samples": 90,
+        "locations": [
+          0
+        ],
+        "initialLives": 3,
+        "firstOrigin": 0,
+        "lastOrigin": 272
+      },
+      {
+        "name": "bridge",
+        "label": "桥梁与河流",
+        "start": 520,
+        "samples": 90,
+        "locations": [
+          0
+        ],
+        "initialLives": 3,
+        "firstOrigin": 434,
+        "lastOrigin": 772
+      },
+      {
+        "name": "forest",
+        "label": "棕榈林与岩壁",
+        "start": 2600,
+        "samples": 90,
+        "locations": [
+          0
+        ],
+        "initialLives": 2,
+        "firstOrigin": 2253,
+        "lastOrigin": 2604
+      },
+      {
+        "name": "boss",
+        "label": "固定炮台与关底",
+        "start": 4380,
+        "samples": 90,
+        "locations": [
+          0
+        ],
+        "initialLives": 2,
+        "firstOrigin": 3072,
+        "lastOrigin": 3072
+      }
+    ],
+    "webglError": 0
+  },
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "fps": 15.0,
+    "frames": 360
+  },
+  "coreHashes": {
+    "playtest/jp-core.js": "403ed22b90670a30169224b4a8740f672feb730989f2df9e33588a6104133bac",
+    "playtest/vendor/jsnes.js": "46b499d199758c81a5b96c93f218d62f22d09e248affe9075e8b066c0082fb53"
+  },
+  "artifacts": [
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v029.zip",
+      "bytes": 380451300,
+      "sha256": "44e383839adc0fb8292c1756a753f9da955289bfceecd2393df66d63064927c9"
+    },
+    {
+      "path": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\v029-previews\\stage-1-playtest.mp4",
+      "bytes": 4876546,
+      "sha256": "fcc9eee28aaed363cc7ebf047aa306256b911dc141f328e4e84ab347432af210"
+    }
+  ]
+}

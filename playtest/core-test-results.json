@@ -1,0 +1,364 @@
+{
+  "adapter": "JSNES 2.1.0 + local VRC2b adapter",
+  "rom_sha1": "376836361f404c815d404e1d5903d5d11f4eff0e",
+  "boot_frames": 850,
+  "motion_frames": 161,
+  "ram_compared_bytes": 2048,
+  "boot_compare_interval": 50,
+  "motion_compare_interval": 1,
+  "ram_mismatch": null,
+  "restore_ok": true,
+  "actions": [
+    {
+      "action": "idle",
+      "x": 48,
+      "y": 100,
+      "state": 1,
+      "jump": 0,
+      "sequence": 0,
+      "aim": 2,
+      "player": {
+        "x": 42,
+        "y": 84,
+        "w": 23,
+        "h": 34,
+        "bottom": 118,
+        "centerX": 48,
+        "centerY": 100,
+        "parts": [
+          {
+            "y": 83,
+            "tile": 150,
+            "attr": 1,
+            "x": 49
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 46
+          },
+          {
+            "y": 83,
+            "tile": 148,
+            "attr": 1,
+            "x": 41
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 47
+          },
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 39
+          },
+          {
+            "y": 83,
+            "tile": 152,
+            "attr": 1,
+            "x": 57
+          }
+        ]
+      }
+    },
+    {
+      "action": "run",
+      "x": 78,
+      "y": 100,
+      "state": 1,
+      "jump": 0,
+      "sequence": 3,
+      "aim": 2,
+      "player": {
+        "x": 69,
+        "y": 84,
+        "w": 18,
+        "h": 34,
+        "bottom": 118,
+        "centerX": 78,
+        "centerY": 100,
+        "parts": [
+          {
+            "y": 83,
+            "tile": 50,
+            "attr": 1,
+            "x": 79
+          },
+          {
+            "y": 83,
+            "tile": 48,
+            "attr": 1,
+            "x": 71
+          },
+          {
+            "y": 115,
+            "tile": 64,
+            "attr": 0,
+            "x": 69
+          },
+          {
+            "y": 99,
+            "tile": 54,
+            "attr": 0,
+            "x": 77
+          },
+          {
+            "y": 99,
+            "tile": 52,
+            "attr": 0,
+            "x": 69
+          }
+        ]
+      }
+    },
+    {
+      "action": "fire",
+      "x": 78,
+      "y": 100,
+      "state": 1,
+      "jump": 0,
+      "sequence": 0,
+      "aim": 2,
+      "player": {
+        "x": 72,
+        "y": 84,
+        "w": 23,
+        "h": 34,
+        "bottom": 118,
+        "centerX": 78,
+        "centerY": 100,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 69
+          },
+          {
+            "y": 83,
+            "tile": 152,
+            "attr": 1,
+            "x": 87
+          },
+          {
+            "y": 83,
+            "tile": 150,
+            "attr": 1,
+            "x": 79
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 76
+          },
+          {
+            "y": 83,
+            "tile": 148,
+            "attr": 1,
+            "x": 71
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 77
+          }
+        ]
+      }
+    },
+    {
+      "action": "up",
+      "x": 78,
+      "y": 100,
+      "state": 1,
+      "jump": 0,
+      "sequence": 1,
+      "aim": 0,
+      "player": {
+        "x": 73,
+        "y": 83,
+        "w": 14,
+        "h": 35,
+        "bottom": 118,
+        "centerX": 78,
+        "centerY": 100,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 69
+          },
+          {
+            "y": 83,
+            "tile": 132,
+            "attr": 1,
+            "x": 79
+          },
+          {
+            "y": 83,
+            "tile": 128,
+            "attr": 1,
+            "x": 71
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 76
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 77
+          }
+        ]
+      }
+    },
+    {
+      "action": "prone",
+      "x": 78,
+      "y": 100,
+      "state": 1,
+      "jump": 0,
+      "sequence": 2,
+      "aim": 4,
+      "player": {
+        "x": 62,
+        "y": 101,
+        "w": 32,
+        "h": 16,
+        "bottom": 117,
+        "centerX": 78,
+        "centerY": 100,
+        "parts": [
+          {
+            "y": 101,
+            "tile": 160,
+            "attr": 1,
+            "x": 78
+          },
+          {
+            "y": 101,
+            "tile": 158,
+            "attr": 0,
+            "x": 70
+          },
+          {
+            "y": 101,
+            "tile": 156,
+            "attr": 0,
+            "x": 62
+          },
+          {
+            "y": 101,
+            "tile": 162,
+            "attr": 1,
+            "x": 86
+          }
+        ]
+      }
+    },
+    {
+      "action": "jump",
+      "x": 78,
+      "y": 52,
+      "state": 1,
+      "jump": 17,
+      "sequence": 3,
+      "aim": 2,
+      "player": {
+        "x": 69,
+        "y": 47,
+        "w": 19,
+        "h": 16,
+        "bottom": 63,
+        "centerX": 78,
+        "centerY": 52,
+        "parts": [
+          {
+            "y": 47,
+            "tile": 80,
+            "attr": 193,
+            "x": 64
+          },
+          {
+            "y": 47,
+            "tile": 78,
+            "attr": 193,
+            "x": 72
+          },
+          {
+            "y": 47,
+            "tile": 76,
+            "attr": 192,
+            "x": 80
+          }
+        ]
+      }
+    },
+    {
+      "action": "land",
+      "x": 78,
+      "y": 100,
+      "state": 1,
+      "jump": 0,
+      "sequence": 0,
+      "aim": 2,
+      "player": {
+        "x": 72,
+        "y": 84,
+        "w": 23,
+        "h": 34,
+        "bottom": 118,
+        "centerX": 78,
+        "centerY": 100,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 69
+          },
+          {
+            "y": 83,
+            "tile": 152,
+            "attr": 1,
+            "x": 87
+          },
+          {
+            "y": 83,
+            "tile": 150,
+            "attr": 1,
+            "x": 79
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 76
+          },
+          {
+            "y": 83,
+            "tile": 148,
+            "attr": 1,
+            "x": 71
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 77
+          }
+        ]
+      }
+    }
+  ],
+  "limitation": "Local render-filter parity check against the same JSNES core, not independent emulator parity or a full-level clear."
+}

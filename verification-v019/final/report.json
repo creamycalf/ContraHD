@@ -1,0 +1,158 @@
+[
+  {
+    "f": 180,
+    "stats": {
+      "stage": 7,
+      "boss": false,
+      "origin": {
+        "x": 72,
+        "y": 0
+      },
+      "masterPixels": 57344,
+      "dynamicPixels": 4096,
+      "dirtyBlocks": 0,
+      "sourceMatches": 896,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "hangar": {
+      "livePartPixels": 2304,
+      "liveCells": 36,
+      "missingCells": 0,
+      "sourceFrame": 201
+    },
+    "glError": 0,
+    "coreUnchanged": true,
+    "missing": []
+  },
+  {
+    "f": 240,
+    "stats": {
+      "stage": 7,
+      "boss": false,
+      "origin": {
+        "x": 131,
+        "y": 0
+      },
+      "masterPixels": 55296,
+      "dynamicPixels": 6144,
+      "dirtyBlocks": 2,
+      "sourceMatches": 916,
+      "sourceSamples": 924,
+      "views": []
+    },
+    "hangar": {
+      "livePartPixels": 4520,
+      "liveCells": 75,
+      "missingCells": 0,
+      "sourceFrame": 5
+    },
+    "glError": 0,
+    "coreUnchanged": true,
+    "missing": []
+  },
+  {
+    "f": 307,
+    "stats": {
+      "stage": 7,
+      "boss": false,
+      "origin": {
+        "x": 197,
+        "y": 0
+      },
+      "masterPixels": 53248,
+      "dynamicPixels": 8192,
+      "dirtyBlocks": 4,
+      "sourceMatches": 904,
+      "sourceSamples": 924,
+      "views": []
+    },
+    "hangar": {
+      "livePartPixels": 8824,
+      "liveCells": 140,
+      "missingCells": 0,
+      "sourceFrame": 72
+    },
+    "glError": 0,
+    "coreUnchanged": true,
+    "missing": []
+  },
+  {
+    "f": 750,
+    "stats": {
+      "stage": 7,
+      "boss": false,
+      "origin": {
+        "x": 316,
+        "y": 0
+      },
+      "masterPixels": 53248,
+      "dynamicPixels": 8192,
+      "dirtyBlocks": 4,
+      "sourceMatches": 912,
+      "sourceSamples": 924,
+      "views": []
+    },
+    "hangar": {
+      "livePartPixels": 7584,
+      "liveCells": 121,
+      "missingCells": 0,
+      "sourceFrame": 3
+    },
+    "glError": 0,
+    "coreUnchanged": true,
+    "missing": []
+  },
+  {
+    "f": 990,
+    "stats": {
+      "stage": 7,
+      "boss": false,
+      "origin": {
+        "x": 442,
+        "y": 0
+      },
+      "masterPixels": 57344,
+      "dynamicPixels": 4096,
+      "dirtyBlocks": 0,
+      "sourceMatches": 924,
+      "sourceSamples": 924,
+      "views": []
+    },
+    "hangar": {
+      "livePartPixels": 4336,
+      "liveCells": 72,
+      "missingCells": 0,
+      "sourceFrame": 243
+    },
+    "glError": 0,
+    "coreUnchanged": true,
+    "missing": []
+  },
+  {
+    "f": 1110,
+    "stats": {
+      "stage": 7,
+      "boss": false,
+      "origin": {
+        "x": 560,
+        "y": 0
+      },
+      "masterPixels": 55296,
+      "dynamicPixels": 6144,
+      "dirtyBlocks": 2,
+      "sourceMatches": 884,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "hangar": {
+      "livePartPixels": 5248,
+      "liveCells": 82,
+      "missingCells": 0,
+      "sourceFrame": 107
+    },
+    "glError": 0,
+    "coreUnchanged": true,
+    "missing": []
+  }
+]

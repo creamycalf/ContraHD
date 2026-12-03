@@ -1,0 +1,378 @@
+{
+  "kind": "complete-JP-map-vs-live-ROM-background",
+  "frames": 6035,
+  "samples": 146048,
+  "matched": 138424,
+  "mismatch": 7624,
+  "byScreen": {
+    "0": {
+      "samples": 6860,
+      "matched": 6860
+    },
+    "1": {
+      "samples": 7700,
+      "matched": 7688
+    },
+    "2": {
+      "samples": 7924,
+      "matched": 7924
+    },
+    "3": {
+      "samples": 7924,
+      "matched": 7799
+    },
+    "4": {
+      "samples": 7672,
+      "matched": 7545
+    },
+    "5": {
+      "samples": 8372,
+      "matched": 8168
+    },
+    "6": {
+      "samples": 8148,
+      "matched": 7719
+    },
+    "7": {
+      "samples": 13132,
+      "matched": 12590
+    },
+    "8": {
+      "samples": 8148,
+      "matched": 7589
+    },
+    "9": {
+      "samples": 7728,
+      "matched": 7413
+    },
+    "10": {
+      "samples": 24668,
+      "matched": 22515
+    },
+    "11": {
+      "samples": 16772,
+      "matched": 15213
+    },
+    "12": {
+      "samples": 21000,
+      "matched": 19401
+    }
+  },
+  "examples": [
+    {
+      "f": 240,
+      "screen": 1,
+      "x": 184,
+      "y": 152,
+      "wx": 341,
+      "actual": 1,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 240,
+      "screen": 1,
+      "x": 176,
+      "y": 160,
+      "wx": 333,
+      "actual": 1,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 240,
+      "screen": 1,
+      "x": 184,
+      "y": 160,
+      "wx": 341,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 270,
+      "screen": 1,
+      "x": 144,
+      "y": 152,
+      "wx": 331,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 270,
+      "screen": 1,
+      "x": 144,
+      "y": 160,
+      "wx": 331,
+      "actual": 1,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 270,
+      "screen": 1,
+      "x": 152,
+      "y": 160,
+      "wx": 339,
+      "actual": 1,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 300,
+      "screen": 1,
+      "x": 120,
+      "y": 152,
+      "wx": 336,
+      "actual": 3,
+      "expected": 0,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 300,
+      "screen": 1,
+      "x": 120,
+      "y": 160,
+      "wx": 336,
+      "actual": 1,
+      "expected": 0,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 390,
+      "screen": 1,
+      "x": 24,
+      "y": 152,
+      "wx": 329,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 390,
+      "screen": 1,
+      "x": 32,
+      "y": 152,
+      "wx": 337,
+      "actual": 3,
+      "expected": 2,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 390,
+      "screen": 1,
+      "x": 24,
+      "y": 160,
+      "wx": 329,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 390,
+      "screen": 1,
+      "x": 32,
+      "y": 160,
+      "wx": 337,
+      "actual": 1,
+      "expected": 2,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 750,
+      "screen": 3,
+      "x": 112,
+      "y": 120,
+      "wx": 774,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 750,
+      "screen": 3,
+      "x": 120,
+      "y": 120,
+      "wx": 782,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 750,
+      "screen": 3,
+      "x": 128,
+      "y": 120,
+      "wx": 790,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 750,
+      "screen": 3,
+      "x": 128,
+      "y": 128,
+      "wx": 790,
+      "actual": 0,
+      "expected": 2,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 750,
+      "screen": 3,
+      "x": 112,
+      "y": 136,
+      "wx": 774,
+      "actual": 2,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 750,
+      "screen": 3,
+      "x": 128,
+      "y": 136,
+      "wx": 790,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 780,
+      "screen": 3,
+      "x": 96,
+      "y": 120,
+      "wx": 772,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    },
+    {
+      "f": 780,
+      "screen": 3,
+      "x": 104,
+      "y": 120,
+      "wx": 780,
+      "actual": 0,
+      "expected": 3,
+      "attr": 8,
+      "pal": 8
+    }
+  ],
+  "layoutMatched": 144968,
+  "layoutDifferences": {
+    "1/3b": 16,
+    "3/3": 84,
+    "3/29": 136,
+    "3/37": 56,
+    "4/3": 76,
+    "4/29": 108,
+    "4/3e": 30,
+    "4/37": 48,
+    "6/3b": 16,
+    "6/3e": 36,
+    "7/3e": 66,
+    "8/51": 96,
+    "8/52": 64,
+    "8/3b": 12,
+    "10/52": 64,
+    "11/3e": 30,
+    "12/3e": 132,
+    "12/61": 6,
+    "12/64": 4
+  },
+  "sourceMode": "recorded-buttons-only",
+  "decodedScreens": {
+    "0": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "1": {
+      "kind": "untouched-initial-preloaded-native-layout",
+      "count": 56,
+      "matches": true
+    },
+    "2": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "3": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "4": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "5": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "6": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "7": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "8": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "9": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "10": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "11": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    },
+    "12": {
+      "kind": "observed-native-ROM-RLE-writes",
+      "count": 56,
+      "matches": true
+    }
+  },
+  "ratio": 0.9477979842243646,
+  "layoutRatio": 0.9926051709027169,
+  "stage1Clear": true,
+  "passed": true,
+  "notes": "Exact layout validation uses the original CPU RLE writes, 13 x 56 block IDs. Live pixel differences include native animated CHR, bridge destruction, opened wall guns and fortress destruction; they are reported, not hidden or asserted identical."
+}

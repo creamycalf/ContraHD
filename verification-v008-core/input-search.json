@@ -1,0 +1,530 @@
+[
+  {
+    "seed": "run",
+    "mode": 0,
+    "events": [
+      {
+        "frame": 106,
+        "water": 147,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 0
+  },
+  {
+    "seed": "run",
+    "mode": 1,
+    "events": [],
+    "maxScroll": 331
+  },
+  {
+    "seed": "run",
+    "mode": 2,
+    "events": [],
+    "maxScroll": 1052
+  },
+  {
+    "seed": "run",
+    "mode": 3,
+    "events": [
+      {
+        "frame": 1079,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 676
+  },
+  {
+    "seed": "run",
+    "mode": 4,
+    "events": [
+      {
+        "frame": 106,
+        "water": 147,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 0
+  },
+  {
+    "seed": "run",
+    "mode": 5,
+    "events": [],
+    "maxScroll": 331
+  },
+  {
+    "seed": "run",
+    "mode": 6,
+    "events": [],
+    "maxScroll": 1052
+  },
+  {
+    "seed": "run",
+    "mode": 7,
+    "events": [
+      {
+        "frame": 1079,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 676
+  },
+  {
+    "seed": "combat",
+    "mode": 0,
+    "events": [],
+    "maxScroll": 0
+  },
+  {
+    "seed": "combat",
+    "mode": 1,
+    "events": [
+      {
+        "frame": 848,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 731
+  },
+  {
+    "seed": "combat",
+    "mode": 2,
+    "events": [
+      {
+        "frame": 678,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 904
+  },
+  {
+    "seed": "combat",
+    "mode": 3,
+    "events": [
+      {
+        "frame": 679,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 907
+  },
+  {
+    "seed": "combat",
+    "mode": 4,
+    "events": [],
+    "maxScroll": 0
+  },
+  {
+    "seed": "combat",
+    "mode": 5,
+    "events": [
+      {
+        "frame": 848,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 731
+  },
+  {
+    "seed": "combat",
+    "mode": 6,
+    "events": [
+      {
+        "frame": 678,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 904
+  },
+  {
+    "seed": "combat",
+    "mode": 7,
+    "events": [
+      {
+        "frame": 679,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      }
+    ],
+    "maxScroll": 907
+  },
+  {
+    "seed": "turret",
+    "mode": 0,
+    "events": [
+      {
+        "frame": 225,
+        "water": 0,
+        "state": 2,
+        "y": 212
+      }
+    ],
+    "maxScroll": 0
+  },
+  {
+    "seed": "turret",
+    "mode": 1,
+    "events": [
+      {
+        "frame": 233,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 246,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      },
+      {
+        "frame": 342,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 582,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 595,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 765
+  },
+  {
+    "seed": "turret",
+    "mode": 2,
+    "events": [
+      {
+        "frame": 233,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 246,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      },
+      {
+        "frame": 430,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 566,
+        "water": 0,
+        "state": 2,
+        "y": 212
+      }
+    ],
+    "maxScroll": 533
+  },
+  {
+    "seed": "turret",
+    "mode": 3,
+    "events": [
+      {
+        "frame": 233,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 246,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 765
+  },
+  {
+    "seed": "turret",
+    "mode": 4,
+    "events": [
+      {
+        "frame": 225,
+        "water": 0,
+        "state": 2,
+        "y": 212
+      }
+    ],
+    "maxScroll": 0
+  },
+  {
+    "seed": "turret",
+    "mode": 5,
+    "events": [
+      {
+        "frame": 233,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 246,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      },
+      {
+        "frame": 342,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 582,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 595,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 765
+  },
+  {
+    "seed": "turret",
+    "mode": 6,
+    "events": [
+      {
+        "frame": 233,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 246,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      },
+      {
+        "frame": 430,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 566,
+        "water": 0,
+        "state": 2,
+        "y": 212
+      }
+    ],
+    "maxScroll": 533
+  },
+  {
+    "seed": "turret",
+    "mode": 7,
+    "events": [
+      {
+        "frame": 233,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 246,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 765
+  },
+  {
+    "seed": "water",
+    "mode": 0,
+    "events": [],
+    "maxScroll": 0
+  },
+  {
+    "seed": "water",
+    "mode": 1,
+    "events": [
+      {
+        "frame": 570,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 583,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      },
+      {
+        "frame": 679,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 919,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 932,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 1055
+  },
+  {
+    "seed": "water",
+    "mode": 2,
+    "events": [
+      {
+        "frame": 570,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 583,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 619
+  },
+  {
+    "seed": "water",
+    "mode": 3,
+    "events": [
+      {
+        "frame": 570,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 583,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 619
+  },
+  {
+    "seed": "water",
+    "mode": 4,
+    "events": [],
+    "maxScroll": 0
+  },
+  {
+    "seed": "water",
+    "mode": 5,
+    "events": [
+      {
+        "frame": 570,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 583,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      },
+      {
+        "frame": 679,
+        "water": 145,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 919,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 932,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 1055
+  },
+  {
+    "seed": "water",
+    "mode": 6,
+    "events": [
+      {
+        "frame": 570,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 583,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 619
+  },
+  {
+    "seed": "water",
+    "mode": 7,
+    "events": [
+      {
+        "frame": 570,
+        "water": 157,
+        "state": 1,
+        "y": 212
+      },
+      {
+        "frame": 583,
+        "water": 0,
+        "state": 1,
+        "y": 196
+      }
+    ],
+    "maxScroll": 619
+  }
+]

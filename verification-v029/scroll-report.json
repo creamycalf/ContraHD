@@ -1,0 +1,66 @@
+{
+  "presentationStateUnchanged": true,
+  "transitionPresentationUnchanged": true,
+  "firstStageRouteCompleted": true,
+  "finalNativeStage": 2,
+  "protectedPixelChanges": 0,
+  "missingBackground": 0,
+  "frames": 360,
+  "fps": 15,
+  "effects": true,
+  "route": "verification-v013/source/final-replay.json",
+  "inputFrames": 6035,
+  "oldSaveReplay": true,
+  "fullPlaythrough": false,
+  "segments": [
+    {
+      "name": "entry",
+      "label": "丛林河岸",
+      "start": 0,
+      "samples": 90,
+      "locations": [
+        0
+      ],
+      "initialLives": 3,
+      "firstOrigin": 0,
+      "lastOrigin": 272
+    },
+    {
+      "name": "bridge",
+      "label": "桥梁与河流",
+      "start": 520,
+      "samples": 90,
+      "locations": [
+        0
+      ],
+      "initialLives": 3,
+      "firstOrigin": 434,
+      "lastOrigin": 772
+    },
+    {
+      "name": "forest",
+      "label": "棕榈林与岩壁",
+      "start": 2600,
+      "samples": 90,
+      "locations": [
+        0
+      ],
+      "initialLives": 2,
+      "firstOrigin": 2253,
+      "lastOrigin": 2604
+    },
+    {
+      "name": "boss",
+      "label": "固定炮台与关底",
+      "start": 4380,
+      "samples": 90,
+      "locations": [
+        0
+      ],
+      "initialLives": 2,
+      "firstOrigin": 3072,
+      "lastOrigin": 3072
+    }
+  ],
+  "webglError": 0
+}

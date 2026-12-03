@@ -1,0 +1,53 @@
+{
+  "version": "v045",
+  "passed": true,
+  "windowsPC": true,
+  "android": false,
+  "physicalAndroidTested": false,
+  "fullCampaignClear": false,
+  "userAccepted": false,
+  "visualReview": "known seams remain; developer playtest",
+  "nativeComparisonFrames": 24263,
+  "pairedCheckpoints": 268,
+  "introFrames": 7600,
+  "coreVariants": [
+    {
+      "palette": 0,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 4,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 8,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 12,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    }
+  ],
+  "guardianEntrance": {
+    "fixture": true,
+    "arcs": 3,
+    "sourceReadonly": true
+  },
+  "reports": {
+    "checks": true,
+    "features": true,
+    "targets": true,
+    "ui": true,
+    "fallback": true,
+    "package-ui": true
+  },
+  "executablePassed": true
+}

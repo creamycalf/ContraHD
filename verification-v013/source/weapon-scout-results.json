@@ -1,0 +1,86 @@
+[
+  {
+    "mode": 0,
+    "weapon": 0,
+    "targetSeen": 112,
+    "events": 5
+  },
+  {
+    "mode": 1,
+    "weapon": 0,
+    "targetSeen": 44,
+    "events": 4
+  },
+  {
+    "mode": 2,
+    "weapon": 0,
+    "targetSeen": 107,
+    "events": 5
+  },
+  {
+    "mode": 3,
+    "weapon": 0,
+    "targetSeen": 40,
+    "events": 4
+  },
+  {
+    "mode": 4,
+    "weapon": 0,
+    "targetSeen": 103,
+    "events": 5
+  },
+  {
+    "mode": 5,
+    "weapon": 0,
+    "targetSeen": 122,
+    "events": 5
+  },
+  {
+    "mode": 6,
+    "weapon": 0,
+    "targetSeen": 111,
+    "events": 5
+  },
+  {
+    "mode": 7,
+    "weapon": 0,
+    "targetSeen": 71,
+    "events": 3
+  },
+  {
+    "mode": 8,
+    "weapon": 0,
+    "targetSeen": 77,
+    "events": 12
+  },
+  {
+    "mode": 9,
+    "weapon": 0,
+    "targetSeen": 63,
+    "events": 10
+  },
+  {
+    "mode": 10,
+    "weapon": 0,
+    "targetSeen": 0,
+    "events": 8
+  },
+  {
+    "mode": 11,
+    "weapon": 0,
+    "targetSeen": 36,
+    "events": 10
+  },
+  {
+    "mode": 12,
+    "weapon": 0,
+    "targetSeen": 39,
+    "events": 10
+  },
+  {
+    "mode": 13,
+    "weapon": 0,
+    "targetSeen": 0,
+    "events": 8
+  }
+]

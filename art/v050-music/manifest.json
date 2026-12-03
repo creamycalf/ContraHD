@@ -1,0 +1,414 @@
+{
+  "version": 3,
+  "style": "guitar/bass/drums rock; sampled overdrive lead, restrained second guitar, double muted rhythm guitars, pick bass and Power drum kit; no orchestral/synth pad layers",
+  "source": "Japan original ROM APU event transcription in an isolated frozen-gameplay music fixture; not an AI-generated generic melody",
+  "sampleLibrary": {
+    "name": "GeneralUser GS 2.0.3",
+    "author": "S. Christian Collins",
+    "source": "https://github.com/mrbumpy409/GeneralUser-GS",
+    "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe"
+  },
+  "tracks": [
+    {
+      "stage": 1,
+      "file": "stage-1-guitar-rock.ogg",
+      "musicCodes": [
+        70,
+        70,
+        70,
+        70
+      ],
+      "sampleRate": 44100,
+      "duration": 54.583333333333336,
+      "loopStart": 4.983333333333333,
+      "loopEnd": 54.583333333333336,
+      "loopMatch": 0.9760928961748634,
+      "loopExact": false,
+      "cycleFrames": 2976,
+      "events": 2870,
+      "sourceSHA256": "c128b9ae936a17eec96804cb6affd8adabd271747c3fca86c7fb44cf4ce3eee4",
+      "sha256": "1ccc2b5757877f2a5de95745492363e2da9273c11bd0341bbad43a18a792adf7",
+      "bytes": 1038192,
+      "peakBeforeMaster": 2.0243864815655397,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        288,
+        252,
+        376
+      ],
+      "stemsRMS": {
+        "lead": 0.10558494872462741,
+        "harmony": 0.037,
+        "bass": 0.11200000000000002,
+        "rhythm": 0.06881439685821533,
+        "drums": 0.11499999463558197
+      }
+    },
+    {
+      "stage": 2,
+      "file": "stage-2-guitar-rock.ogg",
+      "musicCodes": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "sampleRate": 44100,
+      "duration": 49.2,
+      "loopStart": 4.4,
+      "loopEnd": 49.2,
+      "loopMatch": 1.0,
+      "loopExact": true,
+      "cycleFrames": 2688,
+      "events": 2319,
+      "sourceSHA256": "17d6e2da70e1b02340fdae1ff48c6d7ba530652f316a874480307391d78c934f",
+      "sha256": "1101f62dfd514ba991719dd1d5e63c8b0e8d71fd5e249c92feab7f4979959bf5",
+      "bytes": 939879,
+      "peakBeforeMaster": 1.839687080404074,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 605,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        260,
+        256,
+        200
+      ],
+      "stemsRMS": {
+        "lead": 0.10602408743684678,
+        "harmony": 0.037,
+        "bass": 0.112,
+        "rhythm": 0.07198154926300049,
+        "drums": 0.11500000208616257
+      }
+    },
+    {
+      "stage": 3,
+      "file": "stage-3-guitar-rock.ogg",
+      "musicCodes": [
+        74,
+        74,
+        74,
+        74
+      ],
+      "sampleRate": 44100,
+      "duration": 41.083333333333336,
+      "loopStart": 9.083333333333334,
+      "loopEnd": 41.083333333333336,
+      "loopMatch": 0.9003968253968254,
+      "loopExact": false,
+      "cycleFrames": 1920,
+      "events": 3573,
+      "sourceSHA256": "81a77c740d02204377857e64a60e2070719bcd449952569c741a5268a462605b",
+      "sha256": "adabd94cc7186ec39e763a410b84f29ab6ca0dee0f1fdd531c985c663efc3ef7",
+      "bytes": 781695,
+      "peakBeforeMaster": 1.8050567513720028,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 603,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        227,
+        285,
+        287
+      ],
+      "stemsRMS": {
+        "lead": 0.10556619465159478,
+        "harmony": 0.037,
+        "bass": 0.11200000000000002,
+        "rhythm": 0.069244883954525,
+        "drums": 0.11500000208616257
+      }
+    },
+    {
+      "stage": 4,
+      "file": "stage-4-guitar-rock.ogg",
+      "musicCodes": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "sampleRate": 44100,
+      "duration": 49.2,
+      "loopStart": 4.4,
+      "loopEnd": 49.2,
+      "loopMatch": 1.0,
+      "loopExact": true,
+      "cycleFrames": 2688,
+      "events": 2319,
+      "sourceSHA256": "6c995d325da2729df8656f6e071f07ba7c4259f5c6d8babd18f2ca886c7fd557",
+      "sha256": "ecb1c51a22633965c0cfc57c04732beff00d1462bb7f9d9e8cc545156be22fd2",
+      "bytes": 940151,
+      "peakBeforeMaster": 1.8399742166618678,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 605,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        260,
+        256,
+        200
+      ],
+      "stemsRMS": {
+        "lead": 0.10602408743684678,
+        "harmony": 0.037,
+        "bass": 0.112,
+        "rhythm": 0.07198154926300049,
+        "drums": 0.11500000208616257
+      }
+    },
+    {
+      "stage": 5,
+      "file": "stage-5-guitar-rock.ogg",
+      "musicCodes": [
+        78,
+        78,
+        78,
+        78
+      ],
+      "sampleRate": 44100,
+      "duration": 36.083333333333336,
+      "loopStart": 4.083333333333333,
+      "loopEnd": 36.083333333333336,
+      "loopMatch": 1.0,
+      "loopExact": true,
+      "cycleFrames": 1920,
+      "events": 2861,
+      "sourceSHA256": "5987148034c90abc3d0730f2f24bffd8de6590f40184efe613065b981f142f15",
+      "sha256": "cf19f0ffbfa40486b9dd0a8eee9dd87794657bbebc98922f05c91830c24eb384",
+      "bytes": 695351,
+      "peakBeforeMaster": 2.081159670146575,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        190,
+        158,
+        181
+      ],
+      "stemsRMS": {
+        "lead": 0.10532365230482714,
+        "harmony": 0.037,
+        "bass": 0.112,
+        "rhythm": 0.07336568087339401,
+        "drums": 0.11500000953674316
+      }
+    },
+    {
+      "stage": 6,
+      "file": "stage-6-guitar-rock.ogg",
+      "musicCodes": [
+        82,
+        82,
+        82,
+        82
+      ],
+      "sampleRate": 44100,
+      "duration": 25.783333333333335,
+      "loopStart": 4.183333333333334,
+      "loopEnd": 25.783333333333335,
+      "loopMatch": 0.9910941475826972,
+      "loopExact": false,
+      "cycleFrames": 1296,
+      "events": 2674,
+      "sourceSHA256": "49b303fd93bd59b2afe537551529ba19ca6857d913c8c4d263872ec419dceb5c",
+      "sha256": "cab8958a5318bb18b99b6aa9b37a7636f305b79ef36c3b448b30d12bef327364",
+      "bytes": 487503,
+      "peakBeforeMaster": 1.6638264444616937,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        144,
+        143,
+        136
+      ],
+      "stemsRMS": {
+        "lead": 0.10552769606455888,
+        "harmony": 0.03699999999999999,
+        "bass": 0.112,
+        "rhythm": 0.07110661268234253,
+        "drums": 0.11499999463558197
+      }
+    },
+    {
+      "stage": 7,
+      "file": "stage-7-guitar-rock.ogg",
+      "musicCodes": [
+        70,
+        70,
+        70,
+        70
+      ],
+      "sampleRate": 44100,
+      "duration": 54.583333333333336,
+      "loopStart": 4.983333333333333,
+      "loopEnd": 54.583333333333336,
+      "loopMatch": 0.9760928961748634,
+      "loopExact": false,
+      "cycleFrames": 2976,
+      "events": 2870,
+      "sourceSHA256": "2c3a625dba5e0935a14e55f6d474cd8689e95843956f19334c1f938871176255",
+      "sha256": "24eeb1d66be63aad0f01cdb441811c10389b1a861a1a506770af5665f2c2fc1a",
+      "bytes": 1037904,
+      "peakBeforeMaster": 2.024380878728931,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        288,
+        252,
+        376
+      ],
+      "stemsRMS": {
+        "lead": 0.10558494872462741,
+        "harmony": 0.037,
+        "bass": 0.11200000000000002,
+        "rhythm": 0.06881439685821533,
+        "drums": 0.11500000953674316
+      }
+    },
+    {
+      "stage": 8,
+      "file": "stage-8-guitar-rock.ogg",
+      "musicCodes": [
+        86,
+        86,
+        86,
+        86
+      ],
+      "sampleRate": 44100,
+      "duration": 33.483333333333334,
+      "loopStart": 10.383333333333333,
+      "loopEnd": 33.483333333333334,
+      "loopMatch": 0.8962017026850033,
+      "loopExact": false,
+      "cycleFrames": 1386,
+      "events": 3658,
+      "sourceSHA256": "540552d33c776075e6fa690a1508d0ac23de9a79fb1a97ae3e1e3ad49de42d54",
+      "sha256": "6f2469578ce696dcddf0f49b074f396f881f9279871c1f9bd65a25180c74a6d4",
+      "bytes": 637794,
+      "peakBeforeMaster": 1.9237211204392286,
+      "subdivisionFrames": 7,
+      "quarterFrames": 28,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        148,
+        152,
+        163
+      ],
+      "stemsRMS": {
+        "lead": 0.10567357323256794,
+        "harmony": 0.037,
+        "bass": 0.112,
+        "rhythm": 0.06598689407110214,
+        "drums": 0.11499999463558197
+      }
+    }
+  ],
+  "listeningStatus": "v049 was rejected by user; v050 is a new sample-based rock arrangement awaiting listening review"
+}

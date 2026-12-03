@@ -1,0 +1,203 @@
+{
+  "generator": "built-in image_gen",
+  "autodoubao": "MCP unavailable: connection refused; approved fallback retained",
+  "originals": [
+    {
+      "name": "stage-1-master",
+      "stage": 1,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-d2e5c6e4-9a1e-4939-a320-314d77ca7816.png",
+      "asset": "stage-1-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "73722ae802d3a9faf3f0b1121f028cf86bf6ad1dfd4b3d809cc5d03a07d5ce46",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-1-master-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-2-master",
+      "stage": 2,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-2f96d3bb-98a7-4312-98b0-b0d12b296642.png",
+      "asset": "stage-2-master.png",
+      "dimensions": [
+        1586,
+        992
+      ],
+      "sha256": "5dcce712d37329b5409a3d884ed8fc683e115618d8dc27737f8ac25c48b883a4",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-2-master-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-3-master",
+      "stage": 3,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-6aed1b49-4f49-4947-bbf9-43a1a61ca97e.png",
+      "asset": "stage-3-master.png",
+      "dimensions": [
+        1160,
+        1355
+      ],
+      "sha256": "6a8fc387876d6a4ebcea34e617906bbfb966625034d974888379d6897ac622be",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-3-master-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-4-master",
+      "stage": 4,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c7d93f29-4004-4446-8aeb-1fb0f373ef8a.png",
+      "asset": "stage-4-master.png",
+      "dimensions": [
+        1586,
+        992
+      ],
+      "sha256": "752ed6d0afd01b19e274882cf3f91c7a9ef263d9a46f6dfd947f704a0ed1191e",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-4-master-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-5-master",
+      "stage": 5,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-86aa7e23-2d82-43e2-b0db-202b4e0218e0.png",
+      "asset": "stage-5-master.png",
+      "dimensions": [
+        1058,
+        1487
+      ],
+      "sha256": "93a0cc4099b61411c8c4c0eb3ce76605126fdd6bfbff9349d6bdfe18592260a3",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-5-correction-prompt.txt",
+      "review": "invented moon and mountains removed; foreground registration pending",
+      "first_pass": {
+        "name": "stage-5-master",
+        "stage": 5,
+        "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-32b02471-18d9-43e8-a5a1-95d84e7e3614.png",
+        "asset": "stage-5-master.png",
+        "dimensions": [
+          1058,
+          1487
+        ],
+        "sha256": "1fcdbbe62f1cafed46f13ed112f8fe789e91f4e727557e3ac7de33b7e78b13ae",
+        "original_byte_identical": true,
+        "mode": "RGB",
+        "prompt": "stage-5-master-prompt.txt",
+        "review": "complete composition received; coordinate alignment pending"
+      }
+    },
+    {
+      "name": "stage-6-master",
+      "stage": 6,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-20ea6559-1524-4f89-8dab-32a9ee488baa.png",
+      "asset": "stage-6-master.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "ae0bfec0e58d53ac168c686f0cc3c9a02f4f04100a3f62b70bb8a595bfc8c010",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-6-master-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-7-master",
+      "stage": 7,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b6fe55ae-deaf-4240-a373-e2a10cb14eba.png",
+      "asset": "stage-7-master.png",
+      "dimensions": [
+        1335,
+        1178
+      ],
+      "sha256": "c4bfbb850efabec55248b727023f386e5541fb927efaa7526dd4fc7296cd5fd2",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-7-master-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-8-master",
+      "stage": 8,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-4eff4822-1299-44c0-abd5-ddaefc421b49.png",
+      "asset": "stage-8-master.png",
+      "dimensions": [
+        1527,
+        1030
+      ],
+      "sha256": "e3c4d41e574d2878c822558b5d573cbea48b85196a8432aa2d1734440009b9ad",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-8-master-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-2-boss",
+      "stage": 2,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-d4e42245-90b8-4234-86bc-e30a3483798a.png",
+      "asset": "stage-2-boss.png",
+      "dimensions": [
+        1295,
+        1214
+      ],
+      "sha256": "2ddcc5dec6c8cb258be1b2346763587a89ad94f8b0828fae43c59ab2e14f3f4b",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-2-boss-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    },
+    {
+      "name": "stage-4-boss",
+      "stage": 4,
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c629758d-3ca7-42d6-8f44-34c6133b6c73.png",
+      "asset": "stage-4-boss.png",
+      "dimensions": [
+        1295,
+        1214
+      ],
+      "sha256": "ae14a58bfc8ca73de5ed5281c3f58b68b9a9cc83f43d3e3b161a19697b95832a",
+      "original_byte_identical": true,
+      "mode": "RGB",
+      "prompt": "stage-4-boss-prompt.txt",
+      "review": "complete composition received; coordinate alignment pending"
+    }
+  ],
+  "complete_map_masters": 8,
+  "boss_rooms": 2,
+  "geometry_accepted": false,
+  "supplemental_originals": [
+    {
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-1b08688e-8969-4f9b-963d-d789f49dd0e8.png",
+      "asset": "base-player.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f1169de12c96887b9365883f6439f45634e6656cf83c1becd89847cf881c57a3",
+      "original_byte_identical": true,
+      "prompt": "base-player-prompt.txt",
+      "review": "Nine rear poses and transparent original reviewed; native base pose matching passed.",
+      "name": "base-player"
+    },
+    {
+      "name": "base-mechanisms",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b0a1a39a-5d9a-4fef-bc66-6ae3452f9a2d.png",
+      "asset": "base-mechanisms.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "fc86b7fed1e86d03d31121cd8aa72e493c2c3ffc2b07a5bc1659cc89fd3b96dc",
+      "original_byte_identical": true,
+      "prompt": "base-mechanisms-prompt.txt",
+      "review": "Six complete metal panel states visually reviewed; exact native 8px keys select only the live mechanism fragments."
+    }
+  ],
+  "runtime_integrated": true
+}

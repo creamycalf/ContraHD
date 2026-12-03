@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "nativeFrames": 1801,
+  "paintMutations": 0,
+  "kind": "Fixed camera temporal-change correlation, static lighting cancels: positive screen Y means downward flow",
+  "seconds": 0.05555555555555555,
+  "best": {
+    "nativeShiftY": 5,
+    "meanError": 3.282879177377892,
+    "samples": 9725
+  },
+  "positive": 3.282879177377892,
+  "negative": 14.176607142857144,
+  "scores": [
+    {
+      "nativeShiftY": -9,
+      "meanError": 16.759634703196348,
+      "samples": 7300
+    },
+    {
+      "nativeShiftY": -8,
+      "meanError": 16.751090383037525,
+      "samples": 7719
+    },
+    {
+      "nativeShiftY": -7,
+      "meanError": 16.759366171232035,
+      "samples": 8141
+    },
+    {
+      "nativeShiftY": -6,
+      "meanError": 16.78722079539264,
+      "samples": 8566
+    },
+    {
+      "nativeShiftY": -5,
+      "meanError": 16.855586436909395,
+      "samples": 8995
+    },
+    {
+      "nativeShiftY": -4,
+      "meanError": 16.879141473073794,
+      "samples": 9427
+    },
+    {
+      "nativeShiftY": -3,
+      "meanError": 16.739080459770115,
+      "samples": 9860
+    },
+    {
+      "nativeShiftY": -2,
+      "meanError": 16.317819665759814,
+      "samples": 10292
+    },
+    {
+      "nativeShiftY": -1,
+      "meanError": 15.515906976744185,
+      "samples": 10750
+    },
+    {
+      "nativeShiftY": 0,
+      "meanError": 14.176607142857144,
+      "samples": 11200
+    },
+    {
+      "nativeShiftY": 1,
+      "meanError": 12.251527370478984,
+      "samples": 10912
+    },
+    {
+      "nativeShiftY": 2,
+      "meanError": 9.699011764705881,
+      "samples": 10625
+    },
+    {
+      "nativeShiftY": 3,
+      "meanError": 6.661855403790888,
+      "samples": 10323
+    },
+    {
+      "nativeShiftY": 4,
+      "meanError": 3.5786690611593333,
+      "samples": 10023
+    },
+    {
+      "nativeShiftY": 5,
+      "meanError": 3.282879177377892,
+      "samples": 9725
+    },
+    {
+      "nativeShiftY": 6,
+      "meanError": 6.144306571923498,
+      "samples": 9429
+    },
+    {
+      "nativeShiftY": 7,
+      "meanError": 9.344791096515234,
+      "samples": 9135
+    },
+    {
+      "nativeShiftY": 8,
+      "meanError": 12.035089703000152,
+      "samples": 8844
+    },
+    {
+      "nativeShiftY": 9,
+      "meanError": 14.1006818624586,
+      "samples": 8555
+    }
+  ]
+}

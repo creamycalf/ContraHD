@@ -1,0 +1,82 @@
+{
+  "frames": 3000,
+  "ramMismatchedFrames": 0,
+  "enemyPartsChecked": 25335,
+  "enemyPartsClassifiedAsPlayer": 0,
+  "fixtures": [
+    {
+      "kind": "run",
+      "frame": 1000,
+      "water": 0,
+      "state": 1,
+      "x": 99,
+      "y": 100,
+      "entities": [
+        0
+      ]
+    },
+    {
+      "kind": "jump",
+      "frame": 1160,
+      "water": 0,
+      "state": 1,
+      "x": 128,
+      "y": 48,
+      "entities": [
+        24,
+        23,
+        0
+      ]
+    },
+    {
+      "kind": "combat",
+      "frame": 1220,
+      "water": 0,
+      "state": 2,
+      "x": 120,
+      "y": 85,
+      "entities": [
+        0,
+        23,
+        22,
+        20,
+        21
+      ]
+    },
+    {
+      "kind": "death",
+      "frame": 1280,
+      "water": 0,
+      "state": 2,
+      "x": 93,
+      "y": 102,
+      "entities": [
+        22,
+        0,
+        23,
+        20,
+        21
+      ]
+    },
+    {
+      "kind": "water",
+      "frame": 2120,
+      "water": 21,
+      "state": 1,
+      "x": 128,
+      "y": 212,
+      "entities": [
+        0
+      ]
+    },
+    {
+      "kind": "turret",
+      "frame": 2457,
+      "type": 4,
+      "slot": 14,
+      "x": 214,
+      "y": 160
+    }
+  ],
+  "passed": true
+}

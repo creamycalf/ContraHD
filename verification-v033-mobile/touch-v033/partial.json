@@ -1,0 +1,250 @@
+{
+  "platform": "Chromium mobile viewport / real CDP touch events; not an Android device",
+  "cases": [
+    {
+      "name": "entire HD pipeline completed, not merely parent renderer",
+      "passed": true
+    },
+    {
+      "name": "mobile menu ready",
+      "passed": true
+    },
+    {
+      "name": "startup message visible beside Start",
+      "passed": true
+    },
+    {
+      "name": "campaign starts with 99 total lives",
+      "passed": true
+    },
+    {
+      "name": "HD renderer / actors / presentation ready",
+      "passed": true
+    },
+    {
+      "name": "touch controls do not cover the game at 844x390",
+      "passed": true,
+      "layout": {
+        "screen": {
+          "x": 237.46875,
+          "y": 44,
+          "w": 369.0625,
+          "h": 346,
+          "right": 606.53125,
+          "bottom": 390
+        },
+        "pad": {
+          "x": 14,
+          "y": 216,
+          "w": 156,
+          "h": 156,
+          "right": 170,
+          "bottom": 372
+        },
+        "actions": {
+          "x": 676,
+          "y": 221,
+          "w": 154,
+          "h": 145,
+          "right": 830,
+          "bottom": 366
+        },
+        "viewport": {
+          "w": 844,
+          "h": 390
+        }
+      }
+    },
+    {
+      "name": "touch direction right",
+      "passed": true,
+      "held": [
+        "ArrowRight"
+      ]
+    },
+    {
+      "name": "release right",
+      "passed": true
+    },
+    {
+      "name": "touch direction down-right",
+      "passed": true,
+      "held": [
+        "ArrowDown",
+        "ArrowRight"
+      ]
+    },
+    {
+      "name": "release down-right",
+      "passed": true
+    },
+    {
+      "name": "touch direction down",
+      "passed": true,
+      "held": [
+        "ArrowDown"
+      ]
+    },
+    {
+      "name": "release down",
+      "passed": true
+    },
+    {
+      "name": "touch direction down-left",
+      "passed": true,
+      "held": [
+        "ArrowDown",
+        "ArrowLeft"
+      ]
+    },
+    {
+      "name": "release down-left",
+      "passed": true
+    },
+    {
+      "name": "touch direction left",
+      "passed": true,
+      "held": [
+        "ArrowLeft"
+      ]
+    },
+    {
+      "name": "release left",
+      "passed": true
+    },
+    {
+      "name": "touch direction up-left",
+      "passed": true,
+      "held": [
+        "ArrowLeft",
+        "ArrowUp"
+      ]
+    },
+    {
+      "name": "release up-left",
+      "passed": true
+    },
+    {
+      "name": "touch direction up",
+      "passed": true,
+      "held": [
+        "ArrowUp"
+      ]
+    },
+    {
+      "name": "release up",
+      "passed": true
+    },
+    {
+      "name": "touch direction up-right",
+      "passed": true,
+      "held": [
+        "ArrowRight",
+        "ArrowUp"
+      ]
+    },
+    {
+      "name": "release up-right",
+      "passed": true
+    },
+    {
+      "name": "three-finger movement + shooting + jumping",
+      "passed": true
+    },
+    {
+      "name": "drag direction preserves fire and jump",
+      "passed": true
+    },
+    {
+      "name": "touch cancel releases every button",
+      "passed": true
+    },
+    {
+      "name": "opening menu releases held touch input",
+      "passed": true
+    },
+    {
+      "name": "background pause releases touch input",
+      "passed": true
+    },
+    {
+      "name": "mobile save stored locally",
+      "passed": true
+    },
+    {
+      "name": "save survives page reload and preserves 99 lives",
+      "passed": true
+    },
+    {
+      "name": "reload restores HD session and ready UI without stale compatibility menu",
+      "passed": true
+    },
+    {
+      "name": "controls and canvas fit 640x360",
+      "passed": true,
+      "layout": {
+        "p": {
+          "x": 8,
+          "y": 224.40625,
+          "right": 129.59375,
+          "bottom": 346
+        },
+        "a": {
+          "x": 500,
+          "y": 208,
+          "right": 632,
+          "bottom": 340
+        },
+        "s": {
+          "x": 151.46875,
+          "y": 44,
+          "right": 488.53125,
+          "bottom": 360
+        },
+        "w": 640,
+        "h": 360
+      }
+    },
+    {
+      "name": "controls and canvas fit 390x844",
+      "passed": true,
+      "layout": {
+        "p": {
+          "x": 14,
+          "y": 670,
+          "right": 164,
+          "bottom": 820
+        },
+        "a": {
+          "x": 222,
+          "y": 669,
+          "right": 376,
+          "bottom": 814
+        },
+        "s": {
+          "x": 6,
+          "y": 163.8125,
+          "right": 384,
+          "bottom": 518.1875
+        },
+        "w": 390,
+        "h": 844
+      }
+    },
+    {
+      "name": "no browser errors",
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "bootState": {
+    "coreReady": true,
+    "hdReady": true,
+    "hdError": null,
+    "renderAssetsReady": true,
+    "compatibleSession": false,
+    "startLabel": "开始战役",
+    "status": "高清已就绪 · 点击开始战役 · 99 条生命"
+  }
+}

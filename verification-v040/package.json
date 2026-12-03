@@ -1,0 +1,12 @@
+{
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v040",
+  "version": "0.40.0",
+  "source_build": "v039",
+  "changed_files": {
+    "index.html": "0e81344f92307781f6431a27b4d8f9b72bb29e48bee1e0df921d177d552bbdd0",
+    "scene-materials-v040.js": "b98b797cd329b8aeeb68e46a617e9b09d5749b65385ecffc5104c6c1b1e263e0",
+    "game-scene-v040.js": "d2556652ee07cdcd8be7949428b17144fb5835ee5199f63f2c1001fc6821d48c"
+  },
+  "game_art_unchanged": true,
+  "android_built": false
+}

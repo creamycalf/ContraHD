@@ -1,0 +1,1153 @@
+{
+  "passed": true,
+  "tracks": [
+    {
+      "stage": 1,
+      "file": "stage-1-driven-rock.ogg",
+      "musicCodes": [
+        70,
+        70,
+        70,
+        70
+      ],
+      "sampleRate": 44100,
+      "duration": 54.583333333333336,
+      "loopStart": 4.983333333333333,
+      "loopEnd": 54.583333333333336,
+      "loopMatch": 0.9760928961748634,
+      "loopExact": false,
+      "cycleFrames": 2976,
+      "events": 2870,
+      "sourceSHA256": "c128b9ae936a17eec96804cb6affd8adabd271747c3fca86c7fb44cf4ce3eee4",
+      "sha256": "df628d3861a459f9d7a8ec3ed04323799309d709ca4331a439f2686702e73014",
+      "bytes": 1072162,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.06383673699280674,
+        "harmony": 0.018854894494189506,
+        "rhythm-0": 0.048767046269476554,
+        "rhythm-1": 0.04880132739827321,
+        "bass": 0.07061800007258166,
+        "drums": 0.1683959511663085
+      },
+      "stats": {
+        "guitar-0-0": {
+          "attacks": 288,
+          "firstFrame": 0
+        },
+        "guitar-1-2": {
+          "attacks": 252,
+          "firstFrame": 0
+        },
+        "rhythm-0": {
+          "attacks": 293
+        },
+        "rhythm-1": {
+          "attacks": 293
+        },
+        "drumHits": {
+          "kick": 316,
+          "snare": 66,
+          "bottom": 61,
+          "rim": 27,
+          "hat": 245,
+          "crash": 18,
+          "open": 28,
+          "mid": 17,
+          "low": 24,
+          "high": 8
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8292790651321411,
+      "nonfinite": 0,
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "stage": 1,
+        "duration": 54.583333333333336,
+        "peak": 0.8292790651321411,
+        "nonfinite": 0,
+        "loopJump": 0.007091878913342953,
+        "normalizationRecovered": 0.5961494696385274,
+        "reconstructionRelativeError": 0.00018781669874987422,
+        "recoveredDrumStemPeakSamples": 215,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.07853634395281361,
+            "afterRMS": 0.06383673699280674,
+            "highBandChangeDB": -10.370349797480385,
+            "sourceSHA256": "be43b957ab5868b30efc09e83d5a2ac555b0ca580c8794e0df127c4cb3c817c6"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.02319658787316366,
+            "afterRMS": 0.018854894494189506,
+            "highBandChangeDB": -9.873650129219898,
+            "sourceSHA256": "2b44723245284a6c1211b16a4499ba1caf23e144566be073b76e516670b5ad77"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.06888528379599067,
+            "afterRMS": 0.048767046269476554,
+            "highBandChangeDB": -13.121366520954915,
+            "sourceSHA256": "9860f99957cd058da31b185e7d78993bb7f1c2273e7801de2526569ac0a74c39"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.068933707177488,
+            "afterRMS": 0.04880132739827321,
+            "highBandChangeDB": -11.82299800346895,
+            "sourceSHA256": "aaa7964d5591a97eab3a2b30a4b4870d4c80296751c9c15a05837cbdccaeece0"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.07061800007258166,
+            "afterRMS": 0.07061800007258166,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "53ce8ebba7b8c2ca54fec8e4df12f241e4035fbc591cb0e4e8c4501e50ee73d1"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.14498786184737472,
+            "afterRMS": 0.1683959511663085,
+            "highBandChangeDB": 1.3000000000000012,
+            "sourceSHA256": "8c6cb31c40469d2ae264f91cb6b8788d7452d85466a07ee7aceaec3f6e7ead5b"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 1,
+        "peak": 0.818697988986969,
+        "loopJump": 0.002904504304751754,
+        "nonfinite": 0,
+        "duration": 54.583333333333336,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.00011981047796602308,
+        "passed": true
+      }
+    },
+    {
+      "stage": 2,
+      "file": "stage-2-driven-rock.ogg",
+      "musicCodes": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "sampleRate": 44100,
+      "duration": 49.2,
+      "loopStart": 4.4,
+      "loopEnd": 49.2,
+      "loopMatch": 1.0,
+      "loopExact": true,
+      "cycleFrames": 2688,
+      "events": 2319,
+      "sourceSHA256": "17d6e2da70e1b02340fdae1ff48c6d7ba530652f316a874480307391d78c934f",
+      "sha256": "da24cfa15b907e244919bed66c08d7253d3774067e260b40715cedb29bc17479",
+      "bytes": 963674,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 605,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.04450730151638702,
+        "harmony": 0.05896882738866634,
+        "rhythm-0": 0.035684152792755754,
+        "rhythm-1": 0.03568132971415741,
+        "bass": 0.0706924655663427,
+        "drums": 0.1683959201540268
+      },
+      "stats": {
+        "nativeVoiceRMS": [
+          2.838469758356726,
+          3.7606218133128233
+        ],
+        "voiceTargets": [
+          0.05421984182035534,
+          0.07183459301044061
+        ],
+        "guitar-0-0": {
+          "attacks": 260,
+          "firstFrame": 0
+        },
+        "guitar-1-2": {
+          "attacks": 256,
+          "firstFrame": 0
+        },
+        "rhythm-0": {
+          "attacks": 200,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "rhythm-1": {
+          "attacks": 200,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "drumHits": {
+          "kick": 286,
+          "snare": 61,
+          "bottom": 54,
+          "rim": 23,
+          "hat": 221,
+          "crash": 16,
+          "open": 25,
+          "mid": 16,
+          "low": 23,
+          "high": 8
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8197202682495117,
+      "nonfinite": 0,
+      "mixChanges": {
+        "stage": 2,
+        "duration": 49.2,
+        "peak": 0.8197202682495117,
+        "nonfinite": 0,
+        "loopJump": 0.0016221581026911736,
+        "normalizationRecovered": 0.6694782426031352,
+        "reconstructionRelativeError": 0.0001799820079264692,
+        "recoveredDrumStemPeakSamples": 211,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.05475594312874151,
+            "afterRMS": 0.04450730151638702,
+            "highBandChangeDB": -10.47719101535488,
+            "sourceSHA256": "85ef90327c8bc2ba06c57d12ea57e7a864ef337f855665dcde63c6dac0b7a5ac"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.07254750678770204,
+            "afterRMS": 0.05896882738866634,
+            "highBandChangeDB": -9.936095035951118,
+            "sourceSHA256": "8ae47da0e8ec7706d74702b23a6b16eae129d4a64aa9cd607a4337254e5551f6"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.050405205567822416,
+            "afterRMS": 0.035684152792755754,
+            "highBandChangeDB": -12.74865044452004,
+            "sourceSHA256": "c5b54f2d887070f86405e638bbf5bcd47a3159790a7e93e34915fffde30aea2b"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05040121786331084,
+            "afterRMS": 0.03568132971415741,
+            "highBandChangeDB": -11.277337502633554,
+            "sourceSHA256": "ae9dfe9e78a91c65a3c5d2a6a41c4c5013e1d177024466d4bf6f610040946bb0"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.0706924655663427,
+            "afterRMS": 0.0706924655663427,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "a9b02681f531727dd08f2d524e182103c14689a72d021940c54473d9bce4e323"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.14498783514599392,
+            "afterRMS": 0.1683959201540268,
+            "highBandChangeDB": 1.3000000000000012,
+            "sourceSHA256": "50283b7079fe3f67480ee94fc9cebf2e35ce1d39728b31626895a58a706b29fa"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 2,
+        "peak": 0.825366199016571,
+        "loopJump": 0.0012602194910869002,
+        "nonfinite": 0,
+        "duration": 49.2,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.00010942953175705324,
+        "passed": true
+      }
+    },
+    {
+      "stage": 3,
+      "file": "stage-3-driven-rock.ogg",
+      "musicCodes": [
+        74,
+        74,
+        74,
+        74
+      ],
+      "sampleRate": 44100,
+      "duration": 41.083333333333336,
+      "loopStart": 9.083333333333334,
+      "loopEnd": 41.083333333333336,
+      "loopMatch": 0.9003968253968254,
+      "loopExact": false,
+      "cycleFrames": 1920,
+      "events": 3573,
+      "sourceSHA256": "81a77c740d02204377857e64a60e2070719bcd449952569c741a5268a462605b",
+      "sha256": "8a2ad9705f26bc16098133d002753c7f83f3ff55bd8a3cb6019ff2a255761bbe",
+      "bytes": 804938,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 603,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.04760340902892811,
+        "harmony": 0.056685087545975565,
+        "rhythm-0": 0.035605231334083866,
+        "rhythm-1": 0.03562201885344312,
+        "bass": 0.0708332832070932,
+        "drums": 0.16839593508100623
+      },
+      "stats": {
+        "nativeVoiceRMS": [
+          3.783652248921773,
+          4.505484599988132
+        ],
+        "voiceTargets": [
+          0.057878723860584895,
+          0.06892063061428094
+        ],
+        "guitar-0-0": {
+          "attacks": 227,
+          "firstFrame": 0
+        },
+        "guitar-1-2": {
+          "attacks": 285,
+          "firstFrame": 0
+        },
+        "rhythm-0": {
+          "attacks": 287,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "rhythm-1": {
+          "attacks": 287,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "drumHits": {
+          "kick": 236,
+          "snare": 51,
+          "bottom": 45,
+          "rim": 19,
+          "hat": 188,
+          "crash": 13,
+          "open": 18,
+          "mid": 13,
+          "low": 19,
+          "high": 7
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8206697106361389,
+      "nonfinite": 0,
+      "mixChanges": {
+        "stage": 3,
+        "duration": 41.083333333333336,
+        "peak": 0.8206697106361389,
+        "nonfinite": 0,
+        "loopJump": 0.0025021240580826998,
+        "normalizationRecovered": 0.6632757141635045,
+        "reconstructionRelativeError": 0.00018795983943652682,
+        "recoveredDrumStemPeakSamples": 195,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.05856498751249842,
+            "afterRMS": 0.04760340902892811,
+            "highBandChangeDB": -10.43676749236634,
+            "sourceSHA256": "83d619658e6960f122f29089fbba1c3412d30f6a8e64a9e61c604a3ff521f0b3"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.06973789297857959,
+            "afterRMS": 0.056685087545975565,
+            "highBandChangeDB": -9.462476278698462,
+            "sourceSHA256": "741d63b51146b76df7f581afa02e6030dfb82ac12a515e8791fff3a57c461b80"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05029372604437197,
+            "afterRMS": 0.035605231334083866,
+            "highBandChangeDB": -12.725646209768698,
+            "sourceSHA256": "d7770ebbcf443a4b2e054271459730eeab593df3f97ab490476699a9bd69aed0"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05031743904574801,
+            "afterRMS": 0.03562201885344312,
+            "highBandChangeDB": -10.89629217119027,
+            "sourceSHA256": "4e6debe84a1857d76666445c791f154a1b024696d843d59035c1dd8f5d0b090a"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.0708332832070932,
+            "afterRMS": 0.0708332832070932,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "ba89e80f9adef2f4a9cd713a772557920986981c073eafd2cd1f6ed1310f7407"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.14498784799802997,
+            "afterRMS": 0.16839593508100623,
+            "highBandChangeDB": 1.2999999999999998,
+            "sourceSHA256": "1cba1436affe0068e3cd40543b90ab94116e05594a8c1431ce3403dfb50c04a3"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 3,
+        "peak": 0.813165009021759,
+        "loopJump": 0.005325915291905403,
+        "nonfinite": 0,
+        "duration": 41.083333333333336,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.0001065086992670713,
+        "passed": true
+      }
+    },
+    {
+      "stage": 4,
+      "file": "stage-4-driven-rock.ogg",
+      "musicCodes": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "sampleRate": 44100,
+      "duration": 49.2,
+      "loopStart": 4.4,
+      "loopEnd": 49.2,
+      "loopMatch": 1.0,
+      "loopExact": true,
+      "cycleFrames": 2688,
+      "events": 2319,
+      "sourceSHA256": "6c995d325da2729df8656f6e071f07ba7c4259f5c6d8babd18f2ca886c7fd557",
+      "sha256": "cc8546d34c82a8ad525344c98dbd07d85a415712686b99e4d1c5b95e2e4622ec",
+      "bytes": 963674,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 605,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.04450730151638702,
+        "harmony": 0.05896882738866634,
+        "rhythm-0": 0.035684152792755754,
+        "rhythm-1": 0.03568132971415741,
+        "bass": 0.0706924655663427,
+        "drums": 0.1683959201540268
+      },
+      "stats": {
+        "nativeVoiceRMS": [
+          2.838469758356726,
+          3.7606218133128233
+        ],
+        "voiceTargets": [
+          0.05421984182035534,
+          0.07183459301044061
+        ],
+        "guitar-0-0": {
+          "attacks": 260,
+          "firstFrame": 0
+        },
+        "guitar-1-2": {
+          "attacks": 256,
+          "firstFrame": 0
+        },
+        "rhythm-0": {
+          "attacks": 200,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "rhythm-1": {
+          "attacks": 200,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "drumHits": {
+          "kick": 286,
+          "snare": 61,
+          "bottom": 54,
+          "rim": 23,
+          "hat": 221,
+          "crash": 16,
+          "open": 25,
+          "mid": 16,
+          "low": 23,
+          "high": 8
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8197202682495117,
+      "nonfinite": 0,
+      "mixChanges": {
+        "stage": 4,
+        "duration": 49.2,
+        "peak": 0.8197202682495117,
+        "nonfinite": 0,
+        "loopJump": 0.0016221581026911736,
+        "normalizationRecovered": 0.6694782426031352,
+        "reconstructionRelativeError": 0.0001799820079264692,
+        "recoveredDrumStemPeakSamples": 211,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.05475594312874151,
+            "afterRMS": 0.04450730151638702,
+            "highBandChangeDB": -10.47719101535488,
+            "sourceSHA256": "85ef90327c8bc2ba06c57d12ea57e7a864ef337f855665dcde63c6dac0b7a5ac"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.07254750678770204,
+            "afterRMS": 0.05896882738866634,
+            "highBandChangeDB": -9.936095035951118,
+            "sourceSHA256": "8ae47da0e8ec7706d74702b23a6b16eae129d4a64aa9cd607a4337254e5551f6"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.050405205567822416,
+            "afterRMS": 0.035684152792755754,
+            "highBandChangeDB": -12.74865044452004,
+            "sourceSHA256": "c5b54f2d887070f86405e638bbf5bcd47a3159790a7e93e34915fffde30aea2b"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05040121786331084,
+            "afterRMS": 0.03568132971415741,
+            "highBandChangeDB": -11.277337502633554,
+            "sourceSHA256": "ae9dfe9e78a91c65a3c5d2a6a41c4c5013e1d177024466d4bf6f610040946bb0"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.0706924655663427,
+            "afterRMS": 0.0706924655663427,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "a9b02681f531727dd08f2d524e182103c14689a72d021940c54473d9bce4e323"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.14498783514599392,
+            "afterRMS": 0.1683959201540268,
+            "highBandChangeDB": 1.3000000000000012,
+            "sourceSHA256": "50283b7079fe3f67480ee94fc9cebf2e35ce1d39728b31626895a58a706b29fa"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 4,
+        "peak": 0.825366199016571,
+        "loopJump": 0.0012602194910869002,
+        "nonfinite": 0,
+        "duration": 49.2,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.00010942953175705324,
+        "passed": true
+      }
+    },
+    {
+      "stage": 5,
+      "file": "stage-5-driven-rock.ogg",
+      "musicCodes": [
+        78,
+        78,
+        78,
+        78
+      ],
+      "sampleRate": 44100,
+      "duration": 36.083333333333336,
+      "loopStart": 4.083333333333333,
+      "loopEnd": 36.083333333333336,
+      "loopMatch": 1.0,
+      "loopExact": true,
+      "cycleFrames": 1920,
+      "events": 2861,
+      "sourceSHA256": "5987148034c90abc3d0730f2f24bffd8de6590f40184efe613065b981f142f15",
+      "sha256": "19a9343bc5459cd6bb72294a0210a3327322d78acdc3b16242b65d444e543341",
+      "bytes": 715681,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.0514554076364948,
+        "harmony": 0.05337286268827214,
+        "rhythm-0": 0.035765700899868774,
+        "rhythm-1": 0.03579645190927775,
+        "bass": 0.07093535295430603,
+        "drums": 0.16839590431023096
+      },
+      "stats": {
+        "nativeVoiceRMS": [
+          3.360825808558581,
+          3.486032837232501
+        ],
+        "voiceTargets": [
+          0.062465402921382356,
+          0.06479254152963407
+        ],
+        "guitar-0-0": {
+          "attacks": 190,
+          "firstFrame": 0
+        },
+        "guitar-1-2": {
+          "attacks": 158,
+          "firstFrame": 0
+        },
+        "rhythm-0": {
+          "attacks": 181,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "rhythm-1": {
+          "attacks": 181,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "drumHits": {
+          "kick": 209,
+          "snare": 44,
+          "bottom": 40,
+          "rim": 17,
+          "hat": 164,
+          "crash": 12,
+          "open": 17,
+          "mid": 12,
+          "low": 17,
+          "high": 6
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8272678256034851,
+      "nonfinite": 0,
+      "mixChanges": {
+        "stage": 5,
+        "duration": 36.083333333333336,
+        "peak": 0.8272678256034851,
+        "nonfinite": 0,
+        "loopJump": 0.003400640096515417,
+        "normalizationRecovered": 0.6516476282659516,
+        "reconstructionRelativeError": 0.00018189130003224007,
+        "recoveredDrumStemPeakSamples": 134,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.06330398110460049,
+            "afterRMS": 0.0514554076364948,
+            "highBandChangeDB": -9.747310443342691,
+            "sourceSHA256": "8a10a70be414f1e2093a2f37bd0b6f5226f08b37f08180348327b561fd1676e2"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.06566296617423859,
+            "afterRMS": 0.05337286268827214,
+            "highBandChangeDB": -9.552482005272228,
+            "sourceSHA256": "44f4a830b7b47e4e5a5a8947247a08d8b35c3adcd0082c18c68ace4b0a562e38"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05052039533081247,
+            "afterRMS": 0.035765700899868774,
+            "highBandChangeDB": -12.896634860800688,
+            "sourceSHA256": "0416e78f59c68e8130278a6902c9b9a6adfee23a53793155e38e42916dab1c1d"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.0505638322861377,
+            "afterRMS": 0.03579645190927775,
+            "highBandChangeDB": -11.345139489535716,
+            "sourceSHA256": "c6037ac3f1be84e667b93059161397805b80f1047285c418bae646d63102b3d8"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.07093535295430603,
+            "afterRMS": 0.07093535295430603,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "90d28e605b9a847850ab9d43c0e93f94d2975d640b75fc85e7f850429370d112"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.1449878215045847,
+            "afterRMS": 0.16839590431023096,
+            "highBandChangeDB": 1.3000000000000007,
+            "sourceSHA256": "fc91a22a6f1dde77fc052929e0de75c9062e2e3d798a6676bd7d000ba78be662"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 5,
+        "peak": 0.8254224061965942,
+        "loopJump": 0.0044851768761873245,
+        "nonfinite": 0,
+        "duration": 36.083333333333336,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.00011070044230733969,
+        "passed": true
+      }
+    },
+    {
+      "stage": 6,
+      "file": "stage-6-driven-rock.ogg",
+      "musicCodes": [
+        82,
+        82,
+        82,
+        82
+      ],
+      "sampleRate": 44100,
+      "duration": 25.783333333333335,
+      "loopStart": 4.183333333333334,
+      "loopEnd": 25.783333333333335,
+      "loopMatch": 0.9910941475826972,
+      "loopExact": false,
+      "cycleFrames": 1296,
+      "events": 2674,
+      "sourceSHA256": "49b303fd93bd59b2afe537551529ba19ca6857d913c8c4d263872ec419dceb5c",
+      "sha256": "7407a9ec11fef6a3e8149a3f80ca0180b49ef6fa2821e71018974ce453e4b8cb",
+      "bytes": 507003,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.050379601171786824,
+        "harmony": 0.05493755942456209,
+        "rhythm-0": 0.035916503922704686,
+        "rhythm-1": 0.035951339619251794,
+        "bass": 0.0713311531159347,
+        "drums": 0.16839597241337345
+      },
+      "stats": {
+        "nativeVoiceRMS": [
+          3.7324032300932255,
+          4.070007917353158
+        ],
+        "voiceTargets": [
+          0.06082905402446121,
+          0.06633118562553499
+        ],
+        "guitar-0-0": {
+          "attacks": 144,
+          "firstFrame": 5
+        },
+        "guitar-1-2": {
+          "attacks": 143,
+          "firstFrame": 5
+        },
+        "rhythm-0": {
+          "attacks": 136,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "rhythm-1": {
+          "attacks": 136,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "drumHits": {
+          "kick": 145,
+          "snare": 31,
+          "bottom": 29,
+          "rim": 12,
+          "hat": 119,
+          "crash": 9,
+          "open": 10,
+          "mid": 8,
+          "low": 11,
+          "high": 4
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8256667256355286,
+      "nonfinite": 0,
+      "mixChanges": {
+        "stage": 6,
+        "duration": 25.783333333333335,
+        "peak": 0.8256667256355286,
+        "nonfinite": 0,
+        "loopJump": 0.0010452010901644826,
+        "normalizationRecovered": 0.6445620554360835,
+        "reconstructionRelativeError": 0.00017686911308418982,
+        "recoveredDrumStemPeakSamples": 97,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.0619804500076322,
+            "afterRMS": 0.050379601171786824,
+            "highBandChangeDB": -10.617073975280702,
+            "sourceSHA256": "cf3fa06a8ff43c717d01a117174d2d6270fafed353aecc59065393b176558daf"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.06758796370468817,
+            "afterRMS": 0.05493755942456209,
+            "highBandChangeDB": -10.153747015711375,
+            "sourceSHA256": "c25fd308fa456d14f25bd628be8e4c017e3a4a8a4596e7daec269eb0d93a7e95"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.0507334102624108,
+            "afterRMS": 0.035916503922704686,
+            "highBandChangeDB": -13.072282591109111,
+            "sourceSHA256": "60c68856128a75855d52619416c09c560a0288e6282d4cef3851c504f9e4e3fa"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05078261699167668,
+            "afterRMS": 0.035951339619251794,
+            "highBandChangeDB": -11.77451872181345,
+            "sourceSHA256": "f84ba27d06fff6e581fd9b780d8d366c479cab8d0637850c3b94908c142788e1"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.0713311531159347,
+            "afterRMS": 0.0713311531159347,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "f1560e53936ba6c20a044c500dd709a9e32ff00e9699e98cab5b826eef041eb9"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.1449878801409649,
+            "afterRMS": 0.16839597241337345,
+            "highBandChangeDB": 1.3000000000000007,
+            "sourceSHA256": "cfad23ca626a01c9b92d2b7270f1bbc004811b1a7254b2da1cab05bfbc93a160"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 6,
+        "peak": 0.8189267516136169,
+        "loopJump": 0.0013870539842173457,
+        "nonfinite": 0,
+        "duration": 25.783333333333335,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.00010270628417635533,
+        "passed": true
+      }
+    },
+    {
+      "stage": 7,
+      "file": "stage-7-driven-rock.ogg",
+      "musicCodes": [
+        70,
+        70,
+        70,
+        70
+      ],
+      "sampleRate": 44100,
+      "duration": 54.583333333333336,
+      "loopStart": 4.983333333333333,
+      "loopEnd": 54.583333333333336,
+      "loopMatch": 0.9760928961748634,
+      "loopExact": false,
+      "cycleFrames": 2976,
+      "events": 2870,
+      "sourceSHA256": "2c3a625dba5e0935a14e55f6d474cd8689e95843956f19334c1f938871176255",
+      "sha256": "1eaa8d2a643538224a17ff633901eb21816f52359923530f4d1be949ccb947cd",
+      "bytes": 1074614,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.045169825839048,
+        "harmony": 0.05836519837810575,
+        "rhythm-0": 0.0355547861430328,
+        "rhythm-1": 0.0355820964376174,
+        "bass": 0.07061800007258166,
+        "drums": 0.1683959381335884
+      },
+      "stats": {
+        "nativeVoiceRMS": [
+          2.916653943992608,
+          3.768126673289288
+        ],
+        "voiceTargets": [
+          0.055088437537259366,
+          0.07117066846463838
+        ],
+        "guitar-0-0": {
+          "attacks": 288,
+          "firstFrame": 0
+        },
+        "guitar-1-2": {
+          "attacks": 252,
+          "firstFrame": 0
+        },
+        "rhythm-0": {
+          "attacks": 376,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "rhythm-1": {
+          "attacks": 376,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "drumHits": {
+          "kick": 316,
+          "snare": 66,
+          "bottom": 61,
+          "rim": 27,
+          "hat": 245,
+          "crash": 18,
+          "open": 28,
+          "mid": 17,
+          "low": 24,
+          "high": 8
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8309741616249084,
+      "nonfinite": 0,
+      "mixChanges": {
+        "stage": 7,
+        "duration": 54.583333333333336,
+        "peak": 0.8309741616249084,
+        "nonfinite": 0,
+        "loopJump": 0.0014613892417401075,
+        "normalizationRecovered": 0.6111724731157474,
+        "reconstructionRelativeError": 0.00018789387727707695,
+        "recoveredDrumStemPeakSamples": 215,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.055571026112814934,
+            "afterRMS": 0.045169825839048,
+            "highBandChangeDB": -10.38179835087515,
+            "sourceSHA256": "6da40a02aa685752b926bbc171a68163f207da7a033ccb3afc29f20d10c1e401"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.07180488086685297,
+            "afterRMS": 0.05836519837810575,
+            "highBandChangeDB": -9.900731051712818,
+            "sourceSHA256": "b1d23d1ee16d9b3b1caa73c1108906ebc27624c2c61ad549207c25c1458ed991"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.050222470318066675,
+            "afterRMS": 0.0355547861430328,
+            "highBandChangeDB": -12.873576981553725,
+            "sourceSHA256": "d27e5d8851dec54a3c00197b90641ea93e7881a89b868fdb9db11a7720f6578c"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05026104713452214,
+            "afterRMS": 0.0355820964376174,
+            "highBandChangeDB": -11.33823740906083,
+            "sourceSHA256": "286d1d7707d5e34f041c27d56e589a5aad5712a2b20b671558669703b175bfd8"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.07061800007258166,
+            "afterRMS": 0.07061800007258166,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "53ce8ebba7b8c2ca54fec8e4df12f241e4035fbc591cb0e4e8c4501e50ee73d1"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.1449878506262842,
+            "afterRMS": 0.1683959381335884,
+            "highBandChangeDB": 1.3000000000000007,
+            "sourceSHA256": "8c6cb31c40469d2ae264f91cb6b8788d7452d85466a07ee7aceaec3f6e7ead5b"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 7,
+        "peak": 0.8196138739585876,
+        "loopJump": 0.002299206331372261,
+        "nonfinite": 0,
+        "duration": 54.583333333333336,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.0001220514137197408,
+        "passed": true
+      }
+    },
+    {
+      "stage": 8,
+      "file": "stage-8-driven-rock.ogg",
+      "musicCodes": [
+        86,
+        86,
+        86,
+        86
+      ],
+      "sampleRate": 44100,
+      "duration": 33.483333333333334,
+      "loopStart": 10.383333333333333,
+      "loopEnd": 33.483333333333334,
+      "loopMatch": 0.8962017026850033,
+      "loopExact": false,
+      "cycleFrames": 1386,
+      "events": 3658,
+      "sourceSHA256": "540552d33c776075e6fa690a1508d0ac23de9a79fb1a97ae3e1e3ad49de42d54",
+      "sha256": "549991891db9252a57263267fd8f76be72cffbde5d3a683070caaab98f599667",
+      "bytes": 665830,
+      "subdivisionFrames": 7,
+      "quarterFrames": 28,
+      "noiseTriggeredDrums": 0,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "v058-accepted-v057-guitars-unchanged-drum-stem-plus-1.2dB",
+      "stemsRMS": {
+        "lead": 0.04686103411035933,
+        "harmony": 0.05755859281853239,
+        "rhythm-0": 0.03576795801918528,
+        "rhythm-1": 0.03581284489131058,
+        "bass": 0.07101406171977552,
+        "drums": 0.1683964331864069
+      },
+      "stats": {
+        "nativeVoiceRMS": [
+          3.9932122597376494,
+          4.904463078523611
+        ],
+        "voiceTargets": [
+          0.05682476021056942,
+          0.06979216737579717
+        ],
+        "guitar-0-0": {
+          "attacks": 148,
+          "firstFrame": 0
+        },
+        "guitar-1-2": {
+          "attacks": 152,
+          "firstFrame": 0
+        },
+        "rhythm-0": {
+          "attacks": 163,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "rhythm-1": {
+          "attacks": 163,
+          "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+        },
+        "drumHits": {
+          "kick": 162,
+          "snare": 36,
+          "bottom": 32,
+          "rim": 13,
+          "hat": 134,
+          "crash": 10,
+          "open": 10,
+          "mid": 9,
+          "low": 13,
+          "high": 5
+        }
+      },
+      "referenceRecordingsUsed": false,
+      "peak": 0.8250707387924194,
+      "nonfinite": 0,
+      "mixChanges": {
+        "stage": 8,
+        "duration": 33.483333333333334,
+        "peak": 0.8250707387924194,
+        "nonfinite": 0,
+        "loopJump": 0.0007658106624148786,
+        "normalizationRecovered": 0.6003276087950247,
+        "reconstructionRelativeError": 0.00018028509879373434,
+        "recoveredDrumStemPeakSamples": 477,
+        "stemChanges": {
+          "lead": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.05765166683394885,
+            "afterRMS": 0.04686103411035933,
+            "highBandChangeDB": -10.477819646213435,
+            "sourceSHA256": "a783a274f9ab26236910fb99bb084b1a749759fe2925d269475ee5dfea280a63"
+          },
+          "harmony": {
+            "gainDB": -1.8,
+            "beforeRMS": 0.07081253923654621,
+            "afterRMS": 0.05755859281853239,
+            "highBandChangeDB": -10.293189005481832,
+            "sourceSHA256": "76e5937d7fa8d5d950fb55e09a5e63de5a2b7fba83aa379c848ece0a5b8dda74"
+          },
+          "rhythm-0": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05052358359658973,
+            "afterRMS": 0.03576795801918528,
+            "highBandChangeDB": -12.879065605722941,
+            "sourceSHA256": "78aed4b0927d965d9e61fc0a8948a38caecbfec8ff02198093d1cabe25752b9a"
+          },
+          "rhythm-1": {
+            "gainDB": -3.0,
+            "beforeRMS": 0.05058698798872739,
+            "afterRMS": 0.03581284489131058,
+            "highBandChangeDB": -11.559196685849809,
+            "sourceSHA256": "6eed7b1befc1b4b0b22cdc3d6724c666f2cf5833e5608f7c228a60702a0137ea"
+          },
+          "bass": {
+            "gainDB": 0,
+            "beforeRMS": 0.07101406171977552,
+            "afterRMS": 0.07101406171977552,
+            "highBandChangeDB": 0.0,
+            "sourceSHA256": "9dc2b0620c0ff4c7933beffdd9302186202d18a61f57e47b808b8ea2f54413c4"
+          },
+          "drums": {
+            "gainDB": 1.3,
+            "beforeRMS": 0.14498827686366786,
+            "afterRMS": 0.1683964331864069,
+            "highBandChangeDB": 1.3000000000000012,
+            "sourceSHA256": "f9ed52d7da98821897e298bc42dbb5718776c09661781e9fcc14a10486c7cbad"
+          }
+        },
+        "foldedTail": "existing shared release bus retained at -0.5dB",
+        "drumToMelodyChangeDB": 3.1,
+        "drumToRhythmChangeDB": 4.3,
+        "passed": true
+      },
+      "drumCheck058": {
+        "stage": 8,
+        "peak": 0.8200480937957764,
+        "loopJump": 0.0003332171181682497,
+        "nonfinite": 0,
+        "duration": 33.483333333333334,
+        "drumsAdditionalDB": 1.2,
+        "preMasterReconstructionError": 0.00012149029030738209,
+        "passed": true
+      }
+    }
+  ],
+  "guitarStemsUnchanged": true
+}

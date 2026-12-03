@@ -1,0 +1,47 @@
+{
+  "assets": [
+    {
+      "file": "paintings\\stage1-1-riverbank-v003.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB",
+      "sha256": "98e054277a8fc60ec22499799817727d6eb15f4afb814a50b18b770d798cf384"
+    },
+    {
+      "file": "paintings\\stage1-2-bridges-v003.png",
+      "dimensions": [
+        2243,
+        701
+      ],
+      "mode": "RGB",
+      "sha256": "68dd5039d4071a818201e6eef07fc7934d4493148ab810c6be79c41e542c4545"
+    },
+    {
+      "file": "paintings\\stage1-3-forest-platforms-v003.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB",
+      "sha256": "7bf4bfab42b9ad3ce49d476c6388376dcf8a0253db5b5c1db0a09df3b6944fe6"
+    },
+    {
+      "file": "paintings\\stage1-4-base-entrance-v003.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGB",
+      "sha256": "49701d0130c76bf9fdb8bc5e85ca26d00a3a2a29fdbbc0dc6b6c5b6cbcb24134"
+    }
+  ],
+  "visual_review": "4 selected drafts inspected; section 4 white borders corrected with a separate generation",
+  "geometry_verified": false,
+  "known_issues": [
+    "Platform positions differ from the supplied map in places.",
+    "Segments need seam and perspective/detail consistency review.",
+    "Section 4 adds a bottom waterline not present across the original terrain."
+  ]
+}

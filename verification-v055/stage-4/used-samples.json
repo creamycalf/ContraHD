@@ -1,0 +1,346 @@
+[
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\crash_17\\cr\\oh\\cr_vl5_rr1.flac",
+    "sha256": "511907df68befff63a39df0693868ca8026f46bbd5d0c8e4d1b9cdfedea65504"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\crash_17\\cr\\oh\\cr_vl5_rr2.flac",
+    "sha256": "cdf24a74429f440e349dad04cdba58067906e6230da28c4b9e4338e74ceb012e"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\crash_17\\cr\\oh\\cr_vl5_rr3.flac",
+    "sha256": "8ff1f48e433e0a3355758adf73faae035aa9e573c7eb02d04599e34cc9e07280"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\cl\\cl\\ht_cl_vl3_rr1.flac",
+    "sha256": "ce3d062d8de07cb3f273e84fbb8b9387fe951e21284cdceb8a0ec1e71cbc6bdc"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\cl\\cl\\ht_cl_vl3_rr2.flac",
+    "sha256": "bc4661e4178f068a6a5dfc623a591761da1f98a9041e36d7ad0a8d2bac246ad8"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\cl\\cl\\ht_cl_vl3_rr3.flac",
+    "sha256": "72eb162b27af1c25d771885cb224a24b507b0d59446a21758b47391f365618c0"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\cl\\cl\\ht_cl_vl6_rr1.flac",
+    "sha256": "c51da9e592588bf5402627d9939521a69d5a178cd4d9dbbcc4d53e8195c60c30"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\cl\\cl\\ht_cl_vl6_rr2.flac",
+    "sha256": "8ddcb7b8a13309f75acc85982ad74f953d21629e4fc028028bfb5b6074f825b6"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\cl\\cl\\ht_cl_vl6_rr3.flac",
+    "sha256": "50276e80230b7c2543845bb25134217c002bad232708d655dec6a17c6af0c8f4"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\open\\cl\\ht_open_vl3_rr1.flac",
+    "sha256": "d4a380fc54b9cc724fb567c7d5c3abb4dbd2999340367925f7b7e41100f6ed27"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\open\\cl\\ht_open_vl3_rr2.flac",
+    "sha256": "17d7798883b01a9a93dc65041ace93b1ffc0c804f74f95e43224f3bb7a2b4a99"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\hihat_14\\open\\cl\\ht_open_vl3_rr3.flac",
+    "sha256": "5b3e3746833c25c67871b1ea115ec45e5ab9ff3c1b83be3cf59633f6d035a6c7"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\kick_24\\kick\\kick\\k_vl14_rr1.flac",
+    "sha256": "3b2a6a82ab1faa9ef97f87fbc4f9dcbace81ea18149f6d7c1438da8b64f20ec3"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\kick_24\\kick\\kick\\k_vl14_rr2.flac",
+    "sha256": "1515faafb66ff9be22a9726d0a754cc7d5d68e6cc6928f941b726795ad5585ce"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\kick_24\\kick\\kick\\k_vl14_rr3.flac",
+    "sha256": "c2956fe4b4ae8930f75af4531d49ff0f63cf22e2d4a1bfd12e67786b294ed0f9"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\btm\\sn_center_vl10_rr1.flac",
+    "sha256": "d6e9b2276a5c06513fccfc22f8584c910979077792edd191ef467c6ae1ef41f5"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\btm\\sn_center_vl10_rr2.flac",
+    "sha256": "391a0b6400aeaa79703154a137baa6b205b2cb8a24c1b2ba0f7dbe1f9d53f125"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\btm\\sn_center_vl10_rr3.flac",
+    "sha256": "6614e97267b3d34103989a867a72052243e844f2ff312abe710eb1b827f75301"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\top\\sn_center_vl10_rr1.flac",
+    "sha256": "9b13c55f8804ec5d14a6a84c4f9fb47aaee2a83a546ae5b1914a8fdd858e05f5"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\top\\sn_center_vl10_rr2.flac",
+    "sha256": "23f971376ef0ddad37b42ac829be11e293aa89db5514873816da124f283f780a"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\top\\sn_center_vl10_rr3.flac",
+    "sha256": "b7c2af14aa3d546b131fcf8264cb3b86888b2dc61f3f4b91e874f09a1f7b8d79"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\top\\sn_center_vl5_rr1.flac",
+    "sha256": "73c19a6ba6baeab21dfca21136bd32b89adb80ef4182bb662556086f20c03ca8"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\top\\sn_center_vl5_rr2.flac",
+    "sha256": "8c27048750733c88e471aac7d253df3a27873059dc67f9174425a22f6b4754f7"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\center\\top\\sn_center_vl5_rr3.flac",
+    "sha256": "b11278c6cef7c6f6bc40252dc7863439183c21d92d75e439278a11804dc11af0"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\rimshot\\top\\sn_rims_vl6_rr1.flac",
+    "sha256": "8e6bc770239c31e4c0545ae6147abf2cf396923283ff5ebeecaf02318cf3c1c8"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\rimshot\\top\\sn_rims_vl6_rr2.flac",
+    "sha256": "2d5aac175ff581aba367455261c23401a63af32a397fcceecd013b797c6ad9b6"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\snare_14\\rimshot\\top\\sn_rims_vl6_rr3.flac",
+    "sha256": "7f6b2a29daa88265280720373a413388cabf9663fe3893d3d02c033c8ea29af1"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_14\\center\\cl\\t14_vl6_rr1.flac",
+    "sha256": "eaf3adf05ee8a9d6bfc307608a59f13cd4991413bc18176517d6e9a00697d853"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_14\\center\\cl\\t14_vl6_rr2.flac",
+    "sha256": "8b2a8767bbb6a3390e921f652cbf5a0393f3bc47d9c9ff31c6b8d8f90b648fb2"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_14\\center\\cl\\t14_vl6_rr3.flac",
+    "sha256": "ab3f4dc5f1b812ee43750883b0ac169ae0373ccf7f5e4a66d81fa7bfeecb7230"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_15\\center\\cl\\t15_vl7_rr1.flac",
+    "sha256": "abb1d7d04d4d1641eb0839ea908ee0bccfbdf77c62e0239bdc47ab21d83ad463"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_15\\center\\cl\\t15_vl7_rr2.flac",
+    "sha256": "339558c2d2c9ec8f688dc3e5b6aefcb58d83d1765d865b4f081d973a2ac4a7b9"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_15\\center\\cl\\t15_vl7_rr3.flac",
+    "sha256": "d73f0e34123722138ca5a6d3fe2b96fda197b276966e8350f839bb1962b2a4c7"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_18\\center\\cl\\t18_vl8_rr1.flac",
+    "sha256": "5ea672c055632d3aa3f7b9100477db64d95653960fd63985083b236b3e22ef18"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_18\\center\\cl\\t18_vl8_rr2.flac",
+    "sha256": "88211caa8377c292fb4a3899d26c22ae71f9eb889d4dd520b81e26edb30ceaaf"
+  },
+  {
+    "file": "build-cache\\music-v051\\BigRustyDrums\\Samples\\tom_18\\center\\cl\\t18_vl8_rr3.flac",
+    "sha256": "8695044d6d7428f9eb2a028afe982cfa88cc3a49797c3d40be41c4fa73232418"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a2_f_rr1.wav",
+    "sha256": "0d58e0992ab32623371b1b94be4200961a7503b3bad796c3bbd40ce530c53469"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a2_f_rr2.wav",
+    "sha256": "752c2c5b65ad4456de25764354344de7606e6494f4d9e97d8a9338aed31beb7e"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a2_f_rr3.wav",
+    "sha256": "1bdafc0243d15ff094d94800fd1528c8c2ace77c65a72f76d1de01bd75a5e0da"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a3_f_rr1.wav",
+    "sha256": "60fd76d27da5e3a2099a2d52028b8bb0eb931ccc974ef51bd6d5793ea69604a6"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a3_f_rr2.wav",
+    "sha256": "b52e71770ee69846edc29e3710c29b4dd5101d61638c1567b508f200ec494429"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a3_f_rr3.wav",
+    "sha256": "a1d4b8c4af411b395db492fd894d51994ddc733802b5e4b7f741b9ed3dbccb3e"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a4_f_rr1.wav",
+    "sha256": "aedc4779fbecebf9c8b722161340c0a06acb0147cd7b7a40a5117f9635318589"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a4_f_rr2.wav",
+    "sha256": "17d35473fe3a3ba04da9c6238e6fc8357bbcaf65e2a8e692f134803457378da1"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a4_f_rr3.wav",
+    "sha256": "bc20cdea10eabe90ac7109d26489e5c30b39b305c245617b24098a4d11599d1c"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a5_f_rr1.wav",
+    "sha256": "805c33a086cb6f213b15114c177113c895faf1095fa5d0fcab6c6f11f9280a61"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a5_f_rr2.wav",
+    "sha256": "8459b30a34b6ec900f8ee5e812b4e341b5eae8864236d71c119c6ed6961a952e"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\a5_f_rr3.wav",
+    "sha256": "917576e800303badef2cbd16825381300e05623daf93ebf903ce975222cf7867"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c3_f_rr1.wav",
+    "sha256": "325779911651325e884454df5423923a9f763c147e32dd223772ba5f28322349"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c3_f_rr2.wav",
+    "sha256": "b54abe35de75962a0591fa4d33145e2060b46ba9c4ebd11c2488ab34aa035c86"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c3_f_rr3.wav",
+    "sha256": "5e7d010b1af45bbe80e37f3fb40d524c0b0c175ae33ea4f68bb1b0c47151d9f2"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c4_f_rr1.wav",
+    "sha256": "3caf8ba2f821b2c1ca013fddffc2d66a7bacbf109cb9a0dcbc4002540a26a5b3"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c4_f_rr2.wav",
+    "sha256": "d709066b2fd7a3bac9182c987bac9f42ec1f10508915b965adb506529abc2112"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c4_f_rr3.wav",
+    "sha256": "fc33340f5c80994ae6b1855fd283431978ee35929952053eb7b2a598be9ed86e"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c5_f_rr1.wav",
+    "sha256": "2f7f7cca8cff33c217e17887361a6c4dae8f63d96512f19acf1c18fd5d60bb5a"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c5_f_rr2.wav",
+    "sha256": "df021197b87dbb983239951d478e25da3df2b1c66914e27ea8ffb71be4fadfb8"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c5_f_rr3.wav",
+    "sha256": "bfb429e77155f98a15d1caeaac4e0b329f9a41f87f4f189b5e24498bf085c941"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c6_f_rr1.wav",
+    "sha256": "53732f9871c88905ef13644362ded09bb1eeec214f47fb74c88cc1fac034c112"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\c6_f_rr3.wav",
+    "sha256": "db56291446b6d0fcc4bbdff96532e620ab4e48ed9ba57f69485e05da199d9686"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\d6_f_rr1.wav",
+    "sha256": "b7192fbe292ed9fc3688a7815b506c3e43d7308521dd2c9671e0dbd7bb655e10"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\d6_f_rr2.wav",
+    "sha256": "b00d5e3e882a72f06343bd726968181e597bffe3a1c5259796c4dd4b57d8b30e"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\d6_f_rr3.wav",
+    "sha256": "4278aa8a52d722fdef0fae3b786f7d2aab49fb510affa0e2fe7705682b6e0d2c"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\e2_f_rr1.wav",
+    "sha256": "a674f5c6b2ec5f9d37421d51c8518d0a0ad223cf564913151263d7c20c8a4017"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\e2_f_rr2.wav",
+    "sha256": "9a5cfc1ae8068db591a46fad392d086b0d8053f40a5eaac32c974d7ce5681879"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\e2_f_rr3.wav",
+    "sha256": "6d3a4b5da02b38ee5f2d613369065ac3696dae9299785aaadfe61f216cb09ff9"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb3_f_rr1.wav",
+    "sha256": "e7f542e13d171d5f9b2aae495bade31118efbeab5c133ef6defd36eda68c6e08"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb3_f_rr2.wav",
+    "sha256": "70052c7cb54e262cd7a93cc4fb65a96928ab0ef944d691099408d0aec2cd1546"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb3_f_rr3.wav",
+    "sha256": "8a55d3cbece2de16c6dd473b34039aa56807793e7191f8b9212d118899556667"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb4_f_rr1.wav",
+    "sha256": "6e270011b2733dccb4e5e688be77c86bd9f9d4374c02e219cb55266b24ef16ec"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb4_f_rr2.wav",
+    "sha256": "95a8a3ea238c9e4abd3577e6ade9d9d987ef986aa965bada11a5d9e3ba814b20"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb4_f_rr3.wav",
+    "sha256": "b9515fa498bcc9302b28f6db44015e79f7d1470923a2a001dc00ca7c3f17beef"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb5_f_rr1.wav",
+    "sha256": "aade67a3f4ccfc42dff0b914304bb45b5bfba6b956e4ff4dc4c0ab2e023cf01d"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb5_f_rr2.wav",
+    "sha256": "fa26e26da324df8850a9352f89b22fb9b34cadb906ee4e1ab3bacab17b44ab61"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\eb5_f_rr3.wav",
+    "sha256": "12196361174f8f02dfed291f621e87eb9db28b0899767c3d91b46b6123d26de1"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb2_f_rr1.wav",
+    "sha256": "d8324a84330ab133ae1ab3468655162ed2dcfeaf6eab208fa4c800f637998781"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb2_f_rr2.wav",
+    "sha256": "865ef2cc712e8c62f545cda84480838eb5e13608468e18a8ce5516eb1f5ef102"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb2_f_rr3.wav",
+    "sha256": "4615d10dc23de1522cba525f08c75a394f533b36441ada55bef2402c1ca373aa"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb3_f_rr1.wav",
+    "sha256": "23b9afa3c8c9076def758810245f8a62d29db3aef9fa71d05f432bfc17e554d9"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb3_f_rr2.wav",
+    "sha256": "6914b0e0d8402eeb085f6503cf3915204df36279334739b447389854f4bb4b3b"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb3_f_rr3.wav",
+    "sha256": "7f92144c5bbfc13a1efef524760bf5b85e4d406e72db5f05fad326f17fd63e41"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb4_f_rr1.wav",
+    "sha256": "f3790290fa763a1555e3fa84b828610de3f007ab86abeb7e8eb48f29c33cf473"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb4_f_rr2.wav",
+    "sha256": "8c3eb2772d4fd6663f514e4c88c592cae48f3a28b40f6104589cd7a47db93dd0"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb4_f_rr3.wav",
+    "sha256": "d62693e018400e0ecaa3a5365161142dc2f7921e53c3e8b8e5a74324a11ed663"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb5_f_rr1.wav",
+    "sha256": "50fb98c21039c41a00cc4a2a6656c79817369df2c1109e46022bf585a2836cb1"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb5_f_rr2.wav",
+    "sha256": "4bc18728bfb9305b486656a83ce2898abe8ff6fd6258fb91fc8f4a8ee1a8d08f"
+  },
+  {
+    "file": "build-cache\\music-v051\\Emilyguitar\\notes\\gb5_f_rr3.wav",
+    "sha256": "991441f3e872abed0646f03be1747c4188d116de9cd62748fe0aaddc8af4b3fc"
+  }
+]

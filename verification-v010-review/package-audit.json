@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "sourceMatches": [
+    {
+      "file": "pc-app\\audio.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\game.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\index.html",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\materials-v010.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\native-actors.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\particles.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\qa-complete-v010.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\qa-faithful-v009.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\style.css",
+      "matches": true
+    },
+    {
+      "file": "pc-app\\world.js",
+      "matches": true
+    },
+    {
+      "file": "playtest\\jp-core.js",
+      "matches": true
+    },
+    {
+      "file": "playtest\\vendor\\jsnes.js",
+      "matches": true
+    },
+    {
+      "file": "playtest\\vendor\\LICENSE-jsnes",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\fixed-guns.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\forest.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\mountains.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\player-final-0.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\player-ground-0.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\player-special-fixed-0.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\player-terminal.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\player-water-0.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\structures-0.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\structures-1.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\terrain-extra.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\terrain.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\wall-guns.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\water.png",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\reference\\actor-sheets.json",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\reference\\block-pages.json",
+      "matches": true
+    },
+    {
+      "file": "art\\v010-complete\\reference\\blocks.json",
+      "matches": true
+    }
+  ],
+  "retained": [
+    {
+      "version": "v007",
+      "unchanged": true,
+      "sha256": "39f851c9bf06f23ce7c0a3fccfae214adc968264f9204bfc7b952a3eb9b4bcb1"
+    },
+    {
+      "version": "v008",
+      "unchanged": true,
+      "sha256": "f3590cf6e438d2689c0b84d43d443a7b7af4efbb2c6ba48733ebd25606c7fdde"
+    },
+    {
+      "version": "v009",
+      "unchanged": true,
+      "sha256": "f2816066c99cb3793c3e7d4d7e17bba3bef762c1f91a3d6a7d239951a18c9edc"
+    }
+  ],
+  "zipCRC": true,
+  "zipSHA256": "c6fcdc2d3dfc6544a9e8b8dd9c58da70285d95bc6c10803776b7d4589b432d01"
+}

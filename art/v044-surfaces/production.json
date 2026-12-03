@@ -1,0 +1,14 @@
+{
+  "generator": "Built-in imagegen skill, generate mode, no AutoDoubao tool exposed",
+  "prompt": "Generate one high-resolution production texture atlas for a realistic 2.5D side-scrolling action game. It is a MATERIAL DETAIL ATLAS, NOT a scene, not a level map, no objects, no horizon, no text or labels. Exactly TWO equal-width columns and FOUR equal-height rows, 8 flush rectangular cells, no gutters, no frames, no bevel around cells. Every cell fills its rectangle edge to edge. Orthographic face-on macro material photography, sharp detailed physically plausible surface, neutral diffuse lighting without large directional highlights, no perspective tilt, no depth of field, no blur. Low-frequency colors neutral/desaturated; rich sharp mid-scale tactile geometry. Cell positions: row1 left: damp rough tropical basalt cliff stone, cool brown-grey mineral facets, narrow crevices, subtle moss within cracks; row1 right: worn dark blue-grey brushed structural steel with fine scratches, pitting and small riveted panel seams, very restrained shine. Row2 left: wet slate and waterfall rock, dark grey fractured stone, slick finer mineral detail, NO painted streams or white water; row2 right: dark military bunker gunmetal, machined metal ribs and recessed fasteners, no glowing lights. Row3 left: natural compacted granular snow and grey ice crystals, soft tiny wind-carved ridges, off-white cool grey, not cloud or marshmallow; row3 right: aged industrial bronze-grey steel, fine heat tarnish and soot, subtle machining, no flames. Row4 left: robust hangar brushed steel with charcoal ribbed machine surfaces and fine worn edges, no orange light strips; row4 right: believable dark alien organic chitin, overlapping irregular small scale plates, leathery grooves, subdued burgundy-purple grey, damp fine pores, no eyes, mouths, teeth or characters. Texture repeat scale moderate; avoid a single obvious central landmark or large motif. Each cell is an evenly detailed flat seamless-feeling surface swatch suitable for tiling. Crisp physically rendered game material quality, no pixel art, no cartoon, no painterly smearing.",
+  "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-8d70018d-f5e3-4685-86a1-4af7133a1fc5.png",
+  "workspace": "art/v044-surfaces/material-detail-atlas.png",
+  "dimensions": [
+    1086,
+    1448
+  ],
+  "sha256": "a525512531d542749bf9ac74bcab06701e45a4f1c85ac74a4ef14e787e2f6b29",
+  "review": "Eight flush material cells match requested order and dimensions. Metal cells contain larger panel seams; integration uses high-pass surface detail rather than replacing scene geometry. No claimed true normal/depth/PBR maps. No user visual acceptance yet.",
+  "originalPreserved": true,
+  "copyByteIdentical": true
+}

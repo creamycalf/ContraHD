@@ -1,0 +1,26 @@
+{
+  "stage": 1,
+  "asset": "../v028-stage-identity/stage-1-background.png",
+  "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-893d500a-dbe9-4782-bda6-1f1728100d13.png",
+  "sha256": "2456bb893aae226647c3e9fc918c47f9911cb6694c08962152c2c8e6aed5a4f9",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "originalBytesPreserved": true,
+  "generatedThisTurn": false,
+  "runtimeIntegrated": true,
+  "viewportCrop": [
+    0,
+    0,
+    1536,
+    675
+  ],
+  "verticalCoverageNativePixels": 232,
+  "cropPurpose": "Exclude painted near shore and river; native foreground and water remain independently rendered.",
+  "parallaxRate": 0.18,
+  "fallback": "Existing HD materials and v026 background if first-level image is missing; start remains available.",
+  "checks": "verification-v029/delivery.json",
+  "fullStageArtAcceptance": false,
+  "otherStagesNewArtIntegrated": false
+}

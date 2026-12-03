@@ -1,0 +1,71 @@
+{
+  "stage": 4,
+  "file": "stage-4-driven-rock.ogg",
+  "musicCodes": [
+    90,
+    90,
+    90,
+    90
+  ],
+  "sampleRate": 44100,
+  "duration": 49.2,
+  "loopStart": 4.4,
+  "loopEnd": 49.2,
+  "loopMatch": 1.0,
+  "loopExact": true,
+  "cycleFrames": 2688,
+  "events": 2319,
+  "sourceSHA256": "6c995d325da2729df8656f6e071f07ba7c4259f5c6d8babd18f2ca886c7fd557",
+  "sha256": "c5817b2d9a92584cdfa66fb466a37cf73c68e2d3af78fb442d1a20385dc9cb62",
+  "bytes": 980945,
+  "subdivisionFrames": 6,
+  "quarterFrames": 24,
+  "noiseTriggeredDrums": 0,
+  "newRockBackbeat": true,
+  "sourceEntryNativeFrame": 605,
+  "arrangement": "v054-style-guitar-recorded-drums-v055",
+  "stemsRMS": {
+    "lead": 0.07926026305590059,
+    "harmony": 0.02323256405393785,
+    "rhythm-0": 0.06905944265284908,
+    "rhythm-1": 0.06905526807437012,
+    "bass": 0.07070484288614597,
+    "drums": 0.14500000000000002
+  },
+  "stats": {
+    "guitar-0-0": {
+      "attacks": 260,
+      "firstFrame": 0
+    },
+    "guitar-1-2": {
+      "attacks": 256,
+      "firstFrame": 0
+    },
+    "rhythm-0": {
+      "attacks": 263
+    },
+    "rhythm-1": {
+      "attacks": 263
+    },
+    "drumHits": {
+      "kick": 286,
+      "snare": 61,
+      "bottom": 54,
+      "rim": 23,
+      "hat": 221,
+      "crash": 16,
+      "open": 25,
+      "mid": 16,
+      "low": 23,
+      "high": 8
+    }
+  },
+  "referenceRecordingsUsed": false,
+  "peak": 0.7983704209327698,
+  "nonfinite": 0,
+  "instrumentSources": {
+    "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+    "bass": "GeneralUser GS pick bass 34",
+    "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+  }
+}

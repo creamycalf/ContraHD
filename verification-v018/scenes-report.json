@@ -1,0 +1,827 @@
+[
+  {
+    "name": "stage-1",
+    "stats": {
+      "stage": 1,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "masterPixels": 57344,
+      "dynamicPixels": 4096,
+      "dirtyBlocks": 0,
+      "sourceMatches": 896,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": "stage1-player/1",
+      "source": "v009-faithful/player-source-poses-v009.png",
+      "flip": false,
+      "x": 42,
+      "y": 84,
+      "w": 23,
+      "h": 34,
+      "parts": [
+        {
+          "y": 99,
+          "tile": 60,
+          "attr": 0,
+          "x": 39,
+          "oam": 12
+        },
+        {
+          "y": 83,
+          "tile": 152,
+          "attr": 1,
+          "x": 57,
+          "oam": 27
+        },
+        {
+          "y": 83,
+          "tile": 150,
+          "attr": 1,
+          "x": 49,
+          "oam": 42
+        },
+        {
+          "y": 115,
+          "tile": 66,
+          "attr": 0,
+          "x": 46,
+          "oam": 46
+        },
+        {
+          "y": 83,
+          "tile": 148,
+          "attr": 1,
+          "x": 41,
+          "oam": 57
+        },
+        {
+          "y": 99,
+          "tile": 62,
+          "attr": 0,
+          "x": 47,
+          "oam": 61
+        }
+      ]
+    }
+  },
+  {
+    "name": "stage-2",
+    "stats": {
+      "stage": 2,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "masterPixels": 55069,
+      "dynamicPixels": 4323,
+      "dirtyBlocks": 4,
+      "sourceMatches": 892,
+      "sourceSamples": 896,
+      "views": [
+        0
+      ]
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "original-frame",
+      "x": 102,
+      "y": 143,
+      "w": 19,
+      "h": 45,
+      "parts": [
+        {
+          "y": 151,
+          "tile": 128,
+          "attr": 1,
+          "x": 112,
+          "oam": 5
+        },
+        {
+          "y": 183,
+          "tile": 122,
+          "attr": 64,
+          "x": 113,
+          "oam": 9
+        },
+        {
+          "y": 151,
+          "tile": 126,
+          "attr": 1,
+          "x": 104,
+          "oam": 20
+        },
+        {
+          "y": 183,
+          "tile": 122,
+          "attr": 0,
+          "x": 102,
+          "oam": 24
+        },
+        {
+          "y": 135,
+          "tile": 124,
+          "attr": 1,
+          "x": 106,
+          "oam": 35
+        },
+        {
+          "y": 167,
+          "tile": 120,
+          "attr": 64,
+          "x": 111,
+          "oam": 39
+        },
+        {
+          "y": 167,
+          "tile": 120,
+          "attr": 0,
+          "x": 104,
+          "oam": 54
+        }
+      ]
+    }
+  },
+  {
+    "name": "stage-3",
+    "stats": {
+      "stage": 3,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 1920
+      },
+      "masterPixels": 61440,
+      "dynamicPixels": 0,
+      "dirtyBlocks": 0,
+      "sourceMatches": 960,
+      "sourceSamples": 960,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": 1,
+      "source": "v009-faithful/player-source-poses-v009.png",
+      "flip": false,
+      "x": 42,
+      "y": 164,
+      "w": 23,
+      "h": 34,
+      "parts": [
+        {
+          "y": 179,
+          "tile": 60,
+          "attr": 0,
+          "x": 39,
+          "oam": 12
+        },
+        {
+          "y": 163,
+          "tile": 152,
+          "attr": 1,
+          "x": 57,
+          "oam": 27
+        },
+        {
+          "y": 163,
+          "tile": 150,
+          "attr": 1,
+          "x": 49,
+          "oam": 42
+        },
+        {
+          "y": 195,
+          "tile": 66,
+          "attr": 0,
+          "x": 46,
+          "oam": 46
+        },
+        {
+          "y": 163,
+          "tile": 148,
+          "attr": 1,
+          "x": 41,
+          "oam": 57
+        },
+        {
+          "y": 179,
+          "tile": 62,
+          "attr": 0,
+          "x": 47,
+          "oam": 61
+        }
+      ]
+    }
+  },
+  {
+    "name": "stage-4",
+    "stats": {
+      "stage": 4,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "masterPixels": 54868,
+      "dynamicPixels": 4524,
+      "dirtyBlocks": 4,
+      "sourceMatches": 884,
+      "sourceSamples": 896,
+      "views": [
+        0
+      ]
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "original-frame",
+      "x": 102,
+      "y": 143,
+      "w": 19,
+      "h": 45,
+      "parts": [
+        {
+          "y": 167,
+          "tile": 120,
+          "attr": 64,
+          "x": 111,
+          "oam": 1
+        },
+        {
+          "y": 167,
+          "tile": 120,
+          "attr": 0,
+          "x": 104,
+          "oam": 16
+        },
+        {
+          "y": 151,
+          "tile": 128,
+          "attr": 1,
+          "x": 112,
+          "oam": 31
+        },
+        {
+          "y": 183,
+          "tile": 122,
+          "attr": 64,
+          "x": 113,
+          "oam": 35
+        },
+        {
+          "y": 151,
+          "tile": 126,
+          "attr": 1,
+          "x": 104,
+          "oam": 46
+        },
+        {
+          "y": 183,
+          "tile": 122,
+          "attr": 0,
+          "x": 102,
+          "oam": 50
+        },
+        {
+          "y": 135,
+          "tile": 124,
+          "attr": 1,
+          "x": 106,
+          "oam": 61
+        }
+      ]
+    }
+  },
+  {
+    "name": "stage-5",
+    "stats": {
+      "stage": 5,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "masterPixels": 56858,
+      "dynamicPixels": 4582,
+      "dirtyBlocks": 0,
+      "sourceMatches": 896,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": 1,
+      "source": "v009-faithful/player-source-poses-v009.png",
+      "flip": false,
+      "x": 42,
+      "y": 116,
+      "w": 23,
+      "h": 34,
+      "parts": [
+        {
+          "y": 131,
+          "tile": 60,
+          "attr": 0,
+          "x": 39,
+          "oam": 12
+        },
+        {
+          "y": 115,
+          "tile": 152,
+          "attr": 1,
+          "x": 57,
+          "oam": 27
+        },
+        {
+          "y": 115,
+          "tile": 150,
+          "attr": 1,
+          "x": 49,
+          "oam": 42
+        },
+        {
+          "y": 147,
+          "tile": 66,
+          "attr": 0,
+          "x": 46,
+          "oam": 46
+        },
+        {
+          "y": 115,
+          "tile": 148,
+          "attr": 1,
+          "x": 41,
+          "oam": 57
+        },
+        {
+          "y": 131,
+          "tile": 62,
+          "attr": 0,
+          "x": 47,
+          "oam": 61
+        }
+      ]
+    }
+  },
+  {
+    "name": "stage-6",
+    "stats": {
+      "stage": 6,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "masterPixels": 57344,
+      "dynamicPixels": 4096,
+      "dirtyBlocks": 0,
+      "sourceMatches": 896,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": 1,
+      "source": "v009-faithful/player-source-poses-v009.png",
+      "flip": false,
+      "x": 42,
+      "y": 180,
+      "w": 23,
+      "h": 34,
+      "parts": [
+        {
+          "y": 195,
+          "tile": 60,
+          "attr": 0,
+          "x": 39,
+          "oam": 12
+        },
+        {
+          "y": 179,
+          "tile": 152,
+          "attr": 1,
+          "x": 57,
+          "oam": 27
+        },
+        {
+          "y": 179,
+          "tile": 150,
+          "attr": 1,
+          "x": 49,
+          "oam": 42
+        },
+        {
+          "y": 211,
+          "tile": 66,
+          "attr": 0,
+          "x": 46,
+          "oam": 46
+        },
+        {
+          "y": 179,
+          "tile": 148,
+          "attr": 1,
+          "x": 41,
+          "oam": 57
+        },
+        {
+          "y": 195,
+          "tile": 62,
+          "attr": 0,
+          "x": 47,
+          "oam": 61
+        }
+      ]
+    }
+  },
+  {
+    "name": "stage-7",
+    "stats": {
+      "stage": 7,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "masterPixels": 57344,
+      "dynamicPixels": 4096,
+      "dirtyBlocks": 0,
+      "sourceMatches": 896,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": 1,
+      "source": "v009-faithful/player-source-poses-v009.png",
+      "flip": false,
+      "x": 42,
+      "y": 116,
+      "w": 23,
+      "h": 34,
+      "parts": [
+        {
+          "y": 131,
+          "tile": 60,
+          "attr": 0,
+          "x": 39,
+          "oam": 12
+        },
+        {
+          "y": 115,
+          "tile": 152,
+          "attr": 1,
+          "x": 57,
+          "oam": 27
+        },
+        {
+          "y": 115,
+          "tile": 150,
+          "attr": 1,
+          "x": 49,
+          "oam": 42
+        },
+        {
+          "y": 147,
+          "tile": 66,
+          "attr": 0,
+          "x": 46,
+          "oam": 46
+        },
+        {
+          "y": 115,
+          "tile": 148,
+          "attr": 1,
+          "x": 41,
+          "oam": 57
+        },
+        {
+          "y": 131,
+          "tile": 62,
+          "attr": 0,
+          "x": 47,
+          "oam": 61
+        }
+      ]
+    }
+  },
+  {
+    "name": "stage-8",
+    "stats": {
+      "stage": 8,
+      "boss": false,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "masterPixels": 57344,
+      "dynamicPixels": 4096,
+      "dirtyBlocks": 0,
+      "sourceMatches": 896,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 0,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": 1,
+      "source": "v009-faithful/player-source-poses-v009.png",
+      "flip": false,
+      "x": 42,
+      "y": 180,
+      "w": 23,
+      "h": 34,
+      "parts": [
+        {
+          "y": 195,
+          "tile": 60,
+          "attr": 0,
+          "x": 39,
+          "oam": 12
+        },
+        {
+          "y": 179,
+          "tile": 152,
+          "attr": 1,
+          "x": 57,
+          "oam": 27
+        },
+        {
+          "y": 179,
+          "tile": 150,
+          "attr": 1,
+          "x": 49,
+          "oam": 42
+        },
+        {
+          "y": 211,
+          "tile": 66,
+          "attr": 0,
+          "x": 46,
+          "oam": 46
+        },
+        {
+          "y": 179,
+          "tile": 148,
+          "attr": 1,
+          "x": 41,
+          "oam": 57
+        },
+        {
+          "y": 195,
+          "tile": 62,
+          "attr": 0,
+          "x": 47,
+          "oam": 61
+        }
+      ]
+    }
+  },
+  {
+    "name": "jungle-boss",
+    "stats": {
+      "stage": 1,
+      "boss": false,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "masterPixels": 55296,
+      "dynamicPixels": 6144,
+      "dirtyBlocks": 2,
+      "sourceMatches": 889,
+      "sourceSamples": 896,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 12,
+      "offset": 0,
+      "phase": 0
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": "stage1-player/1",
+      "source": "v009-faithful/player-source-poses-v009.png",
+      "flip": false,
+      "x": 130,
+      "y": 180,
+      "w": 23,
+      "h": 34,
+      "parts": [
+        {
+          "y": 179,
+          "tile": 148,
+          "attr": 1,
+          "x": 129,
+          "oam": 1
+        },
+        {
+          "y": 195,
+          "tile": 62,
+          "attr": 0,
+          "x": 135,
+          "oam": 5
+        },
+        {
+          "y": 195,
+          "tile": 60,
+          "attr": 0,
+          "x": 127,
+          "oam": 20
+        },
+        {
+          "y": 179,
+          "tile": 152,
+          "attr": 1,
+          "x": 145,
+          "oam": 35
+        },
+        {
+          "y": 179,
+          "tile": 150,
+          "attr": 1,
+          "x": 137,
+          "oam": 50
+        },
+        {
+          "y": 211,
+          "tile": 66,
+          "attr": 0,
+          "x": 134,
+          "oam": 54
+        }
+      ]
+    }
+  },
+  {
+    "name": "jungle-water",
+    "stats": {
+      "stage": 1,
+      "boss": false,
+      "origin": {
+        "x": 713,
+        "y": 0
+      },
+      "masterPixels": 53248,
+      "dynamicPixels": 8192,
+      "dirtyBlocks": 4,
+      "sourceMatches": 860,
+      "sourceSamples": 924,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 2,
+      "offset": 201,
+      "phase": 1
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": "stage1-player/29",
+      "source": "v010-complete/player-special-fixed-0.png",
+      "flip": false,
+      "x": 120,
+      "y": 200,
+      "w": 16,
+      "h": 15,
+      "parts": [
+        {
+          "y": 199,
+          "tile": 224,
+          "attr": 1,
+          "x": 128,
+          "oam": 5
+        },
+        {
+          "y": 199,
+          "tile": 222,
+          "attr": 1,
+          "x": 120,
+          "oam": 20
+        }
+      ]
+    }
+  },
+  {
+    "name": "jungle-gun",
+    "stats": {
+      "stage": 1,
+      "boss": false,
+      "origin": {
+        "x": 1050,
+        "y": 0
+      },
+      "masterPixels": 53248,
+      "dynamicPixels": 8192,
+      "dirtyBlocks": 4,
+      "sourceMatches": 871,
+      "sourceSamples": 924,
+      "views": []
+    },
+    "glError": 0,
+    "ramUnchanged": true,
+    "source": {
+      "screen": 4,
+      "offset": 26,
+      "phase": 2
+    },
+    "actors": {
+      "visible": true,
+      "label": "source-pose-hd",
+      "index": "stage1-player/29",
+      "source": "v010-complete/player-special-fixed-0.png",
+      "flip": false,
+      "x": 120,
+      "y": 201,
+      "w": 16,
+      "h": 15,
+      "parts": [
+        {
+          "y": 200,
+          "tile": 224,
+          "attr": 9,
+          "x": 128,
+          "oam": 3
+        },
+        {
+          "y": 200,
+          "tile": 222,
+          "attr": 9,
+          "x": 120,
+          "oam": 18
+        }
+      ]
+    }
+  }
+]

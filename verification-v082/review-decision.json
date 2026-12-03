@@ -1,0 +1,12 @@
+{
+  "scope": "Eight actual v081 stage-entry renders only; not full-level acceptance",
+  "evidence": "stage-review/all-stages-review.jpg",
+  "findings": {
+    "5": "Full level painting should replace repeated material and cloned tree construction; user rejected v081 collage appearance",
+    "1,6,7,8": "Keep cohesive existing painting as baseline; first repair native-to-wide scenery projection and inspect repetition/texture density through each whole stage",
+    "2,4": "Fixed perspective rooms need independent widescreen presentation, cannot use horizontal world extension",
+    "3": "Vertical scrolling needs independent aspect/camera treatment; preserve visible danger and platform geometry"
+  },
+  "crossCutting": "v081 composites native complete-frame pixels over separately sampled extended artwork. Visible joins and HUD black regions must be fixed in renderer; repaint alone cannot solve this. Extra region is not a complete widened simulation.",
+  "wholeRedraw": "First model output 748x2103 versus requested2048x2880; retain as concept only. Do not stretch into runtime atlas or call geometry validation complete."
+}

@@ -1,0 +1,134 @@
+{
+  "stage": 7,
+  "file": "stage-7-driven-rock.ogg",
+  "musicCodes": [
+    70,
+    70,
+    70,
+    70
+  ],
+  "sampleRate": 44100,
+  "duration": 54.583333333333336,
+  "loopStart": 4.983333333333333,
+  "loopEnd": 54.583333333333336,
+  "loopMatch": 0.9760928961748634,
+  "loopExact": false,
+  "cycleFrames": 2976,
+  "events": 2870,
+  "sourceSHA256": "2c3a625dba5e0935a14e55f6d474cd8689e95843956f19334c1f938871176255",
+  "sha256": "84ea9117146b30111d6a7a8e652788190950751b28e3ee95bf715182f61094ec",
+  "bytes": 1074966,
+  "subdivisionFrames": 6,
+  "quarterFrames": 24,
+  "noiseTriggeredDrums": 0,
+  "newRockBackbeat": true,
+  "sourceEntryNativeFrame": 621,
+  "arrangement": "v057-softer-guitar-fizz-drums-forward-mix-only",
+  "stemsRMS": {
+    "lead": 0.045169825839048,
+    "harmony": 0.05836519837810575,
+    "rhythm-0": 0.0355547861430328,
+    "rhythm-1": 0.0355820964376174,
+    "bass": 0.07061800007258166,
+    "drums": 0.1683959381335884
+  },
+  "stats": {
+    "nativeVoiceRMS": [
+      2.916653943992608,
+      3.768126673289288
+    ],
+    "voiceTargets": [
+      0.055088437537259366,
+      0.07117066846463838
+    ],
+    "guitar-0-0": {
+      "attacks": 288,
+      "firstFrame": 0
+    },
+    "guitar-1-2": {
+      "attacks": 252,
+      "firstFrame": 0
+    },
+    "rhythm-0": {
+      "attacks": 376,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "rhythm-1": {
+      "attacks": 376,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "drumHits": {
+      "kick": 316,
+      "snare": 66,
+      "bottom": 61,
+      "rim": 27,
+      "hat": 245,
+      "crash": 18,
+      "open": 28,
+      "mid": 17,
+      "low": 24,
+      "high": 8
+    }
+  },
+  "referenceRecordingsUsed": false,
+  "peak": 0.8309741616249084,
+  "nonfinite": 0,
+  "mixChanges": {
+    "stage": 7,
+    "duration": 54.583333333333336,
+    "peak": 0.8309741616249084,
+    "nonfinite": 0,
+    "loopJump": 0.0014613892417401075,
+    "normalizationRecovered": 0.6111724731157474,
+    "reconstructionRelativeError": 0.00018789387727707695,
+    "recoveredDrumStemPeakSamples": 215,
+    "stemChanges": {
+      "lead": {
+        "gainDB": -1.8,
+        "beforeRMS": 0.055571026112814934,
+        "afterRMS": 0.045169825839048,
+        "highBandChangeDB": -10.38179835087515,
+        "sourceSHA256": "6da40a02aa685752b926bbc171a68163f207da7a033ccb3afc29f20d10c1e401"
+      },
+      "harmony": {
+        "gainDB": -1.8,
+        "beforeRMS": 0.07180488086685297,
+        "afterRMS": 0.05836519837810575,
+        "highBandChangeDB": -9.900731051712818,
+        "sourceSHA256": "b1d23d1ee16d9b3b1caa73c1108906ebc27624c2c61ad549207c25c1458ed991"
+      },
+      "rhythm-0": {
+        "gainDB": -3.0,
+        "beforeRMS": 0.050222470318066675,
+        "afterRMS": 0.0355547861430328,
+        "highBandChangeDB": -12.873576981553725,
+        "sourceSHA256": "d27e5d8851dec54a3c00197b90641ea93e7881a89b868fdb9db11a7720f6578c"
+      },
+      "rhythm-1": {
+        "gainDB": -3.0,
+        "beforeRMS": 0.05026104713452214,
+        "afterRMS": 0.0355820964376174,
+        "highBandChangeDB": -11.33823740906083,
+        "sourceSHA256": "286d1d7707d5e34f041c27d56e589a5aad5712a2b20b671558669703b175bfd8"
+      },
+      "bass": {
+        "gainDB": 0,
+        "beforeRMS": 0.07061800007258166,
+        "afterRMS": 0.07061800007258166,
+        "highBandChangeDB": 0.0,
+        "sourceSHA256": "53ce8ebba7b8c2ca54fec8e4df12f241e4035fbc591cb0e4e8c4501e50ee73d1"
+      },
+      "drums": {
+        "gainDB": 1.3,
+        "beforeRMS": 0.1449878506262842,
+        "afterRMS": 0.1683959381335884,
+        "highBandChangeDB": 1.3000000000000007,
+        "sourceSHA256": "8c6cb31c40469d2ae264f91cb6b8788d7452d85466a07ee7aceaec3f6e7ead5b"
+      }
+    },
+    "foldedTail": "existing shared release bus retained at -0.5dB",
+    "drumToMelodyChangeDB": 3.1,
+    "drumToRhythmChangeDB": 4.3,
+    "passed": true
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "kind": "hangar-native-claw-presentation",
+  "frames": 1865,
+  "ramMismatch": 0,
+  "cpuMismatch": 0,
+  "oamMismatch": 0,
+  "nametableMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "missingHDCells": 0,
+  "maskMismatch": 0,
+  "clawFrames": 407,
+  "paintFrames": 476,
+  "meanTickMs": 9.151474528274331,
+  "cases": [
+    {
+      "name": "authentic-route",
+      "frames": 1269,
+      "attributes": [
+        1,
+        0,
+        2
+      ],
+      "routines": [
+        2,
+        3,
+        4
+      ],
+      "minY": 64,
+      "maxY": 184,
+      "screenPositions": [
+        0,
+        1,
+        2
+      ],
+      "clawFrames": 277
+    },
+    {
+      "name": "stationary-short-cycle",
+      "frames": 256,
+      "attributes": [
+        0,
+        1
+      ],
+      "routines": [
+        3,
+        2,
+        4
+      ],
+      "minY": 64,
+      "maxY": 176,
+      "screenPositions": [
+        0
+      ],
+      "clawFrames": 65
+    },
+    {
+      "name": "stationary-long-cycle",
+      "frames": 256,
+      "attributes": [
+        2
+      ],
+      "routines": [
+        2,
+        3,
+        4
+      ],
+      "minY": 64,
+      "maxY": 120,
+      "screenPositions": [
+        1
+      ],
+      "clawFrames": 65
+    },
+    {
+      "name": "regression-stage-1",
+      "frames": 12,
+      "attributes": [],
+      "routines": [],
+      "minY": 255,
+      "maxY": 0,
+      "screenPositions": [],
+      "clawFrames": 0
+    },
+    {
+      "name": "regression-stage-2",
+      "frames": 12,
+      "attributes": [],
+      "routines": [],
+      "minY": 255,
+      "maxY": 0,
+      "screenPositions": [],
+      "clawFrames": 0
+    },
+    {
+      "name": "regression-stage-3",
+      "frames": 12,
+      "attributes": [],
+      "routines": [],
+      "minY": 255,
+      "maxY": 0,
+      "screenPositions": [],
+      "clawFrames": 0
+    },
+    {
+      "name": "regression-stage-4",
+      "frames": 12,
+      "attributes": [],
+      "routines": [],
+      "minY": 255,
+      "maxY": 0,
+      "screenPositions": [],
+      "clawFrames": 0
+    },
+    {
+      "name": "regression-stage-5",
+      "frames": 12,
+      "attributes": [],
+      "routines": [],
+      "minY": 255,
+      "maxY": 0,
+      "screenPositions": [],
+      "clawFrames": 0
+    },
+    {
+      "name": "regression-stage-6",
+      "frames": 12,
+      "attributes": [],
+      "routines": [],
+      "minY": 255,
+      "maxY": 0,
+      "screenPositions": [],
+      "clawFrames": 0
+    },
+    {
+      "name": "regression-stage-8",
+      "frames": 12,
+      "attributes": [],
+      "routines": [],
+      "minY": 255,
+      "maxY": 0,
+      "screenPositions": [],
+      "clawFrames": 0
+    }
+  ],
+  "geometryAccepted": false,
+  "stageClear": false,
+  "uncovered": [
+    "proximity-trigger length code 3",
+    "rising and destructible spiked walls",
+    "full stage route"
+  ],
+  "passed": true
+}

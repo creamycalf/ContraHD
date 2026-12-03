@@ -1,0 +1,323 @@
+{
+  "passed": true,
+  "boss": [
+    {
+      "frame": 0,
+      "routine": 4,
+      "x": 96,
+      "y": 48,
+      "nativeVisible": false,
+      "changed": 0,
+      "cells": [
+        {
+          "id": 94,
+          "x": 64,
+          "y": 16
+        },
+        {
+          "id": 95,
+          "x": 96,
+          "y": 16
+        },
+        {
+          "id": 88,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 89,
+          "x": 96,
+          "y": 48
+        }
+      ]
+    },
+    {
+      "frame": 96,
+      "routine": 4,
+      "x": 96,
+      "y": 48,
+      "nativeVisible": true,
+      "changed": 32963,
+      "cells": [
+        {
+          "id": 90,
+          "x": 64,
+          "y": 16
+        },
+        {
+          "id": 84,
+          "x": 96,
+          "y": 16
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 48
+        }
+      ]
+    },
+    {
+      "frame": 192,
+      "routine": 5,
+      "x": 96,
+      "y": 48,
+      "nativeVisible": true,
+      "changed": 28544,
+      "cells": [
+        {
+          "id": 92,
+          "x": 64,
+          "y": 16
+        },
+        {
+          "id": 86,
+          "x": 96,
+          "y": 16
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 48
+        }
+      ]
+    },
+    {
+      "frame": 288,
+      "routine": 5,
+      "x": 96,
+      "y": 48,
+      "nativeVisible": true,
+      "changed": 28586,
+      "cells": [
+        {
+          "id": 92,
+          "x": 64,
+          "y": 16
+        },
+        {
+          "id": 86,
+          "x": 96,
+          "y": 16
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 48
+        }
+      ]
+    },
+    {
+      "frame": 384,
+      "routine": 6,
+      "x": 96,
+      "y": 48,
+      "nativeVisible": true,
+      "changed": 32980,
+      "cells": [
+        {
+          "id": 90,
+          "x": 64,
+          "y": 16
+        },
+        {
+          "id": 84,
+          "x": 96,
+          "y": 16
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 48
+        }
+      ]
+    },
+    {
+      "frame": 480,
+      "routine": 9,
+      "x": 96,
+      "y": 48,
+      "nativeVisible": false,
+      "changed": 0,
+      "cells": []
+    },
+    {
+      "frame": 576,
+      "routine": 4,
+      "x": 96,
+      "y": 80,
+      "nativeVisible": true,
+      "changed": 33070,
+      "cells": [
+        {
+          "id": 94,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 95,
+          "x": 96,
+          "y": 48
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 80
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "frame": 672,
+      "routine": 5,
+      "x": 96,
+      "y": 80,
+      "nativeVisible": true,
+      "changed": 28691,
+      "cells": [
+        {
+          "id": 92,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 86,
+          "x": 96,
+          "y": 48
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 80
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "frame": 768,
+      "routine": 5,
+      "x": 96,
+      "y": 80,
+      "nativeVisible": true,
+      "changed": 28691,
+      "cells": [
+        {
+          "id": 92,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 86,
+          "x": 96,
+          "y": 48
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 80
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "frame": 864,
+      "routine": 5,
+      "x": 96,
+      "y": 80,
+      "nativeVisible": true,
+      "changed": 28691,
+      "cells": [
+        {
+          "id": 92,
+          "x": 64,
+          "y": 48
+        },
+        {
+          "id": 86,
+          "x": 96,
+          "y": 48
+        },
+        {
+          "id": 93,
+          "x": 64,
+          "y": 80
+        },
+        {
+          "id": 87,
+          "x": 96,
+          "y": 80
+        }
+      ]
+    }
+  ],
+  "glErrors": 0,
+  "paintMutations": 0,
+  "coreMismatch": 0,
+  "visibleFrames": 171,
+  "missed": 0,
+  "emptyFrames": 55,
+  "ghostFrames": 0,
+  "poses": [
+    "94/95/88/89",
+    "94/95/93/87",
+    "90/84/93/87",
+    "91/85/93/87",
+    "92/86/93/87",
+    "92/86/88/89",
+    "94/95/93",
+    "94/95",
+    "94",
+    "89",
+    "88/89",
+    "95/88/89"
+  ],
+  "nativeRoutines": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    2,
+    3
+  ],
+  "pausedStable": true,
+  "fullCampaignClear": false,
+  "erasedCheckpoint": {
+    "nativeVisible": false,
+    "changed": 0,
+    "cells": []
+  },
+  "consoleErrors": []
+}

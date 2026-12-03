@@ -1,0 +1,187 @@
+{
+  "mode": "shots",
+  "build": "v037 first-stage isolated experiment",
+  "passed": true,
+  "nativeFrames": 5101,
+  "paintSamples": 10,
+  "nativeMutations": 0,
+  "protectedPixelChanges": 0,
+  "glErrors": 0,
+  "outputFrames": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "artAccepted": false,
+  "cases": [
+    {
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "changed": 52145,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7672,
+        "rearPixels": 9133,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 180,
+      "origin": {
+        "x": 98,
+        "y": 0
+      },
+      "changed": 50209,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 9173,
+        "rearPixels": 11706,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 540,
+      "origin": {
+        "x": 454,
+        "y": 0
+      },
+      "changed": 51576,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7904,
+        "rearPixels": 12814,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 1100,
+      "origin": {
+        "x": 996,
+        "y": 0
+      },
+      "changed": 50599,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 8633,
+        "rearPixels": 3358,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 2600,
+      "origin": {
+        "x": 2253,
+        "y": 0
+      },
+      "changed": 52241,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7970,
+        "rearPixels": 28578,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 2800,
+      "origin": {
+        "x": 2450,
+        "y": 0
+      },
+      "changed": 53060,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7072,
+        "rearPixels": 23752,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 3000,
+      "origin": {
+        "x": 2619,
+        "y": 0
+      },
+      "changed": 52216,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7872,
+        "rearPixels": 30712,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 4000,
+      "origin": {
+        "x": 2776,
+        "y": 0
+      },
+      "changed": 53192,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7200,
+        "rearPixels": 37069,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 4500,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "changed": 29223,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 30512,
+        "rearPixels": 11674,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 5100,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "changed": 31679,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 28128,
+        "rearPixels": 11578,
+        "foregroundWarp": false
+      }
+    }
+  ],
+  "meanPaintMs": 21.9
+}

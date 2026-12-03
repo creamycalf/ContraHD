@@ -1,0 +1,8 @@
+魂斗罗HD v081 场景试玩
+
+PC：project/dist/ContraHD-PC-v081-Trial/ContraHD.exe
+安卓：project/dist/ContraHD-Android-v081-Trial.apk
+
+PC请保留整个文件夹。方向键移动，Z射击，X或空格跳跃，Esc/Enter暂停，F11全屏。雪原可直接从选择关卡进入。
+
+横向关扩展真实场景显示，敌人机关触发仍按原版范围，固定透视及纵向关保留完整原比例。这是场景试玩，尚未完成全部对象的宽屏适配。Android可更新本机v077测试版，原076与其共存，不要为安装新版卸载旧版。

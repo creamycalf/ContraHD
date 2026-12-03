@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "preservedGameFiles": 760,
+  "sourceFiles": {
+    "preview-v067.html": "c38b1942acce48d65119c5cada28600e132d735f2ec2c4de6885614f079713fc",
+    "game-modern-v067.js": "3903a5e23c76c41d8b1d56b04a90b032cad679d04ca70d68adddfbd5f1d37624",
+    "states-v067.js": "40829d63c269a1d256a945de249cd3cb15e876ad29b3307b2f97b8f8de069568",
+    "campaign-v067-test99.js": "80bdff47f6e0def8f477c27a3397bca5ad0dc4c26ae62d4a9d2885bf0041f1ec"
+  },
+  "assets": {
+    "stage-5-native-clean.webp": "89ab1c012b3de54c8d253f14f154ca0f75c1f23fbcd9fb66c41a194947607e6a",
+    "stage-5-native-far.webp": "3652b1967d72a71671ad82d7998202369010b5744c936bd273fde4ea23a790f5",
+    "stage-5-materials.bin": "4fb2e46510e0317f8eda9243687f8d65826db630d6d2e031e70b130ccaddded9",
+    "stage-5-floor.bin": "009cdfaa37819dfdd25e5e93fe50acf18602334678e728cdd4213511ae2a325a",
+    "snow-geometry.json": "e10918b4a95789cf0469193cf2e7ff2673a915b5f587a9703206800a300d9fe9",
+    "landform-matches.json": "8896c7154374ebb05a0701fa75ae7c4103269ceb87ae37a06bc0e198190750eb",
+    "restoration.json": "40f62b35692a38408b84a6c22fe937d06dc9da13a912891b82465e08030503a7"
+  },
+  "previousZipSHA256": "d63afddc1f496ed9952e49775fb9006c935f35a4be5e299861a3216b2cb236f0",
+  "sameTestUserData": "ContraHD-99Life-Test-v064"
+}

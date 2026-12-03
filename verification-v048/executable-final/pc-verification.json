@@ -1,0 +1,167 @@
+{
+  "version": "0.48.0",
+  "stages": [
+    {
+      "stage": 1,
+      "name": "丛林",
+      "level": 0,
+      "routine": 4,
+      "location": 0,
+      "colors": 10,
+      "presentedColors": 232748,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 129.26666667064032,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 2,
+      "name": "基地一",
+      "level": 1,
+      "routine": 4,
+      "location": 1,
+      "colors": 4,
+      "presentedColors": 82875,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 112,
+      "msPerFrame": 36.008333345254265,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "level": 2,
+      "routine": 4,
+      "location": 0,
+      "colors": 9,
+      "presentedColors": 267118,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 21.36666665474574,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 4,
+      "name": "基地二",
+      "level": 3,
+      "routine": 4,
+      "location": 1,
+      "colors": 4,
+      "presentedColors": 74563,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 112,
+      "msPerFrame": 34.52499999602636,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "level": 4,
+      "routine": 4,
+      "location": 0,
+      "colors": 5,
+      "presentedColors": 117175,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 27.974999984105427,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "level": 5,
+      "routine": 4,
+      "location": 0,
+      "colors": 5,
+      "presentedColors": 201822,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 40.60000000397364,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "level": 6,
+      "routine": 4,
+      "location": 0,
+      "colors": 9,
+      "presentedColors": 148052,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 28.741666674613953,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "level": 7,
+      "routine": 4,
+      "location": 0,
+      "colors": 9,
+      "presentedColors": 149984,
+      "entryPlayerVisible": false,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 131.2166666587194,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    }
+  ],
+  "materialRenderer": true,
+  "sound": {
+    "samplesGenerated": 83069,
+    "sampleRate": 48000,
+    "worklet": true,
+    "peak": 0.413665771484375
+  },
+  "completedCampaign": false,
+  "passed": false,
+  "saveLoadLevel": 7
+}

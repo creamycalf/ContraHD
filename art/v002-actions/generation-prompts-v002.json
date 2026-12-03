@@ -1,0 +1,53 @@
+{
+  "generator": "built-in image_gen",
+  "previous_attempt": {
+    "status": "input rejected; no image returned",
+    "category": "violence"
+  },
+  "jobs": [
+    {
+      "id": "bill-run-idle-v002",
+      "family": "run-idle",
+      "character": "bill",
+      "cells": [
+        "run_right_01_contact",
+        "run_right_02_down",
+        "run_right_03_pass",
+        "run_right_04_up",
+        "run_right_05_opposite_contact",
+        "run_right_06_opposite_down",
+        "run_right_07_opposite_pass",
+        "run_right_08_opposite_up",
+        "idle_aim_right",
+        "idle_breathe_right",
+        "run_aim_up45",
+        "run_aim_up90"
+      ],
+      "detail": "SHEET: running and idle. Cells 1–8 are ONE consecutive eight-frame run-right cycle in side view with rifle held horizontally right: 1 front foot contact, 2 weight down, 3 rear leg passing, 4 leading knee high/up, 5 opposite foot contact, 6 opposite weight down, 7 opposite leg passing, 8 opposite knee up returning smoothly into 1. Clearly alternate legs; no moonwalking; arms stabilize the SAME rifle rather than swinging separately. Cell 9 neutral standing horizontal aim. Cell 10 that same standing pose with subtle shoulder recoil, no muzzle flash. Cell 11 running mid-stride aiming rifle diagonally 45 degrees UP-RIGHT. Cell 12 running mid-stride aiming rifle straight UP, legs still moving right. Keep exact reference identity in all twelve sprites.",
+      "prompt": "Create a 2D game character animation sprite sheet using the attached character study as the identity and style reference. Preserve his face, headband, bare upper body, blue trousers, boots, equipment, proportions, and hand-painted illustration style. This is an isolated character movement study for a retro side-scrolling video game. No scene or other subjects.\nLayout: landscape 4:3 canvas, exactly 4 columns by 3 rows, twelve separate complete figures. TRUE TRANSPARENT background. No labels, text, grid lines or cast shadows. Uniform character scale and equal cell spacing, generous empty margin in every cell. Whole figure and carried prop must fit each cell. All views are side-on, facing right. Ground poses share a foot baseline. Read cells left-to-right, top-to-bottom.\nCells 1 to 8: eight consecutive phases of running right with the carried prop held steady in the original two-handed horizontal pose. Alternate the legs clearly through contact, down, pass, up, opposite contact, opposite down, opposite pass, opposite up. Maintain consistent anatomy and equipment.\nCell 9: relaxed stationary ready pose from the reference.\nCell 10: a subtly different breathing pose.\nCell 11: running with the carried prop pointing diagonally up-right.\nCell 12: running with the carried prop pointing straight up.\nNo effects, damage or action scene.",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\bill-character-study-v001.png"
+    },
+    {
+      "id": "bill-aim-prone-v002",
+      "family": "aim-prone",
+      "character": "bill",
+      "cells": [
+        "stand_aim_right",
+        "stand_aim_up45",
+        "stand_aim_up90",
+        "stand_ready_variant",
+        "prone_aim_right",
+        "prone_ready_variant",
+        "prone_enter",
+        "prone_exit",
+        "air_aim_up45",
+        "air_aim_up90",
+        "air_aim_down45",
+        "air_aim_down90"
+      ],
+      "detail": "SHEET: directional aiming and prone. Row 1: cell 1 standing aim horizontally RIGHT; 2 standing aim diagonally 45 degrees UP-RIGHT; 3 standing rifle straight UP; 4 horizontal standing fire recoil without flash. Row 2: cell 5 full-body lying prone facing RIGHT, belly near baseline, both legs extended left, rifle horizontally right; 6 same prone pose with slight recoil; 7 lowering from standing into prone, knees and one elbow lowering to the floor, rifle kept right; 8 rising from prone with one knee under body, rifle kept right. Row 3: four airborne shooting poses with knees bent and the SAME body scale: cell 9 rifle UP-RIGHT 45 degrees; 10 rifle straight UP; 11 rifle DOWN-RIGHT 45 degrees; 12 rifle straight DOWN. Show each whole body and complete gun. No invented crouch-walk action. All aim directions must be unmistakable.",
+      "prompt": "Create a 2D game character animation sprite sheet using the attached character study as the identity and style reference. Preserve his face, headband, bare upper body, blue trousers, boots, equipment, proportions, and hand-painted illustration style. This is an isolated character movement study for a retro side-scrolling video game. No scene or other subjects.\nLayout: landscape 4:3 canvas, exactly 4 columns by 3 rows, twelve separate complete figures. TRUE TRANSPARENT background. No labels, text, grid lines or cast shadows. Uniform character scale and equal cell spacing, generous empty margin in every cell. Whole figure and carried prop must fit each cell. All views are side-on, facing right. Ground poses share a foot baseline. Read cells left-to-right, top-to-bottom.\nRow 1: standing ready pose with the original prop horizontal right; standing with prop diagonally up-right; standing with prop vertically up; a second horizontal ready pose with small shoulder movement.\nRow 2: lying flat on the stomach facing right with prop horizontal; second low prone pose; lowering toward the prone pose; rising from the prone pose with one knee supporting the body.\nRow 3: four midair poses with knees bent: prop diagonally up-right; prop vertically up; prop diagonally down-right; prop vertically down.\nThe movement, hand positions and equipment direction must be clear. No effects or action scene.",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\bill-character-study-v001.png"
+    }
+  ]
+}

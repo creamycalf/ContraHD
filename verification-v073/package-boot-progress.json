@@ -1,0 +1,10 @@
+{
+  "boot": {
+    "core": true,
+    "hd": true,
+    "detail": "准备完成",
+    "loading": "准备进入丛林…"
+  },
+  "errors": [],
+  "missing": []
+}

@@ -1,0 +1,460 @@
+{
+  "version": "0.16.0",
+  "checks": [
+    {
+      "name": "turret4routine4phase3-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret4routine4phase3",
+        "frames": 60,
+        "protectedMechanismPixels": 61440,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          64,
+          75
+        ]
+      }
+    },
+    {
+      "name": "turret4routine5phase3-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret4routine5phase3",
+        "frames": 60,
+        "protectedMechanismPixels": 61440,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          75
+        ]
+      }
+    },
+    {
+      "name": "turret4routine6phase3-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret4routine6phase3",
+        "frames": 60,
+        "protectedMechanismPixels": 61440,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          74,
+          62
+        ]
+      }
+    },
+    {
+      "name": "turret4routine3phase0-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret4routine3phase0",
+        "frames": 60,
+        "protectedMechanismPixels": 122880,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          62,
+          61,
+          63,
+          64,
+          75,
+          60,
+          59
+        ]
+      }
+    },
+    {
+      "name": "turret4routine3phase1-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret4routine3phase1",
+        "frames": 60,
+        "protectedMechanismPixels": 122880,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          62,
+          61,
+          63,
+          64,
+          75,
+          60,
+          59
+        ]
+      }
+    },
+    {
+      "name": "turret4routine3phase2-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret4routine3phase2",
+        "frames": 60,
+        "protectedMechanismPixels": 122880,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          63,
+          61,
+          64,
+          75,
+          60,
+          59
+        ]
+      }
+    },
+    {
+      "name": "turret7routine3phase0-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret7routine3phase0",
+        "frames": 60,
+        "protectedMechanismPixels": 108800,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          62,
+          83,
+          76
+        ]
+      }
+    },
+    {
+      "name": "turret7routine3phase1-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret7routine3phase1",
+        "frames": 60,
+        "protectedMechanismPixels": 107904,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          62,
+          83,
+          76
+        ]
+      }
+    },
+    {
+      "name": "turret7routine3phase2-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret7routine3phase2",
+        "frames": 60,
+        "protectedMechanismPixels": 67552,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          62,
+          83,
+          76,
+          77
+        ]
+      }
+    },
+    {
+      "name": "turret7routine3phase3-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret7routine3phase3",
+        "frames": 60,
+        "protectedMechanismPixels": 68512,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          62,
+          83,
+          76,
+          77
+        ]
+      }
+    },
+    {
+      "name": "turret7routine4phase4-mechanism-not-terrain",
+      "passed": true,
+      "details": {
+        "name": "turret7routine4phase4",
+        "frames": 60,
+        "protectedMechanismPixels": 66912,
+        "invalidMechanismPixels": 0,
+        "ids": [
+          62,
+          76,
+          77
+        ]
+      }
+    },
+    {
+      "name": "fixed-fixtures-native-cpu-ram-oam-parity",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "unmodified-pixels-outside-native-material-regions",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "legacy-block-colour-cannot-leak-into-rock-interior",
+      "passed": true,
+      "details": {
+        "samples": 11712,
+        "leak": 0
+      }
+    },
+    {
+      "name": "new-renderer-read-only",
+      "passed": true
+    },
+    {
+      "name": "new-renderer-webgl-clean",
+      "passed": true
+    },
+    {
+      "name": "new-fixed-gun-recipes-installed",
+      "passed": true,
+      "details": 25
+    },
+    {
+      "name": "boss-finish-scope",
+      "passed": true,
+      "details": {
+        "name": "boss",
+        "metalPixels": 313344,
+        "changedPixels": 253460,
+        "spillPixels": 0,
+        "nativeRoutine": 4
+      }
+    },
+    {
+      "name": "boss-metal-no-independent-animation-clock",
+      "passed": true
+    },
+    {
+      "name": "river-wall-finish-scope",
+      "passed": true,
+      "details": {
+        "name": "river-wall",
+        "metalPixels": 136192,
+        "changedPixels": 129432,
+        "spillPixels": 0,
+        "nativeRoutine": 4
+      }
+    },
+    {
+      "name": "river-wall-metal-no-independent-animation-clock",
+      "passed": true
+    },
+    {
+      "name": "boss-advanced-finish-scope",
+      "passed": true,
+      "details": {
+        "name": "boss-advanced",
+        "metalPixels": 270336,
+        "changedPixels": 209679,
+        "spillPixels": 0,
+        "nativeRoutine": 9
+      }
+    },
+    {
+      "name": "boss-advanced-metal-no-independent-animation-clock",
+      "passed": true
+    },
+    {
+      "name": "cinematic-bypass-finish-scope",
+      "passed": true,
+      "details": {
+        "name": "cinematic-bypass",
+        "metalPixels": 0,
+        "changedPixels": 0,
+        "spillPixels": 0,
+        "nativeRoutine": 10
+      }
+    },
+    {
+      "name": "cinematic-bypass-metal-no-independent-animation-clock",
+      "passed": true
+    },
+    {
+      "name": "finish-snapshots-native-parity",
+      "passed": true
+    }
+  ],
+  "frames": 896,
+  "fixtures": [
+    {
+      "name": "turret4routine4phase3",
+      "frames": 60,
+      "protectedMechanismPixels": 61440,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        64,
+        75
+      ]
+    },
+    {
+      "name": "turret4routine5phase3",
+      "frames": 60,
+      "protectedMechanismPixels": 61440,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        75
+      ]
+    },
+    {
+      "name": "turret4routine6phase3",
+      "frames": 60,
+      "protectedMechanismPixels": 61440,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        74,
+        62
+      ]
+    },
+    {
+      "name": "turret4routine3phase0",
+      "frames": 60,
+      "protectedMechanismPixels": 122880,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        62,
+        61,
+        63,
+        64,
+        75,
+        60,
+        59
+      ]
+    },
+    {
+      "name": "turret4routine3phase1",
+      "frames": 60,
+      "protectedMechanismPixels": 122880,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        62,
+        61,
+        63,
+        64,
+        75,
+        60,
+        59
+      ]
+    },
+    {
+      "name": "turret4routine3phase2",
+      "frames": 60,
+      "protectedMechanismPixels": 122880,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        63,
+        61,
+        64,
+        75,
+        60,
+        59
+      ]
+    },
+    {
+      "name": "turret7routine3phase0",
+      "frames": 60,
+      "protectedMechanismPixels": 108800,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        62,
+        83,
+        76
+      ]
+    },
+    {
+      "name": "turret7routine3phase1",
+      "frames": 60,
+      "protectedMechanismPixels": 107904,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        62,
+        83,
+        76
+      ]
+    },
+    {
+      "name": "turret7routine3phase2",
+      "frames": 60,
+      "protectedMechanismPixels": 67552,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        62,
+        83,
+        76,
+        77
+      ]
+    },
+    {
+      "name": "turret7routine3phase3",
+      "frames": 60,
+      "protectedMechanismPixels": 68512,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        62,
+        83,
+        76,
+        77
+      ]
+    },
+    {
+      "name": "turret7routine4phase4",
+      "frames": 60,
+      "protectedMechanismPixels": 66912,
+      "invalidMechanismPixels": 0,
+      "ids": [
+        62,
+        76,
+        77
+      ]
+    }
+  ],
+  "fixedIds": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    74,
+    75,
+    76,
+    77,
+    83
+  ],
+  "nativeMismatch": 0,
+  "paintMs": 1.1666666666666667,
+  "standaloneTick": {
+    "frames": 180,
+    "meanMs": 15.011111109786563,
+    "p95Ms": 16.299999952316284,
+    "includesCPUAndRendering": true,
+    "includesNativeOracle": false
+  },
+  "finish": [
+    {
+      "name": "boss",
+      "metalPixels": 313344,
+      "changedPixels": 253460,
+      "spillPixels": 0,
+      "nativeRoutine": 4
+    },
+    {
+      "name": "river-wall",
+      "metalPixels": 136192,
+      "changedPixels": 129432,
+      "spillPixels": 0,
+      "nativeRoutine": 4
+    },
+    {
+      "name": "boss-advanced",
+      "metalPixels": 270336,
+      "changedPixels": 209679,
+      "spillPixels": 0,
+      "nativeRoutine": 9
+    },
+    {
+      "name": "cinematic-bypass",
+      "metalPixels": 0,
+      "changedPixels": 0,
+      "spillPixels": 0,
+      "nativeRoutine": 10
+    }
+  ],
+  "passed": true
+}

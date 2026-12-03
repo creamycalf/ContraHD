@@ -1,0 +1,458 @@
+{
+  "passed": true,
+  "layouts": [],
+  "nativeMismatch": 0,
+  "probes": [
+    {
+      "name": "waterfall-0",
+      "origin": {
+        "x": 0,
+        "y": 1920
+      },
+      "registers": {
+        "screen": 0,
+        "offset": 0,
+        "scrollY": 0,
+        "playerY": 180
+      },
+      "best": [
+        {
+          "shift": 0,
+          "hit": 690,
+          "total": 690
+        },
+        {
+          "shift": -32,
+          "hit": 387,
+          "total": 690
+        },
+        {
+          "shift": 32,
+          "hit": 334,
+          "total": 660
+        },
+        {
+          "shift": -16,
+          "hit": 6,
+          "total": 690
+        },
+        {
+          "shift": 16,
+          "hit": 6,
+          "total": 690
+        },
+        {
+          "shift": -24,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": -8,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": 8,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": 24,
+          "hit": 0,
+          "total": 690
+        }
+      ],
+      "nativeTops": [
+        {
+          "x": 0,
+          "top": 68
+        },
+        {
+          "x": 32,
+          "top": 36
+        },
+        {
+          "x": 64,
+          "top": 36
+        },
+        {
+          "x": 112,
+          "top": 68
+        },
+        {
+          "x": 160,
+          "top": 68
+        },
+        {
+          "x": 208,
+          "top": 68
+        },
+        {
+          "x": 240,
+          "top": 68
+        }
+      ]
+    },
+    {
+      "name": "waterfall-326",
+      "origin": {
+        "x": 0,
+        "y": 1823
+      },
+      "registers": {
+        "screen": 0,
+        "offset": 100,
+        "scrollY": 140,
+        "playerY": 79
+      },
+      "best": [
+        {
+          "shift": 0,
+          "hit": 690,
+          "total": 690
+        },
+        {
+          "shift": 32,
+          "hit": 306,
+          "total": 690
+        },
+        {
+          "shift": -32,
+          "hit": 268,
+          "total": 690
+        },
+        {
+          "shift": -16,
+          "hit": 41,
+          "total": 690
+        },
+        {
+          "shift": 16,
+          "hit": 40,
+          "total": 690
+        },
+        {
+          "shift": -8,
+          "hit": 10,
+          "total": 690
+        },
+        {
+          "shift": 8,
+          "hit": 10,
+          "total": 690
+        },
+        {
+          "shift": -24,
+          "hit": 1,
+          "total": 690
+        },
+        {
+          "shift": 24,
+          "hit": 1,
+          "total": 690
+        }
+      ],
+      "nativeTops": [
+        {
+          "x": 0,
+          "top": 40
+        },
+        {
+          "x": 32,
+          "top": 40
+        },
+        {
+          "x": 64,
+          "top": 40
+        },
+        {
+          "x": 112,
+          "top": 40
+        },
+        {
+          "x": 160,
+          "top": 120
+        },
+        {
+          "x": 208,
+          "top": 88
+        },
+        {
+          "x": 240,
+          "top": 88
+        }
+      ]
+    },
+    {
+      "name": "waterfall-590",
+      "origin": {
+        "x": 0,
+        "y": 1727
+      },
+      "registers": {
+        "screen": 0,
+        "offset": 196,
+        "scrollY": 44,
+        "playerY": 79
+      },
+      "best": [
+        {
+          "shift": 0,
+          "hit": 686,
+          "total": 690
+        },
+        {
+          "shift": 32,
+          "hit": 240,
+          "total": 690
+        },
+        {
+          "shift": -32,
+          "hit": 225,
+          "total": 690
+        },
+        {
+          "shift": -16,
+          "hit": 56,
+          "total": 690
+        },
+        {
+          "shift": 16,
+          "hit": 54,
+          "total": 690
+        },
+        {
+          "shift": -8,
+          "hit": 26,
+          "total": 690
+        },
+        {
+          "shift": 8,
+          "hit": 25,
+          "total": 690
+        },
+        {
+          "shift": -24,
+          "hit": 4,
+          "total": 690
+        },
+        {
+          "shift": 24,
+          "hit": 3,
+          "total": 690
+        }
+      ],
+      "nativeTops": [
+        {
+          "x": 0,
+          "top": 72
+        },
+        {
+          "x": 32,
+          "top": 72
+        },
+        {
+          "x": 64,
+          "top": 104
+        },
+        {
+          "x": 112,
+          "top": 104
+        },
+        {
+          "x": 160,
+          "top": 104
+        },
+        {
+          "x": 208,
+          "top": 72
+        },
+        {
+          "x": 240,
+          "top": 72
+        }
+      ]
+    },
+    {
+      "name": "waterfall-1010",
+      "origin": {
+        "x": 0,
+        "y": 1376
+      },
+      "registers": {
+        "screen": 2,
+        "offset": 67,
+        "scrollY": 173,
+        "playerY": 78
+      },
+      "best": [
+        {
+          "shift": 0,
+          "hit": 690,
+          "total": 690
+        },
+        {
+          "shift": -32,
+          "hit": 135,
+          "total": 690
+        },
+        {
+          "shift": 16,
+          "hit": 108,
+          "total": 690
+        },
+        {
+          "shift": -16,
+          "hit": 105,
+          "total": 690
+        },
+        {
+          "shift": 32,
+          "hit": 99,
+          "total": 690
+        },
+        {
+          "shift": -24,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": -8,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": 8,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": 24,
+          "hit": 0,
+          "total": 690
+        }
+      ],
+      "nativeTops": [
+        {
+          "x": 0,
+          "top": 167
+        },
+        {
+          "x": 32,
+          "top": 39
+        },
+        {
+          "x": 64,
+          "top": 39
+        },
+        {
+          "x": 112,
+          "top": 39
+        },
+        {
+          "x": 160,
+          "top": 71
+        },
+        {
+          "x": 208,
+          "top": 71
+        },
+        {
+          "x": 240,
+          "top": 71
+        }
+      ]
+    },
+    {
+      "name": "waterfall-1434",
+      "origin": {
+        "x": 0,
+        "y": 1247
+      },
+      "registers": {
+        "screen": 2,
+        "offset": 196,
+        "scrollY": 44,
+        "playerY": 79
+      },
+      "best": [
+        {
+          "shift": 0,
+          "hit": 684,
+          "total": 690
+        },
+        {
+          "shift": -32,
+          "hit": 201,
+          "total": 690
+        },
+        {
+          "shift": -16,
+          "hit": 190,
+          "total": 690
+        },
+        {
+          "shift": 16,
+          "hit": 186,
+          "total": 690
+        },
+        {
+          "shift": 32,
+          "hit": 181,
+          "total": 690
+        },
+        {
+          "shift": -24,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": -8,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": 8,
+          "hit": 0,
+          "total": 690
+        },
+        {
+          "shift": 24,
+          "hit": 0,
+          "total": 690
+        }
+      ],
+      "nativeTops": [
+        {
+          "x": 0,
+          "top": 88
+        },
+        {
+          "x": 32,
+          "top": 88
+        },
+        {
+          "x": 64,
+          "top": 88
+        },
+        {
+          "x": 112,
+          "top": 88
+        },
+        {
+          "x": 160,
+          "top": 88
+        },
+        {
+          "x": 208,
+          "top": 56
+        },
+        {
+          "x": 240,
+          "top": 56
+        }
+      ]
+    }
+  ],
+  "consoleErrors": []
+}

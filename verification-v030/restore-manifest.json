@@ -1,0 +1,12 @@
+{
+  "request": "Remove added backgrounds and restore pre-parallax HD appearance",
+  "baseline": "dist/ContraHD-PC-v025",
+  "rendererRestoredByteIdentical": true,
+  "rendererSHA256": "8a946cbc84e64dda46264e0e81f164fd80a63ce77d969eb7a8da6c194b5e59e3",
+  "newArtGenerated": false,
+  "parallaxLoaded": false,
+  "currentActorsPreserved": true,
+  "initialTotalLives": 99,
+  "oldArtifactsPreserved": true,
+  "androidPackageUpdated": false
+}

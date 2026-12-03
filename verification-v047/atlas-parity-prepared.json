@@ -1,0 +1,218 @@
+{
+  "fields": [
+    "patterns",
+    "recipes",
+    "samples",
+    "stageAtlases",
+    "stageOneUpdated",
+    "fixedGunSlots",
+    "fixedGunIds",
+    "semanticTiles",
+    "slotRecipes",
+    "categoryPalette",
+    "metalSlots",
+    "metalHashes",
+    "metalTileSlots"
+  ],
+  "nodes": 38772,
+  "canvases": [
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "3242bdfc30b5bb726cf3dc74b38e05e6ae10d898e1b3a29962bddb2e77acfb22"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "126abe1838d05ff651769824e1a249412eef23c20dbf9d0dc3ae9d67a7893232"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "9875d8097bc9851aaab49f4d4345c2b7fa75a1e610d2d1a6c52c0366156d18af"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "44495ea04f53543106602293c517d06e2750232a968fd6397f8340eb74fd516b"
+    },
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "47e156e06d9d3f4fcc11a9ee1d79c718b42d5aebfc05d8c975fe9c078696b55f"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "df70e71b416a3beb248f82069d92da13a1c8e0eb9274702ac8557d58ea1cc2e0"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "b3536b5752fd969c28051ebaf9424b97d62d97a76f091f33e1d070f9680b6074"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "b666cd64b86854ca0d12d815cb6e13fdc4d3185b16ca6facd0c9c0c7bd8b9241"
+    },
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "9ee1887e0d743cf111b1b84e28d09d4216a135145f2bba540d4a7cac373b05bf"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "525311a56adcc4d42ffe416df88b48eb66630d4bbade4d997ee7c604a271509c"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "3c85549720f5490f57e2ff0613a0acaef423f9535ce070642b8164c35ae5c741"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "218ccfcb03c6348ec08338010a98fd111ca892d3d3510773c120bbf9cd73b635"
+    },
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "e4d4d4ef22b080c48157b94fab722ebcceff6bc40ef03dda64779406ae8d0ffe"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "5fed656869dc968f066de1ee2dad9bfb0258c8582eb939d77a17af1c27c11bdb"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "79424cce835c93c4e3dcebe26c29c9d3effecb8d6ab0908df4fbe592f8ddbccd"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "20d70c606d24459243b95fd0feeafeedea2eb9b40c10319edaf4eaf950462bcf"
+    },
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "e22673cb8264486ba5fa45e0d4df672bf8be8acded9efdd92254e16be617a63d"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "603bc0508bc52110424f951fbc11f1176e9cfc22d9bf796b2edc80431f07bb5f"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "c52a23231a05813c9fb38668c83f47a0aa4cd5d2ccfcaa5710491e5eafbb1f08"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "be84d23e193320d04998069fd5c21f57bd9a9d6f757ea6446ae2c138ee4426f6"
+    },
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "261fc3631d16c7784f2e6ecee1e1582195bccf487f92fcdf0a70f74314733571"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "185d603efe1ab441437f0eec86906742c0e45a68a5b705287f4ae4f89b851e5b"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "b011d08d69e7f62db6790aff3cefa9e1f51b66e5920d9e4f4e57211df8f1a6cc"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "3f3cbb5f38dcbdc2efb7c488afd2410065b769667fb31489d4299d5aa587aab8"
+    },
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "f2af2f5f10a3594660864a6d411a3819e399d1c685e7f680f5404a3bc9f88ed7"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "d201818ca51f98c4bb3f0cc664a8abc8531a6be21b37b5e63babd965a8541107"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "514951cc43e56f4f7e044cab322918c4ec83541c9241a698a5d7d1ebe83d69f2"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "8c49629c0f584c86c9f871fde97214b169446e135a49f76a9e6922d86f681e41"
+    },
+    {
+      "type": "canvas",
+      "width": 2048,
+      "height": 2048,
+      "rgbaSHA256": "54cc32d28d37ed408e9596d09b69b20f35bb118aedcf9cc4a2b96d6088b9b7df"
+    },
+    {
+      "type": "canvas",
+      "width": 512,
+      "height": 512,
+      "rgbaSHA256": "81cfa706aa732c6b77228a5717eb31a64b480525267f0a764cc421ff112e729c"
+    },
+    {
+      "type": "canvas",
+      "width": 1024,
+      "height": 1024,
+      "rgbaSHA256": "ac8c9866319937d48d2eb09924c2775c173f89dbf950ac1bbd6fef1b362ca42c"
+    },
+    {
+      "type": "canvas",
+      "width": 256,
+      "height": 256,
+      "rgbaSHA256": "5c334dcef57919d87939ee35a6bdb632fa50259d9a897b6ecf914b506830f215"
+    }
+  ],
+  "graphSHA256": "e95f4eb483f50f754997878644c7fea45025d74b9e1d7be25b2909b862da2c0e",
+  "prepared": {
+    "ready": true,
+    "ms": 2515.0999999046326,
+    "canvases": 32
+  }
+}

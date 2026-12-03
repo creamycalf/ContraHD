@@ -1,0 +1,2 @@
+.settings select{max-width:172px;padding:5px 7px;border:1px solid #3b545f;border-radius:5px;background:#13232c;color:#e9e4d7;font:inherit;cursor:pointer}
+.settings select:focus-visible{outline:2px solid #d59b62;outline-offset:2px}

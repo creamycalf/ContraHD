@@ -1,0 +1,1828 @@
+{
+  "mode": "routes",
+  "nativeFrames": 958,
+  "paintSamples": 246,
+  "cases": [
+    {
+      "name": "base2-transition",
+      "mechanismStates": [],
+      "frames": 315,
+      "paints": 82,
+      "actorSamples": 473,
+      "missing": 0,
+      "screenPositions": [
+        "1/0",
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1,
+        20,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 6,
+      "unowned": [],
+      "captures": [
+        "base2-transition-120",
+        "base2-transition-190",
+        "base2-transition-210",
+        "base2-transition-300"
+      ],
+      "capturedActors": [
+        {
+          "f": 120,
+          "player": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/0",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 117,
+            "y": 143,
+            "w": 19,
+            "h": 45,
+            "parts": [
+              {
+                "y": 151,
+                "tile": 128,
+                "attr": 1,
+                "x": 127,
+                "oam": 13
+              },
+              {
+                "y": 183,
+                "tile": 122,
+                "attr": 64,
+                "x": 128,
+                "oam": 17
+              },
+              {
+                "y": 151,
+                "tile": 126,
+                "attr": 1,
+                "x": 119,
+                "oam": 28
+              },
+              {
+                "y": 183,
+                "tile": 122,
+                "attr": 0,
+                "x": 117,
+                "oam": 32
+              },
+              {
+                "y": 135,
+                "tile": 124,
+                "attr": 1,
+                "x": 121,
+                "oam": 43
+              },
+              {
+                "y": 167,
+                "tile": 120,
+                "attr": 64,
+                "x": 126,
+                "oam": 47
+              },
+              {
+                "y": 167,
+                "tile": 120,
+                "attr": 0,
+                "x": 119,
+                "oam": 62
+              }
+            ]
+          }
+        },
+        {
+          "f": 190,
+          "player": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/7",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 118,
+            "y": 140,
+            "w": 19,
+            "h": 40,
+            "parts": [
+              {
+                "y": 140,
+                "tile": 150,
+                "attr": 1,
+                "x": 123,
+                "oam": 14
+              },
+              {
+                "y": 172,
+                "tile": 146,
+                "attr": 0,
+                "x": 127,
+                "oam": 18
+              },
+              {
+                "y": 145,
+                "tile": 148,
+                "attr": 1,
+                "x": 115,
+                "oam": 29
+              },
+              {
+                "y": 156,
+                "tile": 144,
+                "attr": 0,
+                "x": 127,
+                "oam": 33
+              },
+              {
+                "y": 156,
+                "tile": 190,
+                "attr": 0,
+                "x": 119,
+                "oam": 48
+              },
+              {
+                "y": 140,
+                "tile": 152,
+                "attr": 1,
+                "x": 131,
+                "oam": 63
+              }
+            ]
+          }
+        },
+        {
+          "f": 210,
+          "player": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/8",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 119,
+            "y": 153,
+            "w": 19,
+            "h": 39,
+            "parts": [
+              {
+                "y": 168,
+                "tile": 144,
+                "attr": 72,
+                "x": 121,
+                "oam": 2
+              },
+              {
+                "y": 153,
+                "tile": 158,
+                "attr": 9,
+                "x": 131,
+                "oam": 17
+              },
+              {
+                "y": 152,
+                "tile": 156,
+                "attr": 9,
+                "x": 123,
+                "oam": 32
+              },
+              {
+                "y": 184,
+                "tile": 146,
+                "attr": 72,
+                "x": 121,
+                "oam": 36
+              },
+              {
+                "y": 152,
+                "tile": 154,
+                "attr": 9,
+                "x": 115,
+                "oam": 47
+              },
+              {
+                "y": 168,
+                "tile": 190,
+                "attr": 72,
+                "x": 129,
+                "oam": 51
+              }
+            ]
+          }
+        },
+        {
+          "f": 300,
+          "player": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/8",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 120,
+            "y": 138,
+            "w": 19,
+            "h": 39,
+            "parts": [
+              {
+                "y": 138,
+                "tile": 158,
+                "attr": 9,
+                "x": 132,
+                "oam": 14
+              },
+              {
+                "y": 137,
+                "tile": 156,
+                "attr": 9,
+                "x": 124,
+                "oam": 29
+              },
+              {
+                "y": 169,
+                "tile": 146,
+                "attr": 72,
+                "x": 122,
+                "oam": 33
+              },
+              {
+                "y": 137,
+                "tile": 154,
+                "attr": 9,
+                "x": 116,
+                "oam": 44
+              },
+              {
+                "y": 153,
+                "tile": 190,
+                "attr": 72,
+                "x": 130,
+                "oam": 48
+              },
+              {
+                "y": 153,
+                "tile": 144,
+                "attr": 72,
+                "x": 122,
+                "oam": 63
+              }
+            ]
+          }
+        }
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "base4-transition",
+      "mechanismStates": [],
+      "frames": 643,
+      "paints": 164,
+      "actorSamples": 693,
+      "missing": 0,
+      "screenPositions": [
+        "3/0",
+        "3/1"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0",
+        1,
+        21,
+        20,
+        24,
+        19,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 6,
+      "unowned": [],
+      "captures": [
+        "base4-transition-120",
+        "base4-transition-190",
+        "base4-transition-210",
+        "base4-transition-300"
+      ],
+      "capturedActors": [
+        {
+          "f": 120,
+          "player": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/0",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 117,
+            "y": 143,
+            "w": 19,
+            "h": 45,
+            "parts": [
+              {
+                "y": 151,
+                "tile": 126,
+                "attr": 1,
+                "x": 119,
+                "oam": 9
+              },
+              {
+                "y": 183,
+                "tile": 122,
+                "attr": 0,
+                "x": 117,
+                "oam": 13
+              },
+              {
+                "y": 135,
+                "tile": 124,
+                "attr": 1,
+                "x": 121,
+                "oam": 24
+              },
+              {
+                "y": 167,
+                "tile": 120,
+                "attr": 64,
+                "x": 126,
+                "oam": 28
+              },
+              {
+                "y": 167,
+                "tile": 120,
+                "attr": 0,
+                "x": 119,
+                "oam": 43
+              },
+              {
+                "y": 151,
+                "tile": 128,
+                "attr": 1,
+                "x": 127,
+                "oam": 58
+              },
+              {
+                "y": 183,
+                "tile": 122,
+                "attr": 64,
+                "x": 128,
+                "oam": 62
+              }
+            ]
+          }
+        },
+        {
+          "f": 190,
+          "player": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/5",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 112,
+            "y": 132,
+            "w": 24,
+            "h": 45,
+            "parts": [
+              {
+                "y": 148,
+                "tile": 114,
+                "attr": 1,
+                "x": 111,
+                "oam": 10
+              },
+              {
+                "y": 156,
+                "tile": 120,
+                "attr": 64,
+                "x": 126,
+                "oam": 14
+              },
+              {
+                "y": 129,
+                "tile": 112,
+                "attr": 1,
+                "x": 128,
+                "oam": 25
+              },
+              {
+                "y": 156,
+                "tile": 120,
+                "attr": 0,
+                "x": 119,
+                "oam": 29
+              },
+              {
+                "y": 140,
+                "tile": 118,
+                "attr": 1,
+                "x": 127,
+                "oam": 44
+              },
+              {
+                "y": 172,
+                "tile": 122,
+                "attr": 64,
+                "x": 128,
+                "oam": 48
+              },
+              {
+                "y": 140,
+                "tile": 116,
+                "attr": 1,
+                "x": 119,
+                "oam": 59
+              },
+              {
+                "y": 172,
+                "tile": 122,
+                "attr": 0,
+                "x": 117,
+                "oam": 63
+              }
+            ]
+          }
+        },
+        {
+          "f": 210,
+          "player": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/5",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 112,
+            "y": 124,
+            "w": 24,
+            "h": 45,
+            "parts": [
+              {
+                "y": 132,
+                "tile": 116,
+                "attr": 1,
+                "x": 119,
+                "oam": 6
+              },
+              {
+                "y": 164,
+                "tile": 122,
+                "attr": 0,
+                "x": 117,
+                "oam": 10
+              },
+              {
+                "y": 140,
+                "tile": 114,
+                "attr": 1,
+                "x": 111,
+                "oam": 21
+              },
+              {
+                "y": 148,
+                "tile": 120,
+                "attr": 64,
+                "x": 126,
+                "oam": 25
+              },
+              {
+                "y": 121,
+                "tile": 112,
+                "attr": 1,
+                "x": 128,
+                "oam": 36
+              },
+              {
+                "y": 148,
+                "tile": 120,
+                "attr": 0,
+                "x": 119,
+                "oam": 40
+              },
+              {
+                "y": 132,
+                "tile": 118,
+                "attr": 1,
+                "x": 127,
+                "oam": 55
+              },
+              {
+                "y": 164,
+                "tile": 122,
+                "attr": 64,
+                "x": 128,
+                "oam": 59
+              }
+            ]
+          }
+        },
+        {
+          "f": 300,
+          "player": {
+            "visible": false,
+            "label": "original-hidden"
+          }
+        }
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 0
+      }
+    }
+  ],
+  "missingActors": [],
+  "missingBackground": [],
+  "ramMismatch": 0,
+  "cpuMismatch": 0,
+  "oamMismatch": 0,
+  "vramMismatch": 0,
+  "paintMutation": 0,
+  "glErrors": 0,
+  "unownedSpriteFrames": 0,
+  "fullCampaignClear": false,
+  "geometryAccepted": false,
+  "nativeParityPassed": true,
+  "visualCoveragePassed": true,
+  "inspection": {
+    "frames": 255,
+    "fallbacks": [],
+    "bounds": [],
+    "layers": {
+      "2/6/1/106": 47,
+      "2/6/1/111": 47,
+      "2/6/1/105": 44,
+      "2/6/1/12": 45,
+      "2/0/1/105": 98,
+      "2/0/1/12": 91,
+      "2/0/1/106": 65,
+      "2/0/1/111": 65,
+      "2/0/1/21": 36,
+      "2/0/1/22": 18,
+      "2/0/1/18": 18,
+      "2/0/1/19": 36,
+      "4/6/3/105": 378,
+      "4/6/3/12": 384,
+      "4/6/3/106": 406,
+      "4/6/3/111": 408,
+      "4/0/3/105": 98,
+      "4/0/3/12": 84,
+      "4/0/3/106": 60,
+      "4/0/3/111": 60,
+      "4/0/3/21": 36,
+      "4/0/3/22": 16,
+      "4/0/3/18": 16,
+      "4/0/3/19": 36
+    },
+    "waterLegacyPixels": 0
+  },
+  "survey": {
+    "changed": {
+      "2/1/105": {
+        "stage": 2,
+        "config": 1,
+        "id": 105,
+        "mutations": {
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 30,
+            "atlas": true
+          },
+          "222/12/3928364523": {
+            "id": 222,
+            "pal": 12,
+            "hash": 3928364523,
+            "count": 10,
+            "atlas": true
+          },
+          "90/4/3317257252": {
+            "id": 90,
+            "pal": 4,
+            "hash": 3317257252,
+            "count": 14,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 42,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 42,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 126,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 3,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 3,
+            "atlas": true
+          }
+        },
+        "samples": 270
+      },
+      "2/1/12": {
+        "stage": 2,
+        "config": 1,
+        "id": 12,
+        "mutations": {
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 30,
+            "atlas": true
+          },
+          "223/12/878434133": {
+            "id": 223,
+            "pal": 12,
+            "hash": 878434133,
+            "count": 11,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 39,
+            "atlas": true
+          },
+          "92/4/997514347": {
+            "id": 92,
+            "pal": 4,
+            "hash": 997514347,
+            "count": 13,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 117,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 39,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 3,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 3,
+            "atlas": true
+          }
+        },
+        "samples": 255
+      },
+      "2/1/106": {
+        "stage": 2,
+        "config": 1,
+        "id": 106,
+        "mutations": {
+          "204/12/3522407375": {
+            "id": 204,
+            "pal": 12,
+            "hash": 3522407375,
+            "count": 30,
+            "atlas": true
+          },
+          "224/12/3504383220": {
+            "id": 224,
+            "pal": 12,
+            "hash": 3504383220,
+            "count": 11,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 13,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 39,
+            "atlas": true
+          },
+          "75/4/255150307": {
+            "id": 75,
+            "pal": 4,
+            "hash": 255150307,
+            "count": 13,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 39,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 3,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 3,
+            "atlas": true
+          }
+        },
+        "samples": 151
+      },
+      "2/1/111": {
+        "stage": 2,
+        "config": 1,
+        "id": 111,
+        "mutations": {
+          "205/12/2185171635": {
+            "id": 205,
+            "pal": 12,
+            "hash": 2185171635,
+            "count": 30,
+            "atlas": true
+          },
+          "225/12/2600795795": {
+            "id": 225,
+            "pal": 12,
+            "hash": 2600795795,
+            "count": 11,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 39,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 13,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 39,
+            "atlas": true
+          },
+          "155/4/3602500911": {
+            "id": 155,
+            "pal": 4,
+            "hash": 3602500911,
+            "count": 13,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 3,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 3,
+            "atlas": true
+          }
+        },
+        "samples": 151
+      },
+      "2/1/21": {
+        "stage": 2,
+        "config": 1,
+        "id": 21,
+        "mutations": {
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 30,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 30,
+            "atlas": true
+          },
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 18,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 18,
+            "atlas": true
+          },
+          "1/4/4279136005": {
+            "id": 1,
+            "pal": 4,
+            "hash": 4279136005,
+            "count": 9,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 9,
+            "atlas": true
+          },
+          "113/4/1859983359": {
+            "id": 113,
+            "pal": 4,
+            "hash": 1859983359,
+            "count": 9,
+            "atlas": true
+          },
+          "51/4/712716088": {
+            "id": 51,
+            "pal": 4,
+            "hash": 712716088,
+            "count": 9,
+            "atlas": true
+          }
+        },
+        "samples": 132
+      },
+      "2/1/22": {
+        "stage": 2,
+        "config": 1,
+        "id": 22,
+        "mutations": {
+          "254/4/721423659": {
+            "id": 254,
+            "pal": 4,
+            "hash": 721423659,
+            "count": 30,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 210,
+            "atlas": true
+          },
+          "254/4/242310735": {
+            "id": 254,
+            "pal": 4,
+            "hash": 242310735,
+            "count": 18,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 126,
+            "atlas": true
+          },
+          "51/4/712716088": {
+            "id": 51,
+            "pal": 4,
+            "hash": 712716088,
+            "count": 9,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 9,
+            "atlas": true
+          }
+        },
+        "samples": 402
+      },
+      "2/1/20": {
+        "stage": 2,
+        "config": 1,
+        "id": 20,
+        "mutations": {
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 480,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 288,
+            "atlas": true
+          }
+        },
+        "samples": 768
+      },
+      "2/1/18": {
+        "stage": 2,
+        "config": 1,
+        "id": 18,
+        "mutations": {
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 210,
+            "atlas": true
+          },
+          "255/4/365094854": {
+            "id": 255,
+            "pal": 4,
+            "hash": 365094854,
+            "count": 30,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 126,
+            "atlas": true
+          },
+          "255/4/247792578": {
+            "id": 255,
+            "pal": 4,
+            "hash": 247792578,
+            "count": 18,
+            "atlas": true
+          },
+          "131/4/389351390": {
+            "id": 131,
+            "pal": 4,
+            "hash": 389351390,
+            "count": 9,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 9,
+            "atlas": true
+          }
+        },
+        "samples": 402
+      },
+      "2/1/19": {
+        "stage": 2,
+        "config": 1,
+        "id": 19,
+        "mutations": {
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 30,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 30,
+            "atlas": true
+          },
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 18,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 18,
+            "atlas": true
+          },
+          "1/4/4279136005": {
+            "id": 1,
+            "pal": 4,
+            "hash": 4279136005,
+            "count": 9,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 9,
+            "atlas": true
+          },
+          "33/4/369081371": {
+            "id": 33,
+            "pal": 4,
+            "hash": 369081371,
+            "count": 9,
+            "atlas": true
+          },
+          "131/4/389351390": {
+            "id": 131,
+            "pal": 4,
+            "hash": 389351390,
+            "count": 9,
+            "atlas": true
+          }
+        },
+        "samples": 132
+      },
+      "2/1/5": {
+        "stage": 2,
+        "config": 1,
+        "id": 5,
+        "mutations": {
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 9,
+            "atlas": true
+          }
+        },
+        "samples": 9
+      },
+      "2/1/1": {
+        "stage": 2,
+        "config": 1,
+        "id": 1,
+        "mutations": {
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 9,
+            "atlas": true
+          }
+        },
+        "samples": 9
+      },
+      "4/3/105": {
+        "stage": 4,
+        "config": 3,
+        "id": 105,
+        "mutations": {
+          "206/12/1556072744": {
+            "id": 206,
+            "pal": 12,
+            "hash": 1556072744,
+            "count": 125,
+            "atlas": true
+          },
+          "207/12/3839818045": {
+            "id": 207,
+            "pal": 12,
+            "hash": 3839818045,
+            "count": 125,
+            "atlas": true
+          },
+          "226/12/1177697597": {
+            "id": 226,
+            "pal": 12,
+            "hash": 1177697597,
+            "count": 24,
+            "atlas": true
+          },
+          "230/12/175908981": {
+            "id": 230,
+            "pal": 12,
+            "hash": 175908981,
+            "count": 15,
+            "atlas": true
+          },
+          "234/12/3325339712": {
+            "id": 234,
+            "pal": 12,
+            "hash": 3325339712,
+            "count": 15,
+            "atlas": true
+          },
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 63,
+            "atlas": true
+          },
+          "222/12/3928364523": {
+            "id": 222,
+            "pal": 12,
+            "hash": 3928364523,
+            "count": 10,
+            "atlas": true
+          },
+          "223/12/878434133": {
+            "id": 223,
+            "pal": 12,
+            "hash": 878434133,
+            "count": 1,
+            "atlas": true
+          },
+          "90/4/3317257252": {
+            "id": 90,
+            "pal": 4,
+            "hash": 3317257252,
+            "count": 14,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 42,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 42,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 126,
+            "atlas": true
+          }
+        },
+        "samples": 602
+      },
+      "4/3/12": {
+        "stage": 4,
+        "config": 3,
+        "id": 12,
+        "mutations": {
+          "227/12/966211600": {
+            "id": 227,
+            "pal": 12,
+            "hash": 966211600,
+            "count": 24,
+            "atlas": true
+          },
+          "206/12/1556072744": {
+            "id": 206,
+            "pal": 12,
+            "hash": 1556072744,
+            "count": 125,
+            "atlas": true
+          },
+          "207/12/3839818045": {
+            "id": 207,
+            "pal": 12,
+            "hash": 3839818045,
+            "count": 125,
+            "atlas": true
+          },
+          "231/12/2758690859": {
+            "id": 231,
+            "pal": 12,
+            "hash": 2758690859,
+            "count": 15,
+            "atlas": true
+          },
+          "235/12/1677097513": {
+            "id": 235,
+            "pal": 12,
+            "hash": 1677097513,
+            "count": 15,
+            "atlas": true
+          },
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 63,
+            "atlas": true
+          },
+          "223/12/878434133": {
+            "id": 223,
+            "pal": 12,
+            "hash": 878434133,
+            "count": 14,
+            "atlas": true
+          },
+          "222/12/3928364523": {
+            "id": 222,
+            "pal": 12,
+            "hash": 3928364523,
+            "count": 3,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 36,
+            "atlas": true
+          },
+          "92/4/997514347": {
+            "id": 92,
+            "pal": 4,
+            "hash": 997514347,
+            "count": 12,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 108,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 36,
+            "atlas": true
+          }
+        },
+        "samples": 576
+      },
+      "4/3/106": {
+        "stage": 4,
+        "config": 3,
+        "id": 106,
+        "mutations": {
+          "208/12/3819217568": {
+            "id": 208,
+            "pal": 12,
+            "hash": 3819217568,
+            "count": 125,
+            "atlas": true
+          },
+          "209/12/1946743975": {
+            "id": 209,
+            "pal": 12,
+            "hash": 1946743975,
+            "count": 125,
+            "atlas": true
+          },
+          "228/12/3793523296": {
+            "id": 228,
+            "pal": 12,
+            "hash": 3793523296,
+            "count": 24,
+            "atlas": true
+          },
+          "232/12/833942553": {
+            "id": 232,
+            "pal": 12,
+            "hash": 833942553,
+            "count": 15,
+            "atlas": true
+          },
+          "236/12/2120181789": {
+            "id": 236,
+            "pal": 12,
+            "hash": 2120181789,
+            "count": 15,
+            "atlas": true
+          },
+          "204/12/3522407375": {
+            "id": 204,
+            "pal": 12,
+            "hash": 3522407375,
+            "count": 63,
+            "atlas": true
+          },
+          "224/12/3504383220": {
+            "id": 224,
+            "pal": 12,
+            "hash": 3504383220,
+            "count": 14,
+            "atlas": true
+          },
+          "225/12/2600795795": {
+            "id": 225,
+            "pal": 12,
+            "hash": 2600795795,
+            "count": 3,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 12,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 36,
+            "atlas": true
+          },
+          "75/4/255150307": {
+            "id": 75,
+            "pal": 4,
+            "hash": 255150307,
+            "count": 12,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 36,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 6,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 6,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 6,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 6,
+            "atlas": true
+          }
+        },
+        "samples": 504
+      },
+      "4/3/111": {
+        "stage": 4,
+        "config": 3,
+        "id": 111,
+        "mutations": {
+          "229/12/65576377": {
+            "id": 229,
+            "pal": 12,
+            "hash": 65576377,
+            "count": 24,
+            "atlas": true
+          },
+          "208/12/3819217568": {
+            "id": 208,
+            "pal": 12,
+            "hash": 3819217568,
+            "count": 125,
+            "atlas": true
+          },
+          "209/12/1946743975": {
+            "id": 209,
+            "pal": 12,
+            "hash": 1946743975,
+            "count": 125,
+            "atlas": true
+          },
+          "233/12/1692250350": {
+            "id": 233,
+            "pal": 12,
+            "hash": 1692250350,
+            "count": 15,
+            "atlas": true
+          },
+          "237/12/3772805851": {
+            "id": 237,
+            "pal": 12,
+            "hash": 3772805851,
+            "count": 15,
+            "atlas": true
+          },
+          "205/12/2185171635": {
+            "id": 205,
+            "pal": 12,
+            "hash": 2185171635,
+            "count": 63,
+            "atlas": true
+          },
+          "225/12/2600795795": {
+            "id": 225,
+            "pal": 12,
+            "hash": 2600795795,
+            "count": 14,
+            "atlas": true
+          },
+          "224/12/3504383220": {
+            "id": 224,
+            "pal": 12,
+            "hash": 3504383220,
+            "count": 3,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 36,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 12,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 36,
+            "atlas": true
+          },
+          "155/4/3602500911": {
+            "id": 155,
+            "pal": 4,
+            "hash": 3602500911,
+            "count": 12,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 6,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 6,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 6,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 6,
+            "atlas": true
+          }
+        },
+        "samples": 504
+      },
+      "4/3/21": {
+        "stage": 4,
+        "config": 3,
+        "id": 21,
+        "mutations": {
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 84,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 84,
+            "atlas": true
+          },
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 51,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 51,
+            "atlas": true
+          },
+          "1/4/4279136005": {
+            "id": 1,
+            "pal": 4,
+            "hash": 4279136005,
+            "count": 8,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 8,
+            "atlas": true
+          },
+          "113/4/1859983359": {
+            "id": 113,
+            "pal": 4,
+            "hash": 1859983359,
+            "count": 10,
+            "atlas": true
+          },
+          "51/4/712716088": {
+            "id": 51,
+            "pal": 4,
+            "hash": 712716088,
+            "count": 10,
+            "atlas": true
+          }
+        },
+        "samples": 306
+      },
+      "4/3/22": {
+        "stage": 4,
+        "config": 3,
+        "id": 22,
+        "mutations": {
+          "254/4/721423659": {
+            "id": 254,
+            "pal": 4,
+            "hash": 721423659,
+            "count": 84,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 588,
+            "atlas": true
+          },
+          "254/4/242310735": {
+            "id": 254,
+            "pal": 4,
+            "hash": 242310735,
+            "count": 51,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 357,
+            "atlas": true
+          },
+          "51/4/712716088": {
+            "id": 51,
+            "pal": 4,
+            "hash": 712716088,
+            "count": 8,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 8,
+            "atlas": true
+          }
+        },
+        "samples": 1096
+      },
+      "4/3/20": {
+        "stage": 4,
+        "config": 3,
+        "id": 20,
+        "mutations": {
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 1344,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 816,
+            "atlas": true
+          }
+        },
+        "samples": 2160
+      },
+      "4/3/18": {
+        "stage": 4,
+        "config": 3,
+        "id": 18,
+        "mutations": {
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 588,
+            "atlas": true
+          },
+          "255/4/365094854": {
+            "id": 255,
+            "pal": 4,
+            "hash": 365094854,
+            "count": 84,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 357,
+            "atlas": true
+          },
+          "255/4/247792578": {
+            "id": 255,
+            "pal": 4,
+            "hash": 247792578,
+            "count": 51,
+            "atlas": true
+          },
+          "131/4/389351390": {
+            "id": 131,
+            "pal": 4,
+            "hash": 389351390,
+            "count": 8,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 8,
+            "atlas": true
+          }
+        },
+        "samples": 1096
+      },
+      "4/3/19": {
+        "stage": 4,
+        "config": 3,
+        "id": 19,
+        "mutations": {
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 84,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 84,
+            "atlas": true
+          },
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 51,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 51,
+            "atlas": true
+          },
+          "1/4/4279136005": {
+            "id": 1,
+            "pal": 4,
+            "hash": 4279136005,
+            "count": 8,
+            "atlas": true
+          },
+          "2/4/1598414277": {
+            "id": 2,
+            "pal": 4,
+            "hash": 1598414277,
+            "count": 8,
+            "atlas": true
+          },
+          "33/4/369081371": {
+            "id": 33,
+            "pal": 4,
+            "hash": 369081371,
+            "count": 10,
+            "atlas": true
+          },
+          "131/4/389351390": {
+            "id": 131,
+            "pal": 4,
+            "hash": 389351390,
+            "count": 10,
+            "atlas": true
+          }
+        },
+        "samples": 306
+      },
+      "4/3/5": {
+        "stage": 4,
+        "config": 3,
+        "id": 5,
+        "mutations": {
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 8,
+            "atlas": true
+          }
+        },
+        "samples": 8
+      },
+      "4/3/1": {
+        "stage": 4,
+        "config": 3,
+        "id": 1,
+        "mutations": {
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 8,
+            "atlas": true
+          }
+        },
+        "samples": 8
+      }
+    },
+    "seen": 9847
+  }
+}

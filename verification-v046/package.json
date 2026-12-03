@@ -1,0 +1,16 @@
+{
+  "version": "0.46.0",
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v046",
+  "preservedFiles": 419,
+  "originalCoreAndROMUnchanged": true,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "gameDiff": "presentation constructors, equivalent JSON routing, image reuse, single lighting evaluation, one paint per native frame batch; no native frame dropped",
+  "sourceHashes": {
+    "refinements-v046.js": "6ae7edfc55cde77e216a2e68f9869c5815aa7b745028a87390cccd715c6dfe8f",
+    "game-refinements-v046.js": "0b309d523c0bd88182a0fc2edd09fe8b37cb961795cbe3aa95efee00fb04bedf",
+    "runtime-fast-v046.js": "55d660c8fb8b5fbf337555b07aa86937b5d3621e9658ae04a19153eee297e741",
+    "preview-v046.html": "0e8e00127ce7ce406c8734143e00fbee3a9e75217f329ef7894a71ee808856dc",
+    "index.html": "0e8e00127ce7ce406c8734143e00fbee3a9e75217f329ef7894a71ee808856dc"
+  }
+}

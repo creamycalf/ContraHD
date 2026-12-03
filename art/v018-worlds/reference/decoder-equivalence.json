@@ -1,0 +1,1214 @@
+{
+  "kind": "isolated-original-6502-resource-decoder-equivalence",
+  "gameplayTest": false,
+  "cases": [
+    {
+      "stage": 1,
+      "index": 0,
+      "address": 32797,
+      "blocks": 56,
+      "steps": 635,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 1,
+      "address": 32848,
+      "blocks": 56,
+      "steps": 664,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 2,
+      "address": 32903,
+      "blocks": 56,
+      "steps": 657,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 3,
+      "address": 32957,
+      "blocks": 56,
+      "steps": 580,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 4,
+      "address": 33001,
+      "blocks": 56,
+      "steps": 596,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 5,
+      "address": 33047,
+      "blocks": 56,
+      "steps": 613,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 6,
+      "address": 33095,
+      "blocks": 56,
+      "steps": 570,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 7,
+      "address": 33138,
+      "blocks": 56,
+      "steps": 557,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 8,
+      "address": 33179,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 9,
+      "address": 33225,
+      "blocks": 56,
+      "steps": 570,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 10,
+      "address": 33268,
+      "blocks": 56,
+      "steps": 555,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 11,
+      "address": 33309,
+      "blocks": 56,
+      "steps": 531,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "index": 12,
+      "address": 33347,
+      "blocks": 56,
+      "steps": 634,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 0,
+      "address": 33510,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 1,
+      "address": 33648,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 2,
+      "address": 33694,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 3,
+      "address": 33740,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 4,
+      "address": 33510,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 5,
+      "address": 33648,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 6,
+      "address": 33694,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 7,
+      "address": 33740,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 8,
+      "address": 33510,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 9,
+      "address": 33648,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 10,
+      "address": 33694,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 11,
+      "address": 33740,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 12,
+      "address": 33602,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 13,
+      "address": 33648,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 14,
+      "address": 33694,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 15,
+      "address": 33740,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 16,
+      "address": 33556,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 17,
+      "address": 33648,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 18,
+      "address": 33694,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "index": 19,
+      "address": 33740,
+      "blocks": 56,
+      "steps": 594,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 0,
+      "address": 34540,
+      "blocks": 64,
+      "steps": 623,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 1,
+      "address": 34488,
+      "blocks": 64,
+      "steps": 678,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 2,
+      "address": 34442,
+      "blocks": 64,
+      "steps": 631,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 3,
+      "address": 34379,
+      "blocks": 64,
+      "steps": 760,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 4,
+      "address": 34318,
+      "blocks": 64,
+      "steps": 745,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 5,
+      "address": 34255,
+      "blocks": 64,
+      "steps": 760,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 6,
+      "address": 34209,
+      "blocks": 64,
+      "steps": 631,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 7,
+      "address": 34181,
+      "blocks": 64,
+      "steps": 490,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "index": 8,
+      "address": 34132,
+      "blocks": 64,
+      "steps": 651,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 0,
+      "address": 33786,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 1,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 2,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 3,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 4,
+      "address": 33786,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 5,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 6,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 7,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 8,
+      "address": 33786,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 9,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 10,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 11,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 12,
+      "address": 33786,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 13,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 14,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 15,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 16,
+      "address": 33786,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 17,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 18,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 19,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 20,
+      "address": 33894,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 21,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 22,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 23,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 24,
+      "address": 33786,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 25,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 26,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 27,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 28,
+      "address": 33840,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 29,
+      "address": 33948,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 30,
+      "address": 34002,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "index": 31,
+      "address": 34056,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 0,
+      "address": 34629,
+      "blocks": 56,
+      "steps": 533,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 1,
+      "address": 34667,
+      "blocks": 56,
+      "steps": 476,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 2,
+      "address": 34698,
+      "blocks": 56,
+      "steps": 635,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 3,
+      "address": 34749,
+      "blocks": 56,
+      "steps": 611,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 4,
+      "address": 34797,
+      "blocks": 56,
+      "steps": 601,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 5,
+      "address": 34844,
+      "blocks": 56,
+      "steps": 642,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 6,
+      "address": 34896,
+      "blocks": 56,
+      "steps": 641,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 7,
+      "address": 34948,
+      "blocks": 56,
+      "steps": 609,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 8,
+      "address": 34996,
+      "blocks": 56,
+      "steps": 542,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 9,
+      "address": 35035,
+      "blocks": 56,
+      "steps": 257,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 10,
+      "address": 35039,
+      "blocks": 56,
+      "steps": 339,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 11,
+      "address": 35035,
+      "blocks": 56,
+      "steps": 257,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 12,
+      "address": 35053,
+      "blocks": 56,
+      "steps": 588,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 13,
+      "address": 35035,
+      "blocks": 56,
+      "steps": 257,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 14,
+      "address": 35039,
+      "blocks": 56,
+      "steps": 339,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 15,
+      "address": 35035,
+      "blocks": 56,
+      "steps": 257,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 16,
+      "address": 35098,
+      "blocks": 56,
+      "steps": 642,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 17,
+      "address": 35150,
+      "blocks": 56,
+      "steps": 540,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 18,
+      "address": 35189,
+      "blocks": 56,
+      "steps": 509,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 19,
+      "address": 35035,
+      "blocks": 56,
+      "steps": 257,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "index": 20,
+      "address": 35224,
+      "blocks": 56,
+      "steps": 412,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 0,
+      "address": 35275,
+      "blocks": 56,
+      "steps": 624,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 1,
+      "address": 35325,
+      "blocks": 56,
+      "steps": 609,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 2,
+      "address": 35373,
+      "blocks": 56,
+      "steps": 625,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 3,
+      "address": 35423,
+      "blocks": 56,
+      "steps": 624,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 4,
+      "address": 35473,
+      "blocks": 56,
+      "steps": 656,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 5,
+      "address": 35527,
+      "blocks": 56,
+      "steps": 641,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 6,
+      "address": 35579,
+      "blocks": 56,
+      "steps": 657,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 7,
+      "address": 35633,
+      "blocks": 56,
+      "steps": 634,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 8,
+      "address": 35684,
+      "blocks": 56,
+      "steps": 642,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 9,
+      "address": 35736,
+      "blocks": 56,
+      "steps": 626,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 10,
+      "address": 35786,
+      "blocks": 56,
+      "steps": 517,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 11,
+      "address": 35822,
+      "blocks": 56,
+      "steps": 274,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "index": 12,
+      "address": 35828,
+      "blocks": 56,
+      "steps": 413,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 0,
+      "address": 35883,
+      "blocks": 56,
+      "steps": 617,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 1,
+      "address": 35932,
+      "blocks": 56,
+      "steps": 534,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 2,
+      "address": 35970,
+      "blocks": 56,
+      "steps": 602,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 3,
+      "address": 36017,
+      "blocks": 56,
+      "steps": 618,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 4,
+      "address": 36066,
+      "blocks": 56,
+      "steps": 626,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 5,
+      "address": 36116,
+      "blocks": 56,
+      "steps": 466,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 6,
+      "address": 36145,
+      "blocks": 56,
+      "steps": 612,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 7,
+      "address": 36193,
+      "blocks": 56,
+      "steps": 580,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 8,
+      "address": 36237,
+      "blocks": 56,
+      "steps": 540,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 9,
+      "address": 36276,
+      "blocks": 56,
+      "steps": 595,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 10,
+      "address": 36322,
+      "blocks": 56,
+      "steps": 567,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 11,
+      "address": 36364,
+      "blocks": 56,
+      "steps": 641,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 12,
+      "address": 36416,
+      "blocks": 56,
+      "steps": 643,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 13,
+      "address": 36468,
+      "blocks": 56,
+      "steps": 533,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "index": 14,
+      "address": 36506,
+      "blocks": 56,
+      "steps": 664,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 0,
+      "address": 36585,
+      "blocks": 56,
+      "steps": 619,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 1,
+      "address": 36634,
+      "blocks": 56,
+      "steps": 532,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 2,
+      "address": 36672,
+      "blocks": 56,
+      "steps": 671,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 3,
+      "address": 36728,
+      "blocks": 56,
+      "steps": 564,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 4,
+      "address": 36770,
+      "blocks": 56,
+      "steps": 627,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 5,
+      "address": 36820,
+      "blocks": 56,
+      "steps": 619,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 6,
+      "address": 36869,
+      "blocks": 56,
+      "steps": 626,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 7,
+      "address": 36919,
+      "blocks": 56,
+      "steps": 547,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 8,
+      "address": 36959,
+      "blocks": 56,
+      "steps": 650,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 9,
+      "address": 37012,
+      "blocks": 56,
+      "steps": 506,
+      "mismatches": [],
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "index": 10,
+      "address": 37047,
+      "blocks": 56,
+      "steps": 581,
+      "mismatches": [],
+      "passed": true
+    }
+  ],
+  "blocks": 7576,
+  "passed": true
+}

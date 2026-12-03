@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "realIdleSeconds": 90,
+  "artificialBlockedTicks": 10800,
+  "idleBefore": {
+    "before": {
+      "frame": 0,
+      "nes": false,
+      "started": false,
+      "front": "title"
+    },
+    "title": {
+      "playing": true,
+      "loop": false,
+      "duration": 5.083333333333333
+    },
+    "blockedTicks": true,
+    "policy": {
+      "automaticDemo": false
+    }
+  },
+  "idleAfter": {
+    "frame": 0,
+    "nes": false,
+    "started": false,
+    "front": "title",
+    "menuVisible": true,
+    "titleFinished": true,
+    "playing": false
+  },
+  "originalTitle": true
+}

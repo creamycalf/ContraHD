@@ -1,0 +1,12 @@
+{
+  "platform": "Chromium mobile viewport / real CDP touch events; not an Android device",
+  "cases": [
+    {
+      "name": "missing script produces visible failure and reload button",
+      "passed": true,
+      "text": "启动失败：无法读取程序 [jsnes.js]。请点“重新加载”；若仍失败，请把这行提示发给我。"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

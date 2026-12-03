@@ -1,0 +1,168 @@
+{
+  "scope": "World-space foundation only; no widened enemy simulation or all-stage widescreen claim.",
+  "stages": [
+    {
+      "stage": 1,
+      "kind": "horizontal",
+      "dimensions": [
+        3328,
+        240
+      ],
+      "samples": 180,
+      "mismatches": [],
+      "view": {
+        "stage": 0,
+        "x": 0,
+        "y": 0,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "horizontal",
+        "requiresWorldExtension": false
+      }
+    },
+    {
+      "stage": 2,
+      "kind": "rooms",
+      "dimensions": [
+        256,
+        240
+      ],
+      "samples": 0,
+      "mismatches": [],
+      "view": {
+        "stage": 1,
+        "x": -85.33333333333331,
+        "y": 0,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "rooms",
+        "requiresWorldExtension": true
+      }
+    },
+    {
+      "stage": 3,
+      "kind": "vertical",
+      "dimensions": [
+        256,
+        2160
+      ],
+      "samples": 180,
+      "mismatches": [],
+      "view": {
+        "stage": 2,
+        "x": -85.33333333333331,
+        "y": 1920,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "vertical",
+        "requiresWorldExtension": true
+      }
+    },
+    {
+      "stage": 4,
+      "kind": "rooms",
+      "dimensions": [
+        256,
+        240
+      ],
+      "samples": 0,
+      "mismatches": [],
+      "view": {
+        "stage": 3,
+        "x": -85.33333333333331,
+        "y": 0,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "rooms",
+        "requiresWorldExtension": true
+      }
+    },
+    {
+      "stage": 5,
+      "kind": "horizontal",
+      "dimensions": [
+        5376,
+        240
+      ],
+      "samples": 180,
+      "mismatches": [],
+      "view": {
+        "stage": 4,
+        "x": 0,
+        "y": 0,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "horizontal",
+        "requiresWorldExtension": false
+      }
+    },
+    {
+      "stage": 6,
+      "kind": "horizontal",
+      "dimensions": [
+        3328,
+        240
+      ],
+      "samples": 180,
+      "mismatches": [],
+      "view": {
+        "stage": 5,
+        "x": 0,
+        "y": 0,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "horizontal",
+        "requiresWorldExtension": false
+      }
+    },
+    {
+      "stage": 7,
+      "kind": "horizontal",
+      "dimensions": [
+        3840,
+        240
+      ],
+      "samples": 180,
+      "mismatches": [],
+      "view": {
+        "stage": 6,
+        "x": 0,
+        "y": 0,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "horizontal",
+        "requiresWorldExtension": false
+      }
+    },
+    {
+      "stage": 8,
+      "kind": "horizontal",
+      "dimensions": [
+        2816,
+        240
+      ],
+      "samples": 180,
+      "mismatches": [],
+      "view": {
+        "stage": 7,
+        "x": 0,
+        "y": 0,
+        "width": 426.66666666666663,
+        "height": 240,
+        "kind": "horizontal",
+        "requiresWorldExtension": false
+      }
+    }
+  ],
+  "reset": true,
+  "sameFrameSlotReuse": true,
+  "nativeSlotReuse": true,
+  "byteCrossingNoWrap": true,
+  "signedPositions": true,
+  "projectionRoundtrips": true,
+  "persistence": true,
+  "atomicInvalidRestore": true,
+  "nativeStaticParity": true,
+  "passed": true,
+  "deliveryReady": false
+}

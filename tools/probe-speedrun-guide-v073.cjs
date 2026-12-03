@@ -1,0 +1,2 @@
+const {fs,path,O,core,step,movie,enemies}=require('./speedrun-core-v073.cjs'),n=core(),stage=Number(process.argv[2]||5),entry=[450,4123,7328,10446,15050,20856,24639,28800][stage-1],r=JSON.parse(fs.readFileSync(path.join(O,`insert${stage}-checkpoint.json`)));ContraJP.restoreState(n,r.state);
+for(let f=0;f<512;f++){const h=movie[entry+r.cursor+f-1]||[];step(n,h);const m=n.cpu.mem;if(f%16===0||m[0x90]===2)console.log('FRAME',f,h,m[0x64],m[0x65],m[0x334],m[0x31a],m[0xa0],enemies(n));if(m[0x90]===2)break;}

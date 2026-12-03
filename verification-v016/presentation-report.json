@@ -1,0 +1,307 @@
+{
+  "version": "0.14.0",
+  "checks": [
+    {
+      "name": "cinematic-no-independent-clock-5400",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5400",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5460",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5460",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5493",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5493",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5501",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5501",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5505",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5505",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5539",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5539",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5651",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5651",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5731",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5731",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5827",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5827",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5938",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5938",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5946",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5946",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-5954",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-5954",
+      "passed": true
+    },
+    {
+      "name": "cinematic-no-independent-clock-6000",
+      "passed": true
+    },
+    {
+      "name": "cinematic-paint-read-only-6000",
+      "passed": true
+    },
+    {
+      "name": "cinematic-native-cpu-ram-oam-parity",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "all-native-portrait-states-covered",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all-five-native-radio-states-observed",
+      "passed": true,
+      "details": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "all-source-glyphs-observed",
+      "passed": true,
+      "details": {
+        "expected": 31,
+        "observed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "name": "source-stage2-transition-retained",
+      "passed": true,
+      "details": 1
+    },
+    {
+      "name": "hud-original-count-tools/fixtures-v006/run.json",
+      "passed": true,
+      "details": {
+        "native": 2,
+        "hd": 2
+      }
+    },
+    {
+      "name": "hud-paint-read-only-tools/fixtures-v006/run.json",
+      "passed": true
+    },
+    {
+      "name": "hud-original-count-tools/fixtures-v006/water.json",
+      "passed": true,
+      "details": {
+        "native": 0,
+        "hd": 0
+      }
+    },
+    {
+      "name": "hud-paint-read-only-tools/fixtures-v006/water.json",
+      "passed": true
+    },
+    {
+      "name": "hud-original-count-verification-v013/source/replay-4800.json",
+      "passed": true,
+      "details": {
+        "native": 0,
+        "hd": 0
+      }
+    },
+    {
+      "name": "hud-paint-read-only-verification-v013/source/replay-4800.json",
+      "passed": true
+    },
+    {
+      "name": "hud-and-pause-native-parity",
+      "passed": true,
+      "details": 0
+    },
+    {
+      "name": "hud-icons-present-in-opening",
+      "passed": true,
+      "details": 2
+    },
+    {
+      "name": "webgl-clean",
+      "passed": true
+    },
+    {
+      "name": "presentation-save-restore-ram",
+      "passed": true
+    }
+  ],
+  "frames": 751,
+  "unknownPortraits": [],
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "glyphCounts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "hud": [
+    {
+      "file": "tools/fixtures-v006/run.json",
+      "count": 2,
+      "parts": [
+        {
+          "oam": 20,
+          "x": 28,
+          "y": 17,
+          "tile": 10,
+          "attr": 0
+        },
+        {
+          "oam": 35,
+          "x": 16,
+          "y": 17,
+          "tile": 10,
+          "attr": 0
+        }
+      ]
+    },
+    {
+      "file": "tools/fixtures-v006/water.json",
+      "count": 0,
+      "parts": []
+    },
+    {
+      "file": "verification-v013/source/replay-4800.json",
+      "count": 0,
+      "parts": []
+    }
+  ],
+  "nativeMismatch": 0,
+  "passed": true
+}

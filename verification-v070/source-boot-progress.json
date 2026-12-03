@@ -1,0 +1,10 @@
+{
+  "boot": {
+    "core": true,
+    "hd": true,
+    "detail": "准备完成",
+    "loading": "高清已就绪 · 选择角色出发"
+  },
+  "errors": [],
+  "missing": []
+}

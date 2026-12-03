@@ -1,0 +1,74 @@
+{
+  "generator": "built-in image_gen",
+  "user_approved_fallback": true,
+  "date": "2026-11-20",
+  "generation_calls": 3,
+  "targeted_retries": 0,
+  "scope": "title menu visual + two isolated full-body character appearance studies; no animation or playable UI yet",
+  "assets": [
+    {
+      "asset": "title-menu",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1f467-d459-7e72-9cf8-06528632a635\\exec-4a8c7d11-fc50-43fa-beff-2ff85d3e25df.png",
+      "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\title-menu-v001.png",
+      "format": "PNG",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "alpha_bbox": null,
+      "fully_transparent_pixels": 0,
+      "visual_review": "accepted as first appearance/menu study",
+      "ready_for_game_animation": false,
+      "sha256": "c1afc7473bcd8ad8d2bc62c6affcd9cfb19fccc75de8c5c75f8326269021c700",
+      "bytes": 2182806
+    },
+    {
+      "asset": "player-one-bill",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1f467-d459-7e72-9cf8-06528632a635\\exec-6e8718ad-34e4-410f-9b48-3d6a7cb279ed.png",
+      "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\bill-character-study-v001.png",
+      "format": "PNG",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        24,
+        1057,
+        1416
+      ],
+      "fully_transparent_pixels": 1101889,
+      "visual_review": "accepted as first appearance/menu study",
+      "ready_for_game_animation": false,
+      "sha256": "673d4afde0ee015e3a89fbc691a702741d83b6ce7e37f9958ad13100beb651e7",
+      "bytes": 1051835
+    },
+    {
+      "asset": "player-two-lance",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1f467-d459-7e72-9cf8-06528632a635\\exec-3c5532f1-cc14-4fb8-b184-1ef3891a68bf.png",
+      "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\lance-character-study-v001.png",
+      "format": "PNG",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        2,
+        25,
+        1059,
+        1408
+      ],
+      "fully_transparent_pixels": 1103141,
+      "visual_review": "accepted as first appearance/menu study",
+      "ready_for_game_animation": false,
+      "sha256": "50428e286afbc94aa4c33d2eca905524e98cab6d8010c5cfcc9e8a636b785e41",
+      "bytes": 1051779
+    }
+  ]
+}

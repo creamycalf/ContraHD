@@ -1,0 +1,81 @@
+/* User-authorized cinematic skip: run the actual transition frames invisibly.
+ * Never write routine/timer/position/health or skip an active gameplay frame. */
+window.transitionFastForwardEnabled=true;
+window.transitionStats048={sequences:0,nativeFrames:0,failures:0};
+function nativeControlReady048(){const m=nes.cpu.mem;return m[0x18]===5&&m[0x2c]===4&&m[0x90]===1&&nes.mmap.toJSON().jpChrBanks[0]===1;}
+async function initializeNative048(target){
+ const start=performance.now();
+ if(!window.exportEntryTemplates048&&!window.disableEntryCache048&&await restoreEntry048(target))return;
+ let steps=0,stable=0,standingY=-1;skipPresentation048=true;
+ try{
+  for(;steps<2400;steps++){
+   if(steps%120===90&&steps<635)nes.buttonDown(1,pad.BUTTON_START);
+   if(steps%120===94||steps===635)nes.buttonUp(1,pad.BUTTON_START);
+   tick();
+   const m=nes.cpu.mem,y=m[0x31a],settled=nativeControlReady048()&&y>=64&&!m[0xc6]&&!m[0xa4]&&!m[0xa0]&&!m[0xba];
+   stable=settled?(y===standingY?stable+1:1):0;standingY=y;
+   if(stable>=4)break;
+   if(steps%120===0)await sleep(0);
+  }
+ }finally{skipPresentation048=false;nes.buttonUp(1,pad.BUTTON_START);if(lastFrameBuffer)onFrame(lastFrameBuffer);}
+ if(!nativeControlReady048()||nes.cpu.mem[0x30]!==target)throw Error('关卡初始化未完成，请重新开始');
+ if(steps===2400)throw Error('原生出生流程尚未完成，请重新开始');
+ window.entryStats048={stage:target+1,nativeFrames:steps+1,ms:performance.now()-start,nativeInitializationComplete:true,nativeSpawnSettled:true};
+ if(window.exportEntryTemplates048)window.entryTemplate048=structuredClone(nes.toJSON());
+}
+let entryManifest048;
+async function restoreEntry048(target){
+ if(!window.DecompressionStream)return false;
+ const start=performance.now(),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),2000);
+ try{
+  const root='../art/v048-entries/';
+  const manifest=await (entryManifest048??=fetch(root+'manifest.json',{signal:controller.signal}).then(r=>r.json()));
+  if(manifest.sampleRate!==(audio.context?.sampleRate||48000))return false;
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',rom)),b=>b.toString(16).padStart(2,'0')).join('');
+  if(digest!==manifest.romSHA256)throw Error('Entry cache belongs to a different ROM');
+  const record=manifest.entries[target],bytes=await fetch(root+record.file,{signal:controller.signal}).then(r=>r.arrayBuffer());
+  if(bytes.byteLength>2000000)throw Error('Invalid entry cache size');
+  const stateDigest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+  if(stateDigest!==record.sha256)throw Error('Entry cache checksum changed');
+  const state=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+  if(state.cpu?.mem?.[0x30]!==target||state.cpu.mem[0x18]!==5||state.cpu.mem[0x2c]!==4)throw Error('Invalid entry state');
+  // The practice boot hook is one-shot and is not part of a serialized core.
+  // Restore into an ordinary core so later stages cannot reapply that hook.
+  createCore();ContraJP.restoreState(nes,state);frame=record.nativeFrames;clock=frame/60;updateLevel();releaseKeys();
+  if(!nativeControlReady048())throw Error('Entry state is not ready');
+  window.entryStats048={stage:target+1,nativeFrames:record.nativeFrames,ms:performance.now()-start,cached:true,nativeInitializationComplete:true};return true;
+ }catch(error){window.entryCacheError048=String(error);entryManifest048=null;createCore(target);frame=0;clock=0;lastLevel=-1;return false;}
+ finally{clearTimeout(timer);}
+}
+function transitionActive048(){
+ const m=nes?.cpu.mem;if(!m||m[0x18]!==5)return false;
+ const b=nes.mmap.toJSON().jpChrBanks[0];
+ return m[0x2c]<=3||m[0x2c]===10&&[49,50].includes(b);
+}
+const originalTick048=tick;
+tick=function(){
+ const deferred=deferFramePaint,wasTransition=transitionActive048();deferFramePaint=true;
+ try{
+  originalTick048();
+  if(started&&!booting&&window.transitionFastForwardEnabled&&(wasTransition||transitionActive048())){
+   const heldKeys=[...keys].filter(code=>![pad.BUTTON_START,pad.BUTTON_SELECT].includes(bindings[code])),heldPad=[...gamepadButtons].filter(b=>![pad.BUTTON_START,pad.BUTTON_SELECT].includes(b));
+   releaseKeys();skipPresentation048=true;let steps=0;
+   try{while((transitionActive048()||nes.cpu.mem[0x18]===5&&nes.cpu.mem[0x2c]===4&&!nativeControlReady048())&&steps<2400){originalTick048();steps++;}}
+   finally{skipPresentation048=false;if(lastFrameBuffer)onFrame(lastFrameBuffer);audio.clear();for(const code of heldKeys)setKey(code,true);for(const b of heldPad){nes.buttonDown(1,b);gamepadButtons.add(b);}}
+   transitionStats048.sequences++;transitionStats048.nativeFrames+=steps;
+   if(steps===2400)transitionStats048.failures++;
+  }
+ }finally{deferFramePaint=deferred;}
+ if(!booting&&!deferred)paint();
+};
+const music048=new ArrangedMusic048(),originalPaint048=paint;let lastGameplayCore048;
+paint=function(){
+ const gameplay=gameplayPresentationActive();
+ if(!gameplay&&lastGameplayCore048===nes){const c=ending048.previousFrame??=document.createElement('canvas');c.width=1024;c.height=960;c.getContext('2d').drawImage(screen,0,0);ending048.previousFrameCore=nes;}
+ const result=originalPaint048();lastGameplayCore048=gameplay?nes:null;music048.update();return result;
+};
+const originalMenu048=menu;
+menu=function(open){const result=originalMenu048(open);if(open)music048.original();else music048.update();return result;};
+const musicLabel=document.createElement('label');musicLabel.textContent='背景音乐 ';
+const musicSelect=document.createElement('select');musicSelect.id='music-arrangement';musicSelect.innerHTML='<option value="rock">热血摇滚改编</option><option value="original">原版音乐</option>';musicLabel.append(musicSelect);document.querySelector('.settings').append(musicLabel);
+musicSelect.onchange=()=>{music048.mode=musicSelect.value;music048.stop();music048.update();};

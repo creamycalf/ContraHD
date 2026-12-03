@@ -1,0 +1,417 @@
+{
+  "mode": "sweep",
+  "build": "v037 first-stage isolated experiment",
+  "passed": false,
+  "nativeFrames": 3200,
+  "paintSamples": 601,
+  "nativeMutations": 0,
+  "protectedPixelChanges": 42,
+  "protectedDiffCases": [
+    {
+      "f": 2672,
+      "protectedChanges": 42,
+      "maxProtectedDelta": 27,
+      "changes": [
+        {
+          "x": 18,
+          "y": 17,
+          "cat": 2,
+          "distance": 0,
+          "red": 255,
+          "before": [
+            56,
+            70,
+            180
+          ],
+          "after": [
+            50,
+            65,
+            176
+          ]
+        },
+        {
+          "x": 19,
+          "y": 17,
+          "cat": 2,
+          "distance": 0,
+          "red": 255,
+          "before": [
+            47,
+            70,
+            160
+          ],
+          "after": [
+            47,
+            69,
+            160
+          ]
+        },
+        {
+          "x": 21,
+          "y": 17,
+          "cat": 2,
+          "distance": 0,
+          "red": 255,
+          "before": [
+            88,
+            102,
+            184
+          ],
+          "after": [
+            70,
+            82,
+            157
+          ]
+        },
+        {
+          "x": 19,
+          "y": 18,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            55,
+            89,
+            172
+          ],
+          "after": [
+            56,
+            88,
+            172
+          ]
+        },
+        {
+          "x": 21,
+          "y": 18,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            18,
+            26,
+            71
+          ],
+          "after": [
+            21,
+            31,
+            86
+          ]
+        },
+        {
+          "x": 12,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            178,
+            31,
+            19
+          ],
+          "after": [
+            176,
+            28,
+            17
+          ]
+        },
+        {
+          "x": 13,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            189,
+            143,
+            110
+          ],
+          "after": [
+            187,
+            140,
+            107
+          ]
+        },
+        {
+          "x": 14,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            58,
+            2,
+            1
+          ],
+          "after": [
+            58,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 15,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            121,
+            7,
+            4
+          ],
+          "after": [
+            123,
+            6,
+            4
+          ]
+        },
+        {
+          "x": 17,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            110,
+            4,
+            3
+          ],
+          "after": [
+            110,
+            3,
+            2
+          ]
+        },
+        {
+          "x": 18,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            125,
+            6,
+            2
+          ],
+          "after": [
+            125,
+            4,
+            1
+          ]
+        },
+        {
+          "x": 19,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            127,
+            8,
+            4
+          ],
+          "after": [
+            128,
+            7,
+            3
+          ]
+        },
+        {
+          "x": 20,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            45,
+            3,
+            1
+          ],
+          "after": [
+            45,
+            2,
+            1
+          ]
+        },
+        {
+          "x": 21,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            215,
+            189,
+            159
+          ],
+          "after": [
+            213,
+            186,
+            155
+          ]
+        },
+        {
+          "x": 22,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            215,
+            51,
+            25
+          ],
+          "after": [
+            213,
+            50,
+            24
+          ]
+        },
+        {
+          "x": 23,
+          "y": 211,
+          "cat": 2,
+          "distance": 1,
+          "red": 255,
+          "before": [
+            144,
+            96,
+            71
+          ],
+          "after": [
+            144,
+            96,
+            70
+          ]
+        }
+      ]
+    }
+  ],
+  "glErrors": 0,
+  "outputFrames": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "artAccepted": false,
+  "cases": [
+    {
+      "f": 0,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "changed": 52145,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7672,
+        "rearPixels": 27360,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 180,
+      "origin": {
+        "x": 98,
+        "y": 0
+      },
+      "changed": 50275,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 9173,
+        "rearPixels": 24065,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 540,
+      "origin": {
+        "x": 454,
+        "y": 0
+      },
+      "changed": 51584,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7904,
+        "rearPixels": 24065,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 1100,
+      "origin": {
+        "x": 996,
+        "y": 0
+      },
+      "changed": 50741,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 8633,
+        "rearPixels": 30696,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 2600,
+      "origin": {
+        "x": 2253,
+        "y": 0
+      },
+      "changed": 52242,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7970,
+        "rearPixels": 33531,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 2800,
+      "origin": {
+        "x": 2450,
+        "y": 0
+      },
+      "changed": 53026,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7072,
+        "rearPixels": 28353,
+        "foregroundWarp": false
+      }
+    },
+    {
+      "f": 3000,
+      "origin": {
+        "x": 2619,
+        "y": 0
+      },
+      "changed": 52150,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7872,
+        "rearPixels": 35581,
+        "foregroundWarp": false
+      }
+    }
+  ],
+  "meanPaintMs": 6.706322794547692
+}

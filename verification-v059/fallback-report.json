@@ -1,0 +1,10 @@
+{
+  "started": true,
+  "booting": false,
+  "compatibleSession": true,
+  "core": true,
+  "percent": 100,
+  "remaining": 3,
+  "reserves": 2,
+  "passed": true
+}

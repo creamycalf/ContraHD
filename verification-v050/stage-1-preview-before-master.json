@@ -1,0 +1,64 @@
+{
+  "version": 3,
+  "style": "guitar/bass/drums rock; sampled overdrive lead, restrained second guitar, double muted rhythm guitars, pick bass and Power drum kit; no orchestral/synth pad layers",
+  "source": "Japan original ROM APU event transcription in an isolated frozen-gameplay music fixture; not an AI-generated generic melody",
+  "sampleLibrary": {
+    "name": "GeneralUser GS 2.0.3",
+    "author": "S. Christian Collins",
+    "source": "https://github.com/mrbumpy409/GeneralUser-GS",
+    "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe"
+  },
+  "tracks": [
+    {
+      "stage": 1,
+      "file": "stage-1-guitar-rock.ogg",
+      "musicCodes": [
+        70,
+        70,
+        70,
+        70
+      ],
+      "sampleRate": 44100,
+      "duration": 54.583333333333336,
+      "loopStart": 4.983333333333333,
+      "loopEnd": 54.583333333333336,
+      "loopMatch": 0.9760928961748634,
+      "loopExact": false,
+      "cycleFrames": 2976,
+      "events": 2870,
+      "sourceSHA256": "c128b9ae936a17eec96804cb6affd8adabd271747c3fca86c7fb44cf4ce3eee4",
+      "sha256": "3f39aff386c2f0711f4aef6dd9702f6a405e77738dbaea98c74137e1fd09ca98",
+      "bytes": 1033798,
+      "peakBeforeMaster": 0.9296129941940308,
+      "subdivisionFrames": 6,
+      "quarterFrames": 24,
+      "noiseTriggeredDrums": 1,
+      "newRockBackbeat": true,
+      "sourceEntryNativeFrame": 621,
+      "arrangement": "sampled-guitar-rock-v050",
+      "instrumentPrograms": {
+        "lead": 29,
+        "harmony": 30,
+        "rhythm": 28,
+        "bass": 34,
+        "drums": [
+          128,
+          16
+        ]
+      },
+      "noteAttacks": [
+        288,
+        252,
+        376
+      ],
+      "stemsRMS": {
+        "lead": 0.10558494872462741,
+        "harmony": 0.037,
+        "bass": 0.11200000000000002,
+        "rhythm": 0.06881439685821533,
+        "drums": 0.11499999463558197
+      }
+    }
+  ],
+  "listeningStatus": "v049 was rejected by user; v050 is a new sample-based rock arrangement awaiting listening review"
+}

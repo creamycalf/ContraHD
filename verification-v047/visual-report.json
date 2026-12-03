@@ -1,0 +1,427 @@
+{
+  "passed": true,
+  "version": "0.46.0",
+  "cases": [
+    {
+      "stage": 1,
+      "weather": {
+        "stage": 1,
+        "lamps": 0,
+        "arcs": 0,
+        "leaves": 46,
+        "spores": 0,
+        "enabled": true,
+        "gameClock": 2,
+        "protectedByNativeMask": true
+      },
+      "renderer": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 1,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 2508,
+        "packedHeight": 1254,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254
+      },
+      "dynamicPixels": 52073,
+      "weatherOffDynamic": 48963,
+      "player": {
+        "native": [
+          120,
+          37,
+          16,
+          20
+        ],
+        "art": [
+          120,
+          37,
+          16,
+          20
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    },
+    {
+      "stage": 2,
+      "weather": {
+        "stage": 2,
+        "lamps": 0,
+        "arcs": 0,
+        "leaves": 0,
+        "spores": 0,
+        "enabled": false
+      },
+      "renderer": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 2,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 3172,
+        "packedHeight": 992,
+        "sourceWidth": 1586,
+        "sourceHeight": 992
+      },
+      "player": {
+        "native": [
+          198,
+          120,
+          19,
+          16
+        ],
+        "art": [
+          198,
+          120,
+          19,
+          16
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    },
+    {
+      "stage": 3,
+      "weather": {
+        "stage": 3,
+        "lamps": 0,
+        "arcs": 0,
+        "leaves": 0,
+        "spores": 0,
+        "enabled": false
+      },
+      "renderer": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 2346,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 3,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 2320,
+        "packedHeight": 1355,
+        "sourceWidth": 1160,
+        "sourceHeight": 1355
+      },
+      "player": {
+        "native": [
+          157,
+          117,
+          16,
+          20
+        ],
+        "art": [
+          157,
+          117,
+          16,
+          20
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    },
+    {
+      "stage": 4,
+      "weather": {
+        "stage": 4,
+        "lamps": 0,
+        "arcs": 0,
+        "leaves": 0,
+        "spores": 0,
+        "enabled": false
+      },
+      "renderer": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 4,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 3172,
+        "packedHeight": 992,
+        "sourceWidth": 1586,
+        "sourceHeight": 992
+      },
+      "player": {
+        "native": [
+          198,
+          120,
+          19,
+          16
+        ],
+        "art": [
+          198,
+          120,
+          19,
+          16
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    },
+    {
+      "stage": 5,
+      "weather": {
+        "stage": 5,
+        "lamps": 0,
+        "arcs": 0,
+        "leaves": 0,
+        "spores": 0,
+        "enabled": false
+      },
+      "renderer": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 5,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 2116,
+        "packedHeight": 1487,
+        "sourceWidth": 1058,
+        "sourceHeight": 1487
+      },
+      "player": {
+        "native": [
+          120,
+          69,
+          16,
+          20
+        ],
+        "art": [
+          120,
+          69,
+          16,
+          20
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    },
+    {
+      "stage": 6,
+      "weather": {
+        "stage": 6,
+        "lamps": 3,
+        "arcs": 1,
+        "leaves": 0,
+        "spores": 0,
+        "enabled": true,
+        "gameClock": 2,
+        "protectedByNativeMask": true
+      },
+      "renderer": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 6,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 2508,
+        "packedHeight": 1254,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254
+      },
+      "dynamicPixels": 136750,
+      "weatherOffDynamic": 273,
+      "player": {
+        "native": [
+          120,
+          133,
+          16,
+          20
+        ],
+        "art": [
+          120,
+          133,
+          16,
+          20
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    },
+    {
+      "stage": 7,
+      "weather": {
+        "stage": 7,
+        "lamps": 3,
+        "arcs": 1,
+        "leaves": 0,
+        "spores": 0,
+        "enabled": true,
+        "gameClock": 2,
+        "protectedByNativeMask": true
+      },
+      "renderer": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 7,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 2670,
+        "packedHeight": 1178,
+        "sourceWidth": 1335,
+        "sourceHeight": 1178
+      },
+      "dynamicPixels": 61985,
+      "weatherOffDynamic": 275,
+      "player": {
+        "native": [
+          120,
+          111,
+          16,
+          20
+        ],
+        "art": [
+          120,
+          111,
+          16,
+          20
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    },
+    {
+      "stage": 8,
+      "weather": {
+        "stage": 8,
+        "lamps": 0,
+        "arcs": 0,
+        "leaves": 0,
+        "spores": 64,
+        "enabled": true,
+        "gameClock": 2,
+        "protectedByNativeMask": true
+      },
+      "renderer": {
+        "coherentPixels": 12544,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "erasure": {
+        "deadCells": 0,
+        "cleanedPixels": 0,
+        "releasedNeckPixels": 0,
+        "sourceStateOnly": true
+      },
+      "detail": {
+        "enabled": true,
+        "stage": 8,
+        "sourceUVDisplacement": 0,
+        "samplers": 8,
+        "packedWidth": 3054,
+        "packedHeight": 1030,
+        "sourceWidth": 1527,
+        "sourceHeight": 1030
+      },
+      "dynamicPixels": 508662,
+      "weatherOffDynamic": 0,
+      "player": {
+        "native": [
+          116,
+          133,
+          16,
+          20
+        ],
+        "art": [
+          116,
+          133,
+          16,
+          20
+        ],
+        "originalActionBoundsPreserved": true
+      },
+      "nativePaused": true,
+      "pauseFreezes": true
+    }
+  ],
+  "nativeFrames": 960,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "unsafeEffectPixels": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "environmentClockFixtures": true,
+  "frameBatch": {
+    "steps": 3,
+    "presents": 1,
+    "actualPresents": 1,
+    "nativeStateMatches": true
+  },
+  "shaderSingleShading": true
+}

@@ -1,0 +1,29 @@
+'use strict';
+const {app,BrowserWindow,ipcMain}=require('electron'),fs=require('node:fs'),path=require('node:path'),http=require('node:http');
+const R=path.resolve(__dirname,'..'),Q=path.join(R,'verification-v063');fs.mkdirSync(Q,{recursive:true});
+const mode=process.argv.find(x=>x.startsWith('--mode='))?.slice(7)||'source',pack=mode==='package';
+const root=pack?path.join(R,'dist/ContraHD-PC-v063/resources/app/game'):R;
+app.commandLine.appendSwitch('autoplay-policy','no-user-gesture-required');
+app.setPath('userData',path.join(Q,'profile-'+mode+'-'+process.pid));require('../pc-shell/campaign-store-v059.cjs')(app,ipcMain);require('../pc-shell/music-settings-v055.cjs')(app,ipcMain);
+ipcMain.handle('load-state',()=>null);ipcMain.handle('save-state',()=>true);ipcMain.handle('fullscreen',()=>true);
+let win,server;app.whenReady().then(async()=>{try{
+ server=http.createServer((req,res)=>{try{
+  const u=new URL(req.url,'http://localhost');if(req.method==='POST'){const chunks=[];req.on('data',c=>chunks.push(c));req.on('end',()=>{const b=Buffer.concat(chunks);if(u.pathname.startsWith('/capture-'))fs.writeFileSync(path.join(Q,mode+'-'+u.pathname.slice(9)+'.png'),Buffer.from(b.toString().split(',')[1],'base64'));else if(u.pathname==='/progress')fs.writeFileSync(path.join(Q,mode+'-progress.json'),b);res.end('ok');});return;}const file=u.pathname==='/local-game.nes'?path.resolve(R,'dist/ContraHD-PC-v062/resources/app/private/local-game.nes'):path.resolve(/^\/(tools|verification-[^/]+)\//.test(u.pathname)?R:root,'.'+decodeURIComponent(u.pathname));
+  if(u.pathname!=='/local-game.nes'&&!file.startsWith(R+path.sep))throw Error('path');
+  if(mode==='failure'&&u.pathname.includes('/v048-ending/')){res.writeHead(404).end();return;}
+  res.writeHead(200,{'Content-Type':{'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.css':'text/css','.png':'image/png','.webp':'image/webp','.ogg':'audio/ogg','.svg':'image/svg+xml','.gz':'application/gzip'}[path.extname(file)]||'application/octet-stream'});res.end(fs.readFileSync(file));
+ }catch{res.writeHead(404).end();}});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ win=new BrowserWindow({show:false,width:1360,height:940,webPreferences:{preload:pack?path.join(root,'../preload.cjs'):path.join(R,'pc-shell/preload-v059.cjs'),sandbox:true,nodeIntegration:false,contextIsolation:true,backgroundThrottling:false}});
+ const errors=[];win.webContents.on('console-message',(_e,l,m)=>{if(l>=3)errors.push(m);});
+ const url='http://127.0.0.1:'+server.address().port+'/pc-app/'+(pack?'index.html':'preview-v063.html');
+ await win.loadURL(url);
+ const ready=await win.webContents.executeJavaScript('(async()=>{verifying=true;await pcReady;await campaignReady059;return await hdReady})()');
+ if(mode==='failure'){
+  const data=await win.webContents.executeJavaScript(`({hd:gameBootState.hdReady,bootHidden:document.getElementById('boot-screen').hidden,compat:!!document.getElementById('boot-compatible'),reload:!document.getElementById('boot-reload').hidden,startDisabled:document.getElementById('new-game').disabled,detail:document.getElementById('boot-detail').textContent,started})`);
+  data.passed=!ready&&!data.hd&&!data.bootHidden&&!data.compat&&data.reload&&data.startDisabled&&!data.started;fs.writeFileSync(path.join(Q,mode+'-report.json'),JSON.stringify(data,null,2));if(!data.passed)throw Error('Loading failure gate failed');
+ }else{
+  await win.webContents.executeJavaScript(fs.readFileSync(path.join(R,'tools/qa-presentation-v063.js'),'utf8')+';true');
+  const report=await win.webContents.executeJavaScript('window.auditPresentation063()');report.consoleErrors=errors;if(errors.length)report.passed=false;fs.writeFileSync(path.join(Q,mode+'-report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify({passed:report.passed,deaths:report.deaths,rawFallbacks:report.rawFallbacks}));if(!report.passed)throw Error('Presentation flow audit failed');
+ }
+ }catch(error){fs.writeFileSync(path.join(Q,mode+'-error.txt'),error.stack||String(error));process.exitCode=1;}finally{win?.destroy();server?.closeAllConnections();server?.close();app.quit();}});

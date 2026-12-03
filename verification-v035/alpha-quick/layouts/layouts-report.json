@@ -1,0 +1,130 @@
+{
+  "kind": "decoded-ROM presentation fixtures; not a native playthrough",
+  "cases": [
+    {
+      "name": "layout-stage-2-view-0",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      }
+    }
+  ],
+  "eraserCases": [
+    {
+      "name": "layout-stage-2-view-0",
+      "pixels": 0,
+      "staleOverlayPixels": 0
+    },
+    {
+      "name": "layout-stage-2-view-0-partial",
+      "pixels": 0,
+      "staleOverlayPixels": 0
+    }
+  ],
+  "alphaCases": [
+    {
+      "name": "small-core",
+      "minAlpha": 141,
+      "maxAlpha": 253,
+      "transparentPixels": 0,
+      "opaquePixels": 3906,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "core-broken",
+      "minAlpha": 148,
+      "maxAlpha": 253,
+      "transparentPixels": 0,
+      "opaquePixels": 3872,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "empty-frame",
+      "minAlpha": 129,
+      "maxAlpha": 253,
+      "transparentPixels": 0,
+      "opaquePixels": 3844,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "fixed-gun",
+      "minAlpha": 167,
+      "maxAlpha": 253,
+      "transparentPixels": 0,
+      "opaquePixels": 3893,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "sliding-target-closed",
+      "minAlpha": 167,
+      "maxAlpha": 253,
+      "transparentPixels": 0,
+      "opaquePixels": 3906,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "sliding-target-open",
+      "minAlpha": 130,
+      "maxAlpha": 253,
+      "transparentPixels": 0,
+      "opaquePixels": 3955,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "sliding-target-closing",
+      "minAlpha": 158,
+      "maxAlpha": 253,
+      "transparentPixels": 0,
+      "opaquePixels": 3905,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "big-core",
+      "minAlpha": 145,
+      "maxAlpha": 254,
+      "transparentPixels": 0,
+      "opaquePixels": 3906,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "big-core-cracked",
+      "minAlpha": 155,
+      "maxAlpha": 254,
+      "transparentPixels": 0,
+      "opaquePixels": 3968,
+      "wrongBackgroundPixels": 0
+    },
+    {
+      "name": "big-core-broken",
+      "minAlpha": 168,
+      "maxAlpha": 254,
+      "transparentPixels": 0,
+      "opaquePixels": 3987,
+      "wrongBackgroundPixels": 0
+    }
+  ],
+  "missing": [],
+  "glErrors": 0,
+  "coreUnchanged": true,
+  "passed": true
+}

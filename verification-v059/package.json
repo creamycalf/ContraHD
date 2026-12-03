@@ -1,0 +1,15 @@
+{
+    "passed":  true,
+    "preservedGameFiles":  690,
+    "ROMMusicArtUnchanged":  true,
+    "newCampaignStore":  "Separate campaign-v059.json.gz with atomic writes and validated backup; old save-v005.json untouched",
+    "sourceHashes":  {
+                         "preview-v059.html":  "a842bf45416b7a651f010112bed641fcc5093dae8ebf4fcde78430f1e1996cac",
+                         "game-modern-v059.js":  "127a7e057ff8b032329c94f7e6691498cdd5fbe0d4635e8f3bcf6a739a2e91a3",
+                         "campaign-v059.js":  "7c9e8c89d274d49ff166ee5e714444a91374d49f9415cc76a1798ffd76e1bca4",
+                         "campaign-v059.css":  "d7bed3ce855c2e0d31d3b6b0c8b69b931af3af495ceb5b77ca319f63f89da1ea",
+                         "boot-v059.js":  "0e100ff91fe54cfa3325e67ac3d56f6c2dc199d3ba05d33f64df8df500da310b",
+                         "boot-phases-v059.js":  "2332b12e9012a44979d5cdecb2558221fd09560c2ca3a60886897633cbab779a",
+                         "index.html":  "a842bf45416b7a651f010112bed641fcc5093dae8ebf4fcde78430f1e1996cac"
+                     }
+}

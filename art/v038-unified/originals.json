@@ -1,0 +1,32 @@
+[
+  {
+    "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-a890ecbd-3fef-4ea7-89a2-e3b478a4bdef.png",
+    "copy": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v038-unified\\stage-1-master.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "a23c34def7c8620f8cfb505c3eedf2c0399db701485810f53a99ee9b0bcbe697"
+  },
+  {
+    "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-9da545f5-1aa4-4d17-97f7-a09bb85cb9c0.png",
+    "copy": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v038-unified\\stage-1-clean.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "7c390433bc4e84a2963c97f5b4f0f1129e1e199294b4a432077b6ca23279339b"
+  },
+  {
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-2ae5ee5e-baf6-4992-a970-c57e13041893.png",
+    "copy": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v038-unified\\stage-1-destroyed.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "0d45834d9d2fcefb2d27563247c330f9a9b4080962454865569618520eb0ea4f"
+  }
+]

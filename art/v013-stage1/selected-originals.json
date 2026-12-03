@@ -1,0 +1,27 @@
+[
+  {
+    "file": "terrain.png",
+    "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-8965202d-17dc-4c24-91c0-686f5ec51011.png",
+    "prompt": "terrain-prompt.txt"
+  },
+  {
+    "file": "forest.png",
+    "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b69279d2-9f78-4c61-85cf-45aa44285037.png",
+    "prompt": "forest-prompt.txt"
+  },
+  {
+    "file": "terrain-extra.png",
+    "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-2af4aa99-092d-4bd5-a094-38bf758ae8ed.png",
+    "prompt": "terrain-extra-prompt.txt"
+  },
+  {
+    "file": "mountains.png",
+    "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b6fcd09a-11cd-4694-a8f0-4710831befc3.png",
+    "prompt": "mountains-prompt.txt"
+  },
+  {
+    "file": "water.png",
+    "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c40dae09-f3f7-4a9d-8e0f-3ec5d50ec839.png",
+    "prompt": "water-prompt.txt"
+  }
+]

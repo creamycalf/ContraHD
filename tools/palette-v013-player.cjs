@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path'),jsnes=require('../playtest/vendor/jsnes.js');require('../playtest/jp-core.js');
+const root=path.resolve(__dirname,'..'),n=new jsnes.NES({emulateSound:true,onFrame:()=>{}});ContraJP.loadJapan(n,fs.readFileSync(path.resolve(root,'../contra80s/local-roms/Contra-Japan-source.nes')));ContraJP.restoreState(n,JSON.parse(fs.readFileSync(path.join(root,'tools/fixtures-v006/run.json'))));n.frame();
+const pages=JSON.parse(fs.readFileSync(path.join(root,'art/v013-stage1/reference/player-sheets.json')));console.log('first',pages[0].records[0].palette,'native',[...n.ppu.sprPalette],'parts',ContraJP.getPlayer(n.ppu).parts.map(p=>p.attr));
+fs.writeFileSync(path.join(root,'art/v013-stage1/reference/player-palette.json'),JSON.stringify([...n.ppu.sprPalette]));

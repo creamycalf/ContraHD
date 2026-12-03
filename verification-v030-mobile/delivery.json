@@ -1,0 +1,375 @@
+{
+  "passed": true,
+  "apk": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-Android-v030-99Lives.apk",
+  "bytes": 187470872,
+  "sha256": "31bb9b759a6a129250d5f327933bd508fb5e8f94e925d7cd209e3a4fcf3cb32e",
+  "package": "local.contrahd.playtest",
+  "versionCode": 30,
+  "versionName": "0.30-99-mobile",
+  "signingCertificateSHA256": "98264f5fe7a55c44e8901156fa7ca5b96d1c694e0048d79469e0512b2ec853ae",
+  "sameSignatureAsPreviousAPK": true,
+  "assetCount": 245,
+  "backgroundsRemoved": true,
+  "transpileParity": {
+    "pairedFrames": 1400,
+    "ramParity": true,
+    "spriteParity": true,
+    "registerParity": true,
+    "nativeRasterParity": true,
+    "passed": true
+  },
+  "tests": {
+    "touch": {
+      "platform": "Chromium mobile viewport / real CDP touch events; not an Android device",
+      "cases": [
+        {
+          "name": "entire HD pipeline completed, not merely parent renderer",
+          "passed": true
+        },
+        {
+          "name": "mobile menu ready",
+          "passed": true
+        },
+        {
+          "name": "startup message visible beside Start",
+          "passed": true
+        },
+        {
+          "name": "campaign starts with 99 total lives",
+          "passed": true
+        },
+        {
+          "name": "HD renderer / actors / presentation ready",
+          "passed": true
+        },
+        {
+          "name": "touch controls do not cover the game at 844x390",
+          "passed": true,
+          "layout": {
+            "screen": {
+              "x": 237.46875,
+              "y": 44,
+              "w": 369.0625,
+              "h": 346,
+              "right": 606.53125,
+              "bottom": 390
+            },
+            "pad": {
+              "x": 14,
+              "y": 216,
+              "w": 156,
+              "h": 156,
+              "right": 170,
+              "bottom": 372
+            },
+            "actions": {
+              "x": 676,
+              "y": 221,
+              "w": 154,
+              "h": 145,
+              "right": 830,
+              "bottom": 366
+            },
+            "viewport": {
+              "w": 844,
+              "h": 390
+            }
+          }
+        },
+        {
+          "name": "touch direction right",
+          "passed": true,
+          "held": [
+            "ArrowRight"
+          ]
+        },
+        {
+          "name": "release right",
+          "passed": true
+        },
+        {
+          "name": "touch direction down-right",
+          "passed": true,
+          "held": [
+            "ArrowDown",
+            "ArrowRight"
+          ]
+        },
+        {
+          "name": "release down-right",
+          "passed": true
+        },
+        {
+          "name": "touch direction down",
+          "passed": true,
+          "held": [
+            "ArrowDown"
+          ]
+        },
+        {
+          "name": "release down",
+          "passed": true
+        },
+        {
+          "name": "touch direction down-left",
+          "passed": true,
+          "held": [
+            "ArrowDown",
+            "ArrowLeft"
+          ]
+        },
+        {
+          "name": "release down-left",
+          "passed": true
+        },
+        {
+          "name": "touch direction left",
+          "passed": true,
+          "held": [
+            "ArrowLeft"
+          ]
+        },
+        {
+          "name": "release left",
+          "passed": true
+        },
+        {
+          "name": "touch direction up-left",
+          "passed": true,
+          "held": [
+            "ArrowLeft",
+            "ArrowUp"
+          ]
+        },
+        {
+          "name": "release up-left",
+          "passed": true
+        },
+        {
+          "name": "touch direction up",
+          "passed": true,
+          "held": [
+            "ArrowUp"
+          ]
+        },
+        {
+          "name": "release up",
+          "passed": true
+        },
+        {
+          "name": "touch direction up-right",
+          "passed": true,
+          "held": [
+            "ArrowRight",
+            "ArrowUp"
+          ]
+        },
+        {
+          "name": "release up-right",
+          "passed": true
+        },
+        {
+          "name": "three-finger movement + shooting + jumping",
+          "passed": true
+        },
+        {
+          "name": "drag direction preserves fire and jump",
+          "passed": true
+        },
+        {
+          "name": "touch cancel releases every button",
+          "passed": true
+        },
+        {
+          "name": "opening menu releases held touch input",
+          "passed": true
+        },
+        {
+          "name": "background pause releases touch input",
+          "passed": true
+        },
+        {
+          "name": "mobile save stored locally",
+          "passed": true
+        },
+        {
+          "name": "save survives page reload and preserves 99 lives",
+          "passed": true
+        },
+        {
+          "name": "reload restores HD session and ready UI without stale compatibility menu",
+          "passed": true
+        },
+        {
+          "name": "controls and canvas fit 640x360",
+          "passed": true,
+          "layout": {
+            "p": {
+              "x": 8,
+              "y": 224.40625,
+              "right": 129.59375,
+              "bottom": 346
+            },
+            "a": {
+              "x": 500,
+              "y": 208,
+              "right": 632,
+              "bottom": 340
+            },
+            "s": {
+              "x": 151.46875,
+              "y": 44,
+              "right": 488.53125,
+              "bottom": 360
+            },
+            "w": 640,
+            "h": 360
+          }
+        },
+        {
+          "name": "controls and canvas fit 390x844",
+          "passed": true,
+          "layout": {
+            "p": {
+              "x": 14,
+              "y": 670,
+              "right": 164,
+              "bottom": 820
+            },
+            "a": {
+              "x": 222,
+              "y": 669,
+              "right": 376,
+              "bottom": 814
+            },
+            "s": {
+              "x": 6,
+              "y": 163.8125,
+              "right": 384,
+              "bottom": 518.1875
+            },
+            "w": 390,
+            "h": 844
+          }
+        },
+        {
+          "name": "no browser errors",
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "errors": [],
+      "bootState": {
+        "coreReady": true,
+        "hdReady": true,
+        "hdError": null,
+        "renderAssetsReady": true,
+        "compatibleSession": false,
+        "startLabel": "开始战役",
+        "status": "高清已就绪 · 点击开始战役 · 99 条生命"
+      },
+      "passed": true
+    },
+    "missing-script": {
+      "platform": "Chromium mobile viewport / real CDP touch events; not an Android device",
+      "cases": [
+        {
+          "name": "missing script produces visible failure and reload button",
+          "passed": true,
+          "text": "启动失败：无法读取程序 [jsnes.js]。请点“重新加载”；若仍失败，请把这行提示发给我。"
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    "hd-failure": {
+      "mobileEmulation": true,
+      "physicalAndroidTested": false,
+      "fault": "hd-fail",
+      "checks": [
+        {
+          "name": "core ready enables start independently of HD",
+          "passed": true
+        },
+        {
+          "name": "HD failure keeps compatible start available",
+          "passed": true
+        },
+        {
+          "name": "HD failure reports the actual resource",
+          "passed": true
+        },
+        {
+          "name": "real input starts native campaign with 99 total lives",
+          "passed": true
+        },
+        {
+          "name": "added scenery and its settings are removed",
+          "passed": true
+        },
+        {
+          "name": "no rejected scenery assets or scripts are requested",
+          "passed": true
+        },
+        {
+          "name": "failed HD uses the entire original presentation consistently",
+          "passed": true
+        },
+        {
+          "name": "compatible mode keeps original actors and HUD visible",
+          "passed": true
+        },
+        {
+          "name": "game advances after startup",
+          "passed": true
+        },
+        {
+          "name": "save/load preserves remaining lives",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "passed": true
+    },
+    "audio-stall": {
+      "mobileEmulation": true,
+      "physicalAndroidTested": false,
+      "fault": "audio-stall",
+      "checks": [
+        {
+          "name": "core ready enables start independently of HD",
+          "passed": true
+        },
+        {
+          "name": "real input starts native campaign with 99 total lives",
+          "passed": true
+        },
+        {
+          "name": "added scenery and its settings are removed",
+          "passed": true
+        },
+        {
+          "name": "no rejected scenery assets or scripts are requested",
+          "passed": true
+        },
+        {
+          "name": "audio timeout uses fallback without blocking start",
+          "passed": true
+        },
+        {
+          "name": "game advances after startup",
+          "passed": true
+        },
+        {
+          "name": "save/load preserves remaining lives",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "passed": true
+    }
+  },
+  "connectedPhysicalDeviceCount": 0,
+  "physicalAndroidTested": false,
+  "fullPlaythrough": false
+}

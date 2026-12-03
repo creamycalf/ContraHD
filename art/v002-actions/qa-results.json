@@ -1,0 +1,2510 @@
+{
+  "status": "all_png_structure_checks_passed; animation cleanup remains",
+  "sheet_count": 8,
+  "nominal_cell_count": 96,
+  "all_have_true_transparency": true,
+  "runtime_ready": false,
+  "cell_names_describe_requested_poses_not_certified_animation_frames": true,
+  "assets": [
+    {
+      "id": "bill-run-idle-v002",
+      "file": "sheets/bill-run-idle-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 845628,
+      "transparent_fraction": 0.5378,
+      "sha256": "f2ad8d02bc2bfbe8c30557f5d5db877505710ce5ffe9557d3de257baa3b71b1d",
+      "cells_needing_edge_review": [
+        7,
+        11
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "run_right_01_contact",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            21,
+            22,
+            318,
+            327
+          ],
+          "margins_ltrb": [
+            21,
+            22,
+            44,
+            35
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "run_right_02_down",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            72,
+            23,
+            317,
+            328
+          ],
+          "margins_ltrb": [
+            72,
+            23,
+            45,
+            34
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "run_right_03_pass",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            52,
+            25,
+            317,
+            327
+          ],
+          "margins_ltrb": [
+            52,
+            25,
+            45,
+            35
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "run_right_04_up",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            41,
+            19,
+            316,
+            308
+          ],
+          "margins_ltrb": [
+            41,
+            19,
+            46,
+            54
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "run_right_05_opposite_contact",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            43,
+            21,
+            317,
+            327
+          ],
+          "margins_ltrb": [
+            43,
+            21,
+            45,
+            35
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "run_right_06_opposite_down",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            79,
+            21,
+            317,
+            327
+          ],
+          "margins_ltrb": [
+            79,
+            21,
+            45,
+            35
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "run_right_07_opposite_pass",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            44,
+            21,
+            317,
+            326
+          ],
+          "margins_ltrb": [
+            44,
+            21,
+            45,
+            36
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "run_right_08_opposite_up",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            23,
+            21,
+            316,
+            362
+          ],
+          "margins_ltrb": [
+            23,
+            21,
+            46,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "idle_aim_right",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            52,
+            24,
+            319,
+            343
+          ],
+          "margins_ltrb": [
+            52,
+            24,
+            43,
+            19
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "idle_breathe_right",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            52,
+            23,
+            319,
+            343
+          ],
+          "margins_ltrb": [
+            52,
+            23,
+            43,
+            19
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "run_aim_up45",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            8,
+            22,
+            310,
+            343
+          ],
+          "margins_ltrb": [
+            8,
+            22,
+            52,
+            19
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "run_aim_up90",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            22,
+            0,
+            235,
+            327
+          ],
+          "margins_ltrb": [
+            22,
+            0,
+            127,
+            35
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        }
+      ]
+    },
+    {
+      "id": "bill-aim-prone-v002",
+      "file": "sheets/bill-aim-prone-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 516576,
+      "transparent_fraction": 0.3285,
+      "sha256": "c34e20f6dde4483198d4afd42c52fec97deb948077b6b200e6b540a50f326f40",
+      "cells_needing_edge_review": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "stand_aim_right",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            79,
+            87,
+            329,
+            362
+          ],
+          "margins_ltrb": [
+            79,
+            87,
+            33,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "stand_aim_up45",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            80,
+            65,
+            302,
+            362
+          ],
+          "margins_ltrb": [
+            80,
+            65,
+            60,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "stand_aim_up90",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            84,
+            15,
+            241,
+            362
+          ],
+          "margins_ltrb": [
+            84,
+            15,
+            121,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "stand_ready_variant",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            80,
+            93,
+            320,
+            362
+          ],
+          "margins_ltrb": [
+            80,
+            93,
+            42,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "prone_aim_right",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            6,
+            0,
+            360,
+            295
+          ],
+          "margins_ltrb": [
+            6,
+            0,
+            2,
+            67
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "prone_ready_variant",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            9,
+            0,
+            354,
+            362
+          ],
+          "margins_ltrb": [
+            9,
+            0,
+            8,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "prone_enter",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            13,
+            0,
+            354,
+            297
+          ],
+          "margins_ltrb": [
+            13,
+            0,
+            8,
+            65
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "prone_exit",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            46,
+            0,
+            324,
+            298
+          ],
+          "margins_ltrb": [
+            46,
+            0,
+            38,
+            64
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "air_aim_up45",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            107,
+            48,
+            300,
+            310
+          ],
+          "margins_ltrb": [
+            107,
+            48,
+            62,
+            52
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "air_aim_up90",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            96,
+            0,
+            243,
+            301
+          ],
+          "margins_ltrb": [
+            96,
+            0,
+            119,
+            61
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "air_aim_down45",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            81,
+            53,
+            282,
+            291
+          ],
+          "margins_ltrb": [
+            81,
+            53,
+            80,
+            71
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "air_aim_down90",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            75,
+            55,
+            230,
+            311
+          ],
+          "margins_ltrb": [
+            75,
+            55,
+            132,
+            51
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        }
+      ]
+    },
+    {
+      "id": "bill-jump-v002",
+      "file": "sheets/bill-jump-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 809430,
+      "transparent_fraction": 0.5147,
+      "sha256": "2f3e9d6fd5a03553293f209964f4eae1f494a85d616951aa913c860b6bdf8713",
+      "cells_needing_edge_review": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "somersault_000",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            102,
+            54,
+            352,
+            305
+          ],
+          "margins_ltrb": [
+            102,
+            54,
+            10,
+            57
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "somersault_045",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            71,
+            43,
+            324,
+            308
+          ],
+          "margins_ltrb": [
+            71,
+            43,
+            38,
+            54
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "somersault_090",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            50,
+            78,
+            298,
+            323
+          ],
+          "margins_ltrb": [
+            50,
+            78,
+            64,
+            39
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "somersault_135",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            55,
+            75,
+            299,
+            309
+          ],
+          "margins_ltrb": [
+            55,
+            75,
+            63,
+            53
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "somersault_180",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            52,
+            16,
+            302,
+            271
+          ],
+          "margins_ltrb": [
+            52,
+            16,
+            60,
+            91
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "somersault_225",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            50,
+            19,
+            288,
+            362
+          ],
+          "margins_ltrb": [
+            50,
+            19,
+            74,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "somersault_270",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            39,
+            16,
+            304,
+            362
+          ],
+          "margins_ltrb": [
+            39,
+            16,
+            58,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "somersault_315",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            11,
+            27,
+            278,
+            242
+          ],
+          "margins_ltrb": [
+            11,
+            27,
+            84,
+            120
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "jump_takeoff",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            87,
+            17,
+            350,
+            310
+          ],
+          "margins_ltrb": [
+            87,
+            17,
+            12,
+            52
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "jump_open_air",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            98,
+            0,
+            328,
+            250
+          ],
+          "margins_ltrb": [
+            98,
+            0,
+            34,
+            112
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "jump_descend",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            74,
+            0,
+            315,
+            300
+          ],
+          "margins_ltrb": [
+            74,
+            0,
+            47,
+            62
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "jump_land",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            53,
+            7,
+            323,
+            310
+          ],
+          "margins_ltrb": [
+            53,
+            7,
+            39,
+            52
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        }
+      ]
+    },
+    {
+      "id": "bill-water-fall-v002",
+      "file": "sheets/bill-water-fall-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 636046,
+      "transparent_fraction": 0.4045,
+      "sha256": "a3731075dd35afcd8acc55d1a754eff592a65a482373c47becad2b9e1ce18eb7",
+      "cells_needing_edge_review": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "water_idle_head_shoulders",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            79,
+            119,
+            235,
+            248
+          ],
+          "margins_ltrb": [
+            79,
+            119,
+            127,
+            114
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "water_ready_horizontal",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            61,
+            108,
+            342,
+            265
+          ],
+          "margins_ltrb": [
+            61,
+            108,
+            20,
+            97
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "water_ready_up45",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            62,
+            88,
+            317,
+            264
+          ],
+          "margins_ltrb": [
+            62,
+            88,
+            45,
+            98
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "water_ready_up90",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            69,
+            15,
+            256,
+            264
+          ],
+          "margins_ltrb": [
+            69,
+            15,
+            106,
+            98
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "water_exit_low",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            66,
+            105,
+            362,
+            362
+          ],
+          "margins_ltrb": [
+            66,
+            105,
+            0,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "water_exit_high",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            0,
+            15,
+            343,
+            358
+          ],
+          "margins_ltrb": [
+            0,
+            15,
+            19,
+            4
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "lose_balance_start",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            25,
+            26,
+            362,
+            358
+          ],
+          "margins_ltrb": [
+            25,
+            26,
+            0,
+            4
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "fall_back_lean",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            0,
+            22,
+            343,
+            346
+          ],
+          "margins_ltrb": [
+            0,
+            22,
+            19,
+            16
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "fall_back_horizontal",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            9,
+            0,
+            339,
+            251
+          ],
+          "margins_ltrb": [
+            9,
+            0,
+            23,
+            111
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "fall_back_descend",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            16,
+            137,
+            313,
+            329
+          ],
+          "margins_ltrb": [
+            16,
+            137,
+            49,
+            33
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "ground_contact",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            3,
+            158,
+            362,
+            329
+          ],
+          "margins_ltrb": [
+            3,
+            158,
+            0,
+            33
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "lying_still",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            0,
+            210,
+            350,
+            319
+          ],
+          "margins_ltrb": [
+            0,
+            210,
+            12,
+            43
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        }
+      ]
+    },
+    {
+      "id": "lance-run-idle-v002",
+      "file": "sheets/lance-run-idle-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1010754,
+      "transparent_fraction": 0.6428,
+      "sha256": "a56640cc86d6b03565878fb42bf04dddc2108d1432d0c0dea0ed55a844788b3f",
+      "cells_needing_edge_review": [
+        7,
+        11
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "run_right_01_contact",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            19,
+            17,
+            319,
+            331
+          ],
+          "margins_ltrb": [
+            19,
+            17,
+            43,
+            31
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "run_right_02_down",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            72,
+            17,
+            318,
+            331
+          ],
+          "margins_ltrb": [
+            72,
+            17,
+            44,
+            31
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "run_right_03_pass",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            51,
+            17,
+            318,
+            331
+          ],
+          "margins_ltrb": [
+            51,
+            17,
+            44,
+            31
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "run_right_04_up",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            41,
+            16,
+            318,
+            311
+          ],
+          "margins_ltrb": [
+            41,
+            16,
+            44,
+            51
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "run_right_05_opposite_contact",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            41,
+            15,
+            318,
+            330
+          ],
+          "margins_ltrb": [
+            41,
+            15,
+            44,
+            32
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "run_right_06_opposite_down",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            78,
+            15,
+            318,
+            330
+          ],
+          "margins_ltrb": [
+            78,
+            15,
+            44,
+            32
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "run_right_07_opposite_pass",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            42,
+            15,
+            318,
+            332
+          ],
+          "margins_ltrb": [
+            42,
+            15,
+            44,
+            30
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "run_right_08_opposite_up",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            24,
+            15,
+            318,
+            362
+          ],
+          "margins_ltrb": [
+            24,
+            15,
+            44,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "idle_aim_right",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            50,
+            19,
+            318,
+            345
+          ],
+          "margins_ltrb": [
+            50,
+            19,
+            44,
+            17
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "idle_breathe_right",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            50,
+            18,
+            318,
+            345
+          ],
+          "margins_ltrb": [
+            50,
+            18,
+            44,
+            17
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "run_aim_up45",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            6,
+            19,
+            312,
+            345
+          ],
+          "margins_ltrb": [
+            6,
+            19,
+            50,
+            17
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "run_aim_up90",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            21,
+            0,
+            236,
+            329
+          ],
+          "margins_ltrb": [
+            21,
+            0,
+            126,
+            33
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        }
+      ]
+    },
+    {
+      "id": "lance-aim-prone-v002",
+      "file": "sheets/lance-aim-prone-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1172564,
+      "transparent_fraction": 0.7457,
+      "sha256": "90252b6dcd537d434d9ea59b73c1c48c362953fc22c61227d852a02892d18bc4",
+      "cells_needing_edge_review": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "stand_aim_right",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            76,
+            81,
+            332,
+            362
+          ],
+          "margins_ltrb": [
+            76,
+            81,
+            30,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "stand_aim_up45",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            79,
+            64,
+            302,
+            362
+          ],
+          "margins_ltrb": [
+            79,
+            64,
+            60,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "stand_aim_up90",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            83,
+            11,
+            238,
+            362
+          ],
+          "margins_ltrb": [
+            83,
+            11,
+            124,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "stand_ready_variant",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            79,
+            90,
+            323,
+            362
+          ],
+          "margins_ltrb": [
+            79,
+            90,
+            39,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "prone_aim_right",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            6,
+            0,
+            359,
+            300
+          ],
+          "margins_ltrb": [
+            6,
+            0,
+            3,
+            62
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "prone_ready_variant",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            9,
+            0,
+            357,
+            362
+          ],
+          "margins_ltrb": [
+            9,
+            0,
+            5,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "prone_enter",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            9,
+            0,
+            353,
+            300
+          ],
+          "margins_ltrb": [
+            9,
+            0,
+            9,
+            62
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "prone_exit",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            43,
+            0,
+            328,
+            302
+          ],
+          "margins_ltrb": [
+            43,
+            0,
+            34,
+            60
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "air_aim_up45",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            102,
+            47,
+            300,
+            313
+          ],
+          "margins_ltrb": [
+            102,
+            47,
+            62,
+            49
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "air_aim_up90",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            91,
+            0,
+            244,
+            302
+          ],
+          "margins_ltrb": [
+            91,
+            0,
+            118,
+            60
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "air_aim_down45",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            79,
+            50,
+            286,
+            294
+          ],
+          "margins_ltrb": [
+            79,
+            50,
+            76,
+            68
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "air_aim_down90",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            76,
+            53,
+            234,
+            313
+          ],
+          "margins_ltrb": [
+            76,
+            53,
+            128,
+            49
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        }
+      ]
+    },
+    {
+      "id": "lance-jump-v002",
+      "file": "sheets/lance-jump-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1072628,
+      "transparent_fraction": 0.6821,
+      "sha256": "f257d52c35147d576766bc24a834ddda6317ddac5fe855edb9532c594c4f37de",
+      "cells_needing_edge_review": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "somersault_000",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            100,
+            49,
+            353,
+            308
+          ],
+          "margins_ltrb": [
+            100,
+            49,
+            9,
+            54
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "somersault_045",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            69,
+            44,
+            325,
+            310
+          ],
+          "margins_ltrb": [
+            69,
+            44,
+            37,
+            52
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "somersault_090",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            49,
+            77,
+            301,
+            323
+          ],
+          "margins_ltrb": [
+            49,
+            77,
+            61,
+            39
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "somersault_135",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            52,
+            70,
+            300,
+            311
+          ],
+          "margins_ltrb": [
+            52,
+            70,
+            62,
+            51
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "somersault_180",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            52,
+            12,
+            299,
+            274
+          ],
+          "margins_ltrb": [
+            52,
+            12,
+            63,
+            88
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "somersault_225",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            48,
+            15,
+            290,
+            362
+          ],
+          "margins_ltrb": [
+            48,
+            15,
+            72,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "somersault_270",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            35,
+            14,
+            306,
+            362
+          ],
+          "margins_ltrb": [
+            35,
+            14,
+            56,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "somersault_315",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            13,
+            23,
+            280,
+            243
+          ],
+          "margins_ltrb": [
+            13,
+            23,
+            82,
+            119
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "jump_takeoff",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            83,
+            12,
+            353,
+            314
+          ],
+          "margins_ltrb": [
+            83,
+            12,
+            9,
+            48
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "jump_open_air",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            94,
+            0,
+            330,
+            252
+          ],
+          "margins_ltrb": [
+            94,
+            0,
+            32,
+            110
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "jump_descend",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            72,
+            0,
+            319,
+            303
+          ],
+          "margins_ltrb": [
+            72,
+            0,
+            43,
+            59
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "jump_land",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            51,
+            4,
+            324,
+            313
+          ],
+          "margins_ltrb": [
+            51,
+            4,
+            38,
+            49
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        }
+      ]
+    },
+    {
+      "id": "lance-water-fall-v002",
+      "file": "sheets/lance-water-fall-v002.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 1448,
+      "height": 1086,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1034288,
+      "transparent_fraction": 0.6577,
+      "sha256": "0805cdc426a26c9403499e9034a0386fe7aa0faa14c263646143f86f3f54be7c",
+      "cells_needing_edge_review": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "cells": [
+        {
+          "index": 0,
+          "name_requested": "water_idle_head_shoulders",
+          "nominal_cell_rect": [
+            0,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            78,
+            113,
+            236,
+            250
+          ],
+          "margins_ltrb": [
+            78,
+            113,
+            126,
+            112
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 1,
+          "name_requested": "water_ready_horizontal",
+          "nominal_cell_rect": [
+            362,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            58,
+            103,
+            344,
+            267
+          ],
+          "margins_ltrb": [
+            58,
+            103,
+            18,
+            95
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 2,
+          "name_requested": "water_ready_up45",
+          "nominal_cell_rect": [
+            724,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            57,
+            84,
+            319,
+            267
+          ],
+          "margins_ltrb": [
+            57,
+            84,
+            43,
+            95
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 3,
+          "name_requested": "water_ready_up90",
+          "nominal_cell_rect": [
+            1086,
+            0,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            63,
+            13,
+            259,
+            267
+          ],
+          "margins_ltrb": [
+            63,
+            13,
+            103,
+            95
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 4,
+          "name_requested": "water_exit_low",
+          "nominal_cell_rect": [
+            0,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            64,
+            103,
+            362,
+            362
+          ],
+          "margins_ltrb": [
+            64,
+            103,
+            0,
+            0
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 5,
+          "name_requested": "water_exit_high",
+          "nominal_cell_rect": [
+            362,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            0,
+            10,
+            344,
+            361
+          ],
+          "margins_ltrb": [
+            0,
+            10,
+            18,
+            1
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 6,
+          "name_requested": "lose_balance_start",
+          "nominal_cell_rect": [
+            724,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            22,
+            23,
+            362,
+            361
+          ],
+          "margins_ltrb": [
+            22,
+            23,
+            0,
+            1
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 7,
+          "name_requested": "fall_back_lean",
+          "nominal_cell_rect": [
+            1086,
+            362,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            0,
+            18,
+            346,
+            349
+          ],
+          "margins_ltrb": [
+            0,
+            18,
+            16,
+            13
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 8,
+          "name_requested": "fall_back_horizontal",
+          "nominal_cell_rect": [
+            0,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            8,
+            0,
+            338,
+            254
+          ],
+          "margins_ltrb": [
+            8,
+            0,
+            24,
+            108
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 9,
+          "name_requested": "fall_back_descend",
+          "nominal_cell_rect": [
+            362,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            16,
+            135,
+            314,
+            332
+          ],
+          "margins_ltrb": [
+            16,
+            135,
+            48,
+            30
+          ],
+          "near_nominal_cell_edge": false,
+          "runtime_pivot": null
+        },
+        {
+          "index": 10,
+          "name_requested": "ground_contact",
+          "nominal_cell_rect": [
+            724,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            2,
+            156,
+            362,
+            332
+          ],
+          "margins_ltrb": [
+            2,
+            156,
+            0,
+            30
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        },
+        {
+          "index": 11,
+          "name_requested": "lying_still",
+          "nominal_cell_rect": [
+            1086,
+            724,
+            362,
+            362
+          ],
+          "solid_alpha_bbox_in_cell": [
+            0,
+            208,
+            351,
+            323
+          ],
+          "margins_ltrb": [
+            0,
+            208,
+            11,
+            39
+          ],
+          "near_nominal_cell_edge": true,
+          "runtime_pivot": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "write",
+  "origin": "http://127.0.0.1:53878",
+  "initial": {
+    "value": "rock",
+    "mode": "rock",
+    "labels": [
+      "新版摇滚（架子鼓）",
+      "原版音乐"
+    ]
+  },
+  "checks": {
+    "choicesVisible": true,
+    "originalSaved": true
+  },
+  "passed": true
+}

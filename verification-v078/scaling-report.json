@@ -1,0 +1,37 @@
+{
+  "scope": "Same native snow-stage frame; presentation scaling comparison only",
+  "nativeStateUnchanged": true,
+  "surface": {
+    "canvas": [
+      1024,
+      960
+    ],
+    "window": [
+      1920,
+      1080
+    ],
+    "stage": 5
+  },
+  "horizontalStretchRelativeToVertical": 1.6666666666666667,
+  "snowTextureUnchanged": true,
+  "passed": true,
+  "widescreenPreview": {
+    "file": "snow-widescreen-preview.png",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "nativeView": [
+      426.6666666667,
+      240
+    ],
+    "nativeActiveViewport": [
+      256,
+      240
+    ],
+    "uniformScale": 4.5,
+    "interactive": false,
+    "limitation": "Outside the native 256-wide viewport only the real stage artwork is sampled; enemy, mechanism and trigger widening is not implemented. This preview is not a playable wide release.",
+    "existingPackagesModified": false
+  }
+}

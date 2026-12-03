@@ -1,0 +1,13 @@
+{
+  "mode": "built-in imagegen edit",
+  "dimensions": [
+    1160,
+    1355
+  ],
+  "sha256": "1d324a1d835d1e44a1395ffdb0fb10c8c4568a935d74fb19944546bee52e1562",
+  "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-650ef373-652a-4d50-92fa-70dd3710510a.png",
+  "edit_target": "art/v045-corrections/stage-3-material-original.png",
+  "prompt": "prompt.txt",
+  "runtime_scope": "boss silhouette only; first atlas column, first 320/896 of its height; previous coverage retained; all other world art unchanged",
+  "review": "visible layered armor, socket collars, plate seams, worn pale chest and four ports; no user acceptance or real boss battle claimed"
+}

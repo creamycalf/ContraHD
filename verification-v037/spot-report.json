@@ -1,0 +1,36 @@
+{
+  "mode": "spot",
+  "build": "v037 first-stage isolated experiment",
+  "passed": true,
+  "nativeFrames": 2673,
+  "paintSamples": 1,
+  "nativeMutations": 0,
+  "protectedPixelChanges": 0,
+  "compositeProtectedPixelChanges": 0,
+  "protectedDiffCases": [],
+  "glErrors": 0,
+  "outputFrames": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "artAccepted": false,
+  "cases": [
+    {
+      "f": 2672,
+      "origin": {
+        "x": 2324,
+        "y": 0
+      },
+      "changed": 52796,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 7296,
+        "rearPixels": 32017,
+        "foregroundWarp": false
+      }
+    }
+  ],
+  "meanPaintMs": 24
+}

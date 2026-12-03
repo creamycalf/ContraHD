@@ -1,0 +1,504 @@
+{
+  "version": "0.10.0",
+  "stages": [
+    {
+      "stage": 1,
+      "name": "丛林",
+      "level": 0,
+      "routine": 4,
+      "location": 0,
+      "colors": 12,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 8.30833332737287,
+      "actor": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 1,
+        "source": "v009-faithful/player-source-poses-v009.png",
+        "flip": false,
+        "x": 42,
+        "y": 84,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 47,
+            "oam": 0
+          },
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 39,
+            "oam": 15
+          },
+          {
+            "y": 83,
+            "tile": 152,
+            "attr": 1,
+            "x": 57,
+            "oam": 30
+          },
+          {
+            "y": 83,
+            "tile": 150,
+            "attr": 1,
+            "x": 49,
+            "oam": 45
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 46,
+            "oam": 49
+          },
+          {
+            "y": 83,
+            "tile": 148,
+            "attr": 1,
+            "x": 41,
+            "oam": 60
+          }
+        ]
+      }
+    },
+    {
+      "stage": 2,
+      "name": "基地一",
+      "level": 1,
+      "routine": 4,
+      "location": 1,
+      "colors": 11,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 112,
+      "msPerFrame": 5.566666672627131,
+      "actor": {
+        "visible": false,
+        "label": "original-hidden"
+      }
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "level": 2,
+      "routine": 4,
+      "location": 0,
+      "colors": 13,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 5.850000003973643,
+      "actor": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 42,
+        "y": 164,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 179,
+            "tile": 62,
+            "attr": 0,
+            "x": 47,
+            "oam": 0
+          },
+          {
+            "y": 179,
+            "tile": 60,
+            "attr": 0,
+            "x": 39,
+            "oam": 15
+          },
+          {
+            "y": 163,
+            "tile": 152,
+            "attr": 1,
+            "x": 57,
+            "oam": 30
+          },
+          {
+            "y": 163,
+            "tile": 150,
+            "attr": 1,
+            "x": 49,
+            "oam": 45
+          },
+          {
+            "y": 195,
+            "tile": 66,
+            "attr": 0,
+            "x": 46,
+            "oam": 49
+          },
+          {
+            "y": 163,
+            "tile": 148,
+            "attr": 1,
+            "x": 41,
+            "oam": 60
+          }
+        ]
+      }
+    },
+    {
+      "stage": 4,
+      "name": "基地二",
+      "level": 3,
+      "routine": 4,
+      "location": 1,
+      "colors": 12,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 112,
+      "msPerFrame": 5.96666665871938,
+      "actor": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 100,
+        "y": 171,
+        "w": 24,
+        "h": 22,
+        "parts": [
+          {
+            "y": 165,
+            "tile": 104,
+            "attr": 64,
+            "x": 120,
+            "oam": 8
+          },
+          {
+            "y": 181,
+            "tile": 108,
+            "attr": 65,
+            "x": 120,
+            "oam": 12
+          },
+          {
+            "y": 165,
+            "tile": 106,
+            "attr": 64,
+            "x": 112,
+            "oam": 23
+          },
+          {
+            "y": 181,
+            "tile": 110,
+            "attr": 65,
+            "x": 112,
+            "oam": 27
+          },
+          {
+            "y": 165,
+            "tile": 106,
+            "attr": 0,
+            "x": 104,
+            "oam": 38
+          },
+          {
+            "y": 181,
+            "tile": 110,
+            "attr": 1,
+            "x": 104,
+            "oam": 42
+          },
+          {
+            "y": 165,
+            "tile": 104,
+            "attr": 0,
+            "x": 96,
+            "oam": 53
+          },
+          {
+            "y": 181,
+            "tile": 108,
+            "attr": 1,
+            "x": 96,
+            "oam": 57
+          }
+        ]
+      }
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "level": 4,
+      "routine": 4,
+      "location": 0,
+      "colors": 10,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 6.1083333392937975,
+      "actor": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 42,
+        "y": 116,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 131,
+            "tile": 62,
+            "attr": 0,
+            "x": 47,
+            "oam": 0
+          },
+          {
+            "y": 131,
+            "tile": 60,
+            "attr": 0,
+            "x": 39,
+            "oam": 15
+          },
+          {
+            "y": 115,
+            "tile": 152,
+            "attr": 1,
+            "x": 57,
+            "oam": 30
+          },
+          {
+            "y": 115,
+            "tile": 150,
+            "attr": 1,
+            "x": 49,
+            "oam": 45
+          },
+          {
+            "y": 147,
+            "tile": 66,
+            "attr": 0,
+            "x": 46,
+            "oam": 49
+          },
+          {
+            "y": 115,
+            "tile": 148,
+            "attr": 1,
+            "x": 41,
+            "oam": 60
+          }
+        ]
+      }
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "level": 5,
+      "routine": 4,
+      "location": 0,
+      "colors": 9,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 5.891666670640309,
+      "actor": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 42,
+        "y": 180,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 195,
+            "tile": 62,
+            "attr": 0,
+            "x": 47,
+            "oam": 0
+          },
+          {
+            "y": 195,
+            "tile": 60,
+            "attr": 0,
+            "x": 39,
+            "oam": 15
+          },
+          {
+            "y": 179,
+            "tile": 152,
+            "attr": 1,
+            "x": 57,
+            "oam": 30
+          },
+          {
+            "y": 179,
+            "tile": 150,
+            "attr": 1,
+            "x": 49,
+            "oam": 45
+          },
+          {
+            "y": 211,
+            "tile": 66,
+            "attr": 0,
+            "x": 46,
+            "oam": 49
+          },
+          {
+            "y": 179,
+            "tile": 148,
+            "attr": 1,
+            "x": 41,
+            "oam": 60
+          }
+        ]
+      }
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "level": 6,
+      "routine": 4,
+      "location": 0,
+      "colors": 14,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 5.675000001986821,
+      "actor": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 42,
+        "y": 116,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 131,
+            "tile": 62,
+            "attr": 0,
+            "x": 47,
+            "oam": 0
+          },
+          {
+            "y": 131,
+            "tile": 60,
+            "attr": 0,
+            "x": 39,
+            "oam": 15
+          },
+          {
+            "y": 115,
+            "tile": 152,
+            "attr": 1,
+            "x": 57,
+            "oam": 30
+          },
+          {
+            "y": 115,
+            "tile": 150,
+            "attr": 1,
+            "x": 49,
+            "oam": 45
+          },
+          {
+            "y": 147,
+            "tile": 66,
+            "attr": 0,
+            "x": 46,
+            "oam": 49
+          },
+          {
+            "y": 115,
+            "tile": 148,
+            "attr": 1,
+            "x": 41,
+            "oam": 60
+          }
+        ]
+      }
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "level": 7,
+      "routine": 4,
+      "location": 0,
+      "colors": 12,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 5.958333333333333,
+      "actor": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 42,
+        "y": 180,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 195,
+            "tile": 62,
+            "attr": 0,
+            "x": 47,
+            "oam": 0
+          },
+          {
+            "y": 195,
+            "tile": 60,
+            "attr": 0,
+            "x": 39,
+            "oam": 15
+          },
+          {
+            "y": 179,
+            "tile": 152,
+            "attr": 1,
+            "x": 57,
+            "oam": 30
+          },
+          {
+            "y": 179,
+            "tile": 150,
+            "attr": 1,
+            "x": 49,
+            "oam": 45
+          },
+          {
+            "y": 211,
+            "tile": 66,
+            "attr": 0,
+            "x": 46,
+            "oam": 49
+          },
+          {
+            "y": 179,
+            "tile": 148,
+            "attr": 1,
+            "x": 41,
+            "oam": 60
+          }
+        ]
+      }
+    }
+  ],
+  "materialRenderer": true,
+  "sound": {
+    "samplesGenerated": 83064,
+    "sampleRate": 48000,
+    "worklet": true,
+    "peak": 0.50762939453125
+  },
+  "completedCampaign": false,
+  "passed": true,
+  "saveLoadLevel": 7
+}

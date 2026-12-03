@@ -1,0 +1,32 @@
+{
+  "frame": 948,
+  "skin": "bill",
+  "hd": true,
+  "stageEnabled": true,
+  "scrollX": 0,
+  "environment": {
+    "enabled": true,
+    "time": 5.319900000000003,
+    "version": "v004"
+  },
+  "player": {
+    "x": 69,
+    "y": 47,
+    "w": 19,
+    "h": 16
+  },
+  "pose": "\u56e2\u8eab\u8df3\u8dc3",
+  "stats": {
+    "frames": 948,
+    "drawn": 103,
+    "poses": {
+      "\u5f85\u673a": 10,
+      "\u8dd1\u6b65": 30,
+      "\u7ad9\u7acb\u5c04\u51fb": 16,
+      "\u7ad9\u7acb\u5411\u4e0a": 14,
+      "\u5367\u5012": 15,
+      "\u56e2\u8eab\u8df3\u8dc3": 18
+    },
+    "missing": 0
+  }
+}

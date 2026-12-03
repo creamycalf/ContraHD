@@ -1,0 +1,143 @@
+{
+  "version": "0.9.0",
+  "scenarios": [
+    {
+      "name": "run-stop",
+      "frames": 180,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 165
+    },
+    {
+      "name": "jump-fire",
+      "frames": 120,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 120
+    },
+    {
+      "name": "jump-down",
+      "frames": 120,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 118
+    },
+    {
+      "name": "scroll-bridge",
+      "frames": 1100,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "water",
+      "frames": 180,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "death-left",
+      "frames": 90,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "death-right",
+      "frames": 90,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "stage-1",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 75
+    },
+    {
+      "name": "stage-2",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "stage-3",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "stage-4",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "stage-5",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "stage-6",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "stage-7",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    },
+    {
+      "name": "stage-8",
+      "frames": 80,
+      "ramMismatch": 0,
+      "nativeVideoMismatch": 0,
+      "oamMismatch": 0,
+      "poseMismatch": 0,
+      "hdFrames": 0
+    }
+  ],
+  "fullHDComplete": false,
+  "frames": 2520,
+  "passed": true
+}

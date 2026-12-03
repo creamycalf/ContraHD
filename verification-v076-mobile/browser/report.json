@@ -1,0 +1,272 @@
+{
+  "platform": "Electron Chromium mobile emulation, CDP touch; NOT a physical Android/iOS device",
+  "cases": [
+    {
+      "name": "HD boot, all stages open without falsifying progress",
+      "passed": true
+    },
+    {
+      "name": "normal 3 lives, fixed challenge 3",
+      "passed": true
+    },
+    {
+      "name": "all eight stage buttons available",
+      "passed": true
+    },
+    {
+      "name": "Start opens character selection",
+      "passed": true
+    },
+    {
+      "name": "actual red campaign starts with 3 native lives",
+      "passed": true
+    },
+    {
+      "name": "landscape controls beside canvas",
+      "passed": true,
+      "details": {
+        "screen": {
+          "x": 227.40625,
+          "y": 42,
+          "w": 371.1875,
+          "h": 348,
+          "right": 598.59375,
+          "bottom": 390
+        },
+        "pad": {
+          "x": 12,
+          "y": 236,
+          "w": 132,
+          "h": 132,
+          "right": 144,
+          "bottom": 368
+        },
+        "actions": {
+          "x": 688,
+          "y": 264,
+          "w": 144,
+          "h": 98,
+          "right": 832,
+          "bottom": 362
+        }
+      }
+    },
+    {
+      "name": "native touch direction ArrowRight",
+      "passed": true
+    },
+    {
+      "name": "native touch direction ArrowDown,ArrowRight",
+      "passed": true
+    },
+    {
+      "name": "native touch direction ArrowDown",
+      "passed": true
+    },
+    {
+      "name": "native touch direction ArrowDown,ArrowLeft",
+      "passed": true
+    },
+    {
+      "name": "native touch direction ArrowLeft",
+      "passed": true
+    },
+    {
+      "name": "native touch direction ArrowLeft,ArrowUp",
+      "passed": true
+    },
+    {
+      "name": "native touch direction ArrowUp",
+      "passed": true
+    },
+    {
+      "name": "native touch direction ArrowRight,ArrowUp",
+      "passed": true
+    },
+    {
+      "name": "3 fingers: move + shoot + jump",
+      "passed": true
+    },
+    {
+      "name": "cancel releases all native buttons",
+      "passed": true
+    },
+    {
+      "name": "touch follows customized bindings",
+      "passed": true
+    },
+    {
+      "name": "background pauses, releases and synchronously saves snapshot",
+      "passed": true
+    },
+    {
+      "name": "continue preserves current lives",
+      "passed": true
+    },
+    {
+      "name": "canvas and controls fit 640x360",
+      "passed": true,
+      "details": {
+        "screen": {
+          "x": 156,
+          "y": 34,
+          "w": 310,
+          "h": 326,
+          "right": 466,
+          "bottom": 360
+        },
+        "pad": {
+          "x": 12,
+          "y": 218,
+          "w": 132,
+          "h": 132,
+          "right": 144,
+          "bottom": 350
+        },
+        "actions": {
+          "x": 484,
+          "y": 248,
+          "w": 144,
+          "h": 98,
+          "right": 628,
+          "bottom": 346
+        }
+      }
+    },
+    {
+      "name": "canvas and controls fit 390x844",
+      "passed": true,
+      "details": {
+        "screen": {
+          "x": 8,
+          "y": 44,
+          "w": 374,
+          "h": 350.625,
+          "right": 382,
+          "bottom": 394.625
+        },
+        "pad": {
+          "x": 14,
+          "y": 692,
+          "w": 132,
+          "h": 132,
+          "right": 146,
+          "bottom": 824
+        },
+        "actions": {
+          "x": 232,
+          "y": 722,
+          "w": 144,
+          "h": 98,
+          "right": 376,
+          "bottom": 820
+        }
+      }
+    },
+    {
+      "name": "saved run survives page reload",
+      "passed": true
+    },
+    {
+      "name": "title touch cheat enables normal 30, challenge remains 3",
+      "passed": true
+    },
+    {
+      "name": "all 16 AAC music/cues decode in Chromium",
+      "passed": true,
+      "details": [
+        {
+          "key": 0,
+          "duration": 54.583,
+          "channels": 2
+        },
+        {
+          "key": 1,
+          "duration": 49.2,
+          "channels": 2
+        },
+        {
+          "key": 2,
+          "duration": 41.083,
+          "channels": 2
+        },
+        {
+          "key": 3,
+          "duration": 49.2,
+          "channels": 2
+        },
+        {
+          "key": 4,
+          "duration": 36.083,
+          "channels": 2
+        },
+        {
+          "key": 5,
+          "duration": 25.783,
+          "channels": 2
+        },
+        {
+          "key": 6,
+          "duration": 54.583,
+          "channels": 2
+        },
+        {
+          "key": 7,
+          "duration": 33.483,
+          "channels": 2
+        },
+        {
+          "key": "title-fanfare",
+          "duration": 5.083,
+          "channels": 2
+        },
+        {
+          "key": "base-boss",
+          "duration": 35,
+          "channels": 2
+        },
+        {
+          "key": "victory",
+          "duration": 3.866,
+          "channels": 2
+        },
+        {
+          "key": "final-victory",
+          "duration": 7.716,
+          "channels": 2
+        },
+        {
+          "key": "ending",
+          "duration": 77.616,
+          "channels": 2
+        },
+        {
+          "key": "failure",
+          "duration": 5.733,
+          "channels": 2
+        },
+        {
+          "key": "title",
+          "duration": 5.083333333333333,
+          "channels": 2
+        },
+        {
+          "key": "title-original",
+          "duration": 5.083,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "name": "settings opens and music original setting persists",
+      "passed": true
+    },
+    {
+      "name": "no browser errors",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

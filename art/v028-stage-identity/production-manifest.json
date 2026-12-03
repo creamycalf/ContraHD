@@ -1,0 +1,173 @@
+{
+  "direction": "原关卡特色优先，高清和纵深服务原版；不为次世代而改风格",
+  "source": "built-in image_gen fallback authorized in existing HANDOFF, if AutoDoubao remains unavailable",
+  "stages": [
+    {
+      "stage": 1,
+      "name": "丛林",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v018-worlds\\reference\\stage-1-layout.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Dark tropical jungle riverbank. Recognizable native motifs: slender palms and clustered leafy bushes, olive green mossy rock, a very distant SMALL pale jagged ridge in the upper background. Most of the image is dense dark layered palms and humid forest space. Black-green shaded canopy, rich leaf green, olive and restrained cool river haze. No giant valley, huge mountain massif, temples or giant waterfalls. Landscape composition 1536x1024.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-893d500a-dbe9-4782-bda6-1f1728100d13.png",
+      "asset": "stage-1-background.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "2456bb893aae226647c3e9fc918c47f9911cb6694c08962152c2c8e6aed5a4f9",
+      "originalBytesPreserved": true,
+      "review": "已观察到棕榈、绿叶、橄榄色河岸、小型浅色远山；无大型峡谷。下方河岸是远景描绘，不能替代原版水域与地形；接入时只进入背景遮罩。",
+      "runtimeIntegrated": false
+    },
+    {
+      "stage": 2,
+      "name": "第一基地",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v018-worlds\\reference\\stage-2-layout.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. First military base: inward-facing bunker corridor, gray steel side walls, deep navy blue floor, green-gray rough stone surrounding the doorway, white ceiling strip lights. Centered one-point perspective with a compact dark passage at the vanishing point. The narrow bunker proportions and sober blue/gray/green colors are essential. No enormous hangar, exterior scenery, neon city or golden sci-fi reactor. This is a background reference for the existing into-screen room, not a side-view landscape. Landscape composition 1536x1024.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-7cb5a7a7-89bd-4079-8ef7-866f4549df08.png",
+      "asset": "stage-2-background.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "ff982f645f77062ab7382fda4186b3139fd3dd84053d5d70892d49f1ce63728c",
+      "originalBytesPreserved": true,
+      "review": "已观察到石框、蓝地板、灰钢墙和中央消失点。走廊比原版房间更长，须按原房间透视重新配准；不能用整张直接覆盖六种房间/屏障/关底状态。",
+      "runtimeIntegrated": false
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v018-worlds\\reference\\stage-3-layout.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Vertical waterfall cliff: vivid cool blue cascading water running down rough olive-brown and dark gray craggy rock walls, moss and narrow green grass accents, soft white splash mist. Strong vertical composition and close rock enclosure, no distant alpine panorama, no jungle valley, no buildings. The waterfall and wet rock, not a sky vista, supply the depth. Portrait composition 1024x1536.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-e139ddf5-759b-4f62-b655-f0011afe07e9.png",
+      "asset": "stage-3-background.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "1e0c07dab7dbbf0e4be39d1084b5233594010a8f952d983a6fa8d304f85cbe96",
+      "originalBytesPreserved": true,
+      "review": "已观察到纵向蓝色瀑布、湿岩、苔藓和水雾；未画入敌人、炮台或BOSS。岩块形状不等于原版跳跃点，只可作背景/材质方向参考，前景仍按原始完整地图。",
+      "runtimeIntegrated": false
+    },
+    {
+      "stage": 4,
+      "name": "第二基地",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v018-worlds\\reference\\stage-4-layout.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Second military base: compact inward-facing mechanical bunker corridor, gray metal side panels, dark oxblood-red floor and lower wall light, navy blue pipe-and-circuit casings around the frame, restrained green equipment accents, white ceiling strip lights. Centered one-point perspective with dark passage at the vanishing point. Make it distinctly red/gray with technical casing, unlike the blue-floor stone-framed first base. No vast hangar, exterior scenery, golden reactor or neon cyberpunk city. This is a background reference for the existing into-screen room, not a side-view landscape. Landscape composition 1536x1024.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b3a124a0-aafa-4d02-b795-6ab5c4aef911.png",
+      "asset": "stage-4-background.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "e71567030dd2798a73c50b5b35f8615451b063bb07fad05baa22f47b2dffe206",
+      "originalBytesPreserved": true,
+      "review": "已观察到红地板、蓝管线外框、灰钢壁、绿色门洞配色，与第一基地有区别。画出的门框和走廊不能代替原版门与屏障状态；须按原版房间透视重新配准。",
+      "runtimeIntegrated": false
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v018-worlds\\reference\\stage-5-layout.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Snowfield with slender snow-laden conifers in groups, low cold blue-white icy rock visible only in the far distance, open very dark cold sky with sparse tiny snow specks. Layer the conifer silhouettes through faint blue-gray winter haze. Original identity is flat snow forest and icy terrain, NOT alpine peaks. No mountains, moon, giant cliffs, aurora, chalet or settlement. No new railway or vehicles. Landscape composition 1536x1024.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-631ca9ca-d85c-404a-8d4d-1689593acd50.png",
+      "asset": "stage-5-background.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "207d774ee1fef41ba08859c1c1346675475d5fcce6ce9d90c2acb079da683b2b",
+      "originalBytesPreserved": true,
+      "review": "已观察到暗冷天空、成组细雪松、低矮冰岩；无雪山、月亮、极光或建筑。下方雪面不能当新可走地形；背景遮罩保留原始冰岩边界与99命规则。",
+      "runtimeIntegrated": false
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "reference": "E:/workspace/codexworkspace/jinyongqunxiazhan/ports/contra-hd-jp/art/v005-campaign/references/stage-6.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Energy zone utility interior, seen strictly from the side. Distinctive narrow cobalt blue and pale steel conduits with right-angle bends, dark recessed black service voids, ribbed silver machinery casings and green horizontal steel trim. Subdued heat discoloration near utility duct seams. Keep compact dense service infrastructure, not a grand open hangar. Most background low contrast, no orange structural pillars or gold hanging machinery, no giant reactor, no holograms. No actual flame jets, enemies, gates or playable ledges. Landscape composition 1536x1024. IMPORTANT CORRECTION: Previous output incorrectly copied the folded map as four horizontal strips with platforms. That is rejected. The attached image is ONE native screen for palette only. Produce ONE continuous close utility back-wall, large dark inset metal wall panels and blue right-angle pipe runs mainly across upper area, empty dark recesses below. NO rows, NO strips, NO horizontal floor beams, NO green platform surfaces, NO staircases, NO blocks, NO right-hand boss, NO tile atlas. No perspective floor either.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c65ff51c-441d-424e-a49d-0d05910d04df.png",
+      "asset": "stage-6-background.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "fe68702e22ad201a98138b9f89f8a4e16e545e9d8b21547e5388025ab80c0e49",
+      "originalBytesPreserved": true,
+      "review": "首稿错误地复制四排折叠地图，已拒绝。修正稿为单一连续蓝色直角管线/黑色检修墙，无平台、阶梯、BOSS、火焰；与机库区别明确。",
+      "runtimeIntegrated": false,
+      "rejectedAttempts": [
+        {
+          "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-85b9f71e-15ec-4ebd-88ab-1dd2aadc6494.png",
+          "reason": "Incorrectly copied folded four-row map and baked playable platforms; rejected as background.",
+          "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Energy zone utility interior, seen strictly from the side. Distinctive narrow cobalt blue and pale steel conduits with right-angle bends, dark recessed black service voids, ribbed silver machinery casings and green horizontal steel trim. Subdued heat discoloration near utility duct seams. Keep compact dense service infrastructure, not a grand open hangar. Most background low contrast, no orange structural pillars or gold hanging machinery, no giant reactor, no holograms. No actual flame jets, enemies, gates or playable ledges. Landscape composition 1536x1024.",
+          "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v018-worlds\\reference\\stage-6-layout.png",
+          "preserved": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\verification-v028\\stage-6-rejected-folded.png",
+          "sha256": "b03e1acc93d84ef4ffd597a4350c697faf4c879540d598855d3465681a10c2d2"
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "reference": "E:/workspace/codexworkspace/jinyongqunxiazhan/ports/contra-hd-jp/art/v005-campaign/references/stage-7.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Hangar mechanical interior, seen strictly from the side. Distinctive warm orange vertical steel frames and pipe runs, dark green rectangular recessed wall panels, silver-white roller housings and bolted machinery surfaces. Industrial depth comes from layered wall framing and recesses, not a vast generic hall. Compact heavy mechanical character. NO claws, fork tips, spikes, hanging moving pistons, enemies, doors or playable ledges: all moving hazards must be drawn separately from original game state. Clearly different from the cobalt-pipe energy zone. Landscape composition 1536x1024. IMPORTANT: one continuous BACK WALL ONLY based on the palette of the single native screen. Orange structural posts and deep green recessed vertical wall panels, distant silver machine casings. Do NOT copy any floor, platforms or player from the reference. No folded map, no stacked rows, no inset panels. NO hanging rods, spikes or claws.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-40443950-be5a-4689-886a-658da8f34de2.png",
+      "asset": "stage-7-background.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "0cef6908f89c7f3492f3ee1d69518d95830a3eef146cd349458b8d1564230d97",
+      "originalBytesPreserved": true,
+      "review": "已观察到橙框、橙色管路、深绿墙板与银白机械外壳；无叉尖、侧刺或敌人。机械外壳仅为远墙装饰，须经滚动核对，不能与原版活动轴/碰撞部件混淆。",
+      "runtimeIntegrated": false
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "reference": "E:/workspace/codexworkspace/jinyongqunxiazhan/ports/contra-hd-jp/art/v005-campaign/references/stage-8.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual stage-specific HD BACKGROUND art for a faithful Contra-style remake. The attached original pixel map is the authority for the stage identity, palette and environment motifs, NOT an image to reproduce as a folded atlas. Create one continuous environment image; no panels, map strips, collage, grid, captions, text or UI. Art direction: detailed cohesive game environment painting with believable material texture and restrained dimensional lighting. Improve fidelity while keeping the original visual character. Do not redesign it to chase a generic next-generation or AAA style. This is scenery behind separately rendered unchanged gameplay geometry: no foreground floor line, no sharp usable platforms, no foreground obstacles, no characters, weapons or bosses. Dark and medium values behind gameplay, gentle atmospheric separation, no excessive bloom, no dramatic sunbeams, no gigantic invented landmarks. Alien lair: close organic interior with deep purple rippled fibrous membranes, dark brown bundled rib-like tendons and subtle pink-magenta living seams. Claustrophobic uneven tissue folds recede into black shadows; restrained wet organic sheen. Native purple/brown/pink identity, no industrial architecture, no giant invented cathedral ribs, no amber crystal cavern, no blue glowing magic plants. No alien creatures, eggs, heads, bosses, tentacles or playable platforms: these belong to separate original state-driven layers. Landscape composition 1536x1024. IMPORTANT: one continuous organic BACK WALL ONLY. Use purple fibrous membrane as the dominant broad surface and dark brown tissue folds as recessed framing, small pink organic seam highlights. The single native screen is a palette/material reference only. Do NOT copy foreground platforms, stepped terrain, player or black cutouts. No divided panels, folded map or stacked map strips.",
+      "state": "direction-candidate-visually-reviewed",
+      "usage": "background candidate; not a full replacement of native map geometry",
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-9570f146-603b-4617-b82d-241613e5912a.png",
+      "asset": "stage-8-background.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "c4f01e1a836576b7ce038a947e1e2a1b561eb4f9a5bee154792e4fdf370c1114",
+      "originalBytesPreserved": true,
+      "review": "已观察到紫色纤维膜、褐色组织褶皱、少量粉红接缝；无头、卵、BOSS、工业建筑或假平台。纹理方向和缩放仍须通过游戏内滚动核对。",
+      "runtimeIntegrated": false
+    }
+  ],
+  "integrated": false,
+  "reviewScope": "Eight individual stage identity candidates visually inspected; not geometry-registered full maps, not a new playable release.",
+  "actualDimensionsVerified": true,
+  "allOriginalBytesPreserved": true,
+  "installedPackagesChanged": false
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "method": "built-in image_gen",
+  "region02": {
+    "prompt": "Region02: image1 exact guide edit target; image2 refined01 detail/style only. Preserve all normalized platform/gap/tree/pipe/building positions; restore crisp rock, snow and pine detail; 2048x768, 8:3, no characters/HUD/text.",
+    "source": "C:/Users/lxx/.codex/generated_images/01a238fa-d22e-7061-89ae-42df38c55050/exec-9821abc1-c55d-498a-a8c3-302e18e6d6e3.png"
+  },
+  "regions03to10": [
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region03 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-6040b3c7-3e34-4240-975d-9834bc2c71ad.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-03.png"
+    },
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region04 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-ac65a0d7-f075-4e02-a3af-2968cef3b6a9.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-04.png"
+    },
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region05 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-b055b2e3-96cd-4ff4-9c63-68ccea65f3a6.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-05.png"
+    },
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region06 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-b2dcd6a9-0cee-46a9-90eb-da16c14a7542.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-06.png"
+    },
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region07 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-4a41d27d-fd4e-4e6a-a67b-fc79fb94c012.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-07.png"
+    },
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region08 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-ca2e0354-8bab-4d06-9399-f2828eb7aeae.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-08.png"
+    },
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region09 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-4bff176f-8882-4ce0-9132-95c5246bbdac.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-09.png"
+    },
+    {
+      "prompt": "Use case precise-object-edit. Image1 is EXACT edit target region10 of a continuous snow game level. Image2 is sharpness/material style ONLY, never copy its geometry. Restore fine rock fissures, fresh snow and pine needles. Strictly preserve Image1 normalized coordinates: every ledge top, platform width, gaps, isolated pillars, pipe top/bottom and building remain at exactly their original pixel positions relative to full frame. Retain full image1 framing, blue moonlight, distant mountain silhouettes and existing tree groups. Fix only blurry detail and background seam discontinuities; do not introduce repeated stamps or cloned trees. No characters, HUD, text, watermark. Output 2048x768, 8:3. No camera change. Platform geometry must match IMAGE1 exactly.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a238fa-d22e-7061-89ae-42df38c55050\\exec-18d30424-c80f-46df-81f7-5104f06da0c4.png",
+      "destination": "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v085-snow-refinement/refined-10.png"
+    }
+  ],
+  "geometryAccepted": false
+}

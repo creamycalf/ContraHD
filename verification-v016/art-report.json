@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "original_byte_identical": true,
+  "actual_dimensions": [
+    2172,
+    724
+  ],
+  "sha256": "9348e63ec3a8dd5561e0e1826c766e796ae706cbfc2c2ce612d4fd54fb586d8e",
+  "prompt_saved": true,
+  "native_frames_identical_to_v015": [
+    "map-final-original.png",
+    "fixture-turret4routine3phase0-0-original.png",
+    "whole-stage1-4800-original.png"
+  ],
+  "mode": "built-in image_gen"
+}

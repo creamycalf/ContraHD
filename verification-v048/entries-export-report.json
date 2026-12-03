@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "sampleRate": 48000,
+  "entries": [
+    {
+      "stage": 1,
+      "nativeFrames": 657,
+      "ms": 2136.7000000476837,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-1.json.gz"
+    },
+    {
+      "stage": 2,
+      "nativeFrames": 641,
+      "ms": 2320.300000190735,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-2.json.gz"
+    },
+    {
+      "stage": 3,
+      "nativeFrames": 645,
+      "ms": 2340.7000000476837,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-3.json.gz"
+    },
+    {
+      "stage": 4,
+      "nativeFrames": 641,
+      "ms": 2345.5,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-4.json.gz"
+    },
+    {
+      "stage": 5,
+      "nativeFrames": 663,
+      "ms": 2345.800000190735,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-5.json.gz"
+    },
+    {
+      "stage": 6,
+      "nativeFrames": 674,
+      "ms": 2399.2999999523163,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-6.json.gz"
+    },
+    {
+      "stage": 7,
+      "nativeFrames": 663,
+      "ms": 2307.7999999523163,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-7.json.gz"
+    },
+    {
+      "stage": 8,
+      "nativeFrames": 674,
+      "ms": 2380.5,
+      "nativeInitializationComplete": true,
+      "nativeSpawnSettled": true,
+      "nativeReserves": 2,
+      "file": "entry-8.json.gz"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "kind": "24-second same-input native gameplay excerpts, no voiceover",
+  "nativeFrames": 1440,
+  "pairedCheckpoints": 27,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "videoFrames": 720,
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 480,
+      "route": "verification-v013/source/final-replay.json",
+      "seed": "tools/stage-1.json"
+    },
+    {
+      "stage": 3,
+      "frames": 480,
+      "route": "verification-v034/source/route.json",
+      "seed": "verification-v034/source/entry-99.json"
+    },
+    {
+      "stage": 5,
+      "frames": 480,
+      "route": "verification-v035/source/stage-5-route.json",
+      "seed": "verification-v035/source/entry-5-99.json"
+    }
+  ],
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false
+}

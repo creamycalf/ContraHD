@@ -1,0 +1,1093 @@
+{
+  "kind": "controlled-weapon-render-probes",
+  "syntheticPrecondition": "Both isolated cores receive identical $aa weapon/rapid state before simulation. Not weapon acquisition or clear evidence.",
+  "cases": [
+    {
+      "name": "w0-ground-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-ground-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-ground-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-ground-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-ground-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-ground-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-ground-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-ground-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-jump-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w0-water-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-ground-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-jump-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w1-water-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-ground-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-jump-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w2-water-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-ground-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-jump-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w3-water-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-ground-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-jump-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-idle",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-4",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-4-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-4-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-5-7",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    },
+    {
+      "name": "w4-water-5-6",
+      "frames": 45,
+      "ramMismatch": 0,
+      "cpuMismatch": 0,
+      "oamMismatch": 0,
+      "missing": 0,
+      "passed": true
+    }
+  ],
+  "missing": [],
+  "frames": 5400,
+  "msPerFrame": 28.771666665871937,
+  "restoreSameRAM": true,
+  "audioSamples": 4361641,
+  "webglError": 0,
+  "passed": true
+}

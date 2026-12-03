@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "scope": "Native routine translation invariance fixtures, not game combat acceptance",
+  "cases": 300,
+  "pairedSteps": 3600,
+  "outsideNativeWindow": {
+    "x": 404,
+    "active": true
+  },
+  "wideBoundaryRetirement": true,
+  "worldCollision": {
+    "query": {
+      "x": 400,
+      "y": 120
+    },
+    "routine": 2,
+    "timer": 6
+  },
+  "weapons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "locations": [
+    0,
+    1,
+    128
+  ],
+  "deliveryReady": false
+}

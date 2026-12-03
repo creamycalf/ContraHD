@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "entry": "pc-app/preview-v088.html",
+  "staticAssets": true,
+  "head": true,
+  "privatePathsBlocked": true,
+  "readOnly": true,
+  "localHostOnly": true
+}

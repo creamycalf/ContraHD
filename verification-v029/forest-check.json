@@ -1,0 +1,499 @@
+[
+  {
+    "debug": [
+      {
+        "x": 184,
+        "top": 84,
+        "points": [
+          {
+            "y": 152,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              6,
+              1
+            ],
+            "record": {
+              "id": 4,
+              "config": 0,
+              "pal": 4
+            }
+          },
+          {
+            "y": 168,
+            "code": 1,
+            "meta": [
+              255,
+              0,
+              2,
+              0
+            ],
+            "record": {
+              "id": 4,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 184,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              6,
+              1
+            ],
+            "record": {
+              "id": 7,
+              "config": 0,
+              "pal": 4
+            }
+          },
+          {
+            "y": 200,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              6,
+              1
+            ],
+            "record": {
+              "id": 7,
+              "config": 0,
+              "pal": 4
+            }
+          },
+          {
+            "y": 216,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              6,
+              1
+            ],
+            "record": {
+              "id": 106,
+              "config": 0,
+              "pal": 4
+            }
+          },
+          {
+            "y": 228,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              6,
+              1
+            ],
+            "record": {
+              "id": 106,
+              "config": 0,
+              "pal": 4
+            }
+          }
+        ]
+      },
+      {
+        "x": 192,
+        "top": 240,
+        "points": [
+          {
+            "y": 152,
+            "code": 0,
+            "meta": [
+              255,
+              40,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 168,
+            "code": 0,
+            "meta": [
+              255,
+              48,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 184,
+            "code": 0,
+            "meta": [
+              255,
+              40,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 200,
+            "code": 0,
+            "meta": [
+              255,
+              40,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 216,
+            "code": 0,
+            "meta": [
+              255,
+              40,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 228,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          }
+        ]
+      },
+      {
+        "x": 200,
+        "top": 240,
+        "points": [
+          {
+            "y": 152,
+            "code": 0,
+            "meta": [
+              255,
+              104,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 168,
+            "code": 0,
+            "meta": [
+              255,
+              112,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 184,
+            "code": 0,
+            "meta": [
+              255,
+              104,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 200,
+            "code": 0,
+            "meta": [
+              255,
+              104,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 216,
+            "code": 0,
+            "meta": [
+              255,
+              64,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 228,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          }
+        ]
+      },
+      {
+        "x": 208,
+        "top": 240,
+        "points": [
+          {
+            "y": 152,
+            "code": 0,
+            "meta": [
+              255,
+              88,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 168,
+            "code": 0,
+            "meta": [
+              255,
+              88,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 184,
+            "code": 0,
+            "meta": [
+              255,
+              88,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 200,
+            "code": 0,
+            "meta": [
+              255,
+              88,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 216,
+            "code": 0,
+            "meta": [
+              255,
+              64,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 228,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          }
+        ]
+      },
+      {
+        "x": 216,
+        "top": 240,
+        "points": [
+          {
+            "y": 152,
+            "code": 0,
+            "meta": [
+              255,
+              24,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 168,
+            "code": 0,
+            "meta": [
+              255,
+              24,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 184,
+            "code": 0,
+            "meta": [
+              255,
+              24,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 200,
+            "code": 0,
+            "meta": [
+              255,
+              24,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 216,
+            "code": 0,
+            "meta": [
+              255,
+              24,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          },
+          {
+            "y": 228,
+            "code": 0,
+            "meta": [
+              255,
+              0,
+              2,
+              0
+            ],
+            "record": {
+              "id": 40,
+              "config": 0,
+              "pal": 0
+            }
+          }
+        ]
+      }
+    ],
+    "stage": 1,
+    "changed": 302784,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 1,
+      "pixels": 30944,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "foreground": "native contact + source material silhouettes"
+    },
+    "webglError": 0
+  }
+]

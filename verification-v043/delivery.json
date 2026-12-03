@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "version": "v043",
+  "nativeFrames": 27467,
+  "eventPreparationFrames": 3740,
+  "pairedCheckpoints": 344,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "oldArtFilesUnchanged": 246,
+  "oldProgramFilesUnchanged": 54,
+  "sourceUVDisplacement": 0,
+  "events": [
+    {
+      "stage": 1,
+      "max": {
+        "leaves": 10,
+        "meteors": 1,
+        "lightning": 1
+      },
+      "samples": 221,
+      "leavesTime": 0.5,
+      "meteorsTime": 2.2,
+      "lightningTime": 12.2
+    },
+    {
+      "stage": 3,
+      "max": {
+        "leaves": 5,
+        "mist": 10,
+        "lightning": 1
+      },
+      "samples": 221,
+      "leavesTime": 9.2,
+      "mistTime": 21,
+      "lightningTime": 12.2
+    },
+    {
+      "stage": 5,
+      "max": {
+        "snow": 41,
+        "meteors": 1
+      },
+      "samples": 221,
+      "snowTime": 6.8,
+      "meteorsTime": 2.2
+    },
+    {
+      "stage": 6,
+      "max": {
+        "dust": 9,
+        "embers": 3
+      },
+      "samples": 221,
+      "dustTime": 10.8,
+      "embersTime": 5.4
+    },
+    {
+      "stage": 7,
+      "max": {
+        "dust": 9,
+        "arc": 1
+      },
+      "samples": 221,
+      "dustTime": 1.4,
+      "arcTime": 3.4
+    },
+    {
+      "stage": 8,
+      "max": {
+        "spores": 15,
+        "lightning": 1
+      },
+      "samples": 221,
+      "sporesTime": 16.6,
+      "lightningTime": 12.2
+    }
+  ],
+  "nativeFireFirstFrame": 1554,
+  "packageUIStartPassed": true,
+  "missingFarFallbackPassed": true,
+  "video": {
+    "frames": 960,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "duration": 32.0,
+    "bytes": 10650831,
+    "sha256": "c31d56bb6b201f2e196535d3ffbd72df2f7d43f06cd5c737e796ba9c69107559",
+    "decoded": true,
+    "kind": "Eight 4-second actual-input gameplay excerpts, paired native states; no narration"
+  },
+  "visualReviewPending": false,
+  "userArtAccepted": false,
+  "androidBuilt": false,
+  "physicalAndroidTested": false,
+  "fullCampaignClear": false,
+  "validationScope": {
+    "finalMaterialFix": "Bound ledge highlights to source albedo, exclude foliage from added contact lighting, and soften the alpha-only contact-shadow falloff. No core/control/timing, RGB water/particle masks, particle trajectories or native-pose change.",
+    "afterFinalMaterialFix": [
+      "eight-stage feature / shader compile / pixel restoration / native-state audit",
+      "theme event scan and final-material event screenshots",
+      "eight-stage actual-input recording / native-state checkpoints / render read-only audit",
+      "source-package byte comparison and full video decode"
+    ],
+    "retainedEarlierSameRuntimeChecks": [
+      "long eight-stage input replay",
+      "source/package UI clicks, pause and missing-far fallback"
+    ],
+    "reportTimes": {
+      "features": 1795669085.2360432,
+      "targets": 1795668586.057977,
+      "direction": 1795669304.5898838,
+      "record": 1795669456.9901383,
+      "ui": 1795668402.2344904,
+      "package-ui": 1795668465.2635016,
+      "fallback": 1795668523.9596007
+    }
+  },
+  "visualReviewNotes": "Reviewed all eight stage comparisons and decoded video samples, full-size final waterfall gameplay, snow/meteor, native flame and alien lightning event frames. Removed straight foliage bands by excluding leaves from contact lighting and softening shadow falloff. Old stage-7/8 state joins remain; user acceptance of v043 map depth is pending."
+}

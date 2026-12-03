@@ -1,0 +1,3167 @@
+{
+  "passed": true,
+  "rockHits": [
+    {
+      "frame": 137,
+      "from": 5,
+      "to": 4,
+      "type": 19,
+      "routine": 3,
+      "collision": 14,
+      "player": [
+        48,
+        116
+      ],
+      "rock": [
+        48,
+        173
+      ]
+    },
+    {
+      "frame": 142,
+      "from": 4,
+      "to": 3,
+      "type": 19,
+      "routine": 3,
+      "collision": 14,
+      "player": [
+        48,
+        116
+      ],
+      "rock": [
+        48,
+        174
+      ]
+    },
+    {
+      "frame": 144,
+      "from": 3,
+      "to": 2,
+      "type": 19,
+      "routine": 3,
+      "collision": 14,
+      "player": [
+        48,
+        116
+      ],
+      "rock": [
+        48,
+        175
+      ]
+    },
+    {
+      "frame": 220,
+      "from": 2,
+      "to": 5,
+      "type": 19,
+      "routine": 1,
+      "collision": 143,
+      "player": [
+        48,
+        116
+      ],
+      "rock": [
+        208,
+        30
+      ]
+    }
+  ],
+  "rockContact": [
+    {
+      "frame": 106,
+      "from": 2,
+      "to": 1,
+      "barrier": 0
+    }
+  ],
+  "jumps": [
+    {
+      "stage": 1,
+      "frames": 6035,
+      "jumpPresses": 63,
+      "deaths": [
+        {
+          "frame": 2073,
+          "from": 2,
+          "to": 1,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4653,
+          "from": 1,
+          "to": 0,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [],
+      "rockDamage": []
+    },
+    {
+      "stage": 2,
+      "frames": 6820,
+      "jumpPresses": 0,
+      "deaths": [
+        {
+          "frame": 688,
+          "from": 98,
+          "to": 97,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1940,
+          "from": 97,
+          "to": 96,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2625,
+          "from": 96,
+          "to": 95,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2945,
+          "from": 95,
+          "to": 94,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3355,
+          "from": 94,
+          "to": 93,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3852,
+          "from": 93,
+          "to": 92,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4208,
+          "from": 92,
+          "to": 91,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4569,
+          "from": 91,
+          "to": 90,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5006,
+          "from": 90,
+          "to": 89,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5495,
+          "from": 89,
+          "to": 88,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [],
+      "rockDamage": []
+    },
+    {
+      "stage": 3,
+      "frames": 12000,
+      "jumpPresses": 913,
+      "deaths": [
+        {
+          "frame": 796,
+          "from": 98,
+          "to": 97,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1182,
+          "from": 97,
+          "to": 96,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1984,
+          "from": 96,
+          "to": 95,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2372,
+          "from": 95,
+          "to": 94,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2599,
+          "from": 94,
+          "to": 93,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2826,
+          "from": 93,
+          "to": 92,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3053,
+          "from": 92,
+          "to": 91,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3280,
+          "from": 91,
+          "to": 90,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3507,
+          "from": 90,
+          "to": 89,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3734,
+          "from": 89,
+          "to": 88,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8424,
+          "from": 88,
+          "to": 87,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10660,
+          "from": 87,
+          "to": 86,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11167,
+          "from": 86,
+          "to": 85,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11854,
+          "from": 85,
+          "to": 84,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [
+        {
+          "frame": 477,
+          "slot": 4,
+          "dx": 18,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 478,
+          "slot": 4,
+          "dx": 17,
+          "dy": 19,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 479,
+          "slot": 4,
+          "dx": 16,
+          "dy": 14,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 480,
+          "slot": 4,
+          "dx": 15,
+          "dy": 8,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 481,
+          "slot": 4,
+          "dx": 14,
+          "dy": 3,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 482,
+          "slot": 4,
+          "dx": 13,
+          "dy": 3,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 483,
+          "slot": 4,
+          "dx": 12,
+          "dy": 11,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 484,
+          "slot": 4,
+          "dx": 11,
+          "dy": 16,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 485,
+          "slot": 4,
+          "dx": 10,
+          "dy": 20,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 486,
+          "slot": 4,
+          "dx": 9,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 530,
+          "slot": 4,
+          "dx": 23,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 531,
+          "slot": 4,
+          "dx": 22,
+          "dy": 23,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 532,
+          "slot": 4,
+          "dx": 21,
+          "dy": 20,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 533,
+          "slot": 4,
+          "dx": 20,
+          "dy": 19,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 534,
+          "slot": 4,
+          "dx": 19,
+          "dy": 16,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 535,
+          "slot": 4,
+          "dx": 18,
+          "dy": 13,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 536,
+          "slot": 4,
+          "dx": 17,
+          "dy": 13,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 537,
+          "slot": 4,
+          "dx": 17,
+          "dy": 14,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 538,
+          "slot": 4,
+          "dx": 17,
+          "dy": 16,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 539,
+          "slot": 4,
+          "dx": 17,
+          "dy": 17,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 540,
+          "slot": 4,
+          "dx": 17,
+          "dy": 19,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 541,
+          "slot": 4,
+          "dx": 17,
+          "dy": 21,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 542,
+          "slot": 4,
+          "dx": 17,
+          "dy": 23,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 543,
+          "slot": 4,
+          "dx": 17,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 544,
+          "slot": 4,
+          "dx": 17,
+          "dy": 27,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 561,
+          "slot": 4,
+          "dx": 17,
+          "dy": 27,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 562,
+          "slot": 4,
+          "dx": 17,
+          "dy": 27,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 563,
+          "slot": 4,
+          "dx": 17,
+          "dy": 26,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 564,
+          "slot": 4,
+          "dx": 17,
+          "dy": 26,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 565,
+          "slot": 4,
+          "dx": 17,
+          "dy": 26,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 566,
+          "slot": 4,
+          "dx": 17,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 567,
+          "slot": 4,
+          "dx": 17,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 568,
+          "slot": 4,
+          "dx": 17,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 569,
+          "slot": 4,
+          "dx": 17,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 570,
+          "slot": 4,
+          "dx": 17,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 571,
+          "slot": 4,
+          "dx": 17,
+          "dy": 25,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 572,
+          "slot": 4,
+          "dx": 17,
+          "dy": 26,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 573,
+          "slot": 4,
+          "dx": 17,
+          "dy": 26,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 574,
+          "slot": 4,
+          "dx": 17,
+          "dy": 26,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        },
+        {
+          "frame": 575,
+          "slot": 4,
+          "dx": 17,
+          "dy": 27,
+          "barrier": 0,
+          "nativeState": 1,
+          "collision": 14,
+          "hp": 5,
+          "routine": 3
+        }
+      ],
+      "rockDamage": [
+        {
+          "frame": 681,
+          "slot": 13,
+          "from": 5,
+          "to": 4
+        },
+        {
+          "frame": 695,
+          "slot": 9,
+          "from": 5,
+          "to": 4
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "frames": 12000,
+      "jumpPresses": 0,
+      "deaths": [
+        {
+          "frame": 283,
+          "from": 98,
+          "to": 97,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1828,
+          "from": 97,
+          "to": 96,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2921,
+          "from": 96,
+          "to": 95,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3485,
+          "from": 95,
+          "to": 94,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4268,
+          "from": 94,
+          "to": 93,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4709,
+          "from": 93,
+          "to": 92,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5393,
+          "from": 92,
+          "to": 91,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5817,
+          "from": 91,
+          "to": 90,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6625,
+          "from": 90,
+          "to": 89,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7049,
+          "from": 89,
+          "to": 88,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7857,
+          "from": 88,
+          "to": 87,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8281,
+          "from": 87,
+          "to": 86,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9089,
+          "from": 86,
+          "to": 85,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [],
+      "rockDamage": []
+    },
+    {
+      "stage": 5,
+      "frames": 12000,
+      "jumpPresses": 314,
+      "deaths": [
+        {
+          "frame": 415,
+          "from": 98,
+          "to": 97,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 767,
+          "from": 97,
+          "to": 96,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1279,
+          "from": 96,
+          "to": 95,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1515,
+          "from": 95,
+          "to": 94,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1742,
+          "from": 94,
+          "to": 93,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1999,
+          "from": 93,
+          "to": 92,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2496,
+          "from": 92,
+          "to": 91,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2818,
+          "from": 91,
+          "to": 90,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3642,
+          "from": 90,
+          "to": 89,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3805,
+          "from": 89,
+          "to": 88,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3968,
+          "from": 88,
+          "to": 87,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4131,
+          "from": 87,
+          "to": 86,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4294,
+          "from": 86,
+          "to": 85,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4457,
+          "from": 85,
+          "to": 84,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4620,
+          "from": 84,
+          "to": 83,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4783,
+          "from": 83,
+          "to": 82,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4946,
+          "from": 82,
+          "to": 81,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5109,
+          "from": 81,
+          "to": 80,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5272,
+          "from": 80,
+          "to": 79,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5435,
+          "from": 79,
+          "to": 78,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5598,
+          "from": 78,
+          "to": 77,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5761,
+          "from": 77,
+          "to": 76,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5924,
+          "from": 76,
+          "to": 75,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6087,
+          "from": 75,
+          "to": 74,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6250,
+          "from": 74,
+          "to": 73,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6413,
+          "from": 73,
+          "to": 72,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6576,
+          "from": 72,
+          "to": 71,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6739,
+          "from": 71,
+          "to": 70,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6902,
+          "from": 70,
+          "to": 69,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7065,
+          "from": 69,
+          "to": 68,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7228,
+          "from": 68,
+          "to": 67,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7391,
+          "from": 67,
+          "to": 66,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7554,
+          "from": 66,
+          "to": 65,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7717,
+          "from": 65,
+          "to": 64,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7880,
+          "from": 64,
+          "to": 63,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8043,
+          "from": 63,
+          "to": 62,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8206,
+          "from": 62,
+          "to": 61,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8369,
+          "from": 61,
+          "to": 60,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8532,
+          "from": 60,
+          "to": 59,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8695,
+          "from": 59,
+          "to": 58,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8858,
+          "from": 58,
+          "to": 57,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9021,
+          "from": 57,
+          "to": 56,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9184,
+          "from": 56,
+          "to": 55,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9347,
+          "from": 55,
+          "to": 54,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9510,
+          "from": 54,
+          "to": 53,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9673,
+          "from": 53,
+          "to": 52,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9836,
+          "from": 52,
+          "to": 51,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9999,
+          "from": 51,
+          "to": 50,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10162,
+          "from": 50,
+          "to": 49,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10325,
+          "from": 49,
+          "to": 48,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10488,
+          "from": 48,
+          "to": 47,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10651,
+          "from": 47,
+          "to": 46,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10814,
+          "from": 46,
+          "to": 45,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10977,
+          "from": 45,
+          "to": 44,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11140,
+          "from": 44,
+          "to": 43,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11303,
+          "from": 43,
+          "to": 42,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11466,
+          "from": 42,
+          "to": 41,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11629,
+          "from": 41,
+          "to": 40,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11792,
+          "from": 40,
+          "to": 39,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11955,
+          "from": 39,
+          "to": 38,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [],
+      "rockDamage": []
+    },
+    {
+      "stage": 6,
+      "frames": 12000,
+      "jumpPresses": 294,
+      "deaths": [
+        {
+          "frame": 332,
+          "from": 98,
+          "to": 97,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 971,
+          "from": 97,
+          "to": 96,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1330,
+          "from": 96,
+          "to": 95,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1757,
+          "from": 95,
+          "to": 94,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1983,
+          "from": 94,
+          "to": 93,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2146,
+          "from": 93,
+          "to": 92,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2309,
+          "from": 92,
+          "to": 91,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2472,
+          "from": 91,
+          "to": 90,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2635,
+          "from": 90,
+          "to": 89,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2798,
+          "from": 89,
+          "to": 88,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2961,
+          "from": 88,
+          "to": 87,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3124,
+          "from": 87,
+          "to": 86,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3287,
+          "from": 86,
+          "to": 85,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3450,
+          "from": 85,
+          "to": 84,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3613,
+          "from": 84,
+          "to": 83,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3776,
+          "from": 83,
+          "to": 82,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3939,
+          "from": 82,
+          "to": 81,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4102,
+          "from": 81,
+          "to": 80,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4265,
+          "from": 80,
+          "to": 79,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4428,
+          "from": 79,
+          "to": 78,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4591,
+          "from": 78,
+          "to": 77,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4754,
+          "from": 77,
+          "to": 76,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4917,
+          "from": 76,
+          "to": 75,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5080,
+          "from": 75,
+          "to": 74,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5243,
+          "from": 74,
+          "to": 73,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5406,
+          "from": 73,
+          "to": 72,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5569,
+          "from": 72,
+          "to": 71,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5732,
+          "from": 71,
+          "to": 70,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5895,
+          "from": 70,
+          "to": 69,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6058,
+          "from": 69,
+          "to": 68,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6221,
+          "from": 68,
+          "to": 67,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6384,
+          "from": 67,
+          "to": 66,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6547,
+          "from": 66,
+          "to": 65,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6710,
+          "from": 65,
+          "to": 64,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6873,
+          "from": 64,
+          "to": 63,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7036,
+          "from": 63,
+          "to": 62,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7199,
+          "from": 62,
+          "to": 61,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7362,
+          "from": 61,
+          "to": 60,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7525,
+          "from": 60,
+          "to": 59,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7688,
+          "from": 59,
+          "to": 58,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7851,
+          "from": 58,
+          "to": 57,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8014,
+          "from": 57,
+          "to": 56,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8177,
+          "from": 56,
+          "to": 55,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8340,
+          "from": 55,
+          "to": 54,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8503,
+          "from": 54,
+          "to": 53,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8666,
+          "from": 53,
+          "to": 52,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8829,
+          "from": 52,
+          "to": 51,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8992,
+          "from": 51,
+          "to": 50,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9155,
+          "from": 50,
+          "to": 49,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9318,
+          "from": 49,
+          "to": 48,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9481,
+          "from": 48,
+          "to": 47,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9644,
+          "from": 47,
+          "to": 46,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9807,
+          "from": 46,
+          "to": 45,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9970,
+          "from": 45,
+          "to": 44,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10133,
+          "from": 44,
+          "to": 43,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10296,
+          "from": 43,
+          "to": 42,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10459,
+          "from": 42,
+          "to": 41,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10622,
+          "from": 41,
+          "to": 40,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10785,
+          "from": 40,
+          "to": 39,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10948,
+          "from": 39,
+          "to": 38,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11111,
+          "from": 38,
+          "to": 37,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11274,
+          "from": 37,
+          "to": 36,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11437,
+          "from": 36,
+          "to": 35,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11600,
+          "from": 35,
+          "to": 34,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11763,
+          "from": 34,
+          "to": 33,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11926,
+          "from": 33,
+          "to": 32,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [],
+      "rockDamage": []
+    },
+    {
+      "stage": 7,
+      "frames": 12000,
+      "jumpPresses": 336,
+      "deaths": [
+        {
+          "frame": 502,
+          "from": 98,
+          "to": 97,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 734,
+          "from": 97,
+          "to": 96,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 979,
+          "from": 96,
+          "to": 95,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1425,
+          "from": 95,
+          "to": 94,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1682,
+          "from": 94,
+          "to": 93,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1938,
+          "from": 93,
+          "to": 92,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2175,
+          "from": 92,
+          "to": 91,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2460,
+          "from": 91,
+          "to": 90,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2787,
+          "from": 90,
+          "to": 89,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3019,
+          "from": 89,
+          "to": 88,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3246,
+          "from": 88,
+          "to": 87,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3479,
+          "from": 87,
+          "to": 86,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3711,
+          "from": 86,
+          "to": 85,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3962,
+          "from": 85,
+          "to": 84,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4190,
+          "from": 84,
+          "to": 83,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4525,
+          "from": 83,
+          "to": 82,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4788,
+          "from": 82,
+          "to": 81,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5051,
+          "from": 81,
+          "to": 80,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5385,
+          "from": 80,
+          "to": 79,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5629,
+          "from": 79,
+          "to": 78,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5889,
+          "from": 78,
+          "to": 77,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6157,
+          "from": 77,
+          "to": 76,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6397,
+          "from": 76,
+          "to": 75,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6970,
+          "from": 75,
+          "to": 74,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8063,
+          "from": 74,
+          "to": 73,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8226,
+          "from": 73,
+          "to": 72,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8389,
+          "from": 72,
+          "to": 71,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8552,
+          "from": 71,
+          "to": 70,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8715,
+          "from": 70,
+          "to": 69,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8878,
+          "from": 69,
+          "to": 68,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9041,
+          "from": 68,
+          "to": 67,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9204,
+          "from": 67,
+          "to": 66,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9367,
+          "from": 66,
+          "to": 65,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9530,
+          "from": 65,
+          "to": 64,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9693,
+          "from": 64,
+          "to": 63,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9856,
+          "from": 63,
+          "to": 62,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10019,
+          "from": 62,
+          "to": 61,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10182,
+          "from": 61,
+          "to": 60,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10345,
+          "from": 60,
+          "to": 59,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10508,
+          "from": 59,
+          "to": 58,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10671,
+          "from": 58,
+          "to": 57,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10834,
+          "from": 57,
+          "to": 56,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10997,
+          "from": 56,
+          "to": 55,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11160,
+          "from": 55,
+          "to": 54,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11323,
+          "from": 54,
+          "to": 53,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11486,
+          "from": 53,
+          "to": 52,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11649,
+          "from": 52,
+          "to": 51,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11812,
+          "from": 51,
+          "to": 50,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11975,
+          "from": 50,
+          "to": 49,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [],
+      "rockDamage": []
+    },
+    {
+      "stage": 8,
+      "frames": 12000,
+      "jumpPresses": 282,
+      "deaths": [
+        {
+          "frame": 458,
+          "from": 98,
+          "to": 97,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1260,
+          "from": 97,
+          "to": 96,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 1573,
+          "from": 96,
+          "to": 95,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2062,
+          "from": 95,
+          "to": 94,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 2645,
+          "from": 94,
+          "to": 93,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 3553,
+          "from": 93,
+          "to": 92,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4351,
+          "from": 92,
+          "to": 91,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 4874,
+          "from": 91,
+          "to": 90,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5514,
+          "from": 90,
+          "to": 89,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 5969,
+          "from": 89,
+          "to": 88,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 6451,
+          "from": 88,
+          "to": 87,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7234,
+          "from": 87,
+          "to": 86,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 7845,
+          "from": 86,
+          "to": 85,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 8558,
+          "from": 85,
+          "to": 84,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9215,
+          "from": 84,
+          "to": 83,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 9806,
+          "from": 83,
+          "to": 82,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 10867,
+          "from": 82,
+          "to": 81,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        },
+        {
+          "frame": 11631,
+          "from": 81,
+          "to": 80,
+          "player": [
+            0,
+            0
+          ],
+          "nativeState": 0,
+          "invincible": 0
+        }
+      ],
+      "rockNearMisses": [],
+      "rockDanger": [],
+      "rockDamage": []
+    }
+  ],
+  "fullCampaignClear": false,
+  "sourceOnly": true
+}

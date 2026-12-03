@@ -1,0 +1,14 @@
+{
+  "version": "0.63.0",
+  "checks": {
+    "boot": true,
+    "settings": true,
+    "initialLives": true,
+    "normalBonus": true,
+    "challengeFixed": true,
+    "resume": true
+  },
+  "passed": true,
+  "fixture": true,
+  "fullCampaignClear": false
+}

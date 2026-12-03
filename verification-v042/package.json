@@ -1,0 +1,12 @@
+{
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v042",
+  "version": "0.42.0",
+  "source_build": "v041",
+  "changed_files": {
+    "index.html": "714442976669fd723671e7c7983ee02f1063d1fe2321ffa737aa8434de8175e9",
+    "waterfall-v042.js": "0ceed4e358a3c9fb282627506b8585ea3e9a673194c024bf28a4d4434e304c35",
+    "game-waterfall-v042.js": "9ce2dc54b77ad5a2543592f1bdbf780964c13c2825a2c9250e005e243ffae4d8"
+  },
+  "new_raster_art": false,
+  "android_built": false
+}

@@ -1,0 +1,24 @@
+'use strict';
+const {app,BrowserWindow}=require('electron'),fs=require('node:fs'),path=require('node:path'),http=require('node:http');
+const R=path.resolve(__dirname,'..'),O=path.join(R,'verification-v026');fs.mkdirSync(O,{recursive:true});let win,server;
+app.setPath('userData',path.join(R,'build-cache/v026-preview-profile'));
+app.whenReady().then(async()=>{try{
+ server=http.createServer((req,res)=>{try{
+  const u=new URL(req.url,'http://localhost');if(req.method==='POST'){const a=[];req.on('data',c=>a.push(c));req.on('end',()=>{fs.writeFileSync(path.join(O,path.basename(u.pathname)+'.png'),Buffer.from(Buffer.concat(a).toString().split(',')[1],'base64'));res.end('ok');});return;}
+  let f=u.pathname==='/local-game.nes'?path.resolve(R,'../contra80s/local-roms/Contra-Japan-source.nes'):path.resolve(R,'.'+decodeURIComponent(u.pathname));if(fs.statSync(f).isDirectory())f=path.join(f,'index.html');res.writeHead(200,{'Content-Type':{'.html':'text/html; charset=utf-8','.js':'text/javascript','.json':'application/json','.css':'text/css','.png':'image/png','.svg':'image/svg+xml'}[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(res);
+ }catch{res.writeHead(404);res.end();}});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));win=new BrowserWindow({show:false,width:1280,height:1040,webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,backgroundThrottling:false}});
+ await win.loadURL(`http://127.0.0.1:${server.address().port}/pc-app/`);await win.webContents.executeJavaScript('window.pcReady');if(!await win.webContents.executeJavaScript('window.hdReady'))throw Error('HD init failed: '+await win.webContents.executeJavaScript('JSON.stringify(window.gameBootState)'));
+ const result=await win.webContents.executeJavaScript(`(async()=>{
+  verifying=true;paused=true;effects=false;const results=[];
+  for(const stage of [1,5,6,7,8,2,3,4]){
+   createCore();ContraJP.restoreState(nes,await fetch('/tools/'+(stage===1?'fixtures-v006/run':'stage-'+stage)+'.json').then(r=>r.json()));actors.reset();started=true;compatibleSession=false;lastLevel=-1;frame=0;clock=0;nes.frame();frame++;updateLevel();
+   renderer.depthEnabled=false;paint();paint();const before=JSON.stringify(nes.toJSON());paint();const off=ctx.getImageData(0,0,1024,960).data;await fetch('/stage-'+stage+'-off',{method:'POST',body:screen.toDataURL()});
+   renderer.depthEnabled=true;paint();const on=ctx.getImageData(0,0,1024,960).data;await fetch('/stage-'+stage+'-on',{method:'POST',body:screen.toDataURL()});
+   let changed=0,unsafe=0;for(let y=0;y<960;y++)for(let x=0;x<1024;x++){const j=(y*1024+x)*4;if(off[j]===on[j]&&off[j+1]===on[j+1]&&off[j+2]===on[j+2])continue;changed++;const i=(y>>2)*256+(x>>2);if(surface.codes[i]!==0||renderer.worldMeta[i*4+1]===0)unsafe++;}
+   const unchanged=before===JSON.stringify(nes.toJSON());renderer.depthEnabled=false;paint();const again=ctx.getImageData(0,0,1024,960).data;const reversible=off.every((v,i)=>v===again[i]);
+   results.push({stage,changed,unsafe,unchanged,reversible,depth:{...renderer.depthStats},webglError:renderer.gl.getError()});
+  }return results;
+ })()`);fs.writeFileSync(path.join(O,'preview-check.json'),JSON.stringify(result,null,2));if(!result.every(r=>r.unsafe===0&&r.unchanged&&r.reversible&&r.webglError===0))throw Error('Depth protection/state check failed');console.log(JSON.stringify(result));
+}catch(e){fs.writeFileSync(path.join(O,'error.txt'),e.stack||String(e));process.exitCode=1;}finally{win?.destroy();server?.closeAllConnections();server?.close();app.quit();}});
+setTimeout(()=>app.quit(),180000).unref();

@@ -1,0 +1,42 @@
+{
+  "apk": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-Android-v081-Trial.apk",
+  "assetMatches": 740,
+  "gzipEquivalent": [
+    "assets/www/art/v048-entries/entry-1.json.gz",
+    "assets/www/art/v048-entries/entry-2.json.gz",
+    "assets/www/art/v048-entries/entry-3.json.gz",
+    "assets/www/art/v048-entries/entry-4.json.gz",
+    "assets/www/art/v048-entries/entry-5.json.gz",
+    "assets/www/art/v048-entries/entry-6.json.gz",
+    "assets/www/art/v048-entries/entry-7.json.gz",
+    "assets/www/art/v048-entries/entry-8.json.gz"
+  ],
+  "coreMatches": [
+    "playtest/vendor/jsnes.js",
+    "playtest/jp-core.js"
+  ],
+  "icons": [
+    {
+      "file": "contrahd.ico",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "file": "icon-1024.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "file": "source.png",
+      "size": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "passed": true
+}

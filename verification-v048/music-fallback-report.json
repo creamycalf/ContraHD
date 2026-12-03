@@ -1,0 +1,44 @@
+{
+  "started": true,
+  "booting": false,
+  "lives": 98,
+  "stage": 0,
+  "depth": true,
+  "far": true,
+  "settings": {
+    "farOff": true,
+    "farOn": true,
+    "detailOff": true,
+    "detailOn": true,
+    "weatherOff": true,
+    "weatherOn": true,
+    "effectsOff": true,
+    "effectsOn": true,
+    "versionLabel": true,
+    "pauseFreezesClock": true
+  },
+  "passed": true,
+  "fastMetadata": {
+    "mapped": 2,
+    "originalFallback": 0
+  },
+  "prepared": {
+    "format": "lossless-webp",
+    "ready": true,
+    "ms": 3549.0999999046326,
+    "canvases": 32
+  },
+  "entry": {
+    "stage": 1,
+    "nativeFrames": 621,
+    "ms": 43,
+    "cached": true,
+    "stoppedAtFirstControlFrame": true
+  },
+  "music": {
+    "loads": 0,
+    "failures": 1,
+    "playing": false,
+    "error": "Error: 资源读取失败 404：../art/v048-music/manifest.json"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "title",
+  "file": "title.ogg",
+  "loop": true,
+  "loopStart": 10.066666666666666,
+  "loopEnd": 59.666666666666664,
+  "duration": 59.666666666666664,
+  "sampleRate": 44100,
+  "source": "Native title fanfare, followed by the original first-stage theme; menu-only arrangement",
+  "sha256": "aa535a7ea3e9d44bd1ed7a7152ba830d7eeddd275c855155033c3ae66ae5d8e8",
+  "bytes": 1170314
+}

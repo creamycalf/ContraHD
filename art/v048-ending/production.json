@@ -1,0 +1,892 @@
+{
+  "version": 1,
+  "image": "ending-atlas-original.png",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "sha256": "ce6d6d376355cc21631780cd0425fa723ad5770596c932c73d01665c87b00b72",
+  "generator": "built-in imagegen",
+  "mode": "generate",
+  "originalPath": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-afea547c-67b7-42f3-8990-616e600ff8a5.png",
+  "prompt": "prompt.txt",
+  "regions": {
+    "scenery": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "helicopter": [
+      634,
+      198,
+      611,
+      241
+    ],
+    "island": [
+      7,
+      884,
+      615,
+      147
+    ],
+    "ruins": [
+      634,
+      918,
+      613,
+      112
+    ]
+  },
+  "anchors": [
+    {
+      "x": 88,
+      "y": 104,
+      "id": 59,
+      "pal": 0,
+      "hash": 3061590124,
+      "offsetX": 68,
+      "offsetY": 8
+    },
+    {
+      "x": 96,
+      "y": 104,
+      "id": 60,
+      "pal": 0,
+      "hash": 2231965667,
+      "offsetX": 76,
+      "offsetY": 8
+    },
+    {
+      "x": 104,
+      "y": 104,
+      "id": 61,
+      "pal": 0,
+      "hash": 3964775468,
+      "offsetX": 84,
+      "offsetY": 8
+    },
+    {
+      "x": 208,
+      "y": 104,
+      "id": 6,
+      "pal": 0,
+      "hash": 3705562636,
+      "offsetX": 188,
+      "offsetY": 8
+    },
+    {
+      "x": 216,
+      "y": 104,
+      "id": 7,
+      "pal": 0,
+      "hash": 2051080529,
+      "offsetX": 196,
+      "offsetY": 8
+    },
+    {
+      "x": 48,
+      "y": 112,
+      "id": 166,
+      "pal": 0,
+      "hash": 3720134429,
+      "offsetX": 28,
+      "offsetY": 16
+    },
+    {
+      "x": 56,
+      "y": 112,
+      "id": 167,
+      "pal": 0,
+      "hash": 625608490,
+      "offsetX": 36,
+      "offsetY": 16
+    },
+    {
+      "x": 64,
+      "y": 112,
+      "id": 168,
+      "pal": 0,
+      "hash": 2762042035,
+      "offsetX": 44,
+      "offsetY": 16
+    },
+    {
+      "x": 72,
+      "y": 112,
+      "id": 169,
+      "pal": 0,
+      "hash": 302203384,
+      "offsetX": 52,
+      "offsetY": 16
+    },
+    {
+      "x": 80,
+      "y": 112,
+      "id": 170,
+      "pal": 0,
+      "hash": 523492201,
+      "offsetX": 60,
+      "offsetY": 16
+    },
+    {
+      "x": 88,
+      "y": 112,
+      "id": 171,
+      "pal": 0,
+      "hash": 1025856300,
+      "offsetX": 68,
+      "offsetY": 16
+    },
+    {
+      "x": 96,
+      "y": 112,
+      "id": 172,
+      "pal": 0,
+      "hash": 358328147,
+      "offsetX": 76,
+      "offsetY": 16
+    },
+    {
+      "x": 104,
+      "y": 112,
+      "id": 173,
+      "pal": 0,
+      "hash": 2381478093,
+      "offsetX": 84,
+      "offsetY": 16
+    },
+    {
+      "x": 112,
+      "y": 112,
+      "id": 174,
+      "pal": 0,
+      "hash": 1319206750,
+      "offsetX": 92,
+      "offsetY": 16
+    },
+    {
+      "x": 120,
+      "y": 112,
+      "id": 175,
+      "pal": 0,
+      "hash": 3264511792,
+      "offsetX": 100,
+      "offsetY": 16
+    },
+    {
+      "x": 128,
+      "y": 112,
+      "id": 114,
+      "pal": 0,
+      "hash": 3934684488,
+      "offsetX": 108,
+      "offsetY": 16
+    },
+    {
+      "x": 208,
+      "y": 112,
+      "id": 22,
+      "pal": 8,
+      "hash": 1653521723,
+      "offsetX": 188,
+      "offsetY": 16
+    },
+    {
+      "x": 216,
+      "y": 112,
+      "id": 23,
+      "pal": 8,
+      "hash": 1091083316,
+      "offsetX": 196,
+      "offsetY": 16
+    },
+    {
+      "x": 40,
+      "y": 120,
+      "id": 181,
+      "pal": 0,
+      "hash": 4116143709,
+      "offsetX": 20,
+      "offsetY": 24
+    },
+    {
+      "x": 48,
+      "y": 120,
+      "id": 182,
+      "pal": 0,
+      "hash": 3794334422,
+      "offsetX": 28,
+      "offsetY": 24
+    },
+    {
+      "x": 56,
+      "y": 120,
+      "id": 183,
+      "pal": 0,
+      "hash": 3674401443,
+      "offsetX": 36,
+      "offsetY": 24
+    },
+    {
+      "x": 64,
+      "y": 120,
+      "id": 184,
+      "pal": 0,
+      "hash": 2920230102,
+      "offsetX": 44,
+      "offsetY": 24
+    },
+    {
+      "x": 72,
+      "y": 120,
+      "id": 185,
+      "pal": 0,
+      "hash": 2483719917,
+      "offsetX": 52,
+      "offsetY": 24
+    },
+    {
+      "x": 80,
+      "y": 120,
+      "id": 186,
+      "pal": 0,
+      "hash": 1717590229,
+      "offsetX": 60,
+      "offsetY": 24
+    },
+    {
+      "x": 88,
+      "y": 120,
+      "id": 187,
+      "pal": 0,
+      "hash": 2553639224,
+      "offsetX": 68,
+      "offsetY": 24
+    },
+    {
+      "x": 96,
+      "y": 120,
+      "id": 188,
+      "pal": 0,
+      "hash": 1744637609,
+      "offsetX": 76,
+      "offsetY": 24
+    },
+    {
+      "x": 104,
+      "y": 120,
+      "id": 189,
+      "pal": 0,
+      "hash": 831095711,
+      "offsetX": 84,
+      "offsetY": 24
+    },
+    {
+      "x": 112,
+      "y": 120,
+      "id": 190,
+      "pal": 0,
+      "hash": 4001920667,
+      "offsetX": 92,
+      "offsetY": 24
+    },
+    {
+      "x": 120,
+      "y": 120,
+      "id": 191,
+      "pal": 0,
+      "hash": 860822707,
+      "offsetX": 100,
+      "offsetY": 24
+    },
+    {
+      "x": 128,
+      "y": 120,
+      "id": 130,
+      "pal": 0,
+      "hash": 3055230334,
+      "offsetX": 108,
+      "offsetY": 24
+    },
+    {
+      "x": 136,
+      "y": 120,
+      "id": 131,
+      "pal": 0,
+      "hash": 634473741,
+      "offsetX": 116,
+      "offsetY": 24
+    },
+    {
+      "x": 144,
+      "y": 120,
+      "id": 132,
+      "pal": 0,
+      "hash": 1619923966,
+      "offsetX": 124,
+      "offsetY": 24
+    },
+    {
+      "x": 152,
+      "y": 120,
+      "id": 133,
+      "pal": 0,
+      "hash": 4222291559,
+      "offsetX": 132,
+      "offsetY": 24
+    },
+    {
+      "x": 160,
+      "y": 120,
+      "id": 118,
+      "pal": 0,
+      "hash": 2405914709,
+      "offsetX": 140,
+      "offsetY": 24
+    },
+    {
+      "x": 168,
+      "y": 120,
+      "id": 119,
+      "pal": 0,
+      "hash": 1121462943,
+      "offsetX": 148,
+      "offsetY": 24
+    },
+    {
+      "x": 176,
+      "y": 120,
+      "id": 136,
+      "pal": 0,
+      "hash": 4071088568,
+      "offsetX": 156,
+      "offsetY": 24
+    },
+    {
+      "x": 184,
+      "y": 120,
+      "id": 137,
+      "pal": 0,
+      "hash": 1204508869,
+      "offsetX": 164,
+      "offsetY": 24
+    },
+    {
+      "x": 192,
+      "y": 120,
+      "id": 138,
+      "pal": 0,
+      "hash": 3180409256,
+      "offsetX": 172,
+      "offsetY": 24
+    },
+    {
+      "x": 200,
+      "y": 120,
+      "id": 139,
+      "pal": 0,
+      "hash": 1418541587,
+      "offsetX": 180,
+      "offsetY": 24
+    },
+    {
+      "x": 208,
+      "y": 120,
+      "id": 140,
+      "pal": 8,
+      "hash": 1054393736,
+      "offsetX": 188,
+      "offsetY": 24
+    },
+    {
+      "x": 216,
+      "y": 120,
+      "id": 1,
+      "pal": 8,
+      "hash": 60479514,
+      "offsetX": 196,
+      "offsetY": 24
+    },
+    {
+      "x": 32,
+      "y": 128,
+      "id": 196,
+      "pal": 8,
+      "hash": 3948653668,
+      "offsetX": 12,
+      "offsetY": 32
+    },
+    {
+      "x": 40,
+      "y": 128,
+      "id": 197,
+      "pal": 8,
+      "hash": 4103626701,
+      "offsetX": 20,
+      "offsetY": 32
+    },
+    {
+      "x": 48,
+      "y": 128,
+      "id": 198,
+      "pal": 8,
+      "hash": 872334686,
+      "offsetX": 28,
+      "offsetY": 32
+    },
+    {
+      "x": 64,
+      "y": 128,
+      "id": 200,
+      "pal": 8,
+      "hash": 3109589978,
+      "offsetX": 44,
+      "offsetY": 32
+    },
+    {
+      "x": 72,
+      "y": 128,
+      "id": 201,
+      "pal": 8,
+      "hash": 2927833845,
+      "offsetX": 52,
+      "offsetY": 32
+    },
+    {
+      "x": 80,
+      "y": 128,
+      "id": 202,
+      "pal": 8,
+      "hash": 1604289350,
+      "offsetX": 60,
+      "offsetY": 32
+    },
+    {
+      "x": 88,
+      "y": 128,
+      "id": 203,
+      "pal": 8,
+      "hash": 3048398614,
+      "offsetX": 68,
+      "offsetY": 32
+    },
+    {
+      "x": 96,
+      "y": 128,
+      "id": 204,
+      "pal": 8,
+      "hash": 536617685,
+      "offsetX": 76,
+      "offsetY": 32
+    },
+    {
+      "x": 104,
+      "y": 128,
+      "id": 205,
+      "pal": 8,
+      "hash": 1589551178,
+      "offsetX": 84,
+      "offsetY": 32
+    },
+    {
+      "x": 112,
+      "y": 128,
+      "id": 206,
+      "pal": 8,
+      "hash": 2657590561,
+      "offsetX": 92,
+      "offsetY": 32
+    },
+    {
+      "x": 120,
+      "y": 128,
+      "id": 207,
+      "pal": 8,
+      "hash": 987887940,
+      "offsetX": 100,
+      "offsetY": 32
+    },
+    {
+      "x": 128,
+      "y": 128,
+      "id": 146,
+      "pal": 8,
+      "hash": 1636247725,
+      "offsetX": 108,
+      "offsetY": 32
+    },
+    {
+      "x": 136,
+      "y": 128,
+      "id": 147,
+      "pal": 8,
+      "hash": 874053541,
+      "offsetX": 116,
+      "offsetY": 32
+    },
+    {
+      "x": 144,
+      "y": 128,
+      "id": 148,
+      "pal": 8,
+      "hash": 2350636394,
+      "offsetX": 124,
+      "offsetY": 32
+    },
+    {
+      "x": 152,
+      "y": 128,
+      "id": 149,
+      "pal": 8,
+      "hash": 1733769422,
+      "offsetX": 132,
+      "offsetY": 32
+    },
+    {
+      "x": 160,
+      "y": 128,
+      "id": 134,
+      "pal": 8,
+      "hash": 1264556813,
+      "offsetX": 140,
+      "offsetY": 32
+    },
+    {
+      "x": 168,
+      "y": 128,
+      "id": 135,
+      "pal": 8,
+      "hash": 1175231539,
+      "offsetX": 148,
+      "offsetY": 32
+    },
+    {
+      "x": 176,
+      "y": 128,
+      "id": 152,
+      "pal": 8,
+      "hash": 1638506922,
+      "offsetX": 156,
+      "offsetY": 32
+    },
+    {
+      "x": 184,
+      "y": 128,
+      "id": 153,
+      "pal": 8,
+      "hash": 4119604139,
+      "offsetX": 164,
+      "offsetY": 32
+    },
+    {
+      "x": 192,
+      "y": 128,
+      "id": 154,
+      "pal": 8,
+      "hash": 1388863389,
+      "offsetX": 172,
+      "offsetY": 32
+    },
+    {
+      "x": 200,
+      "y": 128,
+      "id": 155,
+      "pal": 8,
+      "hash": 3500754701,
+      "offsetX": 180,
+      "offsetY": 32
+    },
+    {
+      "x": 32,
+      "y": 136,
+      "id": 212,
+      "pal": 8,
+      "hash": 3520451628,
+      "offsetX": 12,
+      "offsetY": 40
+    },
+    {
+      "x": 40,
+      "y": 136,
+      "id": 213,
+      "pal": 8,
+      "hash": 1039891444,
+      "offsetX": 20,
+      "offsetY": 40
+    },
+    {
+      "x": 48,
+      "y": 136,
+      "id": 214,
+      "pal": 8,
+      "hash": 922528424,
+      "offsetX": 28,
+      "offsetY": 40
+    },
+    {
+      "x": 64,
+      "y": 136,
+      "id": 216,
+      "pal": 8,
+      "hash": 1799531668,
+      "offsetX": 44,
+      "offsetY": 40
+    },
+    {
+      "x": 72,
+      "y": 136,
+      "id": 217,
+      "pal": 8,
+      "hash": 3648366218,
+      "offsetX": 52,
+      "offsetY": 40
+    },
+    {
+      "x": 80,
+      "y": 136,
+      "id": 218,
+      "pal": 8,
+      "hash": 341587288,
+      "offsetX": 60,
+      "offsetY": 40
+    },
+    {
+      "x": 88,
+      "y": 136,
+      "id": 219,
+      "pal": 8,
+      "hash": 526166461,
+      "offsetX": 68,
+      "offsetY": 40
+    },
+    {
+      "x": 96,
+      "y": 136,
+      "id": 220,
+      "pal": 8,
+      "hash": 1584258309,
+      "offsetX": 76,
+      "offsetY": 40
+    },
+    {
+      "x": 104,
+      "y": 136,
+      "id": 221,
+      "pal": 8,
+      "hash": 1584258309,
+      "offsetX": 84,
+      "offsetY": 40
+    },
+    {
+      "x": 112,
+      "y": 136,
+      "id": 222,
+      "pal": 8,
+      "hash": 4033445558,
+      "offsetX": 92,
+      "offsetY": 40
+    },
+    {
+      "x": 120,
+      "y": 136,
+      "id": 223,
+      "pal": 8,
+      "hash": 3477949533,
+      "offsetX": 100,
+      "offsetY": 40
+    },
+    {
+      "x": 128,
+      "y": 136,
+      "id": 162,
+      "pal": 8,
+      "hash": 2289936026,
+      "offsetX": 108,
+      "offsetY": 40
+    },
+    {
+      "x": 136,
+      "y": 136,
+      "id": 163,
+      "pal": 8,
+      "hash": 3362865194,
+      "offsetX": 116,
+      "offsetY": 40
+    },
+    {
+      "x": 144,
+      "y": 136,
+      "id": 164,
+      "pal": 8,
+      "hash": 1844722125,
+      "offsetX": 124,
+      "offsetY": 40
+    },
+    {
+      "x": 152,
+      "y": 136,
+      "id": 165,
+      "pal": 8,
+      "hash": 2357833218,
+      "offsetX": 132,
+      "offsetY": 40
+    },
+    {
+      "x": 160,
+      "y": 136,
+      "id": 150,
+      "pal": 8,
+      "hash": 1699780438,
+      "offsetX": 140,
+      "offsetY": 40
+    },
+    {
+      "x": 168,
+      "y": 136,
+      "id": 151,
+      "pal": 8,
+      "hash": 3301911075,
+      "offsetX": 148,
+      "offsetY": 40
+    },
+    {
+      "x": 32,
+      "y": 144,
+      "id": 228,
+      "pal": 8,
+      "hash": 3038594369,
+      "offsetX": 12,
+      "offsetY": 48
+    },
+    {
+      "x": 40,
+      "y": 144,
+      "id": 229,
+      "pal": 8,
+      "hash": 1197012107,
+      "offsetX": 20,
+      "offsetY": 48
+    },
+    {
+      "x": 48,
+      "y": 144,
+      "id": 230,
+      "pal": 8,
+      "hash": 4182182648,
+      "offsetX": 28,
+      "offsetY": 48
+    },
+    {
+      "x": 56,
+      "y": 144,
+      "id": 231,
+      "pal": 8,
+      "hash": 3307491665,
+      "offsetX": 36,
+      "offsetY": 48
+    },
+    {
+      "x": 64,
+      "y": 144,
+      "id": 232,
+      "pal": 8,
+      "hash": 4059520062,
+      "offsetX": 44,
+      "offsetY": 48
+    },
+    {
+      "x": 72,
+      "y": 144,
+      "id": 233,
+      "pal": 8,
+      "hash": 1154434314,
+      "offsetX": 52,
+      "offsetY": 48
+    },
+    {
+      "x": 80,
+      "y": 144,
+      "id": 234,
+      "pal": 8,
+      "hash": 2317023534,
+      "offsetX": 60,
+      "offsetY": 48
+    },
+    {
+      "x": 88,
+      "y": 144,
+      "id": 235,
+      "pal": 8,
+      "hash": 1864049927,
+      "offsetX": 68,
+      "offsetY": 48
+    },
+    {
+      "x": 96,
+      "y": 144,
+      "id": 236,
+      "pal": 8,
+      "hash": 1933560123,
+      "offsetX": 76,
+      "offsetY": 48
+    },
+    {
+      "x": 104,
+      "y": 144,
+      "id": 237,
+      "pal": 8,
+      "hash": 1633006768,
+      "offsetX": 84,
+      "offsetY": 48
+    },
+    {
+      "x": 112,
+      "y": 144,
+      "id": 238,
+      "pal": 8,
+      "hash": 3262904409,
+      "offsetX": 92,
+      "offsetY": 48
+    },
+    {
+      "x": 120,
+      "y": 144,
+      "id": 239,
+      "pal": 8,
+      "hash": 1550898127,
+      "offsetX": 100,
+      "offsetY": 48
+    },
+    {
+      "x": 128,
+      "y": 144,
+      "id": 178,
+      "pal": 8,
+      "hash": 425024811,
+      "offsetX": 108,
+      "offsetY": 48
+    },
+    {
+      "x": 136,
+      "y": 144,
+      "id": 179,
+      "pal": 8,
+      "hash": 421118219,
+      "offsetX": 116,
+      "offsetY": 48
+    }
+  ],
+  "review": "Cohesive night scenery and olive helicopter, three transparent objects. Tail nearly reaches quadrant edge; runtime uses alpha bounds. Island intact/ruins differ in height as intended. Native scanline visibility, boat position and explosion windows remain state driven.",
+  "notFullCampaignClear": true,
+  "patch": {
+    "file": "ending-local-patches-original.png",
+    "dimensions": [
+      1295,
+      1214
+    ],
+    "sha256": "999199a809f1d82a431b874c1280d5838b92896ac5bb3331c94d0f3912b5ee7f",
+    "prompt": "patch-prompt.txt",
+    "mode": "edit",
+    "review": "Only native pilot/flag/light entity bounds sample this full-frame edit; generator changes outside those areas are not used.",
+    "originalPath": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-a6b6deaf-f73d-41e7-992c-cdb10751dc40.png"
+  }
+}

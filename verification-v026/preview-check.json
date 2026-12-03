@@ -1,0 +1,113 @@
+[
+  {
+    "stage": 1,
+    "changed": 235025,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 1,
+      "pixels": 34457,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "guardPixels": 6
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 5,
+    "changed": 338299,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 5,
+      "pixels": 44372,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "guardPixels": 6
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 6,
+    "changed": 187658,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 6,
+      "pixels": 47374,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "guardPixels": 6
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 7,
+    "changed": 291959,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 7,
+      "pixels": 37266,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "guardPixels": 6
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 8,
+    "changed": 3574,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 8,
+      "pixels": 42285,
+      "farRate": 0.18,
+      "middleRate": 0.42,
+      "guardPixels": 6
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 2,
+    "changed": 0,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 2,
+      "pixels": 0
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 3,
+    "changed": 0,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 3,
+      "pixels": 0
+    },
+    "webglError": 0
+  },
+  {
+    "stage": 4,
+    "changed": 0,
+    "unsafe": 0,
+    "unchanged": true,
+    "reversible": true,
+    "depth": {
+      "stage": 4,
+      "pixels": 0
+    },
+    "webglError": 0
+  }
+]

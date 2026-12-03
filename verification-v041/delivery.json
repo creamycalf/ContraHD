@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "version": "v041",
+  "nativeFrames": 24513,
+  "pairedCheckpoints": 328,
+  "featureEveryFrameComparisons": 768,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "oldArtFilesUnchanged": 241,
+  "newOriginals": [
+    {
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-84ccde75-5535-42e1-b809-308b735d8996.png",
+      "saved": "art\\v041-atmosphere\\stage-1-distant.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "afb72ba1544a9ee9064369bd291cc6c4390fcc75b86660265b82317366e3a392",
+      "visuallyReviewed": true
+    },
+    {
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-894af280-14af-4fce-a08b-c468e9e1d833.png",
+      "saved": "art\\v041-atmosphere\\stage-5-distant.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "2b3cffd697dbcffa08f57c83510c8e14a38a6a67d476809b5a7a8cfda7c4c8d6",
+      "visuallyReviewed": true
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "frames": 720,
+    "fps": 30.0,
+    "duration": 24.0,
+    "bytes": 7541421,
+    "sha256": "7ad8cf5e0ad64e5043e6813b7d24bc80c749583cb0017f7bbc2a304aaae39d16",
+    "decoded": true
+  },
+  "sourceUIStartPassed": true,
+  "packageUIStartPassed": true,
+  "missingFarFallbackPassed": true,
+  "controlsMouseTested": true,
+  "userArtAccepted": false,
+  "fullCampaignClear": false,
+  "androidBuilt": false,
+  "physicalAndroidTested": false,
+  "visualReviewPending": false,
+  "knownVisualIssues": [
+    "Existing stage-7 and stage-8 state-texture joins are not repaired.",
+    "Native sprite capacity still slices dense crowds.",
+    "Far-scenery color-derived matting may need refinement in untested areas."
+  ],
+  "visualReviewScope": "Viewed both original distant panoramas, first/fifth actual same-state comparison, six sampled video frames, full-size waterfall/snow samples, first-stage native Boss destruction. User art acceptance remains false.",
+  "defaultLauncherUpdated": true
+}

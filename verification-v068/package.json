@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "preservedGameFiles": 771,
+  "sourceFiles": {
+    "preview-v068.html": "1a7b1e8c024ae816caafac70734d01e6be8609c1f731dc1caa4114e266861294",
+    "game-modern-v068.js": "362ba4960bdb9c03a0bf55ba51670f6649a318834b80e79a5751a71444b8f41a",
+    "states-v068.js": "a94055e881e31749a51b4ce08d513f44d3051b46f840f1b22e1c83fa9945c255",
+    "campaign-v068-test99.js": "06176b4c1ae7f18045a52443a094bd3bb72712f80ea65a1dee9efd69d993ec82"
+  },
+  "assets": {
+    "stage-5-native-clean.webp": "c6d66012e16207b2f659ec870128c7836ed7ac0bc035545e8dcd62aba09568cd",
+    "stage-5-native-far.webp": "3d372d75ccbf3cdbf28e5eac754a6dde167456750ec8ba576530cc7b1fb93580",
+    "stage-5-materials.bin": "a8dfa90ae8323f9ca54a34def38d03d00e9dc77edded835e7bea0f6328ce9ea0",
+    "stage-5-floor.bin": "d8d2ce689b1c613f9ae5b2b1e7195ef03c8f454a8f7f7ac2c80acd8730ac102f",
+    "geometry.json": "3b8aa31d100d84dce128a672e7caef47742e537b6b9542457c43bc6ee730ef20"
+  },
+  "previousZipSHA256": "3b9f70e76bfc50639021764ea7916c8fb87f7978499215cb8caac327a3241c33",
+  "sameTestUserData": "ContraHD-99Life-Test-v064"
+}

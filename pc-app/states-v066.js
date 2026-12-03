@@ -1,0 +1,159 @@
+/* Native CHR/nametable states choose whole coherent surfaces. No RAM writes. */
+class StateSceneRenderer066 extends IntegratedCampaignRenderer062 {
+ constructor(){super();this.cellsCache066=new WeakMap();}
+ async init(){
+  await super.init();
+  const root='../art/v066-states/',[snow,far,field,closed,half,open,heart,truck,water,records,arteryArt,caveArt]=await Promise.all([
+   this.load(root+'stage-5-native-clean.webp'),this.load(root+'stage-5-native-far.webp'),fetch(root+'stage-5-materials.bin').then(r=>r.arrayBuffer()),
+   this.load('../art/v065-repair/guardian-atlas-original.png'),this.load(root+'guardian-half-original.png'),this.load(root+'guardian-open-original.png'),
+   this.load(root+'heart-poses-original.png'),this.load(root+'truck-complete.png'),this.load('../art/v013-stage1/water.png'),fetch('../art/v011-campaign/reference/background-records.json').then(r=>r.json()),this.load(root+'arteries-original.png'),this.load(root+'guardian-cave-original.png')]);
+  this.records066=new Map(records.map(r=>[r.config+'/'+r.id,{...r,binary:r.patterns.map(p=>this.hash(p.map(v=>v?1:0)))}]));
+  this.snowOriginal062=snow;this.snowComposed062=far;this.snowMaterial066=new Uint8Array(field);this.worldStages[4].image=far;this.worldStages[4].originalImage=water;
+  const s=this.worldStages[2],original=s.image;this.guardianStates066=[];
+  for(const [state,image]of [closed,half,open].entries()){
+   const c=document.createElement('canvas');c.width=original.width;c.height=original.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(original,0,0);
+   // One complete registered Boss scene, including its neck and pedestal.
+   x.drawImage(closed,0,0,closed.width/3,closed.height*320/896,0,0,c.width/3,c.height*320/896);
+   if(state){
+    const sx=112/768*image.width,sy=96/896*image.height,sw=32/768*image.width,sh=64/896*image.height,dx=112/768*c.width,dy=96/896*c.height,dw=32/768*c.width,dh=64/896*c.height;
+    const p=document.createElement('canvas');p.width=Math.ceil(dw);p.height=Math.ceil(dh);const px=p.getContext('2d',{willReadFrequently:true});px.drawImage(image,sx,sy,sw,sh,0,0,p.width,p.height);const im=px.getImageData(0,0,p.width,p.height);
+    for(let yy=0;yy<p.height;yy++)for(let xx=0;xx<p.width;xx++){const edge=Math.min(xx,yy,p.width-1-xx,p.height-1-yy);im.data[(yy*p.width+xx)*4+3]*=Math.min(1,edge/2);}
+    px.putImageData(im,0,0);x.drawImage(p,dx,dy,dw,dh);
+   }
+   this.guardianStates066.push(c);
+  }
+  s.image=this.guardianStates066[0];this.heartSheet066=heart;this.truck066=truck;this.smallMouths066=new Map();this.vents066=new Map();
+  this.guardianCave066=document.createElement('canvas');this.guardianCave066.width=1024;this.guardianCave066.height=960;const gx=this.guardianCave066.getContext('2d');gx.drawImage(caveArt,0,64/896*caveArt.height,256/768*caveArt.width,240/896*caveArt.height,0,0,1024,960);
+  for(const [config,ids,collection]of [[7,[73,74],this.smallMouths066],[17,[73,74,105,106,107,109,110,111],this.smallMouths066],[4,[81,82,83],this.vents066]])for(const id of ids){
+   const atlas=this.stageAtlases[config===4?4:7],recipe=[...atlas.recipes.values()].flat().find(r=>r.config===config&&r.id===id),slot=recipe?.slot;if(slot===undefined)continue;
+   const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(atlas.art,slot%16*128,Math.floor(slot/16)*128,128,128,0,0,128,128);const im=x.getImageData(0,0,128,128),a=im.data,out=new Uint8Array(16384),queue=[];
+   const add=i=>{if(i<0||i>=16384||out[i]||Math.max(a[i*4],a[i*4+1],a[i*4+2])>30)return;out[i]=1;queue.push(i);};
+   for(let k=0;k<128;k++){add(k);add(16256+k);add(k*128);add(k*128+127);}for(let k=0;k<queue.length;k++){const i=queue[k],xx=i%128;if(xx)add(i-1);if(xx<127)add(i+1);add(i-128);add(i+128);}
+   for(let i=0;i<16384;i++){const o=i*4;if(out[i])a[o+3]=0;if(config!==4){const r=a[o],g=a[o+1],b=a[o+2],lum=r*.2126+g*.7152+b*.0722,chroma=Math.max(r,g,b)-Math.min(r,g,b),t=Math.min(1,chroma/35),shine=Math.max(0,(lum-190)/65);a[o]=r*(1-t)+lum*(1.12-.12*shine)*t;a[o+1]=g*(1-t)+lum*(.58+.20*shine)*t;a[o+2]=b*(1-t)+lum*(.46+.27*shine)*t;}}
+   x.putImageData(im,0,0);collection.set(config+'/'+id,c);
+  }
+  // Share one vehicle body; only its native 32px turret cell changes pose.
+  const t=document.createElement('canvas');t.width=384;t.height=256;const tx=t.getContext('2d');tx.drawImage(truck,0,0,384,256);this.truckBody066=t;
+  // One alpha-edged HD vascular attachment, with no baked spawner imagery.
+  const arteries=document.createElement('canvas');arteries.width=384;arteries.height=640;const ax=arteries.getContext('2d',{willReadFrequently:true});
+  ax.drawImage(arteryArt,0,0,384,640);const hd=ax.getImageData(0,0,384,640);for(let yy=0;yy<640;yy++)for(let xx=0;xx<384;xx++)hd.data[(yy*384+xx)*4+3]*=Math.min(1,Math.min(xx,383-xx,yy,639-yy)/8);ax.putImageData(hd,0,0);this.heartArteries066=arteries;
+  for(const jaw of this.jawFrames.values()){const jx=jaw.getContext('2d',{willReadFrequently:true}),im=jx.getImageData(0,0,jaw.width,jaw.height),a=im.data;for(let o=0;o<a.length;o+=4){const l=a[o]*.2126+a[o+1]*.7152+a[o+2]*.0722;a[o]=a[o]*.59+l*.23;a[o+1]=a[o+1]*.68+l*.10;a[o+2]=a[o+2]*.38+l*.14;}jx.putImageData(im,0,0);}
+  this.statesReady066=true;
+ }
+ record066(config,id){return this.records066.get(config+'/'+id);}
+ matches066(ppu,r,x,y){
+  if(!r)return false;const base=ppu.f_bgPatternTable?256:0;let samples=0;
+  for(let k=0;k<16;k++){
+   const xx=x+k%4*8,yy=y+(k>>2)*8;if(xx<0||xx>=256||yy<0||yy>=240)continue;const j=yy*320+xx+32,id=ppu.bgTileContext[j];samples++;
+   if(id!==r.tiles[k])return false;
+   // Palette-index flashes can change colours without changing the silhouette.
+   if(this.binaryHashes066[id]!==r.binary[k])return false;
+  }
+  return samples>=4;
+ }
+ findCells066(ppu,config,ids){
+  const result=[],phase=ppu.bgUVContext[32*320+32]||0,px=phase&7,py=phase>>3,records=ids.map(id=>this.record066(config,id)).filter(Boolean);
+  for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8)for(const r of records)if(this.matches066(ppu,r,x,y)){result.push({config,id:r.id,x,y,w:32,h:32});break;}
+  return result;
+ }
+ decorateWholeFragment(source){
+  source=super.decorateWholeFragment(source);
+  const fade='float fade=pal<1.?paletteFade.x:pal<2.?paletteFade.y:pal<3.?paletteFade.z:paletteFade.w;';source=source.replace(fade,fade+'if(sceneStage==4.&&mode>2.5&&cat>=3.)fade=max(fade,.55);');
+  return source.replace('   gl_FragColor=vec4(art,1.);',`if(sceneStage==5.){
+    if(cat==3.){vec3 under=texture2D(painting,primaryAt).rgb*globalFade;float a=smoothstep(.018,.075,max(base.r,max(base.g,base.b)));art=mix(under,base,a);}
+    if(cat==1.){vec2 f=fract((origin+p)/vec2(192.,64.)+vec2(-time*.045,time*.014)*effects);f.x*=mix(1.,.5,detailPacked);art=texture2D(originalPainting,f).rgb*vec3(.57,.82,.94)*globalFade;}
+   }
+   gl_FragColor=vec4(art,1.);`);
+ }
+ buildWholeState(ppu,s,boss,origin){
+  super.buildWholeState(ppu,s,boss,origin);if(!this.statesReady066||!this.reliefActive)return;
+  const base=ppu.f_bgPatternTable?256:0,m=this.worldMeta,hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
+  this.binaryHashes066=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix.map(v=>v?1:0)));
+  const protect=i=>{const owner=ppu.pixrendered[i]&255;return owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);};
+  const clean=(x,y,w,h)=>{for(let yy=Math.max(s.stage===3?0:16,Math.ceil(y));yy<Math.min(240,y+h);yy++)for(let xx=Math.max(0,Math.ceil(x));xx<Math.min(256,x+w);xx++){const i=yy*256+xx;if(protect(i))continue;m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}};
+  this.stateStats066={stage:s.stage,originalStateOnly:true,wholeSurfaces:true};
+  this.liveOverlays066=[];this.liveTruck066=null;this.heart066=null;this.guardianDamage066=[];
+  if(s.stage===3&&origin.y<240){
+   // The intact body is not a set of separately colour-keyed 32px cards.
+   clean(0,0,256,240-origin.y);let state=0,match=false;
+   const mouth=this.findCells066(ppu,14,[103,105,107]).find(c=>c.x>=80&&c.x<=144&&c.y+origin.y>=16&&c.y+origin.y<=80);if(mouth){state=[103,105,107].indexOf(mouth.id);match=true;}
+   const target=this.guardianStates066[state];if(s.image!==target){s.image=target;this.boundPainting=null;}
+   this.stateStats066.guardian={state,match,coherentBody:true};
+   for(const cell of this.findCells066(ppu,14,[96,97,98,99,100,101,102,109,110,112,113])){
+    const src=this.sourceAt(s,cell.x,origin.y+cell.y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];
+    if(r?.config===14&&r.id!==cell.id&&cell.x>=64&&cell.x<192&&cell.x%32===0&&(cell.y+origin.y)%32===16&&cell.y+origin.y<208)this.guardianDamage066.push(cell);
+   }
+   this.stateStats066.guardian.destroyedCells=this.guardianDamage066.map(({id,x,y})=>({id,x,y}));
+  }else if(s.stage===3){
+   for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx;if(protect(i))continue;const src=this.sourceAt(s,xx,origin.y+y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config===2&&!this.liveLayerConfigs.get(2)?.ids.has(r.id)&&m[i*4+2]>=3){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
+  }
+  if(s.stage===5){
+   const policy=this.liveLayerConfigs.get(4),hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
+   for(let y=16;y<240;y++)for(let x=0;x<256;x++){const i=y*256+x,o=i*4;if(protect(i))continue;const wx=Math.max(0,Math.min(5375,Math.floor(origin.x+x))),kind=this.snowMaterial066[y*5376+wx],j=y*320+x+32,id=ppu.bgTileContext[j],part=(id>=128&&id<=178||id>=32&&id<=49)&&policy.partKeys.has(hashes[id]+'/'+ppu.bgAttrContext[j]);m[o]=255;m[o+1]=0;m[o+2]=part?3:kind===2?1:0;if(this.environmentData){this.environmentData[o]=kind===2?255:0;this.environmentData[o+1]=kind===2?70:0;}}
+   for(const cell of this.findCells066(ppu,4,[81,82,83]))this.liveOverlays066.push({...cell,image:this.vents066.get('4/'+cell.id)});
+   const anchors=this.findCells066(ppu,4,[28,29,96,99,100]);
+   for(const a of anchors){
+    let x=a.id===28?a.x-32:a.id===29?a.x-64:a.x,y=a.y;
+    if(this.liveTruck066)continue;
+    const angle=this.matches066(ppu,this.record066(4,100),x,y)?Math.PI/4:this.matches066(ppu,this.record066(4,99),x,y)?Math.PI/8:0;
+    const wheels=this.findCells066(ppu,4,[102,103,106,107]).filter(c=>c.x>=x&&c.x<x+96&&c.y>=y+24&&c.y<y+64),destroyed=[];
+    for(let q=0;q<6;q++)if(this.matches066(ppu,this.record066(4,113),x+q%3*32,y+Math.floor(q/3)*32))destroyed.push(q);
+    this.liveTruck066={x,y,w:96,h:64,angle,wheels,destroyed,nativeTemplate:angle===Math.PI/4?100:angle?99:96};clean(x,y,96,64);
+   }
+   this.stateStats066.truck=this.liveTruck066;
+  }
+  if(s.stage===7){
+   for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx,j=y*320+xx+32;if(!protect(i)&&!ppu.ptTile[base+ppu.bgTileContext[j]].pix.some(v=>v)){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
+   const cells=this.findCells066(ppu,6,[108,110,114,115]);for(const c of cells)clean(c.x,c.y,32,32);this.stateStats066.spikeRestorations=cells;
+  }
+  if(s.stage===8){
+   // Retain the native large-head jaw frames elsewhere in stage eight.
+   // Both stage-eight CHR configurations use the same closed/open wall mouths.
+   for(const config of [7,17])for(const cell of this.findCells066(ppu,config,config===7?[73,74]:[73,74,105,106,107,109,110,111])){
+    const source=this.sourceAt(s,origin.x+Math.max(0,cell.x),Math.max(16,cell.y),false),record=source&&this.sourceRecords[source.map.recs[source.index]];if(record?.config!==config)continue;
+    clean(cell.x,cell.y,32,32);this.liveOverlays066.push({...cell,image:this.smallMouths066.get(config+'/'+cell.id)});
+   }
+   const erased=[];for(const config of [7,17])for(const cell of this.findCells066(ppu,config,config===7?[75]:[75,108,112])){const src=this.sourceAt(s,origin.x+Math.max(0,cell.x),Math.max(16,cell.y),false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config===config){clean(cell.x,cell.y,32,32);erased.push(cell);}}
+   this.stateStats066.wallDestroyed=erased;
+   // Native heart frames are four tiles written in top/bottom pairs. They
+   // choose two whole poses rather than four unrelated pieces of the painting.
+   const x=2720-origin.x,y=80,quadrants=[];
+   for(const [q,ids]of [[0,[78,82,86]],[1,[77,81,85]],[2,[80,84,88]],[3,[79,83,87]]]){
+    let state=-1;for(const [n,id]of ids.entries())if(this.matches066(ppu,this.record066(17,id),x+q%2*32,y+(q>>1)*32)){state=n;break;}quadrants.push(state);
+   }
+   if(quadrants.some(n=>n>=0)){
+    clean(x-32,48,96,160);this.heart066={x,y,w:64,h:64,quadrants,pose:quadrants.find(n=>n===0||n===1)??-1};
+   }
+   this.stateStats066.heart=this.heart066;this.stateStats066.wallMouths=this.liveOverlays066.map(({image,...r})=>r);
+  }
+ }
+ clipBackground066(ctx,x,y,w,h){
+  ctx.beginPath();for(let yy=Math.max(0,Math.floor(y));yy<Math.min(240,y+h);yy++){let start=-1;for(let xx=Math.max(0,Math.floor(x));xx<=Math.min(256,x+w);xx++){const on=xx<Math.min(256,x+w)&&this.worldMeta[(yy*256+xx)*4]===255;if(on&&start<0)start=xx;if(!on&&start>=0){ctx.rect(start*4,yy*4,(xx-start)*4,4);start=-1;}}}ctx.clip();
+ }
+ draw(...args){
+  const rendered=super.draw(...args);if(!this.statesReady066||!this.reliefActive||!args[7])return rendered;
+  if(!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066&&!this.guardianDamage066?.length)return rendered;
+  this.frame066??=document.createElement('canvas');const c=this.frame066;if(c.width!==1024){c.width=1024;c.height=960;}const x=c.getContext('2d');x.clearRect(0,0,1024,960);x.drawImage(rendered,0,0);x.imageSmoothingEnabled=true;
+  const ppu=args[1],fade=Math.max(...ppu.imgPalette.map(c=>Math.max(c&255,c>>8&255,c>>16&255)))/255;
+  for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
+  const truck=this.liveTruck066;if(truck){
+   x.save();this.clipBackground066(x,truck.x,truck.y,96,68);x.beginPath();x.rect(truck.x*4,truck.y*4,384,272);for(const q of truck.destroyed)x.rect((truck.x+q%3*32)*4,(truck.y+Math.floor(q/3)*32)*4,128,128);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.truckBody066,truck.x*4,truck.y*4,384,272);
+   for(const c of truck.wheels){const phase=[102,103,106,107].indexOf(c.id),cx=truck.x+(c.x-truck.x<48?41:84),cy=truck.y+52;x.save();x.translate(cx*4,cy*4);x.rotate(phase*Math.PI/8);x.strokeStyle='rgba(205,215,218,.55)';x.lineWidth=2;for(let k=0;k<8;k++){const a=k*Math.PI/4;x.beginPath();x.moveTo(Math.cos(a)*13,Math.sin(a)*13);x.lineTo(Math.cos(a)*23,Math.sin(a)*23);x.stroke();}x.restore();}
+   // Three original turret poses: left, down-left, steeper down-left. No
+   // independent aiming logic and no changes to projectile spawn positions.
+   x.fillStyle='#636f77';x.fillRect((truck.x+29)*4,(truck.y+11.5)*4,45,12);x.fillStyle='#aeb9bd';x.fillRect((truck.x+29)*4,(truck.y+11.5)*4,45,3);
+   x.translate((truck.x+29)*4,(truck.y+13)*4);x.rotate(Math.PI-truck.angle);
+   const metal=x.createLinearGradient(0,-9,0,9);metal.addColorStop(0,'#e3e5df');metal.addColorStop(.20,'#61707b');metal.addColorStop(.45,'#a9b6bb');metal.addColorStop(.63,'#222c34');metal.addColorStop(1,'#788791');x.fillStyle=metal;x.fillRect(0,-8,96,16);x.fillStyle='#232a2c';x.fillRect(90,-9,8,18);x.strokeStyle='#b8c4c7';x.lineWidth=2;x.strokeRect(88,-9,10,18);x.restore();
+  }
+  const heart=this.heart066;if(heart){
+   if(heart.quadrants.some(n=>n===0||n===1)){x.save();this.clipBackground066(x,heart.x-32,48,96,160);x.beginPath();x.rect((heart.x-32)*4,48*4,384,640);for(const cell of this.liveOverlays066||[])x.rect(cell.x*4,cell.y*4,128,128);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.heartArteries066,(heart.x-32)*4,48*4);x.restore();}
+   const sheet=this.heartSheet066,sw=sheet.width/2,sh=sheet.height/2;
+   // Commit each native pulse as one complete pose, including the single
+   // VRAM update frame where only its upper half has arrived. Native erased
+   // quadrants still disappear at their original individual update frames.
+   for(let q=0;q<4;q++){const state=heart.quadrants[q];if(state<0||state===2)continue;const dx=heart.x+q%2*32,dy=heart.y+(q>>1)*32;x.save();this.clipBackground066(x,dx,dy,32,32);x.globalAlpha=fade;x.drawImage(sheet,heart.pose*sw+q%2*sw/2,(q>>1)*sh/2,sw/2,sh/2,dx*4,dy*4,128,128);x.restore();}
+  }
+  for(const cell of this.liveOverlays066||[]){if(!cell.image)continue;x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
+  return c;
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.47.0",
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v047",
+  "preservedFiles": 433,
+  "originalCoreAndROMUnchanged": true,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "gameDiff": "bounded parallel presentation asset reads; identical build-time canvas graph replaces repeated atlas composition; original initialization fallback",
+  "atlasGraphSHA256": "e95f4eb483f50f754997878644c7fea45025d74b9e1d7be25b2909b862da2c0e",
+  "sourceHashes": {
+    "fast-assets-v047.js": "d8601cf0c050220bbd0bdf1fd3e6d3e92db44c37cc38f344333b8fe7aec04536",
+    "loading-v047.js": "e5249b1716eb3c886a10ae4f09345409150faee7b5c3048b893ec13376b7e01f",
+    "game-loading-v047.js": "d0df3b9a70b984555c07a22277f25437ab786c462a4afa4c7acd47771e121d52",
+    "preview-v047.html": "1af53c1f533be493176a8bfb84655fe0f3be9ae1b2eb5a423afb8c1c93d4a612",
+    "index.html": "1af53c1f533be493176a8bfb84655fe0f3be9ae1b2eb5a423afb8c1c93d4a612"
+  }
+}

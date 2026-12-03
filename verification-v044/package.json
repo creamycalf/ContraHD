@@ -1,0 +1,12 @@
+{
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v044",
+  "version": "0.44.0",
+  "source_build": "v043",
+  "changed_files": {
+    "index.html": "cf0ffb99fc16f9e1e28c18690cb7dd07363fdc23b3d64350a8458642aa5920eb",
+    "surface-detail-v044.js": "c7df194929eb3388c107ccce2547fdb3a07627ef4c8854c8230324cb4dd521d6",
+    "game-surfaces-v044.js": "ce33feb3913634fb01efc395168cd68befdc95e2506ae12bdcfeb42a9d954666"
+  },
+  "new_raster_art": true,
+  "android_built": false
+}

@@ -1,0 +1,15 @@
+{
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v038",
+  "version": "0.38.0",
+  "files": {
+    "pc-app/index.html": "f79fc9e5e1ea2726e89bdd4f77bed9df0c9fdfc8cbb894e69463e05d01f95a8d",
+    "pc-app/unified-preview-v038.js": "1d2d30c0fa3962fb47144389bada9c3150cbc38e765dad0ed44362eacdb95557",
+    "pc-app/combat-soft-v038.js": "33017520724f4065998b41d9d3b6237ce5e8f9290e1ecdbc774fa0940182e3f0",
+    "pc-app/game-unified-v038.js": "1b10977c47b51b03a6acacdaac89e48250a121ed2d4e02410c90373dbc0bd490",
+    "art/v038-unified/stage-1-clean.png": "7c390433bc4e84a2963c97f5b4f0f1129e1e199294b4a432077b6ca23279339b",
+    "art/v038-unified/stage-1-master.png": "a23c34def7c8620f8cfb505c3eedf2c0399db701485810f53a99ee9b0bcbe697",
+    "art/v038-unified/stage-1-destroyed.png": "0d45834d9d2fcefb2d27563247c330f9a9b4080962454865569618520eb0ea4f"
+  },
+  "stable_v036_preserved": true,
+  "android_built": false
+}

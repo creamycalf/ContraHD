@@ -1,0 +1,41 @@
+{
+  "started": true,
+  "booting": false,
+  "lives": 98,
+  "stage": 0,
+  "depth": true,
+  "far": true,
+  "settings": {
+    "farOff": true,
+    "farOn": true,
+    "detailOff": true,
+    "detailOn": true,
+    "weatherOff": true,
+    "weatherOn": true,
+    "effectsOff": true,
+    "effectsOn": true,
+    "versionLabel": true,
+    "pauseFreezesClock": true
+  },
+  "passed": true,
+  "fastMetadata": {
+    "mapped": 5,
+    "originalFallback": 0
+  },
+  "prepared": {
+    "ready": false,
+    "fallback": true,
+    "error": "Error: 资源读取失败 404：../art/v047-runtime/atlas-state.json"
+  },
+  "runtimeFallback": {
+    "error": "Error: 资源读取失败 404：../art/v048-runtime/atlas-state.json",
+    "previousLoader": true
+  },
+  "entry": {
+    "stage": 1,
+    "nativeFrames": 621,
+    "ms": 32.59999990463257,
+    "cached": true,
+    "stoppedAtFirstControlFrame": true
+  }
+}

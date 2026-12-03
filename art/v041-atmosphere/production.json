@@ -1,0 +1,42 @@
+{
+  "version": "v041",
+  "tool": "built-in image_gen",
+  "intent": "stage-specific distant scenery, user-authorized first/fifth-stage depth; foreground remains unchanged",
+  "prompts": [
+    {
+      "stage": 1,
+      "prompt": "Use case: stylized-concept. Asset type: a continuous BACKGROUND-ONLY panorama for a modern realistic 2.5D side-scrolling jungle action game. The supplied image is ONLY the existing game's color, night lighting and material style reference; do not reproduce its atlas strips, foreground ledges or layout. Create ONE continuous wide 2:1 landscape, approximately 1536x768: deep tropical valley at blue night, distant craggy blue mountains across the upper middle, receding dense rainforest canopy at the lower half, subtle low mist between the far ridges, restrained warm moonlit leaf rims matching the reference. Use a level side-view horizon, depth through three natural atmospheric distances, detailed but subordinate scenery, no excessive cinematic bloom. No foreground platforms, no close trunks, no ground to stand on, no water at bottom, no buildings, no bosses, no characters, no game UI, no sun or moon disc, no text, no borders, no tiles or separated panels. Entire image is remote scenery, with sky in upper third and distant canopy near the lower edge. The left and right edges should join naturally for horizontal repetition, with similar skyline height and color at both edges; do not put a landmark at either edge. Natural forms and restrained contrast, palette dark teal, desaturated midnight blue and forest green, compatible with the supplied map so it feels like the same place rather than a different painting pasted behind it."
+    },
+    {
+      "stage": 5,
+      "prompt": "Use case: stylized-concept. Asset type: BACKGROUND-ONLY panorama for the SNOW FIELD stage of a modern realistic 2.5D side-scrolling action game. Input image is only the existing game's icy blue night palette and painted material style reference; do not reproduce its six atlas rows, ledges, ice cliffs or strips. Make ONE continuous 2:1 wide image, approximately 1536x768, a remote snowbound alpine valley at night: dark navy starry sky in upper 35%, two distant chains of serrated icy blue mountains with subtle moonlit ridgelines across the middle, a low faraway line of snow-dusted conifer forest at lower edge, thin mist low between far ridges. Strong believable atmospheric depth, mountains and forest subordinate to the game's bright foreground snow. Refined realistic painted game environment with cool steel blue shadows and restrained pale blue rim light. No aurora, no giant moon, no sun, no foreground ground or platforms, no close trees, no ice walls, no buildings, no machinery, no characters, no interface, no text, no separated panels or tiles. All forms are far away and the lower edge is dark distant pines, not a nearby slope or standable ledge. Left and right edges have a similar skyline height and values and join naturally for horizontal repetition. Match the supplied map's night palette so this can be seamlessly revealed through its existing empty sky without looking like a differently styled pasted illustration."
+    }
+  ],
+  "userArtAccepted": false,
+  "originals": [
+    {
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-84ccde75-5535-42e1-b809-308b735d8996.png",
+      "saved": "art\\v041-atmosphere\\stage-1-distant.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "afb72ba1544a9ee9064369bd291cc6c4390fcc75b86660265b82317366e3a392",
+      "visuallyReviewed": true
+    },
+    {
+      "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-894af280-14af-4fce-a08b-c468e9e1d833.png",
+      "saved": "art\\v041-atmosphere\\stage-5-distant.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "2b3cffd697dbcffa08f57c83510c8e14a38a6a67d476809b5a7a8cfda7c4c8d6",
+      "visuallyReviewed": true
+    }
+  ],
+  "referenceImages": {
+    "1": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v038-unified\\stage-1-clean.png",
+    "5": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v033-campaign\\stage-5-clean.png"
+  }
+}

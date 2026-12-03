@@ -1,0 +1,22 @@
+{
+  "mode": "built-in image_gen",
+  "asset": "whole-level-master-draft.png",
+  "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c60f7296-38ad-4ee3-a9ef-02005a90de5a.png",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "sha256": "c5eb15d75c7d4bbed7b904dd06fa9b4198de3f8b66a894e15bf063ce76ecd04b",
+  "byte_identical": true,
+  "status": "complete-level-art-draft-not-runtime-approved",
+  "native_map": "reference/stage1-jp-complete-native.png",
+  "requested_dimensions": [
+    2816,
+    2816
+  ],
+  "delivered_dimensions": [
+    1254,
+    1254
+  ],
+  "geometry_acceptance": false
+}

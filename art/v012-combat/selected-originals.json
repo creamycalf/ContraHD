@@ -1,0 +1,16 @@
+[
+  {
+    "file": "combat-0.png",
+    "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-5c5d57c9-b8da-4359-a7bf-5beea7d84f64.png",
+    "draft_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-9e8a8e66-4508-42be-b3d5-e7dc4256f83d.png",
+    "prompt": "combat-0-prompt.txt",
+    "cleanup_prompt": "combat-0-cleanup-prompt.txt"
+  },
+  {
+    "file": "combat-1.png",
+    "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-868898e8-b51c-476a-909b-0498933c2568.png",
+    "draft_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c6671d76-fcee-48b8-802b-e10d0ca99458.png",
+    "prompt": "combat-1-prompt.txt",
+    "cleanup_prompt": "combat-1-cleanup-prompt.txt"
+  }
+]

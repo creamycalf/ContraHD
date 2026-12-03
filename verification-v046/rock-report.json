@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "nativeInputsOnly": true,
+  "cases": [
+    {
+      "route": "verification-v046/rock-isolated-contact-route.json",
+      "hpChanges": [],
+      "death": true
+    },
+    {
+      "route": "verification-v034/source/rock-hit-route.json",
+      "hpChanges": [
+        {
+          "f": 137,
+          "from": 5,
+          "to": 4
+        },
+        {
+          "f": 142,
+          "from": 4,
+          "to": 3
+        },
+        {
+          "f": 144,
+          "from": 3,
+          "to": 2
+        }
+      ],
+      "death": false
+    }
+  ],
+  "mismatches": 0,
+  "paintMutations": 0,
+  "glErrors": 0
+}

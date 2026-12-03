@@ -1,0 +1,29 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+7508EF28938C079BDC9AE35F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/AppDelegate.swift; sourceTree = "<group>"; };
+A39EF5AF6A1BEA9942DDDFF2 = { isa = PBXBuildFile; fileRef = 7508EF28938C079BDC9AE35F; };
+4A773E63CD4BFAB804764554 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/SceneDelegate.swift; sourceTree = "<group>"; };
+22D7AA50572DE0D2CB02A914 = { isa = PBXBuildFile; fileRef = 4A773E63CD4BFAB804764554; };
+178867000DA71A0107449D89 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/GameViewController.swift; sourceTree = "<group>"; };
+0A8F5F2CB04B1F7714F7B404 = { isa = PBXBuildFile; fileRef = 178867000DA71A0107449D89; };
+1EEA2C90E30273F53CECB4C7 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/LocalAssetsHandler.swift; sourceTree = "<group>"; };
+409DBCCC6F8FC35B74213E43 = { isa = PBXBuildFile; fileRef = 1EEA2C90E30273F53CECB4C7; };
+C50267B906A652F2142CFAB0 = { isa = PBXFileReference; lastKnownFileType = folder; path = Resources/www; sourceTree = "<group>"; };
+BF6D4980FC3F11C5767341EA = { isa = PBXBuildFile; fileRef = C50267B906A652F2142CFAB0; };
+28AAD1477D5182D66D4B03B3 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
+993A6F0DC816349E9715E5C7 = { isa = PBXBuildFile; fileRef = 28AAD1477D5182D66D4B03B3; };
+6D795F13C8C22E022040EE00 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = ContraHD.app; sourceTree = BUILT_PRODUCTS_DIR; };
+FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (6D795F13C8C22E022040EE00,); name = Products; sourceTree = "<group>"; };
+64292B1C2B2E13EAD8788FC8 = { isa = PBXGroup; children = (7508EF28938C079BDC9AE35F,4A773E63CD4BFAB804764554,178867000DA71A0107449D89,1EEA2C90E30273F53CECB4C7,C50267B906A652F2142CFAB0,28AAD1477D5182D66D4B03B3,FBDC4F23F93125BBEEAE800C,); sourceTree = "<group>"; };
+BCE16DD0260827ECF338C787 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A39EF5AF6A1BEA9942DDDFF2,22D7AA50572DE0D2CB02A914,0A8F5F2CB04B1F7714F7B404,409DBCCC6F8FC35B74213E43,); runOnlyForDeploymentPostprocessing = 0; };
+0189424A5A60FED329FA868E = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (BF6D4980FC3F11C5767341EA,993A6F0DC816349E9715E5C7,); runOnlyForDeploymentPostprocessing = 0; };
+7561BFB015D8F536760CB671 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+9A3C1EE301EC9F46B8FCBBBB = { isa = XCBuildConfiguration; name = Debug; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 15.0; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; };
+A8288EAD101D3680C2AC7BC8 = { isa = XCBuildConfiguration; name = Debug; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 77; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Source/Info.plist; MARKETING_VERSION = 0.77; PRODUCT_BUNDLE_IDENTIFIER = local.contrahd.ios; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_OPTIMIZATION_LEVEL = -Onone; SWIFT_EMIT_LOC_STRINGS = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; }; };
+5D4AE94DA0B27833AE568E9C = { isa = XCBuildConfiguration; name = Release; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 15.0; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; };
+8EB64F55E62F34DE5618DACF = { isa = XCBuildConfiguration; name = Release; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 77; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Source/Info.plist; MARKETING_VERSION = 0.77; PRODUCT_BUNDLE_IDENTIFIER = local.contrahd.ios; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_OPTIMIZATION_LEVEL = -O; SWIFT_EMIT_LOC_STRINGS = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; }; };
+0112DAE3F84CB4DF5179BE01 = { isa = XCConfigurationList; buildConfigurations = (9A3C1EE301EC9F46B8FCBBBB,5D4AE94DA0B27833AE568E9C,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+92ECD82D0CEE2963AAC52780 = { isa = XCConfigurationList; buildConfigurations = (A8288EAD101D3680C2AC7BC8,8EB64F55E62F34DE5618DACF,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+0E8A3AD980EC179856012B7E = { isa = PBXNativeTarget; buildConfigurationList = 92ECD82D0CEE2963AAC52780; buildPhases = (BCE16DD0260827ECF338C787,7561BFB015D8F536760CB671,0189424A5A60FED329FA868E,); buildRules = (); dependencies = (); name = ContraHD; productName = ContraHD; productReference = 6D795F13C8C22E022040EE00; productType = "com.apple.product-type.application"; };
+98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = { LastUpgradeCheck = 1600; }; buildConfigurationList = 0112DAE3F84CB4DF5179BE01; compatibilityVersion = "Xcode 14.0"; developmentRegion = zh_CN; hasScannedForEncodings = 0; knownRegions = (zh_CN,en,Base,); mainGroup = 64292B1C2B2E13EAD8788FC8; productRefGroup = FBDC4F23F93125BBEEAE800C; projectDirPath = ""; projectRoot = ""; targets = (0E8A3AD980EC179856012B7E,); };
+}; rootObject = 98F54143AB4E86B28C3AFEE0; }

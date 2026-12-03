@@ -1,0 +1,80 @@
+{
+  "version": "0.21.0",
+  "purpose": "user-authorized 99 total lives playtest",
+  "stages": [
+    {
+      "stage": 1,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    },
+    {
+      "stage": 2,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    },
+    {
+      "stage": 3,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    },
+    {
+      "stage": 4,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    },
+    {
+      "stage": 5,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    },
+    {
+      "stage": 6,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    },
+    {
+      "stage": 7,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    },
+    {
+      "stage": 8,
+      "total": 99,
+      "reserve": 98,
+      "gameOver": 0,
+      "routine": 4,
+      "hud": "99"
+    }
+  ],
+  "renderReadOnly": true,
+  "nativeDeath": {
+    "frames": 249,
+    "reserve": 97,
+    "total": 98
+  },
+  "saveLoadPreserves98": true,
+  "legacyFormatPreservesLives": true,
+  "newCampaignResets99": true,
+  "passed": true
+}

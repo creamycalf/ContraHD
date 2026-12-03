@@ -1,0 +1,449 @@
+{
+  "recordedSampleTuning": [
+    {
+      "file": "a2_f_rr1.wav",
+      "midi": 45,
+      "cents": 11.76169494217627
+    },
+    {
+      "file": "a3_f_rr1.wav",
+      "midi": 57,
+      "cents": 6.51793055278071
+    },
+    {
+      "file": "a4_f_rr1.wav",
+      "midi": 69,
+      "cents": 0.7249053551150977
+    },
+    {
+      "file": "a5_f_rr1.wav",
+      "midi": 81,
+      "cents": 1.5461422544672074
+    },
+    {
+      "file": "c3_f_rr1.wav",
+      "midi": 48,
+      "cents": 12.109632092196556
+    },
+    {
+      "file": "c4_f_rr1.wav",
+      "midi": 60,
+      "cents": 1.4355224521096475
+    },
+    {
+      "file": "c5_f_rr1.wav",
+      "midi": 72,
+      "cents": -1.089411450583714
+    },
+    {
+      "file": "c6_f_rr1.wav",
+      "midi": 84,
+      "cents": 2.7768049038175424
+    },
+    {
+      "file": "d6_f_rr1.wav",
+      "midi": 86,
+      "cents": -4.967405371334024
+    },
+    {
+      "file": "db2_f_rr1.wav",
+      "midi": 37,
+      "cents": 15.137977717058257
+    },
+    {
+      "file": "e2_f_rr1.wav",
+      "midi": 40,
+      "cents": 17.895561959774316
+    },
+    {
+      "file": "eb3_f_rr1.wav",
+      "midi": 51,
+      "cents": 7.901480079782801
+    },
+    {
+      "file": "eb4_f_rr1.wav",
+      "midi": 63,
+      "cents": 5.1610092734222
+    },
+    {
+      "file": "eb5_f_rr1.wav",
+      "midi": 75,
+      "cents": -7.545897352185542
+    },
+    {
+      "file": "gb2_f_rr1.wav",
+      "midi": 42,
+      "cents": 11.432088332362149
+    },
+    {
+      "file": "gb3_f_rr1.wav",
+      "midi": 54,
+      "cents": 6.823566307814076
+    },
+    {
+      "file": "gb4_f_rr1.wav",
+      "midi": 66,
+      "cents": 1.207539125761033
+    },
+    {
+      "file": "gb5_f_rr1.wav",
+      "midi": 78,
+      "cents": 1.4476751004732078
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "nativeVoiceRMS": [
+        2.916653943992608,
+        3.768126673289288,
+        11.370915087347372
+      ],
+      "nativeSquare2RelativeDB": 2.224811803678616,
+      "v055Square2RelativeDB": -10.590083659244112,
+      "potentialGuessedRootClashFrames": 242,
+      "soundingFrames": 4563,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            47.96200897531468,
+            66.90094258455643,
+            71.90151150959116,
+            85.68087159841915
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            56.98156355175634,
+            68.94758446235839,
+            76.90882316728928,
+            85.8602756960108
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            40.989659145239784,
+            50.97758854870858,
+            57.92515366990514,
+            73.8602756960108
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "nativeVoiceRMS": [
+        2.838469758356726,
+        3.7606218133128233,
+        9.378556236072306
+      ],
+      "nativeSquare2RelativeDB": 2.443507785983324,
+      "v055Square2RelativeDB": -10.659167323373824,
+      "potentialGuessedRootClashFrames": 690,
+      "soundingFrames": 3676,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            52.98965914523979,
+            65.96173790298927,
+            72.98128791164315,
+            81.85346685736955
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            57.96110869942418,
+            71.98222186785092,
+            77.90469554334166,
+            88.80162567004919
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            45.96110869942418,
+            47.98222186785092,
+            57.92515366990514,
+            59.98222186785092
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "nativeVoiceRMS": [
+        3.783652248921773,
+        4.505484599988132,
+        10.749781827117646
+      ],
+      "nativeSquare2RelativeDB": 1.516605910419993,
+      "v055Square2RelativeDB": -10.572053717090423,
+      "potentialGuessedRootClashFrames": 108,
+      "soundingFrames": 4050,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            41.990329718721206,
+            63.967134471012265,
+            71.98222186785092,
+            75.96713447101226
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            54.961369663324014,
+            75.96713447101226,
+            82.88514553468778,
+            83.98222186785091
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            40.989659145239784,
+            47.98222186785092,
+            56.94758446235839,
+            56.94758446235839
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "nativeVoiceRMS": [
+        2.838469758356726,
+        3.7606218133128233,
+        9.378556236072306
+      ],
+      "nativeSquare2RelativeDB": 2.443507785983324,
+      "v055Square2RelativeDB": -10.659167323373824,
+      "potentialGuessedRootClashFrames": 690,
+      "soundingFrames": 3676,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            52.98965914523979,
+            65.96173790298927,
+            72.98128791164315,
+            81.85346685736955
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            57.96110869942418,
+            71.98222186785092,
+            77.90469554334166,
+            88.80162567004919
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            45.96110869942418,
+            47.98222186785092,
+            57.92515366990514,
+            59.98222186785092
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "nativeVoiceRMS": [
+        3.360825808558581,
+        3.486032837232501,
+        9.12385903525203
+      ],
+      "nativeSquare2RelativeDB": 0.3177094021532089,
+      "v055Square2RelativeDB": -10.623940468675226,
+      "potentialGuessedRootClashFrames": 213,
+      "soundingFrames": 2532,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            51.94169384851983,
+            68.94758446235839,
+            80.87982570466468,
+            85.8602756960108
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            39.97986881545599,
+            71.98222186785092,
+            83.98222186785091,
+            85.8602756960108
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            49.9506797682357,
+            51.96713447101226,
+            59.98222186785092,
+            60.98128791164315
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "nativeVoiceRMS": [
+        3.7324032300932255,
+        4.070007917353158,
+        10.13324289189502
+      ],
+      "nativeSquare2RelativeDB": 0.7521339490509658,
+      "v055Square2RelativeDB": -10.579594436808152,
+      "potentialGuessedRootClashFrames": 300,
+      "soundingFrames": 2204,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            47.96200897531468,
+            60.938488531400836,
+            71.90151150959116,
+            88.58920164924768
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            47.98222186785092,
+            66.961369663324,
+            74.97758854870858,
+            88.80162567004919
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            42.961369663324014,
+            52.962671859197044,
+            52.962671859197044,
+            53.96173790298927
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "nativeVoiceRMS": [
+        2.916653943992608,
+        3.768126673289288,
+        11.370915087347372
+      ],
+      "nativeSquare2RelativeDB": 2.224811803678616,
+      "v055Square2RelativeDB": -10.590083659244112,
+      "potentialGuessedRootClashFrames": 242,
+      "soundingFrames": 4563,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            47.96200897531468,
+            66.90094258455643,
+            71.90151150959116,
+            85.68087159841915
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            56.98156355175634,
+            68.94758446235839,
+            76.90882316728928,
+            85.8602756960108
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            40.989659145239784,
+            50.97758854870858,
+            57.92515366990514,
+            73.8602756960108
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "nativeVoiceRMS": [
+        3.9932122597376494,
+        4.904463078523611,
+        10.885393284520587
+      ],
+      "nativeSquare2RelativeDB": 1.7853814732717712,
+      "v055Square2RelativeDB": -10.619841807209147,
+      "potentialGuessedRootClashFrames": 455,
+      "soundingFrames": 3583,
+      "pitchRanges": [
+        {
+          "channel": 0,
+          "quantiles": [
+            43.95803854005471,
+            72.98128791164315,
+            80.87982570466468,
+            84.98128791164315
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 1,
+          "quantiles": [
+            35.99233717079172,
+            77.90469554334166,
+            85.8602756960108,
+            91.83027160966061
+          ],
+          "aboveMidi100Frames": 0
+        },
+        {
+          "channel": 2,
+          "quantiles": [
+            47.98222186785092,
+            54.961369663324014,
+            60.98128791164315,
+            62.97758854870859
+          ],
+          "aboveMidi100Frames": 0
+        }
+      ]
+    }
+  ],
+  "previousGateTestsDoNotVerifyPitchOrHarmony": true
+}

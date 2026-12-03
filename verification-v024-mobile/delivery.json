@@ -1,0 +1,39 @@
+{
+  "apk": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-Android-v024-99Lives.apk",
+  "bytes": 187392732,
+  "sha256": "047a1487854c582cf519ecd091751b20e0120372478c650e100a05d61864a065",
+  "checks": {
+    "browser_touch_checks": true,
+    "browser_case_count": 30,
+    "apk_package": true,
+    "apk_version": true,
+    "android_min_api_26": true,
+    "unicode_app_name": true,
+    "only_internet_permission": true,
+    "universal_no_native_abi": true,
+    "dex_present": true,
+    "all_assets_exact": true,
+    "asset_count": 231,
+    "rom_sha1": true,
+    "no_signing_key_packaged": true,
+    "no_duplicate_entries": true,
+    "zip_crc": true,
+    "decode_hang_compatibility": true,
+    "asset_timeout_reported_by_start": true,
+    "old_apk_preserved": true,
+    "pc_v021_preserved": true,
+    "android_lint_zero_errors": true,
+    "same_upgrade_certificate": true,
+    "signature_v2_verified": true
+  },
+  "physical_android_device_tested": false,
+  "honor_win_issue_confirmed_fixed": false,
+  "cause_on_user_device_confirmed": false,
+  "full_campaign_clear_claimed": false,
+  "lint_warnings": [
+    "targetSdk 35",
+    "landscape orientation guidance",
+    "JavaScript required for local game",
+    "Android 12 backup extraction rules guidance"
+  ]
+}

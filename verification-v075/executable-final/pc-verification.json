@@ -1,0 +1,79 @@
+{
+  "version": "0.73.0-test99",
+  "passed": true,
+  "checks": {
+    "boot": true,
+    "noCompatibilityEntry": true,
+    "allStagesOpenOnFreshProfile": true,
+    "stageSelectionWorks": true,
+    "unlockDoesNotFakeClears": true,
+    "eightStages99": true,
+    "nativeDeathConsumesOne": true,
+    "continuePreservesRemaining": true,
+    "normalBonusRetained": true,
+    "normalRetry99": true,
+    "challengeStill3": true,
+    "challengeBonusSuppressed": true,
+    "challengeRetryStage1": true
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 232445
+    },
+    {
+      "stage": 2,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 82871
+    },
+    {
+      "stage": 3,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 270272
+    },
+    {
+      "stage": 4,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 79826
+    },
+    {
+      "stage": 5,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 130391
+    },
+    {
+      "stage": 6,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 218544
+    },
+    {
+      "stage": 7,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 147197
+    },
+    {
+      "stage": 8,
+      "reserves": 98,
+      "remaining": 99,
+      "readOnly": true,
+      "colors": 148319
+    }
+  ],
+  "fixture": true,
+  "fullCampaignClear": false
+}

@@ -1,0 +1,38 @@
+{
+  "started": true,
+  "booting": false,
+  "lives": 98,
+  "stage": 0,
+  "depth": true,
+  "far": true,
+  "settings": {
+    "farOff": true,
+    "farOn": true,
+    "detailOff": true,
+    "detailOn": true,
+    "weatherOff": true,
+    "weatherOn": true,
+    "effectsOff": true,
+    "effectsOn": true,
+    "versionLabel": true,
+    "pauseFreezesClock": true
+  },
+  "passed": true,
+  "fastMetadata": {
+    "mapped": 2,
+    "originalFallback": 0
+  },
+  "prepared": {
+    "format": "lossless-webp",
+    "ready": true,
+    "ms": 2665.4000000953674,
+    "canvases": 32
+  },
+  "entry": {
+    "stage": 1,
+    "nativeFrames": 621,
+    "ms": 33.60000014305115,
+    "cached": true,
+    "stoppedAtFirstControlFrame": true
+  }
+}

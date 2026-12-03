@@ -1,0 +1,11 @@
+{
+  "platform": "Chromium mobile viewport / real CDP touch events; not an Android device",
+  "cases": [
+    {
+      "name": "stalled asset reports file and timeout beside Start",
+      "passed": true,
+      "text": "启动失败：资源读取超时：../art/v010-complete/reference/block-pages.json。请点“重新加载”；若仍失败，请把这行提示发给我。"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "version": "0.50.0",
+  "preservedAppFiles": 553,
+  "coreROMPreloadMainUnchanged": true,
+  "gameOnlyVersionChanged": true,
+  "flowOnlyMenuLabelChanged": true,
+  "musicOnlyAssetRootChanged": true,
+  "sourceHashes": {
+    "preview-v050.html": "12e4d2126fe56220cc16d5969384a97f885e4a060d22e04ff00aefa1abf9ac32",
+    "game-modern-v050.js": "328c30055ac8dc45dafa6eefefbb79b08ab1a67d3f1f38c9a85aad9ffcc836bc",
+    "flow-v050.js": "dc9d5c0c495f701b179ae1dc6765e4896e595f804917bdf027c2b27c69088a3e",
+    "music-v050.js": "f6bd6fd1dde34f63f5a8b2ba9c74ad319da112916bebd9bbf2a4b841cde9dca1",
+    "index.html": "12e4d2126fe56220cc16d5969384a97f885e4a060d22e04ff00aefa1abf9ac32"
+  },
+  "music": {
+    "stage-1-guitar-rock.ogg": "1ccc2b5757877f2a5de95745492363e2da9273c11bd0341bbad43a18a792adf7",
+    "stage-2-guitar-rock.ogg": "1101f62dfd514ba991719dd1d5e63c8b0e8d71fd5e249c92feab7f4979959bf5",
+    "stage-3-guitar-rock.ogg": "adabd94cc7186ec39e763a410b84f29ab6ca0dee0f1fdd531c985c663efc3ef7",
+    "stage-4-guitar-rock.ogg": "ecb1c51a22633965c0cfc57c04732beff00d1462bb7f9d9e8cc545156be22fd2",
+    "stage-5-guitar-rock.ogg": "cf19f0ffbfa40486b9dd0a8eee9dd87794657bbebc98922f05c91830c24eb384",
+    "stage-6-guitar-rock.ogg": "cab8958a5318bb18b99b6aa9b37a7636f305b79ef36c3b448b30d12bef327364",
+    "stage-7-guitar-rock.ogg": "24eeb1d66be63aad0f01cdb441811c10389b1a861a1a506770af5665f2c2fc1a",
+    "stage-8-guitar-rock.ogg": "6f2469578ce696dcddf0f49b074f396f881f9279871c1f9bd65a25180c74a6d4"
+  },
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false
+}

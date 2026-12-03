@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "source": "art/v011-campaign/reference/background-pages.json",
+      "target": "art/v046-runtime/00-background-pages.json",
+      "before": 25942992,
+      "after": 3582714,
+      "sourceSHA256": "8e4798099be6efc9b9c1673ced095a354d2352ae9ea1cdb664dc25ba75806569",
+      "targetSHA256": "3fe23de6be1ccff0a374440127acf51ac5ff84e2a220da870ad5ba2bd2fa9600",
+      "parsedValuesIdentical": true
+    },
+    {
+      "source": "art/v011-campaign/reference/animated-tile-pages.json",
+      "target": "art/v046-runtime/01-animated-tile-pages.json",
+      "before": 319860,
+      "after": 251017,
+      "sourceSHA256": "c094cf643ae7725c1c17af4947dce036cc7146ad4739715579ebd115e73c8377",
+      "targetSHA256": "3f1e97c203d78e3d0eb6fbc760c2ac33da4b12c68447fad8ec9094618925f737",
+      "parsedValuesIdentical": true
+    },
+    {
+      "source": "art/v011-campaign/reference/background-records.json",
+      "target": "art/v046-runtime/02-background-records.json",
+      "before": 23429529,
+      "after": 4302685,
+      "sourceSHA256": "f02befb06fda35efd976f8d2b5d9cdc2f7c9c69a92dfb726e81f7ca30698b1f4",
+      "targetSHA256": "f19c2d3b1f12a0a9895c85564fc1e575b4ed6b52a7b57fbdbebd83ff2cc274a7",
+      "parsedValuesIdentical": true
+    },
+    {
+      "source": "art/v011-campaign/reference/animated-tile-records.json",
+      "target": "art/v046-runtime/03-animated-tile-records.json",
+      "before": 319629,
+      "after": 250710,
+      "sourceSHA256": "34ff1547d067628af7c7555d29ebd33f5618da4ec5c52675ec777cbef36fc500",
+      "targetSHA256": "26c2a99edf4a0a00950097382cf03cf8dcd606a068d489555d4590993ad27155",
+      "parsedValuesIdentical": true
+    },
+    {
+      "source": "art/v018-worlds/reference/base-patches.json",
+      "target": "art/v046-runtime/04-base-patches.json",
+      "before": 234144,
+      "after": 169057,
+      "sourceSHA256": "15b0f81c37253717590a8036b4510aa596816639dcb140e9e27bcbb08017210d",
+      "targetSHA256": "2edeaa02aae52ca6bc7fedcdfe76de8977d3d64c1e8a82173dbe41c9ba7ad94f",
+      "parsedValuesIdentical": true
+    },
+    {
+      "source": "art/v011-campaign/reference/animated-tile-records.json",
+      "target": "art/v046-runtime/05-animated-tile-records.json",
+      "before": 319629,
+      "after": 250710,
+      "sourceSHA256": "34ff1547d067628af7c7555d29ebd33f5618da4ec5c52675ec777cbef36fc500",
+      "targetSHA256": "26c2a99edf4a0a00950097382cf03cf8dcd606a068d489555d4590993ad27155",
+      "parsedValuesIdentical": true
+    }
+  ],
+  "before": 50565783,
+  "after": 8806893
+}

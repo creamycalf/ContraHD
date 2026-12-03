@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "native_layout_blocks": 728,
+  "native_layout_exact": true,
+  "art_original_byte_identical": true,
+  "preview_size": [
+    4347,
+    314
+  ],
+  "runtime_unchanged": true,
+  "old_v016_zip_unchanged": true,
+  "handoffs_with_principle": 26,
+  "runtime_map_accepted": false
+}

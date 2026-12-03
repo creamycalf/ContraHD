@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "preservedGameFiles": 697,
+  "ROMArtMusicAndSaveModulesUnchanged": true,
+  "sourceHashes": {
+    "preview-v060.html": "9fe081ae9f4cc9159b94b59331a20721f749b31b963c282f8a9fb64c7ca0130c",
+    "game-modern-v060.js": "e6850088d3141a2e542813d8d2400f2c1bf7cd0fcfc222b6a5b8cd0f35d869d9",
+    "campaign-v060.js": "b5632081beb8d926dffd2d5077c27178ede6333149355e3c36c17a117576796c",
+    "music-v060.js": "09120428f52d6b8fa261d0e359e0bd519f28569d5293ae2c766d271306026a9c",
+    "boot-v060.js": "6cab7ceb9a632b09e2c24ad9ece0940b1f4c9cbb3bf646f3f98a602a9d0c1c42"
+  }
+}

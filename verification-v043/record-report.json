@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "kind": "32s same-state native-input excerpts, eight stages, no voiceover",
+  "nativeFrames": 5904,
+  "pairedCheckpoints": 99,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "videoFrames": 960,
+  "stages": [
+    {
+      "stage": 1,
+      "offset": 0,
+      "frames": 240,
+      "seed": "tools/stage-1.json",
+      "route": "verification-v013/source/final-replay.json"
+    },
+    {
+      "stage": 2,
+      "offset": 0,
+      "frames": 240,
+      "seed": "video/day02/source/stage2-practice-entry.json",
+      "route": "video/day02/source/replay.json"
+    },
+    {
+      "stage": 3,
+      "offset": 1800,
+      "frames": 240,
+      "seed": "verification-v034/source/entry-99.json",
+      "route": "verification-v034/source/route.json"
+    },
+    {
+      "stage": 4,
+      "offset": 0,
+      "frames": 240,
+      "seed": "verification-v035/source/entry-4-99.json",
+      "route": "verification-v035/source/stage-4-route.json"
+    },
+    {
+      "stage": 5,
+      "offset": 0,
+      "frames": 240,
+      "seed": "verification-v035/source/entry-5-99.json",
+      "route": "verification-v035/source/stage-5-route.json"
+    },
+    {
+      "stage": 6,
+      "offset": 1464,
+      "frames": 240,
+      "seed": "verification-v035/source/entry-6-99.json",
+      "route": "verification-v035/source/stage-6-route.json"
+    },
+    {
+      "stage": 7,
+      "offset": 0,
+      "frames": 240,
+      "seed": "verification-v035/source/entry-7-99.json",
+      "route": "verification-v035/source/stage-7-route.json"
+    },
+    {
+      "stage": 8,
+      "offset": 720,
+      "frames": 240,
+      "seed": "verification-v035/source/entry-8-99.json",
+      "route": "verification-v035/source/stage-8-route.json"
+    }
+  ],
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false
+}

@@ -1,0 +1,259 @@
+{
+  "passed": true,
+  "version": "v039",
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v039",
+  "artFilesUnchanged": 241,
+  "newGameArt": false,
+  "nativeCoreUnchanged": true,
+  "baseline": {
+    "inputFrames": 54855,
+    "pairedCheckpoints": 549,
+    "stages": [
+      {
+        "name": "stage-1",
+        "frames": 6035,
+        "blastCodes": [
+          56,
+          58,
+          57,
+          55,
+          53,
+          54
+        ],
+        "blastSamples": 9,
+        "mechanismStates": [],
+        "finalStage": 2
+      },
+      {
+        "name": "stage-2",
+        "frames": 6820,
+        "blastCodes": [
+          53,
+          54,
+          55,
+          157,
+          158,
+          159,
+          56,
+          57,
+          58
+        ],
+        "blastSamples": 9,
+        "mechanismStates": [],
+        "finalStage": 3
+      },
+      {
+        "name": "stage-3",
+        "frames": 6000,
+        "blastCodes": [
+          56,
+          57,
+          58,
+          55,
+          54,
+          53
+        ],
+        "blastSamples": 7,
+        "mechanismStates": [],
+        "finalStage": 3
+      },
+      {
+        "name": "stage-4",
+        "frames": 6000,
+        "blastCodes": [
+          54,
+          55,
+          53,
+          158,
+          159,
+          157,
+          56,
+          57,
+          58
+        ],
+        "blastSamples": 9,
+        "mechanismStates": [],
+        "finalStage": 4
+      },
+      {
+        "name": "stage-5",
+        "frames": 6000,
+        "blastCodes": [
+          56,
+          57,
+          58,
+          55,
+          53,
+          54
+        ],
+        "blastSamples": 7,
+        "mechanismStates": [],
+        "finalStage": 5
+      },
+      {
+        "name": "stage-6",
+        "frames": 6000,
+        "blastCodes": [
+          57,
+          58
+        ],
+        "blastSamples": 2,
+        "mechanismStates": [],
+        "finalStage": 6
+      },
+      {
+        "name": "stage-7",
+        "frames": 12000,
+        "blastCodes": [
+          55,
+          53,
+          54
+        ],
+        "blastSamples": 3,
+        "mechanismStates": [
+          "16/2",
+          "16/3",
+          "16/4",
+          "17/2",
+          "17/3",
+          "17/4",
+          "17/5",
+          "18/2",
+          "18/4",
+          "16/1"
+        ],
+        "finalStage": 7
+      },
+      {
+        "name": "stage-8",
+        "frames": 6000,
+        "blastCodes": [
+          56,
+          57,
+          58
+        ],
+        "blastSamples": 4,
+        "mechanismStates": [],
+        "finalStage": 8
+      }
+    ]
+  },
+  "candidate": {
+    "inputFrames": 15705,
+    "pairedCheckpoints": 227,
+    "nativeMismatch": 0,
+    "paintMutations": 0,
+    "glErrors": 0,
+    "effectShapes": [
+      {
+        "f": 4890,
+        "code": 56,
+        "bounds": [
+          160,
+          28,
+          24,
+          24
+        ],
+        "old": {
+          "alpha": 1380539,
+          "visible": 6185,
+          "leaks": 0
+        },
+        "soft": {
+          "alpha": 1380539,
+          "visible": 6185,
+          "leaks": 0
+        }
+      },
+      {
+        "f": 4902,
+        "code": 57,
+        "bounds": [
+          158,
+          26,
+          28,
+          28
+        ],
+        "old": {
+          "alpha": 783873,
+          "visible": 4424,
+          "leaks": 0
+        },
+        "soft": {
+          "alpha": 1149381,
+          "visible": 5292,
+          "leaks": 0
+        }
+      },
+      {
+        "f": 4908,
+        "code": 58,
+        "bounds": [
+          156,
+          24,
+          32,
+          32
+        ],
+        "old": {
+          "alpha": 16731,
+          "visible": 0,
+          "leaks": 0
+        },
+        "soft": {
+          "alpha": 72934,
+          "visible": 651,
+          "leaks": 0
+        }
+      },
+      {
+        "f": 4914,
+        "code": 58,
+        "bounds": [
+          156,
+          24,
+          32,
+          32
+        ],
+        "old": {
+          "alpha": 16731,
+          "visible": 0,
+          "leaks": 0
+        },
+        "soft": {
+          "alpha": 72934,
+          "visible": 651,
+          "leaks": 0
+        }
+      },
+      {
+        "f": 4980,
+        "code": 53,
+        "bounds": [
+          194,
+          178,
+          30,
+          30
+        ],
+        "old": {
+          "alpha": 2086386,
+          "visible": 9189,
+          "leaks": 0
+        },
+        "soft": {
+          "alpha": 2086386,
+          "visible": 9189,
+          "leaks": 0
+        }
+      }
+    ]
+  },
+  "uiStartPassed": true,
+  "packageUIStartPassed": true,
+  "userArtAccepted": false,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "androidBuilt": false,
+  "visuallyReviewed": true,
+  "visualReviewScope": "Viewed actual same-frame fire/ring alpha composites, full Boss frame comparisons and eight-stage recorded-frame contact. Other late-stage states remain outside this inspection.",
+  "defaultLauncherUpdated": true
+}

@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "version": "v042",
+  "nativeFrames": 16180,
+  "directionPreparationFrames": 1801,
+  "pairedCheckpoints": 194,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "oldArtFilesUnchanged": 246,
+  "sourceUVDisplacement": 0,
+  "waterDirectionBestNativeShiftY": 5,
+  "packageUIStartPassed": true,
+  "missingFarFallbackPassed": true,
+  "video": {
+    "frames": 360,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "duration": 12.0,
+    "bytes": 5977817,
+    "sha256": "262c6e1422f466e37dfa163a780efb32d409c6a4bb3d3e96fb718f8360c29746",
+    "decoded": true,
+    "frozenNativeStateSeconds": 8,
+    "actualInputReplaySeconds": 4
+  },
+  "visualReviewPending": false,
+  "userArtAccepted": false,
+  "androidBuilt": false,
+  "physicalAndroidTested": false,
+  "fullCampaignClear": false,
+  "visualReviewNotes": "Viewed full-size frozen and actual-input comparison frames plus six decoded video samples. Fixed terrain is stable; water detail moves downward. Painted foam contours and areas outside the native water matte retain static content; user visual acceptance remains pending."
+}

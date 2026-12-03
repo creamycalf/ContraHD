@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "stageTracks": 8,
+  "cues": [
+    {
+      "id": "title-fanfare",
+      "duration": 5.083333333333333,
+      "peak": 0.8068627119064331,
+      "nonfinite": 0,
+      "loop": false,
+      "passed": true
+    },
+    {
+      "id": "base-boss",
+      "duration": 35.0,
+      "peak": 0.8140613436698914,
+      "nonfinite": 0,
+      "loop": true,
+      "loopJump": 0.0016780318692326546,
+      "passed": true
+    },
+    {
+      "id": "victory",
+      "duration": 3.8666666666666667,
+      "peak": 0.8114500045776367,
+      "nonfinite": 0,
+      "loop": false,
+      "passed": true
+    },
+    {
+      "id": "final-victory",
+      "duration": 7.716666666666667,
+      "peak": 0.824651300907135,
+      "nonfinite": 0,
+      "loop": false,
+      "passed": true
+    },
+    {
+      "id": "ending",
+      "duration": 77.61666666666666,
+      "peak": 0.8183607459068298,
+      "nonfinite": 0,
+      "loop": false,
+      "passed": true
+    },
+    {
+      "id": "failure",
+      "duration": 5.733333333333333,
+      "peak": 0.8139171600341797,
+      "nonfinite": 0,
+      "loop": false,
+      "passed": true
+    },
+    {
+      "id": "title",
+      "duration": 59.666666666666664,
+      "peak": 0.8190155625343323,
+      "nonfinite": 0,
+      "loop": true,
+      "loopJump": 0.005485917441546917,
+      "passed": true
+    },
+    {
+      "id": "title-original",
+      "duration": 5.083333333333333,
+      "peak": 0.40108683705329895,
+      "nonfinite": 0,
+      "loop": false,
+      "passed": true
+    }
+  ],
+  "gameplayAPUUnmodified": true,
+  "listeningApproved": false
+}

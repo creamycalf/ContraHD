@@ -1,0 +1,10 @@
+{
+  "pc-app/world-space-v088.js": "c485d9899b6b75a0cf99380740b29582764c3c3819b9562dba719270c9dd378f",
+  "pc-app/world-renderer-v088.js": "48a2f0807ea803fefdba9c38aab565fc467250091740d941a80d3825af689756",
+  "pc-app/game-modern-v088.js": "03ae2b3ba0e16a4c8ab00d92124e1b32efaa7bfd06a3b0f6a14ffdf1b195162c",
+  "pc-app/unified-wide-v088.js": "374b8288a38f7860d1344f1a3f7887f5b267551733be07c254131e204ef6224e",
+  "pc-app/preview-v088.html": "33e8cda6503be6ab701c9955fc12ec9dcb71cfcf15e21456e800cfb21af8a15a",
+  "tools/check-world-space-v088.cjs": "4dc79ea75d6c6b3ae19e95cbf95c541cda0b6d3a4ebf8996ae14b616d4274179",
+  "tools/check-world-runtime-v088.cjs": "c00a201f0cf9abf1bc33d8614e74ec8c7097a8034131ee1df50f122293885a2f",
+  "tools/check-world-routes-v088.cjs": "eafd3bd2495d55a49dcd86dbeca5917ff3e236d4d2b595185d8cd40fb1a4f8c4"
+}

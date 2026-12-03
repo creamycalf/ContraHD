@@ -1,0 +1,379 @@
+{
+  "scope": "Mother-painting contact registration inspection; no geometry modifications",
+  "edges": [
+    {
+      "world": [
+        960,
+        1088,
+        100
+      ],
+      "paintTop": 100,
+      "offset": 0,
+      "edgeScore": 147.8
+    },
+    {
+      "world": [
+        1168,
+        1312,
+        100
+      ],
+      "paintTop": 101,
+      "offset": 1,
+      "edgeScore": 116.9
+    },
+    {
+      "world": [
+        1344,
+        1504,
+        100
+      ],
+      "paintTop": 101,
+      "offset": 1,
+      "edgeScore": 99.1
+    },
+    {
+      "world": [
+        1568,
+        1696,
+        100
+      ],
+      "paintTop": 100,
+      "offset": 0,
+      "edgeScore": 157.6
+    },
+    {
+      "world": [
+        5296,
+        5344,
+        100
+      ],
+      "paintTop": 108,
+      "offset": 8,
+      "edgeScore": 15.4
+    },
+    {
+      "world": [
+        576,
+        688,
+        116
+      ],
+      "paintTop": 114,
+      "offset": -2,
+      "edgeScore": 143.8
+    },
+    {
+      "world": [
+        1760,
+        1824,
+        116
+      ],
+      "paintTop": 115,
+      "offset": -1,
+      "edgeScore": 163.3
+    },
+    {
+      "world": [
+        2016,
+        2080,
+        116
+      ],
+      "paintTop": 114,
+      "offset": -2,
+      "edgeScore": 107.8
+    },
+    {
+      "world": [
+        4352,
+        4576,
+        116
+      ],
+      "paintTop": 115,
+      "offset": -1,
+      "edgeScore": 142.1
+    },
+    {
+      "world": [
+        5344,
+        5376,
+        116
+      ],
+      "paintTop": 115,
+      "offset": -1,
+      "edgeScore": 114.6
+    },
+    {
+      "world": [
+        1696,
+        1760,
+        132
+      ],
+      "paintTop": 132,
+      "offset": 0,
+      "edgeScore": 152.0
+    },
+    {
+      "world": [
+        3136,
+        3232,
+        132
+      ],
+      "paintTop": 133,
+      "offset": 1,
+      "edgeScore": 153.4
+    },
+    {
+      "world": [
+        5296,
+        5312,
+        132
+      ],
+      "paintTop": 124,
+      "offset": -8,
+      "edgeScore": 3.3
+    },
+    {
+      "world": [
+        0,
+        576,
+        148
+      ],
+      "paintTop": 147,
+      "offset": -1,
+      "edgeScore": 98.9
+    },
+    {
+      "world": [
+        736,
+        864,
+        148
+      ],
+      "paintTop": 149,
+      "offset": 1,
+      "edgeScore": 173.2
+    },
+    {
+      "world": [
+        928,
+        1216,
+        148
+      ],
+      "paintTop": 148,
+      "offset": 0,
+      "edgeScore": 99.3
+    },
+    {
+      "world": [
+        1280,
+        1504,
+        148
+      ],
+      "paintTop": 149,
+      "offset": 1,
+      "edgeScore": 84.2
+    },
+    {
+      "world": [
+        1856,
+        1920,
+        148
+      ],
+      "paintTop": 147,
+      "offset": -1,
+      "edgeScore": 121.4
+    },
+    {
+      "world": [
+        1952,
+        1984,
+        148
+      ],
+      "paintTop": 148,
+      "offset": 0,
+      "edgeScore": 101.7
+    },
+    {
+      "world": [
+        2112,
+        2272,
+        148
+      ],
+      "paintTop": 147,
+      "offset": -1,
+      "edgeScore": 152.5
+    },
+    {
+      "world": [
+        3264,
+        3328,
+        148
+      ],
+      "paintTop": 148,
+      "offset": 0,
+      "edgeScore": 159.0
+    },
+    {
+      "world": [
+        4128,
+        4320,
+        148
+      ],
+      "paintTop": 148,
+      "offset": 0,
+      "edgeScore": 80.8
+    },
+    {
+      "world": [
+        4576,
+        4832,
+        148
+      ],
+      "paintTop": 148,
+      "offset": 0,
+      "edgeScore": 135.5
+    },
+    {
+      "world": [
+        1408,
+        1440,
+        180
+      ],
+      "paintTop": 182,
+      "offset": 2,
+      "edgeScore": 157.5
+    },
+    {
+      "world": [
+        1568,
+        1760,
+        180
+      ],
+      "paintTop": 182,
+      "offset": 2,
+      "edgeScore": 97.7
+    },
+    {
+      "world": [
+        1792,
+        1808,
+        180
+      ],
+      "paintTop": 180,
+      "offset": 0,
+      "edgeScore": 0.6
+    },
+    {
+      "world": [
+        2048,
+        2064,
+        180
+      ],
+      "paintTop": 177,
+      "offset": -3,
+      "edgeScore": 15.9
+    },
+    {
+      "world": [
+        3072,
+        3264,
+        180
+      ],
+      "paintTop": 177,
+      "offset": -3,
+      "edgeScore": 77.1
+    },
+    {
+      "world": [
+        576,
+        736,
+        196
+      ],
+      "paintTop": 196,
+      "offset": 0,
+      "edgeScore": 70.6
+    },
+    {
+      "world": [
+        832,
+        960,
+        196
+      ],
+      "paintTop": 196,
+      "offset": 0,
+      "edgeScore": 121.5
+    },
+    {
+      "world": [
+        4128,
+        4208,
+        196
+      ],
+      "paintTop": 197,
+      "offset": 1,
+      "edgeScore": 107.3
+    },
+    {
+      "world": [
+        4320,
+        4576,
+        196
+      ],
+      "paintTop": 196,
+      "offset": 0,
+      "edgeScore": 57.9
+    },
+    {
+      "world": [
+        1472,
+        1488,
+        212
+      ],
+      "paintTop": 215,
+      "offset": 3,
+      "edgeScore": 66.1
+    },
+    {
+      "world": [
+        1504,
+        1568,
+        212
+      ],
+      "paintTop": 212,
+      "offset": 0,
+      "edgeScore": 175.1
+    },
+    {
+      "world": [
+        1792,
+        1808,
+        212
+      ],
+      "paintTop": 207,
+      "offset": -5,
+      "edgeScore": 34.2
+    },
+    {
+      "world": [
+        2240,
+        2256,
+        212
+      ],
+      "paintTop": 214,
+      "offset": 2,
+      "edgeScore": 53.0
+    },
+    {
+      "world": [
+        3296,
+        3312,
+        212
+      ],
+      "paintTop": 213,
+      "offset": 1,
+      "edgeScore": 35.2
+    }
+  ],
+  "count": 37,
+  "within2": 31,
+  "within4": 34,
+  "maxOffset": 8
+}

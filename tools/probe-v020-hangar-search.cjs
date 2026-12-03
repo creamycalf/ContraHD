@@ -1,0 +1,16 @@
+'use strict';
+// Bounded controller search with genuine checkpoint restores, never RAM edits.
+const fs=require('node:fs'),path=require('node:path'),jsnes=require('../playtest/vendor/jsnes.js');require('../playtest/jp-core.js');const R=path.resolve(__dirname,'..'),O=path.join(R,'verification-v020/source'),n=new jsnes.NES({emulateSound:true,onFrame:()=>{}});ContraJP.loadJapan(n,fs.readFileSync(path.resolve(R,'../contra80s/local-roms/Contra-Japan-source.nes')));const seed=JSON.parse(fs.readFileSync(path.join(R,'tools/stage-7.json')));ContraJP.restoreState(n,seed);let beam=[{state:seed,inputs:[],score:0}],best=beam[0],simulated=0;
+for(let step=0;step<80;step++){
+ const candidates=[];
+ for(const branch of beam)for(let action=0;action<9;action++){
+  ContraJP.restoreState(n,structuredClone(branch.state));const inputs=branch.inputs.slice();for(let f=0;f<36;f++){
+   const held=[];if(action!==8)held.push(7);if(f%8<3)held.push(1);if(action===1&&f<2||action===2&&f>=10&&f<12||action===3&&f>=20&&f<22||action===4&&!(n.cpu.mem[0xa0]&1)&&f%2===0)held.push(0);if(action===5)held.push(4);if(action===6)held.push(5);if(action===7&&f<2)held.push(0,4);
+   inputs.push(held);for(let b=0;b<8;b++)held.includes(b)?n.buttonDown(1,b):n.buttonUp(1,b);n.frame();simulated++;if(n.cpu.mem[0x2c]>10||n.cpu.mem[0x30]!==6)break;
+  }
+  const m=n.cpu.mem,progress=m[0x64]*256+m[0x65]+m[0x334],score=progress+m[0x32]*260-(m[0x90]===2?180:0)-(m[0x2c]>10?10000:0)-inputs.length*.01+(m[0x30]!==6?10000:0),candidate={state:n.toJSON(),inputs,score,progress};candidates.push(candidate);if(!best.progress||progress>best.progress&&m[0x2c]<=10)best=candidate;
+ }
+ candidates.sort((a,b)=>b.score-a.score);const cells=new Set();beam=[];for(const c of candidates){const m=c.state.cpu.mem,key=[Math.floor(c.progress/12),Math.floor(m[0x31a]/16),m[0xa0]&1,m[0x90]].join('/');if(cells.has(key))continue;cells.add(key);beam.push(c);if(beam.length===3)break;}if(step%10===0)fs.writeFileSync(path.join(O,'hangar-search-progress.json'),JSON.stringify({step,simulated,bestProgress:best.progress,frames:best.inputs.length,beam:beam.map(c=>({progress:c.progress,score:c.score}))}));if(best.state.cpu.mem[0x30]!==6||!beam.length)break;
+}
+ContraJP.restoreState(n,seed);const seen=new Set(),checkpoints=[];for(let f=0;f<best.inputs.length;f++){const held=best.inputs[f];for(let b=0;b<8;b++)held.includes(b)?n.buttonDown(1,b):n.buttonUp(1,b);n.frame();const m=n.cpu.mem,hazards=Array.from({length:16},(_,i)=>({type:m[0x528+i],routine:m[0x4b8+i],x:m[0x33e+i],y:m[0x324+i]})).filter(h=>[16,17,18].includes(h.type)&&h.routine),keys=[Math.floor((m[0x64]*256+m[0x65])/96),...hazards.map(h=>h.type+'/'+h.routine)];if(keys.some(k=>!seen.has(k))){keys.forEach(k=>seen.add(k));const name='hangar-search-'+f;checkpoints.push({f,name,screen:m[0x64],offset:m[0x65],hazards});fs.writeFileSync(path.join(O,name+'.json'),JSON.stringify(n.toJSON()));}}
+const report={nativeControllerOnly:true,searchSimulated:simulated,frames:best.inputs.length,inputs:best.inputs,checkpoints,maxProgress:best.progress,fullStageClear:n.cpu.mem[0x30]===7};fs.writeFileSync(path.join(O,'hangar-search-route.json'),JSON.stringify(report));console.log(JSON.stringify({...report,inputs:undefined}));

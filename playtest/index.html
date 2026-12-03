@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>魂斗罗 · 高清人物试装</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e14;color:#e5e8ed;font:16px system-ui,"Microsoft YaHei",sans-serif}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;border-bottom:1px solid #25303c}h1{font-size:20px;margin:0}header span{color:#94a7b9;font-size:14px}.layout{display:grid;grid-template-columns:minmax(300px,1fr) 280px;max-width:1440px;margin:auto;gap:20px;padding:20px}main{display:flex;justify-content:center;align-items:center;min-height:65vh;background:#030609;border:1px solid #25303c;border-radius:8px;overflow:hidden}canvas{display:block;max-height:calc(100vh - 140px);max-width:100%;width:auto;height:auto;aspect-ratio:256/240}aside{display:flex;flex-direction:column;gap:12px}button{font:inherit;background:#202c3a;color:#edf1f6;border:1px solid #3b4a5d;border-radius:6px;padding:11px 14px;cursor:pointer;touch-action:none}button:hover{background:#2c3c50}button[aria-pressed=true],button.primary{background:#a23e21;border-color:#d16a45}button:disabled{opacity:.5;cursor:wait}.pair{display:flex;gap:8px}.pair>*{flex:1}p{line-height:1.6;margin:0;color:#b2bfcc}.note{font-size:14px}.status{font-size:14px;color:#efbd8a;min-height:42px}label{font-size:14px;color:#b2bfcc}.touch{display:none;gap:10px;justify-content:space-between;padding:0 20px 20px}.touch button{min-width:56px;min-height:48px}a{color:#dfb58e}.palette{font-size:14px}.stage{display:none}@media(max-width:800px){header{padding:12px}header span{display:none}.layout{grid-template-columns:1fr;padding:10px;gap:10px}main{min-height:0}canvas{max-height:65vh}aside{display:grid;grid-template-columns:1fr 1fr;gap:8px}.note,.palette{grid-column:1/-1}.touch{display:flex}.status{grid-column:1/-1}button{font-size:14px;padding:9px}.pair{display:contents}}
+</style></head><body>
+<header><h1>魂斗罗 · 高清人物试装</h1><span>日版游戏 · 第一关 · 美术测试</span></header>
+<div class="layout"><main><canvas id="screen" width="1024" height="960" tabindex="0" aria-label="魂斗罗游戏画面"></canvas></main><aside>
+<div class="status" id="status" role="status">正在加载游戏与动作图…</div>
+<button id="start" class="primary" disabled>进入第一关</button>
+<div class="pair"><button id="blue" aria-pressed="true">蓝裤人物</button><button id="red" aria-pressed="false">红裤人物</button></div>
+<button id="hd" aria-pressed="true">人物高清：开</button>
+<button id="pause" aria-pressed="false">暂停</button>
+<button id="reset">回到关卡起点</button>
+<button id="demo" disabled>运行人物动作测试</button>
+<button id="capture">保存当前游戏截图</button>
+<button id="stage" class="stage" aria-pressed="false">第一关高清场景：预览</button>
+<button id="atmosphere" class="stage" aria-pressed="true">光影与水面动效：开</button>
+<button id="environment-preview" class="stage">预览光影与水面</button>
+<p class="note">方向键移动和瞄准，<b>Z</b> 射击，<b>X / 空格</b> 跳跃，<b>Enter</b> 开始或暂停。</p>
+<p class="note">红裤按钮切换人物外观。暂停游戏后仍可看云雾、水流和反光；高清画稿的地形对齐仍需校准。</p>
+<p class="palette" id="telemetry"></p>
+<a href="../art/v004-atmosphere/">查看第一关光影与纹理画稿</a>
+</aside></div>
+<div class="touch"><div><button data-key="ArrowLeft">左</button><button data-key="ArrowDown">下</button><button data-key="ArrowUp">上</button><button data-key="ArrowRight">右</button></div><div><button data-key="KeyZ">射击</button><button data-key="KeyX">跳跃</button></div></div>
+<script src="vendor/jsnes.js"></script><script src="jp-core.js"></script><script src="atmosphere.js"></script><script src="game.js"></script>
+</body></html>

@@ -1,0 +1,240 @@
+{
+  "version": "0.8.0",
+  "stages": [
+    {
+      "stage": 1,
+      "name": "丛林",
+      "level": 0,
+      "routine": 4,
+      "location": 0,
+      "colors": 12,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 6.466666668653488,
+      "actor": {
+        "visible": true,
+        "label": "idle",
+        "index": 0,
+        "aim": 2,
+        "flip": false,
+        "feet": 117,
+        "x": 48,
+        "y": 117,
+        "grounded": true,
+        "scale": 0.1111111111111111,
+        "articulated": true,
+        "phase": 0,
+        "muzzle": {
+          "x": 64,
+          "y": 95,
+          "angle": 0
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "name": "基地一",
+      "level": 1,
+      "routine": 4,
+      "location": 1,
+      "colors": 11,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 112,
+      "msPerFrame": 7.583333333333333,
+      "actor": {
+        "visible": false
+      }
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "level": 2,
+      "routine": 4,
+      "location": 0,
+      "colors": 11,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 6.449999998013179,
+      "actor": {
+        "visible": true,
+        "label": "idle",
+        "index": 0,
+        "aim": 2,
+        "flip": false,
+        "feet": 197,
+        "x": 48,
+        "y": 197,
+        "grounded": true,
+        "scale": 0.1111111111111111,
+        "articulated": true,
+        "phase": 0,
+        "muzzle": {
+          "x": 64,
+          "y": 175,
+          "angle": 0
+        }
+      }
+    },
+    {
+      "stage": 4,
+      "name": "基地二",
+      "level": 3,
+      "routine": 4,
+      "location": 1,
+      "colors": 12,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 112,
+      "msPerFrame": 5.583333333333333,
+      "actor": {
+        "visible": false,
+        "label": "indoor"
+      }
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "level": 4,
+      "routine": 4,
+      "location": 0,
+      "colors": 9,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 7.024999996026357,
+      "actor": {
+        "visible": true,
+        "label": "idle",
+        "index": 0,
+        "aim": 2,
+        "flip": false,
+        "feet": 149,
+        "x": 48,
+        "y": 149,
+        "grounded": true,
+        "scale": 0.1111111111111111,
+        "articulated": true,
+        "phase": 0,
+        "muzzle": {
+          "x": 64,
+          "y": 127,
+          "angle": 0
+        }
+      }
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "level": 5,
+      "routine": 4,
+      "location": 0,
+      "colors": 7,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 6.125,
+      "actor": {
+        "visible": true,
+        "label": "idle",
+        "index": 0,
+        "aim": 2,
+        "flip": false,
+        "feet": 213,
+        "x": 48,
+        "y": 213,
+        "grounded": true,
+        "scale": 0.1111111111111111,
+        "articulated": true,
+        "phase": 0,
+        "muzzle": {
+          "x": 64,
+          "y": 191,
+          "angle": 0
+        }
+      }
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "level": 6,
+      "routine": 4,
+      "location": 0,
+      "colors": 12,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 6.2249999940395355,
+      "actor": {
+        "visible": true,
+        "label": "idle",
+        "index": 0,
+        "aim": 2,
+        "flip": false,
+        "feet": 149,
+        "x": 48,
+        "y": 149,
+        "grounded": true,
+        "scale": 0.1111111111111111,
+        "articulated": true,
+        "phase": 0,
+        "muzzle": {
+          "x": 64,
+          "y": 127,
+          "angle": 0
+        }
+      }
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "level": 7,
+      "routine": 4,
+      "location": 0,
+      "colors": 11,
+      "presentationRamUnchanged": true,
+      "advances": true,
+      "stateRestoreMatches": true,
+      "playerX": 48,
+      "msPerFrame": 6.199999998013179,
+      "actor": {
+        "visible": true,
+        "label": "idle",
+        "index": 0,
+        "aim": 2,
+        "flip": false,
+        "feet": 213,
+        "x": 48,
+        "y": 213,
+        "grounded": true,
+        "scale": 0.1111111111111111,
+        "articulated": true,
+        "phase": 0,
+        "muzzle": {
+          "x": 64,
+          "y": 191,
+          "angle": 0
+        }
+      }
+    }
+  ],
+  "materialRenderer": true,
+  "sound": {
+    "samplesGenerated": 83064,
+    "sampleRate": 48000,
+    "worklet": true,
+    "peak": 0.50762939453125
+  },
+  "completedCampaign": false,
+  "passed": true,
+  "saveLoadLevel": 7
+}

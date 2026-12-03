@@ -1,0 +1,96 @@
+{
+  "scope": "Same native snow-stage frame; presentation scaling comparison only",
+  "stages": [
+    {
+      "kind": "horizontal",
+      "projection": {
+        "active": true,
+        "projection": "horizontal-world",
+        "nativeSimulationWidth": 256,
+        "visibleWorldWidth": 426.75,
+        "origin": 0
+      },
+      "stage": 1,
+      "hd": true
+    },
+    {
+      "kind": "rooms",
+      "projection": {
+        "active": true,
+        "projection": "native-complete-frame",
+        "nativeSimulationWidth": 256
+      },
+      "stage": 2,
+      "hd": true
+    },
+    {
+      "kind": "vertical",
+      "projection": {
+        "active": true,
+        "projection": "native-complete-frame",
+        "nativeSimulationWidth": 256
+      },
+      "stage": 3,
+      "hd": true
+    },
+    {
+      "kind": "rooms",
+      "projection": {
+        "active": true,
+        "projection": "native-complete-frame",
+        "nativeSimulationWidth": 256
+      },
+      "stage": 4,
+      "hd": true
+    },
+    {
+      "kind": "horizontal",
+      "projection": {
+        "active": true,
+        "projection": "horizontal-world",
+        "nativeSimulationWidth": 256,
+        "visibleWorldWidth": 426.75,
+        "origin": 0
+      },
+      "stage": 5,
+      "hd": true
+    },
+    {
+      "kind": "horizontal",
+      "projection": {
+        "active": true,
+        "projection": "horizontal-world",
+        "nativeSimulationWidth": 256,
+        "visibleWorldWidth": 426.75,
+        "origin": 0
+      },
+      "stage": 6,
+      "hd": true
+    },
+    {
+      "kind": "horizontal",
+      "projection": {
+        "active": true,
+        "projection": "horizontal-world",
+        "nativeSimulationWidth": 256,
+        "visibleWorldWidth": 426.75,
+        "origin": 0
+      },
+      "stage": 7,
+      "hd": true
+    },
+    {
+      "kind": "horizontal",
+      "projection": {
+        "active": true,
+        "projection": "horizontal-world",
+        "nativeSimulationWidth": 256,
+        "visibleWorldWidth": 426.75,
+        "origin": 0
+      },
+      "stage": 8,
+      "hd": true
+    }
+  ],
+  "passed": true
+}

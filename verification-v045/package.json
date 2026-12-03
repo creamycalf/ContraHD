@@ -1,0 +1,15 @@
+{
+  "version": "0.45.0",
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v045",
+  "preservedOldFiles": 308,
+  "preexistingSourcePackageMetadataDifference": "art/v032-combat/production-manifest.json; copied v044 package metadata unchanged",
+  "gameDiff": "four presentation constructors only",
+  "originalCoreAndROMUnchanged": true,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "sourceHashes": {
+    "corrections-v045.js": "c8d4c6e0d82ac5d5bc368fa9069250afa081834eaf748d2ac2f2a27741aeb7be",
+    "game-corrections-v045.js": "798e3fbe9c351651ea9e36f1196051046bfcc244d077c2f43abb19a79b9b33e4",
+    "index.html": "0d75ca4b99fe9e8e52283eb230f91f28b1ff7d3fd3044ee003cca08feaad5c10"
+  }
+}

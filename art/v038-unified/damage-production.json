@@ -1,0 +1,16 @@
+{
+  "generator": "Built-in imagegen via imagegen skill, previously authorized fallback; not AutoDoubao.",
+  "prompt": "Edit ONLY the large boss fortress in the far bottom-right of this FOUR-STRIP square side-scrolling game atlas. Leave all other pixels/composition unchanged, including all terrain, grass, tropical trees, lighting, bridges, hatches, and exact four strip boundaries. Make a matching DESTROYED-ARMOR UNDERPLATE: inside the fortress's exact existing silhouette and location, replace its front blue armor plates, red core, front white ribs and guns with a dark recessed mechanical interior and a torn-open entrance. Show deep shadow, burned structural steel set back in depth, a few irregular thin bent torn-metal edges, subtle smoke staining, and visible empty space. This is the passable hollow cavity BEHIND destroyed armor, not a new intact boss: NO red core, NO intact blue panels, NO guns, NO bright metal front frame, NO new floor, NO extra platforms, NO solid blocks in the opening. Keep the original ground at its exact original level and maintain the existing jungle around the machine untouched. The cavity must look plausibly inside a grounded industrial gate standing in this same forest, with subtle green reflected light and upper-left moonlight, low contrast and sooty dark steel, not a pitch-black flat rectangular card and not forest pasted into the machine. Maintain precise overall atlas layout and the fortress position/outer footprint. No text, no new camera angle, no perspective distortion of the map. Return the complete square four-strip atlas, not a cropped illustration.",
+  "reference": "stage-1-master.png",
+  "original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-2ae5ee5e-baf6-4992-a970-c57e13041893.png",
+  "copy": "art/v038-unified/stage-1-destroyed.png",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "review": "The original front fortress armor/core/guns are replaced by a dark recessed cavity and torn metal within its former footprint. This plate is sampled only where native armor has been erased, or within a narrow inward border on still-live armor. Unaffected scenery from this generation is never substituted into the game. No new floor, collider or intact boss is restored.",
+  "user_art_accepted": false,
+  "full_stage_art_accepted": false,
+  "original_preserved": true
+}

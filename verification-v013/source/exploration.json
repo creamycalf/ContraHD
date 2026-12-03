@@ -1,0 +1,642 @@
+[
+  {
+    "period": 48,
+    "max": 2367,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-48-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-48-1",
+        "f": 339,
+        "scroll": 256,
+        "x": 128,
+        "y": 74,
+        "state": 1
+      },
+      {
+        "name": "route-48-2",
+        "f": 598,
+        "scroll": 512,
+        "x": 128,
+        "y": 45,
+        "state": 1
+      },
+      {
+        "name": "route-48-3",
+        "f": 871,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-48-4",
+        "f": 1127,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-48-5",
+        "f": 1384,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-48-6",
+        "f": 1670,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-48-7",
+        "f": 1941,
+        "scroll": 1792,
+        "x": 128,
+        "y": 196,
+        "state": 1
+      },
+      {
+        "name": "route-48-8",
+        "f": 2391,
+        "scroll": 2048,
+        "x": 128,
+        "y": 16,
+        "state": 1
+      },
+      {
+        "name": "route-48-9",
+        "f": 2840,
+        "scroll": 2304,
+        "x": 128,
+        "y": 122,
+        "state": 1
+      }
+    ]
+  },
+  {
+    "period": 56,
+    "max": 2021,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-56-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-56-1",
+        "f": 339,
+        "scroll": 256,
+        "x": 128,
+        "y": 89,
+        "state": 1
+      },
+      {
+        "name": "route-56-2",
+        "f": 597,
+        "scroll": 512,
+        "x": 128,
+        "y": 46,
+        "state": 1
+      },
+      {
+        "name": "route-56-3",
+        "f": 870,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-56-4",
+        "f": 1126,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-56-5",
+        "f": 1382,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-56-6",
+        "f": 1668,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-56-7",
+        "f": 2133,
+        "scroll": 1792,
+        "x": 128,
+        "y": 79,
+        "state": 1
+      }
+    ]
+  },
+  {
+    "period": 64,
+    "max": 2263,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-64-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-64-1",
+        "f": 341,
+        "scroll": 256,
+        "x": 128,
+        "y": 46,
+        "state": 1
+      },
+      {
+        "name": "route-64-2",
+        "f": 601,
+        "scroll": 512,
+        "x": 128,
+        "y": 43,
+        "state": 1
+      },
+      {
+        "name": "route-64-3",
+        "f": 1069,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-64-4",
+        "f": 1325,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-64-5",
+        "f": 1606,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-64-6",
+        "f": 1892,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-64-7",
+        "f": 2360,
+        "scroll": 1792,
+        "x": 128,
+        "y": 58,
+        "state": 1
+      },
+      {
+        "name": "route-64-8",
+        "f": 2619,
+        "scroll": 2048,
+        "x": 128,
+        "y": 68,
+        "state": 1
+      }
+    ]
+  },
+  {
+    "period": 72,
+    "max": 2263,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-72-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-72-1",
+        "f": 340,
+        "scroll": 256,
+        "x": 128,
+        "y": 77,
+        "state": 1
+      },
+      {
+        "name": "route-72-2",
+        "f": 600,
+        "scroll": 512,
+        "x": 128,
+        "y": 43,
+        "state": 1
+      },
+      {
+        "name": "route-72-3",
+        "f": 876,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-72-4",
+        "f": 1132,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-72-5",
+        "f": 1388,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-72-6",
+        "f": 1674,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-72-7",
+        "f": 2139,
+        "scroll": 1792,
+        "x": 128,
+        "y": 42,
+        "state": 1
+      },
+      {
+        "name": "route-72-8",
+        "f": 2399,
+        "scroll": 2048,
+        "x": 128,
+        "y": 12,
+        "state": 1
+      }
+    ]
+  },
+  {
+    "period": 80,
+    "max": 2182,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-80-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-80-1",
+        "f": 340,
+        "scroll": 256,
+        "x": 128,
+        "y": 47,
+        "state": 1
+      },
+      {
+        "name": "route-80-2",
+        "f": 599,
+        "scroll": 512,
+        "x": 128,
+        "y": 49,
+        "state": 1
+      },
+      {
+        "name": "route-80-3",
+        "f": 874,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-80-4",
+        "f": 1130,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-80-5",
+        "f": 1386,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-80-6",
+        "f": 1672,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-80-7",
+        "f": 1944,
+        "scroll": 1792,
+        "x": 128,
+        "y": 140,
+        "state": 1
+      },
+      {
+        "name": "route-80-8",
+        "f": 2587,
+        "scroll": 2048,
+        "x": 128,
+        "y": 10,
+        "state": 1
+      }
+    ]
+  },
+  {
+    "period": 90,
+    "max": 2216,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-90-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-90-1",
+        "f": 339,
+        "scroll": 256,
+        "x": 128,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-90-2",
+        "f": 598,
+        "scroll": 512,
+        "x": 128,
+        "y": 98,
+        "state": 1
+      },
+      {
+        "name": "route-90-3",
+        "f": 873,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-90-4",
+        "f": 1129,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-90-5",
+        "f": 1386,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-90-6",
+        "f": 1672,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-90-7",
+        "f": 1943,
+        "scroll": 1792,
+        "x": 128,
+        "y": 176,
+        "state": 1
+      },
+      {
+        "name": "route-90-8",
+        "f": 2583,
+        "scroll": 2048,
+        "x": 128,
+        "y": 68,
+        "state": 1
+      }
+    ]
+  },
+  {
+    "period": 110,
+    "max": 2182,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-110-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-110-1",
+        "f": 339,
+        "scroll": 256,
+        "x": 128,
+        "y": 70,
+        "state": 1
+      },
+      {
+        "name": "route-110-2",
+        "f": 597,
+        "scroll": 512,
+        "x": 128,
+        "y": 63,
+        "state": 1
+      },
+      {
+        "name": "route-110-3",
+        "f": 871,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-110-4",
+        "f": 1127,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-110-5",
+        "f": 1383,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-110-6",
+        "f": 1669,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-110-7",
+        "f": 2135,
+        "scroll": 1792,
+        "x": 128,
+        "y": 27,
+        "state": 1
+      },
+      {
+        "name": "route-110-8",
+        "f": 2582,
+        "scroll": 2048,
+        "x": 128,
+        "y": 45,
+        "state": 1
+      }
+    ]
+  },
+  {
+    "period": 140,
+    "max": 2212,
+    "deaths": 3,
+    "stage": 0,
+    "marks": [
+      {
+        "name": "route-140-0",
+        "f": 0,
+        "scroll": 0,
+        "x": 48,
+        "y": 100,
+        "state": 1
+      },
+      {
+        "name": "route-140-1",
+        "f": 338,
+        "scroll": 256,
+        "x": 128,
+        "y": 98,
+        "state": 1
+      },
+      {
+        "name": "route-140-2",
+        "f": 596,
+        "scroll": 512,
+        "x": 128,
+        "y": 44,
+        "state": 1
+      },
+      {
+        "name": "route-140-3",
+        "f": 870,
+        "scroll": 768,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-140-4",
+        "f": 1126,
+        "scroll": 1024,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-140-5",
+        "f": 1388,
+        "scroll": 1280,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-140-6",
+        "f": 1673,
+        "scroll": 1536,
+        "x": 128,
+        "y": 212,
+        "state": 1
+      },
+      {
+        "name": "route-140-7",
+        "f": 1943,
+        "scroll": 1792,
+        "x": 128,
+        "y": 196,
+        "state": 1
+      },
+      {
+        "name": "route-140-8",
+        "f": 2572,
+        "scroll": 2048,
+        "x": 128,
+        "y": 45,
+        "state": 1
+      }
+    ]
+  }
+]

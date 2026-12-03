@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "preservedFiles": 936,
+  "sourceFiles": {
+    "preview-v073.html": "847adc16efa0bbaac6ad6312688762952069bc8cf936aef588909c51d364d373",
+    "campaign-v073-test99.js": "ea00894caf8c433e5f0f2a9533dc7db1ed469ac6cebcd1640e310e3b04025f85",
+    "game-modern-v073.js": "678b31143e91704c37382856c0badbfacf00a40dc446753b1143e82d98c3b15a",
+    "controls-core-v073.js": "e382e912756b1a8909158b35716f515c3fa727f6c603b3761f3406fd7831a1f2",
+    "controls-ui-v073.js": "25860d74353f985ac725c2d7fb3137b9035db067e3921458ff8ab5f8d2e10146",
+    "controls-v073.css": "83ef0e2b033aa576274d67daa4a0c62b7e257b1f6bcb5c168efba4e0b7e0a933"
+  },
+  "previousZIP": "873a4701471a4597b733bd32691fc48c7dab804cc3cd727ca8054391cea8c0bb",
+  "saveProfile": "ContraHD-99Life-Test-v064"
+}

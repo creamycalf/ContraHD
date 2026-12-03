@@ -1,0 +1,34 @@
+[
+  {
+    "stage": 1,
+    "frames": 120,
+    "firstOrigin": 0,
+    "lastOrigin": 391,
+    "presentationStateUnchanged": true,
+    "protectedPixelChanges": 0
+  },
+  {
+    "stage": 5,
+    "frames": 120,
+    "firstOrigin": 0,
+    "lastOrigin": 223,
+    "presentationStateUnchanged": true,
+    "protectedPixelChanges": 0
+  },
+  {
+    "stage": 7,
+    "frames": 120,
+    "firstOrigin": 0,
+    "lastOrigin": 237,
+    "presentationStateUnchanged": true,
+    "protectedPixelChanges": 0
+  },
+  {
+    "stage": 8,
+    "frames": 120,
+    "firstOrigin": 0,
+    "lastOrigin": 241,
+    "presentationStateUnchanged": true,
+    "protectedPixelChanges": 0
+  }
+]

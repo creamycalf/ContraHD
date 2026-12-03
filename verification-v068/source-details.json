@@ -1,0 +1,407 @@
+{
+  "passed": true,
+  "fixture": true,
+  "layouts": [
+    {
+      "name": "layout-stage-3-page-0",
+      "stage": 3,
+      "config": 2,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1920
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      },
+      "states": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "waterfallMachines": []
+      }
+    },
+    {
+      "name": "layout-stage-5-page-10",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 2560,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 78,
+        "restoredTiles": 18
+      },
+      "states": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 68,
+          "angle": 0,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "moving": false,
+          "wheelFrame": 255,
+          "nativeTemplate": 96
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      }
+    }
+  ],
+  "nativeMismatch": 0,
+  "glErrors": 0,
+  "missing": [],
+  "erasers": [
+    {
+      "name": "layout-stage-3-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-10",
+      "pixels": 3072,
+      "stale": 0
+    }
+  ],
+  "guardianEntrance": {
+    "fixture": true,
+    "arcs": 1,
+    "sourceReadonly": true
+  },
+  "dynamic": [
+    {
+      "name": "waterfall-turret-88",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "waterfallMachines": [
+          {
+            "config": 2,
+            "id": 91,
+            "x": 96,
+            "y": 112,
+            "w": 32,
+            "h": 32
+          },
+          {
+            "config": 2,
+            "id": 88,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "waterfall-turret-89",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "waterfallMachines": [
+          {
+            "config": 2,
+            "id": 89,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "waterfall-turret-90",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "waterfallMachines": [
+          {
+            "config": 2,
+            "id": 90,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "waterfall-turret-91",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "waterfallMachines": [
+          {
+            "config": 2,
+            "id": 91,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "waterfall-turret-92",
+      "stats": {
+        "stage": 3,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "waterfallMachines": [
+          {
+            "config": 2,
+            "id": 91,
+            "x": 96,
+            "y": 128,
+            "w": 32,
+            "h": 32
+          }
+        ]
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-aim-96",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 68,
+          "angle": 0,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "moving": false,
+          "wheelFrame": 255,
+          "nativeTemplate": 96
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-aim-99",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 68,
+          "angle": 0.39269908169872414,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "moving": false,
+          "wheelFrame": 255,
+          "nativeTemplate": 99
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-aim-100",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 68,
+          "angle": 0.7853981633974483,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "moving": false,
+          "wheelFrame": 255,
+          "nativeTemplate": 100
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    },
+    {
+      "name": "truck-orange-palette",
+      "stats": {
+        "stage": 5,
+        "originalStateOnly": true,
+        "wholeSurfaces": true,
+        "truck": {
+          "x": 0,
+          "y": 112,
+          "source": "complete-chr",
+          "w": 96,
+          "h": 68,
+          "angle": 0.7853981633974483,
+          "wheels": [
+            {
+              "config": 4,
+              "id": 97,
+              "x": 32,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            },
+            {
+              "config": 4,
+              "id": 98,
+              "x": 64,
+              "y": 144,
+              "w": 32,
+              "h": 32
+            }
+          ],
+          "destroyed": [],
+          "moving": false,
+          "wheelFrame": 255,
+          "nativeTemplate": 100
+        },
+        "truckNativeSlots": [],
+        "pipeSurface": "original-metal-pipe"
+      },
+      "passed": true,
+      "nativeReadonly": true
+    }
+  ],
+  "layoutCoreReadonly": true,
+  "consoleErrors": []
+}

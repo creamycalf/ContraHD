@@ -1,0 +1,287 @@
+[
+  {
+    "config": 1,
+    "stage": 2,
+    "code": 53,
+    "file": "sprite-c01-35.png",
+    "parts": [
+      {
+        "y": -15,
+        "tile": 84,
+        "attr": 2,
+        "x": -16,
+        "hashes": [
+          1387268651,
+          961493740
+        ]
+      },
+      {
+        "y": -15,
+        "tile": 86,
+        "attr": 2,
+        "x": -8,
+        "hashes": [
+          2416110000,
+          200739238
+        ]
+      },
+      {
+        "y": -15,
+        "tile": 88,
+        "attr": 2,
+        "x": 0,
+        "hashes": [
+          1208734322,
+          670678884
+        ]
+      },
+      {
+        "y": -15,
+        "tile": 90,
+        "attr": 2,
+        "x": 8,
+        "hashes": [
+          1868102476,
+          347237739
+        ]
+      },
+      {
+        "y": 1,
+        "tile": 90,
+        "attr": 194,
+        "x": -16,
+        "hashes": [
+          1868102476,
+          347237739
+        ]
+      },
+      {
+        "y": 1,
+        "tile": 88,
+        "attr": 194,
+        "x": -8,
+        "hashes": [
+          1208734322,
+          670678884
+        ]
+      },
+      {
+        "y": 1,
+        "tile": 86,
+        "attr": 194,
+        "x": 0,
+        "hashes": [
+          2416110000,
+          200739238
+        ]
+      },
+      {
+        "y": 1,
+        "tile": 84,
+        "attr": 194,
+        "x": 8,
+        "hashes": [
+          1387268651,
+          961493740
+        ]
+      }
+    ],
+    "bounds": [
+      -15,
+      -14,
+      30,
+      30
+    ],
+    "palette": [
+      0,
+      10148607,
+      14421538,
+      0,
+      0,
+      13095423,
+      6588,
+      0,
+      0,
+      16316664,
+      4681215,
+      6588,
+      0,
+      16316664,
+      2918400,
+      0
+    ],
+    "banks": [
+      1,
+      5,
+      8,
+      9,
+      72,
+      73,
+      74,
+      75
+    ],
+    "rgbaHash": "00c2b3ae10a3b8e23aa2c62ad41fbab9862a976284cd82a7662d8efabf068d9d",
+    "reuse_code": 53,
+    "review": "Same native part geometry and bounding rectangle as existing explosion pose. Base CHR changes 1-2 opaque edge pixels; preserve source raster clipping and native frame timing."
+  },
+  {
+    "config": 1,
+    "stage": 2,
+    "code": 54,
+    "file": "sprite-c01-36.png",
+    "parts": [
+      {
+        "y": -15,
+        "tile": 86,
+        "attr": 2,
+        "x": -4,
+        "hashes": [
+          2416110000,
+          200739238
+        ]
+      },
+      {
+        "y": -15,
+        "tile": 90,
+        "attr": 2,
+        "x": 4,
+        "hashes": [
+          1868102476,
+          347237739
+        ]
+      },
+      {
+        "y": -7,
+        "tile": 82,
+        "attr": 2,
+        "x": -12,
+        "hashes": [
+          836729824,
+          1976265386
+        ]
+      },
+      {
+        "y": 1,
+        "tile": 86,
+        "attr": 194,
+        "x": -4,
+        "hashes": [
+          2416110000,
+          200739238
+        ]
+      },
+      {
+        "y": 1,
+        "tile": 84,
+        "attr": 194,
+        "x": 4,
+        "hashes": [
+          1387268651,
+          961493740
+        ]
+      }
+    ],
+    "bounds": [
+      -12,
+      -13,
+      23,
+      27
+    ],
+    "palette": [
+      0,
+      10148607,
+      14421538,
+      0,
+      0,
+      13095423,
+      6588,
+      0,
+      0,
+      16316664,
+      4681215,
+      6588,
+      0,
+      16316664,
+      2918400,
+      0
+    ],
+    "banks": [
+      1,
+      5,
+      8,
+      9,
+      72,
+      73,
+      74,
+      75
+    ],
+    "rgbaHash": "a41ee547f7b7b340713ec18c991a5267ed13171ccb8df5593da9f6f8f6a72d9f",
+    "reuse_code": 54,
+    "review": "Same native part geometry and bounding rectangle as existing explosion pose. Base CHR changes 1-2 opaque edge pixels; preserve source raster clipping and native frame timing."
+  },
+  {
+    "config": 1,
+    "stage": 2,
+    "code": 55,
+    "file": "sprite-c01-37.png",
+    "parts": [
+      {
+        "y": -7,
+        "tile": 82,
+        "attr": 130,
+        "x": -8,
+        "hashes": [
+          836729824,
+          1976265386
+        ]
+      },
+      {
+        "y": -11,
+        "tile": 90,
+        "attr": 2,
+        "x": 0,
+        "hashes": [
+          1868102476,
+          347237739
+        ]
+      }
+    ],
+    "bounds": [
+      -8,
+      -9,
+      15,
+      18
+    ],
+    "palette": [
+      0,
+      10148607,
+      14421538,
+      0,
+      0,
+      13095423,
+      6588,
+      0,
+      0,
+      16316664,
+      4681215,
+      6588,
+      0,
+      16316664,
+      2918400,
+      0
+    ],
+    "banks": [
+      1,
+      5,
+      8,
+      9,
+      72,
+      73,
+      74,
+      75
+    ],
+    "rgbaHash": "51ba9dfa0280569496e3b9bf8cf01eb9a2e87cd8b283accc50dd3c66fac9136c",
+    "reuse_code": 55,
+    "review": "Same native part geometry and bounding rectangle as existing explosion pose. Base CHR changes 1-2 opaque edge pixels; preserve source raster clipping and native frame timing."
+  }
+]

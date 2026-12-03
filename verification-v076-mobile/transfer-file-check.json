@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "filesCompared": 12928,
+  "method": "Independent second SHA256/length read of each staged file before archiving; archive is subsequently CRC checked."
+}

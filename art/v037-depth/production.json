@@ -1,0 +1,18 @@
+{
+  "kind": "first-stage-depth-art-experiment",
+  "generator": "built-in imagegen; previously authorized fallback; AutoDoubao not exposed in current tool list",
+  "prompt": "Image 1 is the EDIT TARGET: an existing game environment texture atlas. Create a substantially more modern, photorealistic, physically rendered 2.5D version of this EXACT atlas. It contains FOUR horizontal panorama strips stacked vertically without borders, each exactly 1/4 of the square canvas height. Preserve all four strips, their boundaries, every grass platform top, pit width, cliff outer silhouette, river shoreline, bridge gap, tree placement and relative size at precisely the same normalized coordinates. These are gameplay boundaries; do not move, round, bend, add or remove any platform. Preserve the side-on orthographic camera and level composition. Do not turn this into a single landscape or four different cameras. No perspective tilt of the walkable ledges. The visual upgrade must be immediately obvious even at thumbnail scale: rocks should look like modeled mossy sandstone with physically plausible microfractures, crevices and roughness, rather than glossy gold cartoon boulders; grass has individual fine strands with believable thickness and contact shadows, palm fronds have actual overlapping volume and subsurface backlighting, forest trunks recede in multiple depth layers with subtle blue-green aerial perspective, and the dark river has physically plausible reflections and ripples. Use coherent soft moonlight from the upper left plus restrained warm grazing highlights, cinematic global illumination, ambient occlusion under every ledge, visibly thick three-dimensional cliff faces, crisp fine surface details. Keep the tropical jungle identity, existing dark blue night sky and distant mountain silhouettes. Match the light direction and moderate stylization of a modern high-quality side-scrolling action game whose characters remain illustrated. Do NOT paste an unrelated landscape behind old-looking terrain. Rebuild the materials and lighting of the whole scene consistently. Preserve all top and bottom strip cutoffs and edge continuity, no panel dividers or margins. No characters, enemies, machinery, turrets, game UI, text, labels or logos. Highest possible image resolution; this is a production texture atlas, sharp fine detail, not a screenshot, not pixel art, not blurry, no glow that obscures terrain edges. Exact composition and collision silhouettes take precedence over decorative changes.",
+  "source": "art/v033-campaign/stage-1-clean.png",
+  "generated_original": "C:/Users/Administrator/.codex/generated_images/01a1fc9e-b06d-7331-b559-518bb41b46d2/exec-9ea1d35e-c934-4bca-b8b8-ae1b4f3161ea.png",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "review": "Material, foliage volume and rear forest depth are visibly improved. Some foliage and ledge outlines drift in the generated painting, so do not claim exact geometric registration. Preview must protect original collision-edge and live mechanism pixels; no foreground UV warping. Resolution is unchanged, not a new 4K asset.",
+  "style_direction": "立体写实：像现代横版动作游戏",
+  "style_direction_confirmed_by_user": true,
+  "style_direction_confirmation_date": "2026-11-25",
+  "style_confirmation_scope": "Direction only; current painting and full-stage artwork have not been accepted by the user. Preserve native gameplay, geometry and animation timing.",
+  "user_art_accepted": false,
+  "full_stage_art_accepted": false
+}

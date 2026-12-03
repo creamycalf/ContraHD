@@ -1,0 +1,9 @@
+'use strict';const fs=require('node:fs'),path=require('node:path'),jsnes=require('../playtest/vendor/jsnes.js');require('../playtest/jp-core.js');const R=path.resolve(__dirname,'..'),O=path.join(R,'art/v018-worlds/reference'),rom=fs.readFileSync(path.resolve(R,'../contra80s/local-roms/Contra-Japan-source.nes')),missing=new Set([202,203,204,205,206,207,208,209,...Array.from({length:20},(_,i)=>222+i)]),patches=[],seen=new Set(),hash=p=>{let h=2166136261;for(const v of p)h=Math.imul(h^v,16777619)>>>0;return h};
+for(const stage of [2,4]){
+ const route=JSON.parse(fs.readFileSync(path.join(R,'verification-v018/source/base-'+stage+'-probe.json'))),n=new jsnes.NES({emulateSound:true,onFrame:()=>{}});ContraJP.loadJapan(n,rom);ContraJP.restoreState(n,JSON.parse(fs.readFileSync(path.join(R,'tools/stage-'+stage+'.json'))));const limit=route.checkpoints.at(-1).frame+10;
+ for(let f=0;f<limit;f++){const held=route.inputs[f];for(let b=0;b<8;b++)held.includes(b)?n.buttonDown(1,b):n.buttonUp(1,b);n.frame();const p=n.ppu,base=p.f_bgPatternTable?256:0,newKeys=[],tiles=[];
+  for(let y=40;y<136;y+=8)for(let x=80;x<176;x+=8){const j=y*320+x+32,id=p.bgTileContext[j],pal=p.bgAttrContext[j],pattern=Array.from(p.ptTile[base+id].pix),key=hash(pattern)+'/'+pal;tiles.push({x:x-80,y:y-40,id,pal,pattern,key});if(missing.has(id)&&pattern.some(Boolean)&&!seen.has(key))newKeys.push(key);}
+  if(newKeys.length){const records=JSON.parse(fs.readFileSync(path.join(R,'art/v011-campaign/reference/background-records.json'))),referencePalette=records.find(r=>r.config===(stage===2?1:3)).colors;const patch={stage,frame:f,cell:patches.length,tiles,palette:Array.from(p.imgPalette),referencePalette,newKeys};patches.push(patch);for(const key of newKeys)seen.add(key);}
+ }
+}
+fs.writeFileSync(path.join(O,'base-patches.json'),JSON.stringify(patches));console.log(JSON.stringify({patches:patches.length,keys:seen.size,frames:patches.map(p=>[p.stage,p.frame,p.newKeys.length])}));

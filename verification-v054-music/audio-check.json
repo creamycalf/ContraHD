@@ -1,0 +1,61 @@
+{
+  "audio": [
+    {
+      "file": "第一关-热血摇滚推进版-v054.wav",
+      "duration": 36.0,
+      "peak": 0.795684814453125,
+      "rms": 0.16194988787174225,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.004406876862049103
+    },
+    {
+      "file": "第一关-热血摇滚推进版-v054.mp3",
+      "duration": 36.0,
+      "peak": 0.8050669431686401,
+      "rms": 0.16193866729736328,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.004382582847028971
+    }
+  ],
+  "unchangedBandStems": {
+    "lead": true,
+    "harmony": true,
+    "bass": true
+  },
+  "melodyEventsUnchanged": true,
+  "inheritedNativeMelodyGateCheck": [
+    {
+      "channel": 0,
+      "missingFrames": 0,
+      "extraFrames": 0
+    },
+    {
+      "channel": 1,
+      "missingFrames": 0,
+      "extraFrames": 0
+    }
+  ],
+  "drumGainRelativeToV053DB": 0.3047993311347363,
+  "loudnessComparison": [
+    {
+      "file": "第一关-热血摇滚推进版-v054.mp3",
+      "integratedLUFS": -13.99,
+      "truePeakDBTP": -1.88,
+      "loudnessRangeLU": 1.4
+    },
+    {
+      "file": "第一关-架子鼓加强摇滚试听-v053.mp3",
+      "integratedLUFS": -14.29,
+      "truePeakDBTP": -1.85,
+      "loudnessRangeLU": 1.6
+    }
+  ],
+  "duplicateInstrumentHits": 0,
+  "gameModified": false,
+  "listeningApproved": false,
+  "fullLoopTested": false,
+  "referenceAudioHeard": false,
+  "passed": true
+}

@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>八关穿帮检查 · v020</title><style>body{margin:30px auto;max-width:1260px;padding:0 24px;background:#111a1b;color:#eef0e9;font:16px/1.7 system-ui}h1{font-size:28px}h2{font-size:21px}a{color:#eecb78}select,button{background:#213639;color:#fff;padding:10px;border:1px solid #617675;border-radius:6px;font:inherit;margin:4px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0;overflow:auto;background:#000}figure img{width:100%;display:block}figure.zoom img{width:1800px;max-width:none}figcaption{padding:8px 12px;background:#233133}.native{image-rendering:pixelated}table{border-collapse:collapse;width:100%}td,th{padding:10px;text-align:left;border-bottom:1px solid #405050}.muted{color:#b6c4c1}.warning{border-left:3px solid #dbad61;padding:8px 16px;background:#222b29}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.grid img{width:100%}@media(max-width:800px){.pair{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}</style>
+<h1>八关穿帮检查与修正 · v020</h1><p>已修正：二号玩家漏替换、两种枪兵姿态、小弹丸、喷火柱、敌人翻倒帧，以及通关画稿的悬空碎片。原版规则、动作、地图位置和触发时机不改。</p><p class="warning">这是有覆盖边界的整体检查。尚未完成八关连续自然通关、其他七关全部 BOSS 状态、后半关全部机关及地形轮廓验收，不能据此称为整个游戏没有穿帮。</p>
+<select id="case" aria-label="选择检查项目"></select><button id="native">右侧查看原版</button><button id="zoom">放大／恢复</button><p id="note"></p><div class="pair"><figure id="left"><figcaption id="leftlabel">修改前 v019</figcaption><img id="before" alt="修改前或原版画面"></figure><figure id="right"><figcaption id="rightlabel">修正版 v020</figcaption><img id="after" alt="修正版或原版画面"></figure></div>
+<h2>本轮覆盖</h2><table><tr><th>项目</th><th>实际证据</th><th>边界</th></tr><tr><td>第一关</td><td>完整原版按键路线、关底、进入第二关、日文过场</td><td>生成地图局部轮廓和原生清晰度仍待校准</td></tr><tr><td>第二／四关</td><td>首间核心、房间换景、背向人物和战斗显示</td><td>其余房间及两座基地关底未完整战斗验收</td></tr><tr><td>第三关</td><td>瀑布攀爬、两次跨页、固定枪兵</td><td>未通关</td></tr><tr><td>第五／六／八关</td><td>各八种真实按键策略，最远到原版屏号 2／3／1</td><td>路线最终游戏结束，后半关与关底未覆盖</td></tr><tr><td>第七关</td><td>短／中／长叉伸缩，补充路线触发升起侧刺墙的例程 1–6</td><td>未通关，固定可破坏墙与后半关仍待检查</td></tr><tr><td>动作／设置</td><td>八关方向射击与跳跃、游泳／固定炮台检查点、双人、64 种高清开关组合</td><td>仅对实际观察状态判定</td></tr></table>
+<p><a href="production-manifest.json">生成提示词、原件尺寸与哈希</a> · <a href="../../verification-v020/final/routes/routes-report.json">真实路线复测</a> · <a href="../../verification-v020/final/actions/actions-report.json">动作复测</a> · <a href="../../verification-v020/final/mechanisms/mechanisms-report.json">侧刺墙补充路线</a> · <a href="../../HANDOFF.md">完整交接与原则</a></p><p class="muted">仅改高清呈现；游戏内容、难度、规则、动作帧序／时长、碰撞、原地图障碍点、跳跃点、伏兵位置、机关触发与破坏时机保持原版。对照原版来自独立、未过滤精灵的原版核心；不把移除了人物的内部背景缓冲当成完整原版截图。</p>
+<script>const cases=[
+  {
+    "title": "双人：二号玩家漏回像素版",
+    "before": "two-before/two-player-move-jump-180-hd.png",
+    "after": "final/two-player/two-player-move-jump-180-hd.png",
+    "native": "final/two-player/two-player-move-jump-180-original.png",
+    "note": "同一真实双人路线。补第二玩家替换并保留原版红色服装，肤色不再染灰。"
+  },
+  {
+    "title": "枪兵：水平射击姿态",
+    "before": "legacy/snapshots/missing-actor-3-1-hd.png",
+    "after": "final/snapshots/missing-actor-3-1-hd.png",
+    "native": "final/snapshots/missing-actor-3-1-original.png",
+    "note": "同一检查点、相同两帧输入。原版 CHR 和身体部件决定姿态及方向。"
+  },
+  {
+    "title": "枪兵：斜上射击姿态",
+    "before": "legacy/snapshots/missing-actor-4-1-hd.png",
+    "after": "final/snapshots/missing-actor-4-1-hd.png",
+    "native": "final/snapshots/missing-actor-4-1-original.png",
+    "note": "补的是原版缺漏姿态；不改变枪口方向、出弹或腿部位置。"
+  },
+  {
+    "title": "第五关：紧凑小弹丸",
+    "before": "legacy/snapshots/missing-actor-1-1-hd.png",
+    "after": "final/snapshots/missing-actor-1-1-hd.png",
+    "native": "final/snapshots/missing-actor-1-1-original.png",
+    "note": "原版小弹丸仍只有原来的包围范围。可用下方放大按钮查看。"
+  },
+  {
+    "title": "第六关：喷火机关",
+    "before": "legacy/snapshots/missing-background-1-1-hd.png",
+    "after": "final/snapshots/missing-background-1-1-hd.png",
+    "native": "final/snapshots/missing-background-1-1-original.png",
+    "note": "修正伸出火柱露回原版的图块，周围背景保持连续。"
+  },
+  {
+    "title": "敌人受击翻倒姿态",
+    "before": "legacy/snapshots/falling-enemy-1-hd.png",
+    "after": "final/snapshots/falling-enemy-1-hd.png",
+    "native": "final/snapshots/falling-enemy-1-original.png",
+    "note": "补充第七关侧刺路线发现的原版横向翻倒帧，原版帧序与碰撞不改。"
+  },
+  {
+    "title": "通关过场：头顶悬空碎片",
+    "before": "before/stage1-full-route-5400-hd.png",
+    "after": "final/presentation/clear-5400.png",
+    "native": "before/stage1-full-route-5400-original.png",
+    "note": "旧画稿本身含有碎片。已针对性编辑清除，原版五个电台阶段与文字仍由原版状态控制。"
+  },
+  {
+    "title": "覆盖检查：第七关升起侧刺墙",
+    "after": "final/mechanisms/hangar-sidewalls-1000-hd.png",
+    "native": "final/mechanisms/hangar-sidewalls-1000-original.png",
+    "note": "真实按键搜索触发 type 17 的原版例程 1–6。仅说明已观察到这些阶段；固定可破坏墙和后半关尚未全部覆盖。"
+  },
+  {
+    "title": "覆盖检查：第一关关底",
+    "after": "final/routes/stage1-full-route-4800-hd.png",
+    "native": "final/routes/stage1-full-route-4800-original.png",
+    "note": "第一关真实 6,035 帧路线消灭关底并进入第二关，未以此代替其他关底验收。"
+  }
+]
+;const $=id=>document.getElementById(id),prefix='../../verification-v020/';let native=false;cases.forEach((c,i)=>{const o=document.createElement('option');o.value=i;o.textContent=c.title;$('case').append(o)});function draw(){const c=cases[+$('case').value];$('before').src=prefix+(c.before||c.native);$('after').src=prefix+(native?c.native:c.after);$('leftlabel').textContent=c.before?'修改前 v019':'对应原版画面';$('rightlabel').textContent=native?'对应原版画面':'修正版 v020';$('note').textContent=c.note;$('before').className=c.before?'':'native';$('after').className=native?'native':'';$('native').textContent=native?'右侧查看修正版':'右侧查看原版'}$('case').onchange=()=>{native=false;draw()};$('native').onclick=()=>{native=!native;draw()};$('zoom').onclick=()=>{for(const id of ['left','right'])$(id).classList.toggle('zoom')};draw();</script></html>

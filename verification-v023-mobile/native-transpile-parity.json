@@ -1,0 +1,8 @@
+{
+  "pairedFrames": 1400,
+  "ramParity": true,
+  "spriteParity": true,
+  "registerParity": true,
+  "nativeRasterParity": true,
+  "passed": true
+}

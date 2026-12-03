@@ -1,0 +1,75 @@
+{
+  "id": "title-fanfare",
+  "stage": 0,
+  "file": "title-fanfare.ogg",
+  "code": 63,
+  "musicCodes": [
+    63,
+    63,
+    63,
+    63
+  ],
+  "source": "verification-v058/cue-3f.json",
+  "sourceSHA256": "1a56899865b7ec7b61a4f2284cec19b9efdeb4a066085970f82ffdc70e55d52a",
+  "sampleRate": 44100,
+  "duration": 5.083333333333333,
+  "loop": false,
+  "loopStart": 0.0,
+  "loopEnd": 5.083333333333333,
+  "cycleFrames": 305,
+  "subdivisionFrames": 9,
+  "sourceEntryNativeFrame": 0,
+  "frames": 305,
+  "sha256": "56b37dd18d647f9346a1d56a80cde8eb4fbde2e66425ae3ad8017093e5a3ffb8",
+  "bytes": 102093,
+  "arrangement": "v058-native-special-cue-softened-guitars-prominent-acoustic-drums",
+  "stemsRMS": {
+    "lead": 0.0511540784255034,
+    "harmony": 0.06152592585278488,
+    "rhythm-0": 0.038778293911014346,
+    "rhythm-1": 0.03878596760062085,
+    "bass": 0.07644884041905185,
+    "drums": 0.19336060766368196
+  },
+  "stats": {
+    "nativeVoiceRMS": [
+      2.92417846106067,
+      3.5171709943189695
+    ],
+    "voiceTargets": [
+      0.04676833734726611,
+      0.056252462618394235
+    ],
+    "guitar-0-0": {
+      "attacks": 5,
+      "firstFrame": 1
+    },
+    "guitar-1-2": {
+      "attacks": 7,
+      "firstFrame": 1
+    },
+    "rhythm-0": {
+      "attacks": 7,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "rhythm-1": {
+      "attacks": 7,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "drumHits": {
+      "kick": 18,
+      "snare": 3,
+      "bottom": 4,
+      "rim": 2,
+      "hat": 16,
+      "crash": 2,
+      "open": 1,
+      "mid": 2,
+      "low": 2,
+      "high": 1
+    }
+  },
+  "referenceRecordingsUsed": false,
+  "peak": 0.7987198233604431,
+  "nonfinite": 0
+}

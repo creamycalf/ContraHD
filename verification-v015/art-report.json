@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "art": [
+    {
+      "file": "rock.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original_byte_identical": true
+    },
+    {
+      "file": "forest.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "original_byte_identical": true
+    },
+    {
+      "file": "grass.png",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "original_byte_identical": true
+    },
+    {
+      "file": "mountain.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original_byte_identical": true
+    },
+    {
+      "file": "wall-guns.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original_byte_identical": true
+    },
+    {
+      "file": "fixed-guns.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original_byte_identical": true
+    }
+  ],
+  "comparison_uses_identical_native_frames": [
+    "map-final-original.png",
+    "fixture-turret4routine3phase0-0-original.png",
+    "whole-stage1-4800-original.png"
+  ]
+}

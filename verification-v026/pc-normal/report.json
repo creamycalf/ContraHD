@@ -1,0 +1,33 @@
+{
+  "mobileEmulation": false,
+  "physicalAndroidTested": false,
+  "fault": "normal",
+  "checks": [
+    {
+      "name": "core ready enables start independently of HD",
+      "passed": true
+    },
+    {
+      "name": "HD resources complete",
+      "passed": true
+    },
+    {
+      "name": "real input starts native campaign with 99 total lives",
+      "passed": true
+    },
+    {
+      "name": "depth menu switch works without changing native state",
+      "passed": true
+    },
+    {
+      "name": "game advances after startup",
+      "passed": true
+    },
+    {
+      "name": "save/load preserves remaining lives",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,76 @@
+{
+  "stage": 7,
+  "file": "stage-7-driven-rock.ogg",
+  "musicCodes": [
+    70,
+    70,
+    70,
+    70
+  ],
+  "sampleRate": 44100,
+  "duration": 54.583333333333336,
+  "loopStart": 4.983333333333333,
+  "loopEnd": 54.583333333333336,
+  "loopMatch": 0.9760928961748634,
+  "loopExact": false,
+  "cycleFrames": 2976,
+  "events": 2870,
+  "sourceSHA256": "2c3a625dba5e0935a14e55f6d474cd8689e95843956f19334c1f938871176255",
+  "sha256": "a56453d4019bc53244d7c999db5677aec1007f390d446a5d5e811b99c0e820bc",
+  "bytes": 1093140,
+  "subdivisionFrames": 6,
+  "quarterFrames": 24,
+  "noiseTriggeredDrums": 0,
+  "newRockBackbeat": true,
+  "sourceEntryNativeFrame": 621,
+  "arrangement": "v056-native-voice-balance-no-guessed-chords",
+  "stemsRMS": {
+    "lead": 0.05558371699221616,
+    "harmony": 0.07181791687841821,
+    "rhythm-0": 0.05023248912302998,
+    "rhythm-1": 0.05027099565133789,
+    "bass": 0.07063152001140972,
+    "drums": 0.145
+  },
+  "stats": {
+    "nativeVoiceRMS": [
+      2.916653943992608,
+      3.768126673289288
+    ],
+    "voiceTargets": [
+      0.055088437537259366,
+      0.07117066846463838
+    ],
+    "guitar-0-0": {
+      "attacks": 288,
+      "firstFrame": 0
+    },
+    "guitar-1-2": {
+      "attacks": 252,
+      "firstFrame": 0
+    },
+    "rhythm-0": {
+      "attacks": 376,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "rhythm-1": {
+      "attacks": 376,
+      "pitchSource": "native bass unison and octave only; no added fifth or inferred chord"
+    },
+    "drumHits": {
+      "kick": 316,
+      "snare": 66,
+      "bottom": 61,
+      "rim": 27,
+      "hat": 245,
+      "crash": 18,
+      "open": 28,
+      "mid": 17,
+      "low": 24,
+      "high": 8
+    }
+  },
+  "referenceRecordingsUsed": false,
+  "peak": 0.7961363196372986,
+  "nonfinite": 0
+}

@@ -1,0 +1,2281 @@
+{
+  "pcs": [
+    "f95c",
+    "91ee",
+    "9302",
+    "9197",
+    "93a1",
+    "934c"
+  ],
+  "results": [
+    {
+      "f": 960,
+      "x": 59,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 1,
+      "flip": 0,
+      "code": 3,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            97,
+            58,
+            0,
+            58
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            97,
+            56,
+            0,
+            50
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            46,
+            1,
+            62
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            44,
+            1,
+            54
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            113,
+            66,
+            0,
+            62
+          ]
+        }
+      ],
+      "enemies": []
+    },
+    {
+      "f": 1000,
+      "x": 99,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 1,
+      "flip": 0,
+      "code": 2,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            98,
+            54,
+            0,
+            98
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            52,
+            0,
+            90
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            42,
+            1,
+            101
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            40,
+            1,
+            93
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            64,
+            0,
+            90
+          ]
+        }
+      ],
+      "enemies": []
+    },
+    {
+      "f": 1040,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 1,
+      "flip": 0,
+      "code": 6,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            98,
+            60,
+            0,
+            119
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            42,
+            1,
+            131
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            40,
+            1,
+            123
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            66,
+            0,
+            126
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            62,
+            0,
+            127
+          ]
+        }
+      ],
+      "enemies": []
+    },
+    {
+      "f": 1080,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 1,
+      "flip": 0,
+      "code": 3,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            97,
+            56,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            46,
+            1,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            44,
+            1,
+            124
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            113,
+            66,
+            0,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            97,
+            58,
+            0,
+            128
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 15,
+          "type": 5,
+          "routine": 6,
+          "code": 39,
+          "x": 186,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "f": 1120,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 1,
+      "flip": 0,
+      "code": 5,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            82,
+            50,
+            1,
+            130
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            48,
+            1,
+            122
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            64,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            54,
+            0,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            52,
+            0,
+            120
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 67,
+          "x": 230,
+          "y": 196
+        },
+        {
+          "slot": 14,
+          "type": 5,
+          "routine": 3,
+          "code": 63,
+          "x": 189,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "f": 1160,
+      "x": 128,
+      "y": 48,
+      "water": 0,
+      "death": 0,
+      "jump": 49,
+      "state": 1,
+      "sequence": 3,
+      "timer": 2,
+      "flip": 0,
+      "code": 8,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            35,
+            68,
+            1,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            51,
+            74,
+            0,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            51,
+            70,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            35,
+            72,
+            1,
+            128
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 12,
+          "type": 5,
+          "routine": 3,
+          "code": 1,
+          "x": 239,
+          "y": 100
+        },
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 67,
+          "x": 191,
+          "y": 196
+        },
+        {
+          "slot": 14,
+          "type": 5,
+          "routine": 3,
+          "code": 61,
+          "x": 110,
+          "y": 100
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 3,
+          "code": 1,
+          "x": 207,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1200,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 2,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            98,
+            60,
+            0,
+            119
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            152,
+            1,
+            137
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            150,
+            1,
+            129
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            66,
+            0,
+            126
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            148,
+            1,
+            121
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            62,
+            0,
+            127
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 10,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 138,
+          "y": 176
+        },
+        {
+          "slot": 11,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 129,
+          "y": 147
+        },
+        {
+          "slot": 12,
+          "type": 5,
+          "routine": 3,
+          "code": 62,
+          "x": 159,
+          "y": 100
+        },
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 151,
+          "y": 196
+        },
+        {
+          "slot": 14,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 30,
+          "y": 100
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 2,
+          "code": 1,
+          "x": 167,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1240,
+      "x": 100,
+      "y": 85,
+      "water": 0,
+      "death": 1,
+      "jump": 0,
+      "state": 2,
+      "sequence": 4,
+      "timer": 28,
+      "flip": 192,
+      "code": 11,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            74,
+            116,
+            192,
+            94
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            75,
+            112,
+            192,
+            101
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            69,
+            118,
+            193,
+            99
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            90,
+            114,
+            192,
+            97
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 10,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 126,
+          "y": 127
+        },
+        {
+          "slot": 11,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 105,
+          "y": 99
+        },
+        {
+          "slot": 12,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 107,
+          "y": 100
+        },
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 65,
+          "x": 139,
+          "y": 196
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 3,
+          "code": 1,
+          "x": 155,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1280,
+      "x": 93,
+      "y": 102,
+      "water": 0,
+      "death": 1,
+      "jump": 0,
+      "state": 2,
+      "sequence": 4,
+      "timer": 68,
+      "flip": 0,
+      "code": 12,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            102,
+            122,
+            1,
+            85
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            120,
+            1,
+            77
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            126,
+            0,
+            101
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            124,
+            0,
+            93
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 10,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 126,
+          "y": 77
+        },
+        {
+          "slot": 11,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 92,
+          "y": 51
+        },
+        {
+          "slot": 12,
+          "type": 5,
+          "routine": 3,
+          "code": 63,
+          "x": 67,
+          "y": 100
+        },
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 65,
+          "x": 139,
+          "y": 196
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 2,
+          "code": 1,
+          "x": 155,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1320,
+      "x": 56,
+      "y": 36,
+      "water": 0,
+      "death": 0,
+      "jump": 33,
+      "state": 1,
+      "sequence": 3,
+      "timer": 2,
+      "flip": 0,
+      "code": 8,
+      "playerOAM": [],
+      "enemies": [
+        {
+          "slot": 10,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 126,
+          "y": 27
+        },
+        {
+          "slot": 11,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 79,
+          "y": 3
+        },
+        {
+          "slot": 12,
+          "type": 5,
+          "routine": 3,
+          "code": 61,
+          "x": 27,
+          "y": 100
+        },
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 65,
+          "x": 139,
+          "y": 196
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 3,
+          "code": 1,
+          "x": 155,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1360,
+      "x": 96,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 3,
+      "playerOAM": [],
+      "enemies": [
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 65,
+          "x": 139,
+          "y": 196
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 2,
+          "code": 1,
+          "x": 155,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1400,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 2,
+      "playerOAM": [],
+      "enemies": [
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 131,
+          "y": 196
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 3,
+          "code": 1,
+          "x": 147,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1440,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 6,
+      "playerOAM": [],
+      "enemies": [
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 91,
+          "y": 196
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 2,
+          "code": 1,
+          "x": 107,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1480,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 3,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            97,
+            56,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            46,
+            1,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            44,
+            1,
+            124
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            113,
+            66,
+            0,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            97,
+            58,
+            0,
+            128
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 51,
+          "y": 196
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 30,
+          "y": 37
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 3,
+          "code": 1,
+          "x": 67,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1520,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 5,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            98,
+            52,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            50,
+            1,
+            130
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            48,
+            1,
+            122
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            64,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            54,
+            0,
+            128
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 13,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 11,
+          "y": 196
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 50,
+          "y": 95
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 2,
+          "code": 1,
+          "x": 27,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "f": 1560,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 4,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            98,
+            60,
+            0,
+            119
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            50,
+            1,
+            130
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            48,
+            1,
+            122
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            66,
+            0,
+            126
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            62,
+            0,
+            127
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 70,
+          "y": 34
+        }
+      ]
+    },
+    {
+      "f": 1600,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 3,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            97,
+            56,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            46,
+            1,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            44,
+            1,
+            124
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            113,
+            66,
+            0,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            97,
+            58,
+            0,
+            128
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 231,
+          "y": 196
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 90,
+          "y": 89
+        }
+      ]
+    },
+    {
+      "f": 1640,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 2,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            82,
+            40,
+            1,
+            123
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            64,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            54,
+            0,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            52,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            42,
+            1,
+            131
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 59,
+          "x": 209,
+          "y": 196
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 110,
+          "y": 48
+        },
+        {
+          "slot": 15,
+          "type": 6,
+          "routine": 3,
+          "code": 67,
+          "x": 211,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "f": 1680,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 6,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            98,
+            62,
+            0,
+            127
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            60,
+            0,
+            119
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            42,
+            1,
+            131
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            40,
+            1,
+            123
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            66,
+            0,
+            126
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 62,
+          "x": 185,
+          "y": 196
+        },
+        {
+          "slot": 13,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 156,
+          "y": 173
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 130,
+          "y": 69
+        },
+        {
+          "slot": 15,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 171,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "f": 1720,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 3,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            97,
+            56,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            46,
+            1,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            44,
+            1,
+            124
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            113,
+            66,
+            0,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            97,
+            58,
+            0,
+            128
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 5,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 187,
+          "y": 148
+        },
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 105,
+          "y": 196
+        },
+        {
+          "slot": 12,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 118,
+          "y": 153
+        },
+        {
+          "slot": 13,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 103,
+          "y": 125
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 150,
+          "y": 72
+        },
+        {
+          "slot": 15,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 131,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "f": 1760,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 5,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            82,
+            48,
+            1,
+            122
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            64,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            54,
+            0,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            52,
+            0,
+            120
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            50,
+            1,
+            130
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 5,
+          "type": 5,
+          "routine": 3,
+          "code": 63,
+          "x": 107,
+          "y": 148
+        },
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 40,
+          "x": 34,
+          "y": 163
+        },
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 1,
+          "code": 1,
+          "x": 234,
+          "y": 128
+        },
+        {
+          "slot": 11,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 104,
+          "y": 133
+        },
+        {
+          "slot": 12,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 78,
+          "y": 103
+        },
+        {
+          "slot": 13,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 51,
+          "y": 76
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 170,
+          "y": 45
+        },
+        {
+          "slot": 15,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 91,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "f": 1800,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 4,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            82,
+            50,
+            1,
+            130
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            82,
+            48,
+            1,
+            122
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            114,
+            66,
+            0,
+            126
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            62,
+            0,
+            127
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            98,
+            60,
+            0,
+            119
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 5,
+          "type": 5,
+          "routine": 3,
+          "code": 61,
+          "x": 76,
+          "y": 148
+        },
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 223,
+          "y": 100
+        },
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 1,
+          "code": 1,
+          "x": 194,
+          "y": 128
+        },
+        {
+          "slot": 11,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 64,
+          "y": 83
+        },
+        {
+          "slot": 12,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 38,
+          "y": 53
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 190,
+          "y": 91
+        },
+        {
+          "slot": 15,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 51,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "f": 1840,
+      "x": 128,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 3,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            83,
+            46,
+            1,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            83,
+            44,
+            1,
+            124
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            113,
+            66,
+            0,
+            132
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            97,
+            58,
+            0,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            97,
+            56,
+            0,
+            120
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 5,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 86,
+          "y": 148
+        },
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 59,
+          "x": 143,
+          "y": 100
+        },
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 1,
+          "code": 1,
+          "x": 154,
+          "y": 128
+        },
+        {
+          "slot": 11,
+          "type": 1,
+          "routine": 2,
+          "code": 30,
+          "x": 24,
+          "y": 33
+        },
+        {
+          "slot": 14,
+          "type": 3,
+          "routine": 2,
+          "code": 77,
+          "x": 210,
+          "y": 33
+        },
+        {
+          "slot": 15,
+          "type": 6,
+          "routine": 3,
+          "code": 66,
+          "x": 11,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "f": 1880,
+      "x": 93,
+      "y": 102,
+      "water": 0,
+      "death": 1,
+      "jump": 0,
+      "state": 2,
+      "sequence": 4,
+      "timer": 36,
+      "flip": 0,
+      "code": 12,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            102,
+            122,
+            1,
+            85
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            120,
+            1,
+            77
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            126,
+            0,
+            101
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            124,
+            0,
+            93
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 5,
+          "type": 5,
+          "routine": 3,
+          "code": 59,
+          "x": 76,
+          "y": 148
+        },
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 62,
+          "x": 99,
+          "y": 100
+        },
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 4,
+          "code": 54,
+          "x": 150,
+          "y": 128
+        },
+        {
+          "slot": 12,
+          "type": 2,
+          "routine": 7,
+          "code": 54,
+          "x": 166,
+          "y": 128
+        },
+        {
+          "slot": 13,
+          "type": 2,
+          "routine": 7,
+          "code": 55,
+          "x": 150,
+          "y": 112
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 7,
+          "code": 55,
+          "x": 134,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "f": 1920,
+      "x": 93,
+      "y": 102,
+      "water": 0,
+      "death": 1,
+      "jump": 0,
+      "state": 2,
+      "sequence": 4,
+      "timer": 76,
+      "flip": 0,
+      "code": 12,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            102,
+            124,
+            0,
+            93
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            122,
+            1,
+            85
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            120,
+            1,
+            77
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            102,
+            126,
+            0,
+            101
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "slot": 5,
+          "type": 5,
+          "routine": 3,
+          "code": 62,
+          "x": 36,
+          "y": 148
+        },
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 60,
+          "x": 59,
+          "y": 100
+        },
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 4,
+          "code": 55,
+          "x": 182,
+          "y": 128
+        },
+        {
+          "slot": 13,
+          "type": 2,
+          "routine": 7,
+          "code": 53,
+          "x": 198,
+          "y": 128
+        },
+        {
+          "slot": 14,
+          "type": 2,
+          "routine": 7,
+          "code": 53,
+          "x": 182,
+          "y": 112
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 7,
+          "code": 53,
+          "x": 166,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "f": 1960,
+      "x": 64,
+      "y": 50,
+      "water": 0,
+      "death": 0,
+      "jump": 33,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 9,
+      "playerOAM": [],
+      "enemies": [
+        {
+          "slot": 6,
+          "type": 5,
+          "routine": 3,
+          "code": 63,
+          "x": 19,
+          "y": 100
+        },
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 2,
+          "code": 1,
+          "x": 214,
+          "y": 128
+        },
+        {
+          "slot": 14,
+          "type": 2,
+          "routine": 6,
+          "code": 1,
+          "x": 214,
+          "y": 112
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 7,
+          "code": 55,
+          "x": 198,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "f": 2000,
+      "x": 104,
+      "y": 100,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 4,
+      "playerOAM": [],
+      "enemies": [
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 4,
+          "code": 55,
+          "x": 214,
+          "y": 128
+        },
+        {
+          "slot": 13,
+          "type": 2,
+          "routine": 7,
+          "code": 55,
+          "x": 230,
+          "y": 128
+        },
+        {
+          "slot": 14,
+          "type": 2,
+          "routine": 7,
+          "code": 55,
+          "x": 214,
+          "y": 112
+        }
+      ]
+    },
+    {
+      "f": 2040,
+      "x": 128,
+      "y": 108,
+      "water": 0,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 5,
+      "playerOAM": [],
+      "enemies": [
+        {
+          "slot": 10,
+          "type": 18,
+          "routine": 4,
+          "code": 53,
+          "x": 230,
+          "y": 128
+        },
+        {
+          "slot": 14,
+          "type": 2,
+          "routine": 7,
+          "code": 54,
+          "x": 230,
+          "y": 112
+        },
+        {
+          "slot": 15,
+          "type": 2,
+          "routine": 7,
+          "code": 54,
+          "x": 214,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "f": 2080,
+      "x": 128,
+      "y": 212,
+      "water": 145,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 115,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            204,
+            230,
+            64,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            204,
+            230,
+            0,
+            120
+          ]
+        }
+      ],
+      "enemies": []
+    },
+    {
+      "f": 2120,
+      "x": 128,
+      "y": 212,
+      "water": 21,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 25,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            198,
+            224,
+            1,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            198,
+            222,
+            1,
+            120
+          ]
+        }
+      ],
+      "enemies": []
+    },
+    {
+      "f": 2160,
+      "x": 128,
+      "y": 212,
+      "water": 21,
+      "death": 0,
+      "jump": 0,
+      "state": 1,
+      "sequence": 3,
+      "timer": 0,
+      "flip": 0,
+      "code": 25,
+      "playerOAM": [
+        {
+          "owner": 0,
+          "part": [
+            198,
+            224,
+            1,
+            128
+          ]
+        },
+        {
+          "owner": 0,
+          "part": [
+            198,
+            222,
+            1,
+            120
+          ]
+        }
+      ],
+      "enemies": []
+    }
+  ]
+}

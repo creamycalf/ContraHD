@@ -1,0 +1,12 @@
+{
+  "id": "title",
+  "file": "title.ogg",
+  "duration": 5.083333333333333,
+  "sampleRate": 44100,
+  "loop": false,
+  "loopStart": 0,
+  "loopEnd": 5.083333333333333,
+  "source": "Unmodified native Japan-ROM title fanfare plus clean electric guitar doubling both native square voices and recorded drum kit",
+  "sourceSHA256": "1a56899865b7ec7b61a4f2284cec19b9efdeb4a066085970f82ffdc70e55d52a",
+  "sha256": "27416a885e5d8210674b8b147a7f2155bc50d1639fce77af2d11180160e5ce84"
+}

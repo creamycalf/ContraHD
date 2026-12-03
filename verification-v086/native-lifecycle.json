@@ -1,0 +1,1162 @@
+{
+  "scope": "Read-only lifecycle trace of retained Japanese ROM controller routes; identifies native writes, never patches the ROM or player saves.",
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "finalMemoryMatches": true,
+      "finalRegistersMatch": true,
+      "writes": [
+        {
+          "pc": "edb1",
+          "transition": "spawn",
+          "count": 108,
+          "instructionWindow": [
+            1,
+            157,
+            184,
+            4,
+            157,
+            10,
+            3
+          ]
+        },
+        {
+          "pc": "e73e",
+          "transition": "retire",
+          "count": 108,
+          "instructionWindow": [
+            0,
+            157,
+            184,
+            4,
+            169,
+            0,
+            157
+          ]
+        }
+      ],
+      "events": [
+        {
+          "frame": 96,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 144,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 160,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 176,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 183,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 125,
+          "y": 69
+        },
+        {
+          "frame": 208,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 171,
+          "y": 69
+        },
+        {
+          "frame": 208,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 125,
+          "y": 69
+        },
+        {
+          "frame": 239,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 171,
+          "y": 69
+        },
+        {
+          "frame": 248,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 159,
+          "y": 165
+        },
+        {
+          "frame": 275,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 165,
+          "y": 69
+        },
+        {
+          "frame": 282,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 135,
+          "y": 160
+        },
+        {
+          "frame": 315,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 3,
+          "value": 0,
+          "x": 139,
+          "y": 106
+        },
+        {
+          "frame": 320,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 165,
+          "y": 69
+        },
+        {
+          "frame": 341,
+          "slot": 6,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 450,
+          "slot": 6,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 93,
+          "y": 69
+        },
+        {
+          "frame": 480,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 135,
+          "y": 160
+        },
+        {
+          "frame": 563,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 164,
+          "y": 165
+        },
+        {
+          "frame": 603,
+          "slot": 6,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 93,
+          "y": 69
+        },
+        {
+          "frame": 603,
+          "slot": 5,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 603,
+          "slot": 4,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 624,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 164,
+          "y": 165
+        },
+        {
+          "frame": 649,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 159,
+          "y": 165
+        },
+        {
+          "frame": 691,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 148,
+          "y": 39
+        },
+        {
+          "frame": 701,
+          "slot": 4,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 127,
+          "y": 69
+        },
+        {
+          "frame": 711,
+          "slot": 5,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 122,
+          "y": 69
+        },
+        {
+          "frame": 725,
+          "slot": 6,
+          "pc": "e73e",
+          "old": 9,
+          "value": 0,
+          "x": 110,
+          "y": 69
+        },
+        {
+          "frame": 727,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 148,
+          "y": 39
+        },
+        {
+          "frame": 731,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 139,
+          "y": 106
+        },
+        {
+          "frame": 735,
+          "slot": 11,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 752,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 139,
+          "y": 55
+        },
+        {
+          "frame": 769,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 92,
+          "y": 128
+        },
+        {
+          "frame": 773,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 104,
+          "y": 112
+        },
+        {
+          "frame": 777,
+          "slot": 11,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 116,
+          "y": 128
+        },
+        {
+          "frame": 783,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 139,
+          "y": 55
+        },
+        {
+          "frame": 787,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 92,
+          "y": 128
+        },
+        {
+          "frame": 791,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 104,
+          "y": 112
+        },
+        {
+          "frame": 826,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 68,
+          "y": 128
+        },
+        {
+          "frame": 829,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 80,
+          "y": 112
+        },
+        {
+          "frame": 833,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 92,
+          "y": 128
+        },
+        {
+          "frame": 839,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 68,
+          "y": 128
+        },
+        {
+          "frame": 843,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 80,
+          "y": 112
+        },
+        {
+          "frame": 847,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 92,
+          "y": 128
+        },
+        {
+          "frame": 882,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 44,
+          "y": 128
+        },
+        {
+          "frame": 885,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 56,
+          "y": 112
+        },
+        {
+          "frame": 889,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 68,
+          "y": 128
+        },
+        {
+          "frame": 895,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 44,
+          "y": 128
+        },
+        {
+          "frame": 899,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 56,
+          "y": 112
+        },
+        {
+          "frame": 903,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 68,
+          "y": 128
+        },
+        {
+          "frame": 926,
+          "slot": 11,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 116,
+          "y": 128
+        },
+        {
+          "frame": 938,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 20,
+          "y": 128
+        },
+        {
+          "frame": 941,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 32,
+          "y": 112
+        },
+        {
+          "frame": 945,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 44,
+          "y": 128
+        },
+        {
+          "frame": 950,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 5,
+          "value": 0,
+          "x": 24,
+          "y": 128
+        },
+        {
+          "frame": 1016,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 20,
+          "y": 128
+        },
+        {
+          "frame": 1020,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 24,
+          "y": 128
+        },
+        {
+          "frame": 1024,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 32,
+          "y": 112
+        },
+        {
+          "frame": 1043,
+          "slot": 6,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 110,
+          "y": 69
+        },
+        {
+          "frame": 1059,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 92,
+          "y": 128
+        },
+        {
+          "frame": 1063,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 104,
+          "y": 112
+        },
+        {
+          "frame": 1067,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 116,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "finalMemoryMatches": true,
+      "finalRegistersMatch": true,
+      "writes": [
+        {
+          "pc": "edb1",
+          "transition": "spawn",
+          "count": 150,
+          "instructionWindow": [
+            1,
+            157,
+            184,
+            4,
+            157,
+            10,
+            3
+          ]
+        },
+        {
+          "pc": "e73e",
+          "transition": "retire",
+          "count": 150,
+          "instructionWindow": [
+            0,
+            157,
+            184,
+            4,
+            169,
+            0,
+            157
+          ]
+        }
+      ],
+      "events": [
+        {
+          "frame": 833,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 875,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 881,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 897,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 923,
+          "slot": 11,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 959,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 6,
+          "value": 0,
+          "x": 179,
+          "y": 128
+        },
+        {
+          "frame": 1003,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 179,
+          "y": 128
+        },
+        {
+          "frame": 1018,
+          "slot": 10,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 1030,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 5,
+          "value": 0,
+          "x": 105,
+          "y": 140
+        },
+        {
+          "frame": 1051,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 105,
+          "y": 140
+        },
+        {
+          "frame": 1059,
+          "slot": 9,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 1061,
+          "slot": 8,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 1067,
+          "slot": 7,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 1068,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 7,
+          "y": 96
+        },
+        {
+          "frame": 1078,
+          "slot": 11,
+          "pc": "e73e",
+          "old": 5,
+          "value": 0,
+          "x": 106,
+          "y": 140
+        },
+        {
+          "frame": 1109,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 96
+        },
+        {
+          "frame": 1114,
+          "slot": 9,
+          "pc": "e73e",
+          "old": 6,
+          "value": 0,
+          "x": 186,
+          "y": 128
+        },
+        {
+          "frame": 1116,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 7,
+          "y": 96
+        },
+        {
+          "frame": 1126,
+          "slot": 6,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "frame": 1129,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 4,
+          "value": 0,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1151,
+          "slot": 6,
+          "pc": "e73e",
+          "old": 4,
+          "value": 0,
+          "x": 7,
+          "y": 132
+        },
+        {
+          "frame": 1179,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 4,
+          "value": 0,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1188,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1189,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 96
+        },
+        {
+          "frame": 1216,
+          "slot": 8,
+          "pc": "e73e",
+          "old": 5,
+          "value": 0,
+          "x": 105,
+          "y": 140
+        },
+        {
+          "frame": 1237,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1254,
+          "slot": 10,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 7,
+          "y": 96
+        },
+        {
+          "frame": 1265,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 5,
+          "value": 0,
+          "x": 106,
+          "y": 140
+        },
+        {
+          "frame": 1302,
+          "slot": 7,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 7,
+          "y": 96
+        },
+        {
+          "frame": 1316,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 4,
+          "value": 0,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1365,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 4,
+          "value": 0,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1409,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 4,
+          "value": 0,
+          "x": 22,
+          "y": 160
+        },
+        {
+          "frame": 1414,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 106,
+          "y": 140
+        },
+        {
+          "frame": 1495,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 6,
+          "value": 0,
+          "x": 162,
+          "y": 128
+        },
+        {
+          "frame": 1512,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 162,
+          "y": 128
+        },
+        {
+          "frame": 1551,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 22,
+          "y": 160
+        },
+        {
+          "frame": 1603,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 5,
+          "y": 172
+        },
+        {
+          "frame": 1609,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 5,
+          "y": 172
+        },
+        {
+          "frame": 1632,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1646,
+          "slot": 15,
+          "pc": "e73e",
+          "old": 6,
+          "value": 0,
+          "x": 109,
+          "y": 176
+        },
+        {
+          "frame": 1674,
+          "slot": 15,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 109,
+          "y": 176
+        },
+        {
+          "frame": 1688,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 7,
+          "y": 76
+        },
+        {
+          "frame": 1701,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 76
+        },
+        {
+          "frame": 1738,
+          "slot": 13,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 4,
+          "y": 76
+        },
+        {
+          "frame": 1748,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 6,
+          "value": 0,
+          "x": 103,
+          "y": 80
+        },
+        {
+          "frame": 1794,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 103,
+          "y": 80
+        },
+        {
+          "frame": 1819,
+          "slot": 13,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 4,
+          "y": 76
+        },
+        {
+          "frame": 1837,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 140
+        },
+        {
+          "frame": 1861,
+          "slot": 11,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 106,
+          "y": 140
+        },
+        {
+          "frame": 1950,
+          "slot": 10,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 96
+        },
+        {
+          "frame": 1964,
+          "slot": 9,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 186,
+          "y": 128
+        },
+        {
+          "frame": 1965,
+          "slot": 8,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 105,
+          "y": 140
+        },
+        {
+          "frame": 1986,
+          "slot": 12,
+          "pc": "e73e",
+          "old": 5,
+          "value": 0,
+          "x": 108,
+          "y": 92
+        },
+        {
+          "frame": 1989,
+          "slot": 12,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 108,
+          "y": 92
+        },
+        {
+          "frame": 1992,
+          "slot": 10,
+          "pc": "e73e",
+          "old": 8,
+          "value": 0,
+          "x": 112,
+          "y": 68
+        },
+        {
+          "frame": 2006,
+          "slot": 10,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 112,
+          "y": 68
+        },
+        {
+          "frame": 2010,
+          "slot": 11,
+          "pc": "e73e",
+          "old": 5,
+          "value": 0,
+          "x": 108,
+          "y": 92
+        },
+        {
+          "frame": 2028,
+          "slot": 11,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 108,
+          "y": 92
+        },
+        {
+          "frame": 2029,
+          "slot": 14,
+          "pc": "e73e",
+          "old": 2,
+          "value": 0,
+          "x": 7,
+          "y": 64
+        },
+        {
+          "frame": 2044,
+          "slot": 14,
+          "pc": "edb1",
+          "old": 0,
+          "value": 1,
+          "x": 7,
+          "y": 64
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

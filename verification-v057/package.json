@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "preservedGameFiles": 620,
+  "shellSettingsROMUnchanged": true,
+  "gameplayOnlyVersionChanged": true,
+  "files": {
+    "preview-v057.html": "13246fcf49de326f7b52608443609de320084f53d9814cafc4104c399cb68888",
+    "game-modern-v057.js": "ff0a4c4a15911a2ca3bf7c51dd2c70357f903b083adebe17a3255d0edcc407ae",
+    "flow-v057.js": "f7701acc0a442848d09c8fec1c8681357b5b5009a79968c46e6107826cdf1b8d",
+    "music-v057.js": "293158fe4856dd2e25d8c85904b314f6834ce0963e61b15a619d148f5ca16c51",
+    "index.html": "13246fcf49de326f7b52608443609de320084f53d9814cafc4104c399cb68888"
+  }
+}

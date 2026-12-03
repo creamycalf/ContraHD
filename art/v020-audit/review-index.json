@@ -1,0 +1,63 @@
+[
+  {
+    "title": "双人：二号玩家漏回像素版",
+    "before": "two-before/two-player-move-jump-180-hd.png",
+    "after": "final/two-player/two-player-move-jump-180-hd.png",
+    "native": "final/two-player/two-player-move-jump-180-original.png",
+    "note": "同一真实双人路线。补第二玩家替换并保留原版红色服装，肤色不再染灰。"
+  },
+  {
+    "title": "枪兵：水平射击姿态",
+    "before": "legacy/snapshots/missing-actor-3-1-hd.png",
+    "after": "final/snapshots/missing-actor-3-1-hd.png",
+    "native": "final/snapshots/missing-actor-3-1-original.png",
+    "note": "同一检查点、相同两帧输入。原版 CHR 和身体部件决定姿态及方向。"
+  },
+  {
+    "title": "枪兵：斜上射击姿态",
+    "before": "legacy/snapshots/missing-actor-4-1-hd.png",
+    "after": "final/snapshots/missing-actor-4-1-hd.png",
+    "native": "final/snapshots/missing-actor-4-1-original.png",
+    "note": "补的是原版缺漏姿态；不改变枪口方向、出弹或腿部位置。"
+  },
+  {
+    "title": "第五关：紧凑小弹丸",
+    "before": "legacy/snapshots/missing-actor-1-1-hd.png",
+    "after": "final/snapshots/missing-actor-1-1-hd.png",
+    "native": "final/snapshots/missing-actor-1-1-original.png",
+    "note": "原版小弹丸仍只有原来的包围范围。可用下方放大按钮查看。"
+  },
+  {
+    "title": "第六关：喷火机关",
+    "before": "legacy/snapshots/missing-background-1-1-hd.png",
+    "after": "final/snapshots/missing-background-1-1-hd.png",
+    "native": "final/snapshots/missing-background-1-1-original.png",
+    "note": "修正伸出火柱露回原版的图块，周围背景保持连续。"
+  },
+  {
+    "title": "敌人受击翻倒姿态",
+    "before": "legacy/snapshots/falling-enemy-1-hd.png",
+    "after": "final/snapshots/falling-enemy-1-hd.png",
+    "native": "final/snapshots/falling-enemy-1-original.png",
+    "note": "补充第七关侧刺路线发现的原版横向翻倒帧，原版帧序与碰撞不改。"
+  },
+  {
+    "title": "通关过场：头顶悬空碎片",
+    "before": "before/stage1-full-route-5400-hd.png",
+    "after": "final/presentation/clear-5400.png",
+    "native": "before/stage1-full-route-5400-original.png",
+    "note": "旧画稿本身含有碎片。已针对性编辑清除，原版五个电台阶段与文字仍由原版状态控制。"
+  },
+  {
+    "title": "覆盖检查：第七关升起侧刺墙",
+    "after": "final/mechanisms/hangar-sidewalls-1000-hd.png",
+    "native": "final/mechanisms/hangar-sidewalls-1000-original.png",
+    "note": "真实按键搜索触发 type 17 的原版例程 1–6。仅说明已观察到这些阶段；固定可破坏墙和后半关尚未全部覆盖。"
+  },
+  {
+    "title": "覆盖检查：第一关关底",
+    "after": "final/routes/stage1-full-route-4800-hd.png",
+    "native": "final/routes/stage1-full-route-4800-original.png",
+    "note": "第一关真实 6,035 帧路线消灭关底并进入第二关，未以此代替其他关底验收。"
+  }
+]

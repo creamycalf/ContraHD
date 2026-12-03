@@ -1,0 +1,70 @@
+{
+  "kind": "generator-original-production-audit",
+  "generator": "built-in image_gen",
+  "files": [
+    {
+      "file": "terrain.png",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-8965202d-17dc-4c24-91c0-686f5ec51011.png",
+      "prompt": "terrain-prompt.txt",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2094370,
+      "sha256": "f4b171c33426f2a02322a10063bbfa3eab14a88a8435bb2b364c3c4286be45d8"
+    },
+    {
+      "file": "forest.png",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b69279d2-9f78-4c61-85cf-45aa44285037.png",
+      "prompt": "forest-prompt.txt",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2221522,
+      "sha256": "f75e3caada0482db0ea6f71948caf40fef16ce7f592aaf9578c3fde04022d437"
+    },
+    {
+      "file": "terrain-extra.png",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-2af4aa99-092d-4bd5-a094-38bf758ae8ed.png",
+      "prompt": "terrain-extra-prompt.txt",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2213018,
+      "sha256": "61c50e87ff5e350959c115e75666efb4fa637c25969b8e816845a6951471d1cd"
+    },
+    {
+      "file": "mountains.png",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b6fcd09a-11cd-4694-a8f0-4710831befc3.png",
+      "prompt": "mountains-prompt.txt",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 542327,
+      "sha256": "ca8c778ab52eb0f2805aaee8e17378bb99c219a36b5a9465cae7ba59fa22173d"
+    },
+    {
+      "file": "water.png",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c40dae09-f3f7-4a9d-8e0f-3ec5d50ec839.png",
+      "prompt": "water-prompt.txt",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGB",
+      "bytes": 1572171,
+      "sha256": "f526813c3e47271369c9ae20d002957829ee8818cece6133ef1c9aa7fba89524"
+    },
+    {
+      "file": "native-18.png",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-5145dbec-bdf8-47e7-b378-dac22e8c92e9.png",
+      "prompt": "native-18-prompt.txt",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 91739,
+      "sha256": "ebc40f4431dc5e807a8a58b0ff49e05c2dbc25d5824a0efa13339947d19d030a",
+      "alpha_extrema": [
+        0,
+        254
+      ]
+    }
+  ]
+}

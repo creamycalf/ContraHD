@@ -1,0 +1,31 @@
+{
+  "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\video-eight-speedrun-v075\\ContraHD-8-stage-speedrun-60fps.mp4",
+  "duration": 580.8,
+  "fps": 60,
+  "size": [
+    1920,
+    1080
+  ],
+  "bytes": 570165354,
+  "sha256": "a94321f8cb8aacaafb93b444389058c9c7bc93334b9530c88c06fefc75807cd8",
+  "decodePassed": true,
+  "controllerAssisted": true,
+  "normalGameSpeed": true,
+  "continuousNativeRoute": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\video\\eight-speedrun-v074\\source\\campaign-verified.json",
+  "reRecordedStages": [
+    6,
+    7
+  ],
+  "reusedUnchangedStages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "nativeAudioIdentical": true,
+  "voiceover": false,
+  "addedOverlays": false,
+  "published": false
+}

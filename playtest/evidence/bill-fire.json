@@ -1,0 +1,24 @@
+{
+  "frame": 900,
+  "skin": "bill",
+  "hd": true,
+  "stageEnabled": false,
+  "scrollX": 0,
+  "player": {
+    "x": 72,
+    "y": 84,
+    "w": 23,
+    "h": 34
+  },
+  "pose": "\u7ad9\u7acb\u5c04\u51fb",
+  "stats": {
+    "frames": 900,
+    "drawn": 55,
+    "poses": {
+      "\u5f85\u673a": 9,
+      "\u8dd1\u6b65": 30,
+      "\u7ad9\u7acb\u5c04\u51fb": 16
+    },
+    "missing": 0
+  }
+}

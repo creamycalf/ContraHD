@@ -1,0 +1,24 @@
+{
+  "kind": "v018-complete-map-integration-preview",
+  "passed": true,
+  "build": {
+    "exe": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v018\\ContraHD.exe",
+    "zip": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v018.zip",
+    "zip_bytes": 354697816,
+    "sha256": "a1513e496078bf060d61db5cfe9802d86e0260b19967d9809332ccb64e137f22"
+  },
+  "paired_frames": 14508,
+  "asset_checks": 64,
+  "packaged_files_identical": true,
+  "packaged_files_checked": 77,
+  "zip_crc_passed": true,
+  "packaged_startup_passed": true,
+  "offline_review_cases": 10,
+  "full_campaign_clear": false,
+  "geometry_accepted": false,
+  "remaining": [
+    "native resolution and local ledge/corner registration review",
+    "unobserved boss/room states",
+    "remaining JP cinematics and two-player acceptance"
+  ]
+}

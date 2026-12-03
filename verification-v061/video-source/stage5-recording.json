@@ -1,0 +1,45 @@
+{
+  "stage": 5,
+  "seed": "art/v048-entries/entry-5.json.gz",
+  "route": "verification-v035/source/stage-5-route.json",
+  "inputFrames": 600,
+  "build": "v061",
+  "outputFrames": 300,
+  "fps": 30,
+  "sampleRate": 48000,
+  "audioSamples": 479224,
+  "initialLives": 3,
+  "marks": [
+    {
+      "f": 0,
+      "key": "4/0/4/2/0/0"
+    },
+    {
+      "f": 415,
+      "key": "4/0/4/1/0/0"
+    },
+    {
+      "f": 530,
+      "key": "4/1/4/1/0/0"
+    }
+  ],
+  "music": [
+    {
+      "f": 0,
+      "key": 4,
+      "cursor": 0.7
+    }
+  ],
+  "pairedChecks": 5,
+  "originalMismatch": 0,
+  "paintChecks": 3,
+  "controllerOnly": true,
+  "fullStage": false,
+  "final": {
+    "stage": 5,
+    "reserves": 1,
+    "gameOver": 0
+  },
+  "nativeRuntimeWrites": false,
+  "routeSHA256": "dfca50a9f8daa976f08385ac5f114b7fef25e07d677f65661d72d4eaf6520796"
+}

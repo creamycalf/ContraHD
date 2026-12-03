@@ -1,0 +1,22 @@
+{
+  "method": "Reuse complete earlier v033 icy landforms; no new AI art or map displacement",
+  "source": "art/v033-campaign/stage-5-clean.png",
+  "sourceSHA256": "66e3a5e085a633777a34e1fb13d9f80c5c535526ddfb300cefe428e1f241784b",
+  "sourceDimensions": [
+    1058,
+    1487
+  ],
+  "world": [
+    5376,
+    240
+  ],
+  "nativeGeometryChanged": false,
+  "landformMatches": "landform-matches.json",
+  "pineAlpha": "Floating-point subtraction before clamping: dark background cannot wrap uint8 into opaque rectangles",
+  "iceEdgeMatte": "Find connected painted ice, close open dark fissures before exterior flood fill, retain internal crevices and remove exterior dark cards. River underlay continues behind rounded edges.",
+  "farPanorama": "Static proportional mirrored world tiling; no cosine compression of stars, no time-based map displacement",
+  "terraces": "Connected ice pieces registered per native flat terrace to keep broad white snow caps at the existing feet-contact line; baked build-time registration only",
+  "pineGroups": "Native decorative crown and trunk groups rejoined; existing large/small forests repeated at their original proportions, brown trunks retained in alpha",
+  "pipeJoints": "Original OAM sprite c4, native location/time unchanged; complete 16px metal tube restored underneath",
+  "sourceArtVisuallyReviewed": true
+}

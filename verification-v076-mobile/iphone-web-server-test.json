@@ -1,0 +1,10 @@
+{
+  "platform": "Windows local HTTP server, NOT Safari/iPhone",
+  "port": 18766,
+  "passed": true,
+  "resourceResponsesVerified": 725,
+  "pathTraversalBlocked": true,
+  "writeMethodsBlocked": true,
+  "headWorks": true,
+  "physicalIPhoneTested": false
+}

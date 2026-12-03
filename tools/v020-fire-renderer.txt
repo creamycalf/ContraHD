@@ -1,0 +1,16 @@
+ async installAuditedFlames(){
+  const root='../art/v020-audit/',[records,image]=await Promise.all([fetch(root+'reference/flame-tiles.json').then(r=>r.json()),this.load(root+'energy-flame.png')]);
+  const c=document.createElement('canvas');c.width=image.width;c.height=image.height;const cx=c.getContext('2d',{willReadFrequently:true});cx.drawImage(image,0,0);const a=cx.getImageData(0,0,c.width,c.height).data;let l=c.width,t=c.height,r=-1,b=-1;for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++)if(a[(y*c.width+x)*4+3]>180){l=Math.min(l,x);t=Math.min(t,y);r=Math.max(r,x);b=Math.max(b,y);}if(r<l)throw Error('Missing flame alpha');
+  const vertical=document.createElement('canvas');vertical.width=64;vertical.height=256;vertical.getContext('2d').drawImage(image,l,t,r-l+1,b-t+1,0,0,64,256);const horizontal=document.createElement('canvas');horizontal.width=256;horizontal.height=64;const hx=horizontal.getContext('2d');hx.translate(256,0);hx.rotate(Math.PI/2);hx.drawImage(vertical,0,0);
+  const locations={12:[224,0],28:[224,32],14:[96,0],30:[96,32],26:[0,0],27:[0,32],13:[0,0],29:[0,32],15:[224,0],31:[224,32]},s=this.stageAtlases[5],ax=s.tileArt.getContext('2d'),colors=s.tileColors.getContext('2d');this.flameKeys=new Set();
+  for(const v of records){let slot=s.tiles.get(v.key);if(slot===undefined){slot=s.tiles.size;if(slot>=1024)throw Error('Flame atlas full');s.tiles.set(v.key,slot);}this.flameKeys.add(v.key);const x=slot%32*32,y=Math.floor(slot/32)*32;ax.fillStyle='#000';ax.fillRect(x,y,32,32);if(v.id>=20&&v.id<=25){const yy=v.id>=24?0:v.id>=22?96:224;ax.drawImage(vertical,v.id%2*32,yy,32,32,x,y,32,32);}else{const p=locations[v.id];ax.drawImage(horizontal,p[0],p[1],32,32,x,y,32,32);}const im=colors.createImageData(8,8);for(let i=0;i<64;i++){const c=v.palette[v.pal+v.pattern[i]];im.data[i*4]=c&255;im.data[i*4+1]=c>>8&255;im.data[i*4+2]=c>>16&255;im.data[i*4+3]=255;}colors.putImageData(im,slot%32*8,Math.floor(slot/32)*8);}
+ }
+ metadata(ppu,stage){
+  super.metadata(ppu,stage);if(stage!==5||!this.flameKeys)return;const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),s=this.stageAtlases[5];
+  for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.flameKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
+ }
+ auditedFireState(ppu,s,origin,hidden,hud,hashes){
+  let live=0;for(let y=16;y<240;y++)for(let x=0;x<256;x++){const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;const src=this.sourceAt(s,origin.x+x,y,false);if(!src)continue;const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=hashes[id]+'/'+pal;
+   if(this.flameKeys.has(key)){this.worldMeta[o]=255;this.worldMeta[o+2]=3;live++;}else if(id===src.map.ids[src.index]&&pal===src.map.pals[src.index])this.worldMeta[o]=255;
+  }this.fireStats={livePixels:live};
+ }

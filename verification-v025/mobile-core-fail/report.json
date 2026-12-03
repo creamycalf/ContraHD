@@ -1,0 +1,18 @@
+{
+  "mobileEmulation": true,
+  "physicalAndroidTested": false,
+  "fault": "core-fail",
+  "checks": [
+    {
+      "name": "missing core disables start and exposes reload",
+      "passed": true
+    },
+    {
+      "name": "missing core clearly reported beside Start",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "coreFailureText": "启动失败：资源读取失败 404：/local-game.nes。请点“重新加载”；若仍失败，请把这行提示发给我。",
+  "passed": true
+}

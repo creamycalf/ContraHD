@@ -1,0 +1,183 @@
+{
+  "platform": "Chromium touch emulation, not a physical Android device",
+  "stages": [
+    {
+      "requestedStage": 5,
+      "samples": [
+        {
+          "advance": 12,
+          "frame": 968,
+          "stage": 5,
+          "routine": 4,
+          "location": 0,
+          "mode": 5,
+          "bank0": 1,
+          "play": true,
+          "hd": true,
+          "showHD": true,
+          "materials": true,
+          "coreUnchanged": true,
+          "changed": 57846,
+          "whole": {
+            "stage": 5,
+            "boss": false,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "masterPixels": 57344,
+            "dynamicPixels": 4096,
+            "dirtyBlocks": 0,
+            "sourceMatches": 896,
+            "sourceSamples": 896,
+            "views": []
+          },
+          "actor": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": 1,
+            "source": "v009-faithful/player-source-poses-v009.png",
+            "flip": false,
+            "x": 42,
+            "y": 116,
+            "w": 23,
+            "h": 34,
+            "parts": [
+              {
+                "y": 115,
+                "tile": 152,
+                "attr": 1,
+                "x": 57,
+                "oam": 3
+              },
+              {
+                "y": 115,
+                "tile": 150,
+                "attr": 1,
+                "x": 49,
+                "oam": 18
+              },
+              {
+                "y": 147,
+                "tile": 66,
+                "attr": 0,
+                "x": 46,
+                "oam": 22
+              },
+              {
+                "y": 115,
+                "tile": 148,
+                "attr": 1,
+                "x": 41,
+                "oam": 33
+              },
+              {
+                "y": 131,
+                "tile": 62,
+                "attr": 0,
+                "x": 47,
+                "oam": 37
+              },
+              {
+                "y": 131,
+                "tile": 60,
+                "attr": 0,
+                "x": 39,
+                "oam": 52
+              }
+            ]
+          },
+          "webglError": 0
+        },
+        {
+          "advance": 108,
+          "frame": 1076,
+          "stage": 5,
+          "routine": 4,
+          "location": 0,
+          "mode": 5,
+          "bank0": 1,
+          "play": true,
+          "hd": true,
+          "showHD": true,
+          "materials": true,
+          "coreUnchanged": true,
+          "changed": 57848,
+          "whole": {
+            "stage": 5,
+            "boss": false,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "masterPixels": 57344,
+            "dynamicPixels": 4096,
+            "dirtyBlocks": 0,
+            "sourceMatches": 896,
+            "sourceSamples": 896,
+            "views": []
+          },
+          "actor": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": 1,
+            "source": "v009-faithful/player-source-poses-v009.png",
+            "flip": false,
+            "x": 42,
+            "y": 116,
+            "w": 23,
+            "h": 34,
+            "parts": [
+              {
+                "y": 115,
+                "tile": 152,
+                "attr": 1,
+                "x": 57,
+                "oam": 7
+              },
+              {
+                "y": 115,
+                "tile": 150,
+                "attr": 1,
+                "x": 49,
+                "oam": 22
+              },
+              {
+                "y": 147,
+                "tile": 66,
+                "attr": 0,
+                "x": 46,
+                "oam": 26
+              },
+              {
+                "y": 115,
+                "tile": 148,
+                "attr": 1,
+                "x": 41,
+                "oam": 37
+              },
+              {
+                "y": 131,
+                "tile": 62,
+                "attr": 0,
+                "x": 47,
+                "oam": 41
+              },
+              {
+                "y": 131,
+                "tile": 60,
+                "attr": 0,
+                "x": 39,
+                "oam": 56
+              }
+            ]
+          },
+          "webglError": 0
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "queuedPracticeCancelled": true,
+  "passed": true
+}

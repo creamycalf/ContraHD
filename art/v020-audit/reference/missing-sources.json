@@ -1,0 +1,26 @@
+[
+  {
+    "name": "soldier-horizontal",
+    "file": "soldier-horizontal.png",
+    "native_size": [
+      24,
+      32
+    ]
+  },
+  {
+    "name": "soldier-upward",
+    "file": "soldier-upward.png",
+    "native_size": [
+      16,
+      32
+    ]
+  },
+  {
+    "name": "small-bullet",
+    "file": "small-bullet.png",
+    "native_size": [
+      3,
+      3
+    ]
+  }
+]

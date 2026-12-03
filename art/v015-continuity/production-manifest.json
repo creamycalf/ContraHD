@@ -1,0 +1,66 @@
+{
+  "generator": "built-in image_gen",
+  "originals_byte_identical": true,
+  "files": [
+    {
+      "name": "rock",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-2e0086ed-3d95-4919-b6d6-2f1fac334cb3.png",
+      "file": "rock.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "1c3b52ad15edd9d3c916cda15d1884d6e1fb2588ad30bc7083df5bd94f67de9c",
+      "prompt": "rock-prompt.txt"
+    },
+    {
+      "name": "forest",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-ab025f1c-acd9-4bb4-b56f-6a450faa2bea.png",
+      "file": "forest.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "sha256": "15167ddb7fd01c109c236f769fecc4198dd7bde35c5a2a81314f0cdfe42c1ae7",
+      "prompt": "forest-prompt.txt"
+    },
+    {
+      "name": "grass",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-b42e37f2-89ae-4ad9-9d04-a68757ca36b4.png",
+      "file": "grass.png",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGB",
+      "sha256": "aefe46ff2b14880bc9864b8f054bba90c25466d17b68f3df38a3d810b4d4bf3d",
+      "prompt": "grass-prompt.txt"
+    },
+    {
+      "name": "mountain",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-437f70f8-fbc4-4c5e-a017-74a841a02c36.png",
+      "file": "mountain.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "acf4501da95d374692c536392d2f11c049b5c5f0cb68784c762e8379a2280183",
+      "prompt": "mountain-prompt.txt"
+    },
+    {
+      "name": "wall-guns",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-a18a41a0-b342-432f-aab9-9fdac304fbb7.png",
+      "file": "wall-guns.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "6624b8770b23451366d0021060cfeb3f494a7e79c47d9688200acffa40f67023",
+      "prompt": "wall-guns-prompt.txt"
+    },
+    {
+      "name": "fixed-guns",
+      "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-82de2fe1-cc4d-48fb-b14e-21e9e297f985.png",
+      "file": "fixed-guns.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "sha256": "2e08bbde68fb1fcc63aff492b01db574f643a4f0c619c2088d400af79de85ccb",
+      "prompt": "fixed-guns-prompt.txt"
+    }
+  ]
+}

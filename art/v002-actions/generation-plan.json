@@ -1,0 +1,53 @@
+{
+  "status": "generated_art_studies; see generation-result.json and qa-results.json",
+  "generator": "built-in image_gen; user approved fallback",
+  "planned_sheets": 8,
+  "planned_cells": 96,
+  "notes": "Action art studies; animation timing, pivots and frame cleanup require validation before runtime use.",
+  "jobs": [
+    {
+      "id": "bill-run-idle-v002",
+      "family": "run-idle",
+      "character": "bill",
+      "cells": [
+        "run_right_01_contact",
+        "run_right_02_down",
+        "run_right_03_pass",
+        "run_right_04_up",
+        "run_right_05_opposite_contact",
+        "run_right_06_opposite_down",
+        "run_right_07_opposite_pass",
+        "run_right_08_opposite_up",
+        "idle_aim_right",
+        "idle_recoil_right",
+        "run_aim_up45",
+        "run_aim_up90"
+      ],
+      "detail": "SHEET: running and idle. Cells 1–8 are ONE consecutive eight-frame run-right cycle in side view with rifle held horizontally right: 1 front foot contact, 2 weight down, 3 rear leg passing, 4 leading knee high/up, 5 opposite foot contact, 6 opposite weight down, 7 opposite leg passing, 8 opposite knee up returning smoothly into 1. Clearly alternate legs; no moonwalking; arms stabilize the SAME rifle rather than swinging separately. Cell 9 neutral standing horizontal aim. Cell 10 that same standing pose with subtle shoulder recoil, no muzzle flash. Cell 11 running mid-stride aiming rifle diagonally 45 degrees UP-RIGHT. Cell 12 running mid-stride aiming rifle straight UP, legs still moving right. Keep exact reference identity in all twelve sprites.",
+      "prompt": "Use case: identity-preserve / stylized-concept. Create production-oriented ACTION ART STUDY sprites for a faithful 2D HD remake of NES Contra 1, keeping original gameplay poses. Input image 1 is the approved character identity and drawing-style reference. Keep that exact face, red headband, brown hair, bare muscular torso, blue combat trousers, black combat boots and the same simple long black rifle. Hand-painted crisp 2D game illustration, restrained semi-realistic shading, no 3D model rendering, no pixelation. Strict side-view gameplay projection, body and head facing screen RIGHT throughout, no camera perspective change. Same body proportions, line weights, light direction and rifle construction in every cell. Two anatomically correct arms and legs, exactly one rifle in both hands; fixed grip and support hand placement.\nOUTPUT: one landscape 4:3 PNG sprite sheet on TRUE TRANSPARENT background, exactly FOUR equal-width columns and THREE equal-height rows, twelve separate sprites, read left to right then top to bottom. No text, numbering, grid lines, labels, boxes, ground, shadows on the ground, scenery, water, muzzle flash, smoke, tracer or UI. Leave transparent gutters and at least 8% margin inside every cell; no overlapping cells and never clip rifle barrel, boots or headband. Use a consistent world scale: one standing body is approximately 78% of a cell height. Each cell has the same local coordinate system. Grounded boots meet the same local baseline at 90% cell height, pelvis centered approximately at 44% cell width, rifle pointing to the right. Jump/fall sprites keep the same body scale, centered in their cell. Real motion phases, not twelve duplicates.\nSHEET: running and idle. Cells 1–8 are ONE consecutive eight-frame run-right cycle in side view with rifle held horizontally right: 1 front foot contact, 2 weight down, 3 rear leg passing, 4 leading knee high/up, 5 opposite foot contact, 6 opposite weight down, 7 opposite leg passing, 8 opposite knee up returning smoothly into 1. Clearly alternate legs; no moonwalking; arms stabilize the SAME rifle rather than swinging separately. Cell 9 neutral standing horizontal aim. Cell 10 that same standing pose with subtle shoulder recoil, no muzzle flash. Cell 11 running mid-stride aiming rifle diagonally 45 degrees UP-RIGHT. Cell 12 running mid-stride aiming rifle straight UP, legs still moving right. Keep exact reference identity in all twelve sprites.",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\bill-character-study-v001.png"
+    },
+    {
+      "id": "bill-aim-prone-v002",
+      "family": "aim-prone",
+      "character": "bill",
+      "cells": [
+        "stand_aim_right",
+        "stand_aim_up45",
+        "stand_aim_up90",
+        "stand_fire_recoil",
+        "prone_aim_right",
+        "prone_fire_recoil",
+        "prone_enter",
+        "prone_exit",
+        "air_aim_up45",
+        "air_aim_up90",
+        "air_aim_down45",
+        "air_aim_down90"
+      ],
+      "detail": "SHEET: directional aiming and prone. Row 1: cell 1 standing aim horizontally RIGHT; 2 standing aim diagonally 45 degrees UP-RIGHT; 3 standing rifle straight UP; 4 horizontal standing fire recoil without flash. Row 2: cell 5 full-body lying prone facing RIGHT, belly near baseline, both legs extended left, rifle horizontally right; 6 same prone pose with slight recoil; 7 lowering from standing into prone, knees and one elbow lowering to the floor, rifle kept right; 8 rising from prone with one knee under body, rifle kept right. Row 3: four airborne shooting poses with knees bent and the SAME body scale: cell 9 rifle UP-RIGHT 45 degrees; 10 rifle straight UP; 11 rifle DOWN-RIGHT 45 degrees; 12 rifle straight DOWN. Show each whole body and complete gun. No invented crouch-walk action. All aim directions must be unmistakable.",
+      "prompt": "Use case: identity-preserve / stylized-concept. Create production-oriented ACTION ART STUDY sprites for a faithful 2D HD remake of NES Contra 1, keeping original gameplay poses. Input image 1 is the approved character identity and drawing-style reference. Keep that exact face, red headband, brown hair, bare muscular torso, blue combat trousers, black combat boots and the same simple long black rifle. Hand-painted crisp 2D game illustration, restrained semi-realistic shading, no 3D model rendering, no pixelation. Strict side-view gameplay projection, body and head facing screen RIGHT throughout, no camera perspective change. Same body proportions, line weights, light direction and rifle construction in every cell. Two anatomically correct arms and legs, exactly one rifle in both hands; fixed grip and support hand placement.\nOUTPUT: one landscape 4:3 PNG sprite sheet on TRUE TRANSPARENT background, exactly FOUR equal-width columns and THREE equal-height rows, twelve separate sprites, read left to right then top to bottom. No text, numbering, grid lines, labels, boxes, ground, shadows on the ground, scenery, water, muzzle flash, smoke, tracer or UI. Leave transparent gutters and at least 8% margin inside every cell; no overlapping cells and never clip rifle barrel, boots or headband. Use a consistent world scale: one standing body is approximately 78% of a cell height. Each cell has the same local coordinate system. Grounded boots meet the same local baseline at 90% cell height, pelvis centered approximately at 44% cell width, rifle pointing to the right. Jump/fall sprites keep the same body scale, centered in their cell. Real motion phases, not twelve duplicates.\nSHEET: directional aiming and prone. Row 1: cell 1 standing aim horizontally RIGHT; 2 standing aim diagonally 45 degrees UP-RIGHT; 3 standing rifle straight UP; 4 horizontal standing fire recoil without flash. Row 2: cell 5 full-body lying prone facing RIGHT, belly near baseline, both legs extended left, rifle horizontally right; 6 same prone pose with slight recoil; 7 lowering from standing into prone, knees and one elbow lowering to the floor, rifle kept right; 8 rising from prone with one knee under body, rifle kept right. Row 3: four airborne shooting poses with knees bent and the SAME body scale: cell 9 rifle UP-RIGHT 45 degrees; 10 rifle straight UP; 11 rifle DOWN-RIGHT 45 degrees; 12 rifle straight DOWN. Show each whole body and complete gun. No invented crouch-walk action. All aim directions must be unmistakable.",
+      "reference": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\bill-character-study-v001.png"
+    }
+  ]
+}

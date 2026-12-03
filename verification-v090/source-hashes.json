@@ -1,0 +1,10 @@
+{
+  "pc-app/native-projectile-v089.js": "3edc9197c3dcf2f1041ae6a743eb00b6933ab9da034a6e4d460e3168b1f0890c",
+  "pc-app/projectile-world-v089.js": "6846f6e41bf0f1870c4c220a88b9cbbcd5ca71a109a1cebab46b2d49242c1a3e",
+  "pc-app/native-enemy-v090.js": "f87da021961dd5f7f7d9ab57418e162f2ab3d8365147e1215e206466db664e2f",
+  "tools/check-native-projectile-v089.cjs": "9fdd7665d006e4e18687182f39c63e06c144ffd1ad76b65d219363702246de3c",
+  "tools/check-projectile-world-v089.cjs": "3f323a579b23d0759700573a484b47fd8b9073a540610a3ed5fecdcf3819cb1d",
+  "tools/check-projectile-pool-v089.cjs": "12ae8b3e3a00c3ac00a965cb808aa6ff9011361a9fd9898f9e08e43f2062a942",
+  "tools/check-projectile-mobile-v089.cjs": "44711b9a2f8f6ed2a010ea26fad4313423756f3bd6f563df8205970e8a1f61f7",
+  "tools/check-native-enemy-v090.cjs": "ee3ff22541ebb1b19b2e4c6414c25adef62075aea1f968d81a3b34fcb9ec29bb"
+}

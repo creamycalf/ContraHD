@@ -1,0 +1,12 @@
+{
+  "package": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v043",
+  "version": "0.43.0",
+  "source_build": "v042",
+  "changed_files": {
+    "index.html": "ca2a96d9bb9bf2fa1d40455c4561fac80edf32102591833c84bc072fe2077b98",
+    "campaign-atmosphere-v043.js": "d88025c50e52e6a8b651891ebc82d9767bb868812a1a94337e7ef481939e7925",
+    "game-atmosphere-v043.js": "9d8d63e4349dfe52f2e1a948d5c73cf92c6e035c0d67e08542c2579c8cdb3a37"
+  },
+  "new_raster_art": false,
+  "android_built": false
+}

@@ -1,0 +1,10 @@
+{
+  "hd": false,
+  "bootHidden": false,
+  "compat": false,
+  "reload": true,
+  "startDisabled": true,
+  "detail": "高清资源未准备好，请重新加载。高清绘图不可用",
+  "started": false,
+  "passed": true
+}

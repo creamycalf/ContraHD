@@ -1,0 +1,9 @@
+{
+  "playtest/jp-core.js": true,
+  "playtest/vendor/jsnes.js": true,
+  "pc-app/campaign-actors-v020.js": true,
+  "pc-app/campaign-whole-v020.js": true,
+  "pc-app/campaign-presentation-v020.js": true,
+  "old_v020_zip_unchanged": true,
+  "rom_sha1": true
+}

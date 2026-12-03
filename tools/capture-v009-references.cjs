@@ -1,0 +1,14 @@
+/* Capture unmodified ROM art as the authoritative HD redraw reference. */
+const fs=require('node:fs'),path=require('node:path'),jsnes=require('../playtest/vendor/jsnes.js');require('../playtest/jp-core.js');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'art/v009-faithful/reference');fs.mkdirSync(out,{recursive:true});
+const rom=fs.readFileSync(path.resolve(root,'../contra80s/local-roms/Contra-Japan-source.nes')),pad=jsnes.Controller;
+function core(seed){const n=new jsnes.NES({emulateSound:false,onFrame:()=>{}});ContraJP.loadJapan(n,rom);ContraJP.restoreState(n,JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures-v006',seed+'.json'))));for(let b=0;b<8;b++)n.buttonUp(1,b);return n}
+function rgba(ppu,p){const data=Buffer.alloc(64*64*4),height=ppu.f_spriteSize?16:8,origin=[Math.floor(p.centerX)-32,Math.floor(p.centerY)-32];for(const part of [...p.parts].reverse()){for(let dy=0;dy<height;dy++)for(let dx=0;dx<8;dx++){const xx=part.attr&64?7-dx:dx,yy=part.attr&128?height-1-dy:dy,t=height===16?((part.tile&1)*256+(part.tile&254)+(yy>=8?1:0)):part.tile+(ppu.f_spPatternTable?256:0),v=ppu.ptTile[t].pix[(yy%8)*8+xx];if(!v)continue;const c=ppu.sprPalette[(part.attr&3)*4+v],x=part.x+dx-origin[0],y=part.y+dy-origin[1];if(x<0||x>=64||y<0||y>=64)continue;const i=(y*64+x)*4;data[i]=c&255;data[i+1]=c>>8&255;data[i+2]=c>>16&255;data[i+3]=255}}return data}
+const records=[],seen=new Set();
+for(const [name,buttons]of [['idle',[]],['run',['RIGHT']],['jump',['RIGHT','A']],['jump-fire',['RIGHT','A','B']],['jump-up',['RIGHT','UP','A','B']],['jump-down',['RIGHT','DOWN','A','B']],['prone',['DOWN','B']]]){
+ const n=core('run');for(const b of buttons)n.buttonDown(1,pad['BUTTON_'+b]);
+ for(let f=0;f<50;f++){if(f===2)n.buttonUp(1,pad.BUTTON_A);n.frame();const p=ContraJP.getPlayer(n.ppu);if(!p)continue;const data=rgba(n.ppu,p),hash=require('node:crypto').createHash('sha256').update(data).digest('hex');if(seen.has(hash))continue;seen.add(hash);const file=`player-${String(records.length).padStart(2,'0')}.rgba`;fs.writeFileSync(path.join(out,file),data);records.push({file,scenario:name,frame:f,hash,center:[p.centerX,p.centerY],bounds:[p.x,p.y,p.w,p.h],poseKey:ContraJP.poseKey(n.ppu,p),aim:n.cpu.mem[0xc2],jump:n.cpu.mem[0xa0],parts:p.parts})}
+}
+const n=core('run');n.ppu.renderSpritesPartially=()=>{};n.frame();const b=Buffer.alloc(256*240*4);n.ppu.buffer.forEach((c,i)=>{b[i*4]=c&255;b[i*4+1]=c>>8&255;b[i*4+2]=c>>16&255;b[i*4+3]=255});fs.writeFileSync(path.join(out,'stage1-opening.rgba'),b);
+fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify({width:64,height:64,records},null,2));
+fs.writeFileSync(path.join(out,'stage1-tiles.json'),JSON.stringify({width:256,height:240,tiles:Array.from(n.ppu.bgTileIds),uv:Array.from(n.ppu.bgFineUV),patterns:Array.from({length:256},(_,id)=>{let hash=2166136261;for(const v of n.ppu.ptTile[id+(n.ppu.f_bgPatternTable?256:0)].pix)hash=Math.imul(hash^v,16777619)>>>0;return hash})}));

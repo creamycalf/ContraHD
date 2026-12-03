@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "fixture": true,
+  "fullCampaignClear": false,
+  "phases": [
+    {
+      "n": 0,
+      "routine": 6,
+      "phase": 0,
+      "stage": 8,
+      "creditLine": 0,
+      "presentation": {}
+    },
+    {
+      "n": 2,
+      "routine": 6,
+      "phase": 1,
+      "stage": 8,
+      "creditLine": 0,
+      "presentation": {
+        "phase": "evacuation",
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      }
+    },
+    {
+      "n": 1043,
+      "routine": 6,
+      "phase": 2,
+      "stage": 8,
+      "creditLine": 1,
+      "presentation": {
+        "phase": "evacuation",
+        "nativePosition": true,
+        "nativeFigureFrames": true
+      }
+    },
+    {
+      "n": 1045,
+      "routine": 6,
+      "phase": 3,
+      "stage": 8,
+      "creditLine": 0,
+      "presentation": {
+        "phase": "island",
+        "intact": false,
+        "helicopter": null,
+        "explosions": 0,
+        "nativePosition": true
+      }
+    },
+    {
+      "n": 1480,
+      "routine": 6,
+      "phase": 4,
+      "stage": 8,
+      "creditLine": 0,
+      "presentation": {
+        "phase": "island",
+        "intact": false,
+        "helicopter": null,
+        "explosions": 0,
+        "nativePosition": true
+      }
+    },
+    {
+      "n": 1526,
+      "routine": 6,
+      "phase": 5,
+      "stage": 8,
+      "creditLine": 0,
+      "presentation": {
+        "phase": "credits",
+        "card": 0,
+        "nativeLine": 0,
+        "roles": [
+          [
+            "制作人",
+            "魔杰"
+          ],
+          [
+            "游戏策划人",
+            "魔杰"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6182,
+      "routine": 6,
+      "phase": 6,
+      "stage": 8,
+      "creditLine": 84,
+      "presentation": {
+        "phase": "credits",
+        "card": 4,
+        "nativeLine": 84,
+        "roles": [
+          [
+            "并肩协作",
+            "魔杰、AI"
+          ],
+          [
+            "特别感谢",
+            "每一位一起长大的玩家"
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6823,
+      "routine": 5,
+      "phase": 6,
+      "stage": 0,
+      "creditLine": 84,
+      "presentation": {
+        "phase": "credits",
+        "card": 4,
+        "nativeLine": 84,
+        "roles": [
+          [
+            "并肩协作",
+            "魔杰、AI"
+          ],
+          [
+            "特别感谢",
+            "每一位一起长大的玩家"
+          ]
+        ]
+      }
+    }
+  ],
+  "mutations": 0,
+  "returnedNative": true,
+  "finalRoutine": 5
+}

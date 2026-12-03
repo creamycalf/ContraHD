@@ -1,0 +1,29 @@
+{
+  "version": "0.55.0",
+  "preservedGameFiles": 565,
+  "coreROMAndGameplayUnchanged": true,
+  "settingsPersistence": "validated mode enum in stable Electron userData/music-settings.json; browser localStorage fallback",
+  "sourceHashes": {
+    "preview-v055.html": "81bb702bc24b90557a1508c57f816feca22d1fab3696e3ddce009e9829cc2930",
+    "index.html": "81bb702bc24b90557a1508c57f816feca22d1fab3696e3ddce009e9829cc2930",
+    "game-modern-v055.js": "a76213b495639c5919f2a65fcbcefb1fde8487ab93b7052965493760a92f30eb",
+    "flow-v055.js": "f7701acc0a442848d09c8fec1c8681357b5b5009a79968c46e6107826cdf1b8d",
+    "music-v055.js": "ed8039ae44459322ac5d7008b18ef1b9f0604dd4852925f112f2f976c9221e76"
+  },
+  "shellHashes": {
+    "main.cjs": "30658f896438c408efea4ffa2d8660cdb4375b02733efa26c26a4373fb03f7f3",
+    "preload.cjs": "dcba0e5f118c888126820afe917d07f1b752e2727ae0b298625238945dfa9bfa",
+    "music-settings-v055.cjs": "d69ee225e58d8b19403253eaaa00509c70ac219886f74517a213c04270658e9e"
+  },
+  "draft": false,
+  "music": {
+    "stage-1-driven-rock.ogg": "c2703bd0d12f37010aa9ac7daa0b85bb254635bfeef69b5a07a30475fcc516b0",
+    "stage-2-driven-rock.ogg": "a474616380e4d9bcd2544010c105319f8deed431e26cf014cdbc480beebc3727",
+    "stage-3-driven-rock.ogg": "22b0694439f54f215069f61feb0bc69d32c9033f5ebf7d3f1e30bbefdb0f90e0",
+    "stage-4-driven-rock.ogg": "c5817b2d9a92584cdfa66fb466a37cf73c68e2d3af78fb442d1a20385dc9cb62",
+    "stage-5-driven-rock.ogg": "c5ae212ed0617a7e5de232c1e362c7cdd5a405e5b1062914447743c401b89ca3",
+    "stage-6-driven-rock.ogg": "c61ba190e609f2a473ab078017e6723623443953a7dc9fdb8fbea155adfeada6",
+    "stage-7-driven-rock.ogg": "1d2bdf74817359d18aec4d45a8bafc4b3c5ded281a8646aa909652e6d643000c",
+    "stage-8-driven-rock.ogg": "c24c61209b52c79eeae6d69d3e1313627c013127c2f2f04c15e2656e4a862dda"
+  }
+}

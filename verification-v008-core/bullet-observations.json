@@ -1,0 +1,355 @@
+[
+  {
+    "seed": "run",
+    "buttons": [],
+    "frame": 0,
+    "aim": 2,
+    "air": 0,
+    "water": 0,
+    "player": [
+      99,
+      100
+    ],
+    "previousPlayer": [
+      99,
+      100
+    ],
+    "slot": 0,
+    "bullet": [
+      115,
+      95
+    ],
+    "offset": [
+      16,
+      -5
+    ],
+    "velocity": [
+      3,
+      0
+    ],
+    "bulletAim": 2
+  },
+  {
+    "seed": "run",
+    "buttons": [
+      "LEFT"
+    ],
+    "frame": 0,
+    "aim": 7,
+    "air": 0,
+    "water": 0,
+    "player": [
+      90,
+      100
+    ],
+    "previousPlayer": [
+      91,
+      100
+    ],
+    "slot": 0,
+    "bullet": [
+      75,
+      95
+    ],
+    "offset": [
+      -16,
+      -5
+    ],
+    "velocity": [
+      253,
+      0
+    ],
+    "bulletAim": 7
+  },
+  {
+    "seed": "run",
+    "buttons": [
+      "UP"
+    ],
+    "frame": 0,
+    "aim": 0,
+    "air": 0,
+    "water": 0,
+    "player": [
+      99,
+      100
+    ],
+    "previousPlayer": [
+      99,
+      100
+    ],
+    "slot": 0,
+    "bullet": [
+      104,
+      73
+    ],
+    "offset": [
+      5,
+      -27
+    ],
+    "velocity": [
+      0,
+      253
+    ],
+    "bulletAim": 0
+  },
+  {
+    "seed": "run",
+    "buttons": [
+      "UP",
+      "RIGHT"
+    ],
+    "frame": 0,
+    "aim": 1,
+    "air": 0,
+    "water": 0,
+    "player": [
+      108,
+      100
+    ],
+    "previousPlayer": [
+      107,
+      100
+    ],
+    "slot": 0,
+    "bullet": [
+      120,
+      84
+    ],
+    "offset": [
+      13,
+      -16
+    ],
+    "velocity": [
+      2,
+      253
+    ],
+    "bulletAim": 1
+  },
+  {
+    "seed": "run",
+    "buttons": [
+      "UP",
+      "LEFT"
+    ],
+    "frame": 0,
+    "aim": 8,
+    "air": 0,
+    "water": 0,
+    "player": [
+      90,
+      100
+    ],
+    "previousPlayer": [
+      91,
+      100
+    ],
+    "slot": 0,
+    "bullet": [
+      78,
+      84
+    ],
+    "offset": [
+      -13,
+      -16
+    ],
+    "velocity": [
+      253,
+      253
+    ],
+    "bulletAim": 8
+  },
+  {
+    "seed": "run",
+    "buttons": [
+      "A"
+    ],
+    "frame": 0,
+    "aim": 2,
+    "air": 17,
+    "water": 0,
+    "player": [
+      99,
+      73
+    ],
+    "previousPlayer": [
+      99,
+      76
+    ],
+    "slot": 0,
+    "bullet": [
+      115,
+      76
+    ],
+    "offset": [
+      16,
+      0
+    ],
+    "velocity": [
+      3,
+      0
+    ],
+    "bulletAim": 2
+  },
+  {
+    "seed": "run",
+    "buttons": [
+      "A",
+      "DOWN",
+      "RIGHT"
+    ],
+    "frame": 0,
+    "aim": 3,
+    "air": 49,
+    "water": 0,
+    "player": [
+      107,
+      73
+    ],
+    "previousPlayer": [
+      106,
+      76
+    ],
+    "slot": 0,
+    "bullet": [
+      121,
+      91
+    ],
+    "offset": [
+      15,
+      15
+    ],
+    "velocity": [
+      2,
+      2
+    ],
+    "bulletAim": 3
+  },
+  {
+    "seed": "water",
+    "buttons": [],
+    "frame": 0,
+    "aim": 2,
+    "air": 0,
+    "water": 21,
+    "player": [
+      128,
+      212
+    ],
+    "previousPlayer": [
+      128,
+      212
+    ],
+    "slot": 0,
+    "bullet": [
+      144,
+      207
+    ],
+    "offset": [
+      16,
+      -5
+    ],
+    "velocity": [
+      3,
+      0
+    ],
+    "bulletAim": 2
+  },
+  {
+    "seed": "water",
+    "buttons": [
+      "UP"
+    ],
+    "frame": 0,
+    "aim": 0,
+    "air": 0,
+    "water": 21,
+    "player": [
+      128,
+      212
+    ],
+    "previousPlayer": [
+      128,
+      212
+    ],
+    "slot": 0,
+    "bullet": [
+      133,
+      185
+    ],
+    "offset": [
+      5,
+      -27
+    ],
+    "velocity": [
+      0,
+      253
+    ],
+    "bulletAim": 0
+  },
+  {
+    "seed": "water",
+    "buttons": [
+      "UP",
+      "RIGHT"
+    ],
+    "frame": 0,
+    "aim": 1,
+    "air": 0,
+    "water": 21,
+    "player": [
+      128,
+      212
+    ],
+    "previousPlayer": [
+      128,
+      212
+    ],
+    "slot": 0,
+    "bullet": [
+      141,
+      196
+    ],
+    "offset": [
+      13,
+      -16
+    ],
+    "velocity": [
+      2,
+      253
+    ],
+    "bulletAim": 1
+  },
+  {
+    "seed": "water",
+    "buttons": [
+      "LEFT"
+    ],
+    "frame": 0,
+    "aim": 7,
+    "air": 0,
+    "water": 21,
+    "player": [
+      119,
+      212
+    ],
+    "previousPlayer": [
+      120,
+      212
+    ],
+    "slot": 0,
+    "bullet": [
+      104,
+      207
+    ],
+    "offset": [
+      -16,
+      -5
+    ],
+    "velocity": [
+      253,
+      0
+    ],
+    "bulletAim": 7
+  }
+]

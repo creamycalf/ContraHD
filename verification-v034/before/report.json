@@ -1,0 +1,2072 @@
+{
+  "frames": 1990,
+  "nativeMismatch": 0,
+  "paintMutation": 0,
+  "glErrors": 0,
+  "samples": [
+    {
+      "test": "route",
+      "f": 0,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1920
+        },
+        "masterPixels": 61112,
+        "dynamicPixels": 328,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "tiles": [
+        {
+          "x": 48,
+          "y": 168,
+          "id": 82,
+          "pal": 4,
+          "owner": 2,
+          "meta": [
+            49,
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "x": 48,
+          "y": 176,
+          "id": 60,
+          "pal": 4,
+          "owner": 2,
+          "meta": [
+            53,
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "x": 56,
+          "y": 176,
+          "id": 71,
+          "pal": 4,
+          "owner": 1,
+          "meta": [
+            8,
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "x": 64,
+          "y": 176,
+          "id": 68,
+          "pal": 4,
+          "owner": 0,
+          "meta": [
+            116,
+            0,
+            16,
+            255
+          ]
+        },
+        {
+          "x": 48,
+          "y": 184,
+          "id": 61,
+          "pal": 4,
+          "owner": 0,
+          "meta": [
+            56,
+            0,
+            0,
+            255
+          ]
+        },
+        {
+          "x": 48,
+          "y": 192,
+          "id": 1,
+          "pal": 0,
+          "owner": 0,
+          "meta": [
+            1,
+            16,
+            0,
+            255
+          ]
+        }
+      ],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 120,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1920
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 240,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1891
+        },
+        "masterPixels": 60960,
+        "dynamicPixels": 480,
+        "dirtyBlocks": 6,
+        "sourceMatches": 972,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 360,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1792
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 18,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            195,
+            18,
+            24,
+            27
+          ],
+          "artBounds": [
+            195,
+            18,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 31,
+              "tile": 89,
+              "attr": 3,
+              "x": 211,
+              "oam": 3
+            },
+            {
+              "y": 15,
+              "tile": 230,
+              "attr": 3,
+              "x": 195,
+              "oam": 14
+            },
+            {
+              "y": 31,
+              "tile": 77,
+              "attr": 3,
+              "x": 203,
+              "oam": 18
+            },
+            {
+              "y": 31,
+              "tile": 75,
+              "attr": 3,
+              "x": 195,
+              "oam": 33
+            },
+            {
+              "y": 15,
+              "tile": 73,
+              "attr": 3,
+              "x": 211,
+              "oam": 48
+            },
+            {
+              "y": 15,
+              "tile": 232,
+              "attr": 3,
+              "x": 203,
+              "oam": 63
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        },
+        {
+          "e": 23,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            36,
+            96,
+            24,
+            27
+          ],
+          "artBounds": [
+            36,
+            96,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 110,
+              "tile": 73,
+              "attr": 195,
+              "x": 36,
+              "oam": 6
+            },
+            {
+              "y": 110,
+              "tile": 232,
+              "attr": 195,
+              "x": 44,
+              "oam": 21
+            },
+            {
+              "y": 94,
+              "tile": 89,
+              "attr": 195,
+              "x": 36,
+              "oam": 25
+            },
+            {
+              "y": 110,
+              "tile": 230,
+              "attr": 195,
+              "x": 52,
+              "oam": 36
+            },
+            {
+              "y": 94,
+              "tile": 77,
+              "attr": 195,
+              "x": 44,
+              "oam": 40
+            },
+            {
+              "y": 94,
+              "tile": 75,
+              "attr": 195,
+              "x": 52,
+              "oam": 55
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "route",
+      "f": 480,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1792
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 18,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            196,
+            85,
+            24,
+            27
+          ],
+          "artBounds": [
+            196,
+            85,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 82,
+              "tile": 73,
+              "attr": 3,
+              "x": 212,
+              "oam": 9
+            },
+            {
+              "y": 82,
+              "tile": 232,
+              "attr": 3,
+              "x": 204,
+              "oam": 24
+            },
+            {
+              "y": 98,
+              "tile": 89,
+              "attr": 3,
+              "x": 212,
+              "oam": 28
+            },
+            {
+              "y": 82,
+              "tile": 230,
+              "attr": 3,
+              "x": 196,
+              "oam": 39
+            },
+            {
+              "y": 98,
+              "tile": 77,
+              "attr": 3,
+              "x": 204,
+              "oam": 43
+            },
+            {
+              "y": 98,
+              "tile": 75,
+              "attr": 3,
+              "x": 196,
+              "oam": 58
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        },
+        {
+          "e": 23,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            36,
+            161,
+            24,
+            27
+          ],
+          "artBounds": [
+            36,
+            161,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 174,
+              "tile": 77,
+              "attr": 3,
+              "x": 44,
+              "oam": 1
+            },
+            {
+              "y": 174,
+              "tile": 75,
+              "attr": 3,
+              "x": 36,
+              "oam": 16
+            },
+            {
+              "y": 158,
+              "tile": 73,
+              "attr": 3,
+              "x": 52,
+              "oam": 31
+            },
+            {
+              "y": 158,
+              "tile": 232,
+              "attr": 3,
+              "x": 44,
+              "oam": 46
+            },
+            {
+              "y": 174,
+              "tile": 89,
+              "attr": 3,
+              "x": 52,
+              "oam": 50
+            },
+            {
+              "y": 158,
+              "tile": 230,
+              "attr": 3,
+              "x": 36,
+              "oam": 61
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        },
+        {
+          "e": 25,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            36,
+            82,
+            24,
+            27
+          ],
+          "artBounds": [
+            36,
+            82,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 79,
+              "tile": 232,
+              "attr": 3,
+              "x": 44,
+              "oam": 8
+            },
+            {
+              "y": 95,
+              "tile": 89,
+              "attr": 3,
+              "x": 52,
+              "oam": 12
+            },
+            {
+              "y": 79,
+              "tile": 230,
+              "attr": 3,
+              "x": 36,
+              "oam": 23
+            },
+            {
+              "y": 95,
+              "tile": 77,
+              "attr": 3,
+              "x": 44,
+              "oam": 27
+            },
+            {
+              "y": 95,
+              "tile": 75,
+              "attr": 3,
+              "x": 36,
+              "oam": 42
+            },
+            {
+              "y": 79,
+              "tile": 73,
+              "attr": 3,
+              "x": 52,
+              "oam": 57
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "route",
+      "f": 600,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1711
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 1,
+        "sourceMatches": 988,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 15,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            195,
+            99,
+            24,
+            27
+          ],
+          "artBounds": [
+            195,
+            99,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 96,
+              "tile": 232,
+              "attr": 3,
+              "x": 203,
+              "oam": 8
+            },
+            {
+              "y": 112,
+              "tile": 89,
+              "attr": 3,
+              "x": 211,
+              "oam": 12
+            },
+            {
+              "y": 96,
+              "tile": 230,
+              "attr": 3,
+              "x": 195,
+              "oam": 23
+            },
+            {
+              "y": 112,
+              "tile": 77,
+              "attr": 3,
+              "x": 203,
+              "oam": 27
+            },
+            {
+              "y": 112,
+              "tile": 75,
+              "attr": 3,
+              "x": 195,
+              "oam": 42
+            },
+            {
+              "y": 96,
+              "tile": 73,
+              "attr": 3,
+              "x": 211,
+              "oam": 57
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        },
+        {
+          "e": 16,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            68,
+            35,
+            24,
+            27
+          ],
+          "artBounds": [
+            68,
+            35,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 48,
+              "tile": 75,
+              "attr": 3,
+              "x": 68,
+              "oam": 4
+            },
+            {
+              "y": 32,
+              "tile": 73,
+              "attr": 3,
+              "x": 84,
+              "oam": 19
+            },
+            {
+              "y": 32,
+              "tile": 232,
+              "attr": 3,
+              "x": 76,
+              "oam": 34
+            },
+            {
+              "y": 48,
+              "tile": 89,
+              "attr": 3,
+              "x": 84,
+              "oam": 38
+            },
+            {
+              "y": 32,
+              "tile": 230,
+              "attr": 3,
+              "x": 68,
+              "oam": 49
+            },
+            {
+              "y": 48,
+              "tile": 77,
+              "attr": 3,
+              "x": 76,
+              "oam": 53
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        },
+        {
+          "e": 17,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            164,
+            88,
+            24,
+            27
+          ],
+          "artBounds": [
+            164,
+            88,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 86,
+              "tile": 89,
+              "attr": 195,
+              "x": 164,
+              "oam": 0
+            },
+            {
+              "y": 102,
+              "tile": 230,
+              "attr": 195,
+              "x": 180,
+              "oam": 11
+            },
+            {
+              "y": 86,
+              "tile": 77,
+              "attr": 195,
+              "x": 172,
+              "oam": 15
+            },
+            {
+              "y": 86,
+              "tile": 75,
+              "attr": 195,
+              "x": 180,
+              "oam": 30
+            },
+            {
+              "y": 102,
+              "tile": 73,
+              "attr": 195,
+              "x": 164,
+              "oam": 45
+            },
+            {
+              "y": 102,
+              "tile": 232,
+              "attr": 195,
+              "x": 172,
+              "oam": 60
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        },
+        {
+          "e": 25,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            36,
+            180,
+            24,
+            27
+          ],
+          "artBounds": [
+            36,
+            180,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 178,
+              "tile": 77,
+              "attr": 195,
+              "x": 44,
+              "oam": 3
+            },
+            {
+              "y": 178,
+              "tile": 75,
+              "attr": 195,
+              "x": 52,
+              "oam": 18
+            },
+            {
+              "y": 194,
+              "tile": 73,
+              "attr": 195,
+              "x": 36,
+              "oam": 33
+            },
+            {
+              "y": 194,
+              "tile": 232,
+              "attr": 195,
+              "x": 44,
+              "oam": 48
+            },
+            {
+              "y": 178,
+              "tile": 89,
+              "attr": 195,
+              "x": 36,
+              "oam": 52
+            },
+            {
+              "y": 194,
+              "tile": 230,
+              "attr": 195,
+              "x": 52,
+              "oam": 63
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "route",
+      "f": 720,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1642
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 1,
+        "sourceMatches": 976,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 16,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            68,
+            190,
+            24,
+            27
+          ],
+          "artBounds": [
+            68,
+            190,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 187,
+              "tile": 232,
+              "attr": 3,
+              "x": 76,
+              "oam": 2
+            },
+            {
+              "y": 203,
+              "tile": 89,
+              "attr": 3,
+              "x": 84,
+              "oam": 6
+            },
+            {
+              "y": 187,
+              "tile": 230,
+              "attr": 3,
+              "x": 68,
+              "oam": 17
+            },
+            {
+              "y": 203,
+              "tile": 77,
+              "attr": 3,
+              "x": 76,
+              "oam": 21
+            },
+            {
+              "y": 203,
+              "tile": 75,
+              "attr": 3,
+              "x": 68,
+              "oam": 36
+            },
+            {
+              "y": 187,
+              "tile": 73,
+              "attr": 3,
+              "x": 84,
+              "oam": 51
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        },
+        {
+          "e": 18,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            132,
+            40,
+            24,
+            27
+          ],
+          "artBounds": [
+            132,
+            40,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 37,
+              "tile": 73,
+              "attr": 3,
+              "x": 148,
+              "oam": 13
+            },
+            {
+              "y": 37,
+              "tile": 232,
+              "attr": 3,
+              "x": 140,
+              "oam": 28
+            },
+            {
+              "y": 53,
+              "tile": 89,
+              "attr": 3,
+              "x": 148,
+              "oam": 32
+            },
+            {
+              "y": 37,
+              "tile": 230,
+              "attr": 3,
+              "x": 132,
+              "oam": 43
+            },
+            {
+              "y": 53,
+              "tile": 77,
+              "attr": 3,
+              "x": 140,
+              "oam": 47
+            },
+            {
+              "y": 53,
+              "tile": 75,
+              "attr": 3,
+              "x": 132,
+              "oam": 62
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "route",
+      "f": 840,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1537
+        },
+        "masterPixels": 61312,
+        "dynamicPixels": 128,
+        "dirtyBlocks": 5,
+        "sourceMatches": 960,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 24,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            67,
+            209,
+            24,
+            27
+          ],
+          "artBounds": [
+            67,
+            209,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 206,
+              "tile": 232,
+              "attr": 3,
+              "x": 75,
+              "oam": 0
+            },
+            {
+              "y": 222,
+              "tile": 89,
+              "attr": 3,
+              "x": 83,
+              "oam": 4
+            },
+            {
+              "y": 206,
+              "tile": 230,
+              "attr": 3,
+              "x": 67,
+              "oam": 15
+            },
+            {
+              "y": 222,
+              "tile": 77,
+              "attr": 3,
+              "x": 75,
+              "oam": 19
+            },
+            {
+              "y": 222,
+              "tile": 75,
+              "attr": 3,
+              "x": 67,
+              "oam": 34
+            },
+            {
+              "y": 206,
+              "tile": 73,
+              "attr": 3,
+              "x": 83,
+              "oam": 49
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "route",
+      "f": 960,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1404
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 992,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 1080,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1355
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 992,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 1200,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1325
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 1,
+        "sourceMatches": 987,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 1320,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1300
+        },
+        "masterPixels": 60544,
+        "dynamicPixels": 896,
+        "dirtyBlocks": 8,
+        "sourceMatches": 959,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 1440,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1236
+        },
+        "masterPixels": 60672,
+        "dynamicPixels": 768,
+        "dirtyBlocks": 7,
+        "sourceMatches": 962,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "route",
+      "f": 1560,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1226
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 1,
+        "sourceMatches": 987,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": []
+    },
+    {
+      "test": "snapshot-7",
+      "f": 0,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1615
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 1,
+        "sourceMatches": 976,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 16,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            68,
+            210,
+            24,
+            27
+          ],
+          "artBounds": [
+            68,
+            210,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 207,
+              "tile": 73,
+              "attr": 3,
+              "x": 84,
+              "oam": 13
+            },
+            {
+              "y": 207,
+              "tile": 232,
+              "attr": 3,
+              "x": 76,
+              "oam": 28
+            },
+            {
+              "y": 223,
+              "tile": 89,
+              "attr": 3,
+              "x": 84,
+              "oam": 32
+            },
+            {
+              "y": 207,
+              "tile": 230,
+              "attr": 3,
+              "x": 68,
+              "oam": 43
+            },
+            {
+              "y": 223,
+              "tile": 77,
+              "attr": 3,
+              "x": 76,
+              "oam": 47
+            },
+            {
+              "y": 223,
+              "tile": 75,
+              "attr": 3,
+              "x": 68,
+              "oam": 62
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        },
+        {
+          "e": 18,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            132,
+            76,
+            24,
+            27
+          ],
+          "artBounds": [
+            132,
+            76,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 73,
+              "tile": 232,
+              "attr": 3,
+              "x": 140,
+              "oam": 1
+            },
+            {
+              "y": 89,
+              "tile": 89,
+              "attr": 3,
+              "x": 148,
+              "oam": 5
+            },
+            {
+              "y": 73,
+              "tile": 230,
+              "attr": 3,
+              "x": 132,
+              "oam": 16
+            },
+            {
+              "y": 89,
+              "tile": 77,
+              "attr": 3,
+              "x": 140,
+              "oam": 20
+            },
+            {
+              "y": 89,
+              "tile": 75,
+              "attr": 3,
+              "x": 132,
+              "oam": 35
+            },
+            {
+              "y": 73,
+              "tile": 73,
+              "attr": 3,
+              "x": 148,
+              "oam": 50
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        },
+        {
+          "e": 22,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            163,
+            163,
+            24,
+            27
+          ],
+          "artBounds": [
+            163,
+            163,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 160,
+              "tile": 73,
+              "attr": 3,
+              "x": 179,
+              "oam": 8
+            },
+            {
+              "y": 160,
+              "tile": 232,
+              "attr": 3,
+              "x": 171,
+              "oam": 23
+            },
+            {
+              "y": 176,
+              "tile": 89,
+              "attr": 3,
+              "x": 179,
+              "oam": 27
+            },
+            {
+              "y": 160,
+              "tile": 230,
+              "attr": 3,
+              "x": 163,
+              "oam": 38
+            },
+            {
+              "y": 176,
+              "tile": 77,
+              "attr": 3,
+              "x": 171,
+              "oam": 42
+            },
+            {
+              "y": 176,
+              "tile": 75,
+              "attr": 3,
+              "x": 163,
+              "oam": 57
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "snapshot-8",
+      "f": 0,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1600
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 1,
+        "sourceMatches": 944,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 18,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            132,
+            101,
+            24,
+            27
+          ],
+          "artBounds": [
+            132,
+            101,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 115,
+              "tile": 230,
+              "attr": 195,
+              "x": 148,
+              "oam": 6
+            },
+            {
+              "y": 99,
+              "tile": 77,
+              "attr": 195,
+              "x": 140,
+              "oam": 10
+            },
+            {
+              "y": 99,
+              "tile": 75,
+              "attr": 195,
+              "x": 148,
+              "oam": 25
+            },
+            {
+              "y": 115,
+              "tile": 73,
+              "attr": 195,
+              "x": 132,
+              "oam": 40
+            },
+            {
+              "y": 115,
+              "tile": 232,
+              "attr": 195,
+              "x": 140,
+              "oam": 55
+            },
+            {
+              "y": 99,
+              "tile": 89,
+              "attr": 195,
+              "x": 132,
+              "oam": 59
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 5
+        },
+        {
+          "e": 22,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            163,
+            178,
+            24,
+            27
+          ],
+          "artBounds": [
+            163,
+            178,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 175,
+              "tile": 73,
+              "attr": 3,
+              "x": 179,
+              "oam": 13
+            },
+            {
+              "y": 175,
+              "tile": 232,
+              "attr": 3,
+              "x": 171,
+              "oam": 28
+            },
+            {
+              "y": 191,
+              "tile": 89,
+              "attr": 3,
+              "x": 179,
+              "oam": 32
+            },
+            {
+              "y": 175,
+              "tile": 230,
+              "attr": 3,
+              "x": 163,
+              "oam": 43
+            },
+            {
+              "y": 191,
+              "tile": 77,
+              "attr": 3,
+              "x": 171,
+              "oam": 47
+            },
+            {
+              "y": 191,
+              "tile": 75,
+              "attr": 3,
+              "x": 163,
+              "oam": 62
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "snapshot-9",
+      "f": 0,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1564
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 1,
+        "sourceMatches": 976,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 18,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            132,
+            175,
+            24,
+            27
+          ],
+          "artBounds": [
+            132,
+            175,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 172,
+              "tile": 232,
+              "attr": 67,
+              "x": 140,
+              "oam": 13
+            },
+            {
+              "y": 188,
+              "tile": 89,
+              "attr": 67,
+              "x": 132,
+              "oam": 17
+            },
+            {
+              "y": 172,
+              "tile": 230,
+              "attr": 67,
+              "x": 148,
+              "oam": 28
+            },
+            {
+              "y": 188,
+              "tile": 77,
+              "attr": 67,
+              "x": 140,
+              "oam": 32
+            },
+            {
+              "y": 188,
+              "tile": 75,
+              "attr": 67,
+              "x": 148,
+              "oam": 47
+            },
+            {
+              "y": 172,
+              "tile": 73,
+              "attr": 67,
+              "x": 132,
+              "oam": 62
+            }
+          ],
+          "code": 74,
+          "routine": 3,
+          "hp": 4
+        },
+        {
+          "e": 22,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            164,
+            219,
+            24,
+            27
+          ],
+          "artBounds": [
+            164,
+            219,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 216,
+              "tile": 232,
+              "attr": 67,
+              "x": 172,
+              "oam": 1
+            },
+            {
+              "y": 232,
+              "tile": 89,
+              "attr": 67,
+              "x": 164,
+              "oam": 5
+            },
+            {
+              "y": 216,
+              "tile": 230,
+              "attr": 67,
+              "x": 180,
+              "oam": 16
+            },
+            {
+              "y": 232,
+              "tile": 77,
+              "attr": 67,
+              "x": 172,
+              "oam": 20
+            },
+            {
+              "y": 232,
+              "tile": 75,
+              "attr": 67,
+              "x": 180,
+              "oam": 35
+            },
+            {
+              "y": 216,
+              "tile": 73,
+              "attr": 67,
+              "x": 164,
+              "oam": 50
+            }
+          ],
+          "code": 0,
+          "routine": 0,
+          "hp": 5
+        },
+        {
+          "e": 24,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            68,
+            182,
+            24,
+            27
+          ],
+          "artBounds": [
+            68,
+            182,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 179,
+              "tile": 73,
+              "attr": 3,
+              "x": 84,
+              "oam": 12
+            },
+            {
+              "y": 179,
+              "tile": 232,
+              "attr": 3,
+              "x": 76,
+              "oam": 27
+            },
+            {
+              "y": 195,
+              "tile": 89,
+              "attr": 3,
+              "x": 84,
+              "oam": 31
+            },
+            {
+              "y": 179,
+              "tile": 230,
+              "attr": 3,
+              "x": 68,
+              "oam": 42
+            },
+            {
+              "y": 195,
+              "tile": 77,
+              "attr": 3,
+              "x": 76,
+              "oam": 46
+            },
+            {
+              "y": 195,
+              "tile": 75,
+              "attr": 3,
+              "x": 68,
+              "oam": 61
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        }
+      ]
+    },
+    {
+      "test": "snapshot-10",
+      "f": 0,
+      "whole": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 1479
+        },
+        "masterPixels": 60768,
+        "dynamicPixels": 672,
+        "dirtyBlocks": 4,
+        "sourceMatches": 976,
+        "sourceSamples": 992,
+        "views": []
+      },
+      "tiles": [],
+      "live": [
+        {
+          "e": 24,
+          "type": 19,
+          "index": "waterfall-hazards-0/2",
+          "bounds": [
+            131,
+            203,
+            24,
+            27
+          ],
+          "artBounds": [
+            131,
+            203,
+            24,
+            27
+          ],
+          "parts": [
+            {
+              "y": 216,
+              "tile": 75,
+              "attr": 3,
+              "x": 131,
+              "oam": 1
+            },
+            {
+              "y": 200,
+              "tile": 73,
+              "attr": 3,
+              "x": 147,
+              "oam": 16
+            },
+            {
+              "y": 200,
+              "tile": 232,
+              "attr": 3,
+              "x": 139,
+              "oam": 31
+            },
+            {
+              "y": 216,
+              "tile": 89,
+              "attr": 3,
+              "x": 147,
+              "oam": 35
+            },
+            {
+              "y": 200,
+              "tile": 230,
+              "attr": 3,
+              "x": 131,
+              "oam": 46
+            },
+            {
+              "y": 216,
+              "tile": 77,
+              "attr": 3,
+              "x": 139,
+              "oam": 50
+            }
+          ],
+          "code": 74,
+          "routine": 2,
+          "hp": 5
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "e": 23,
+      "type": 19,
+      "index": "waterfall-hazards-0/2",
+      "bounds": [
+        35,
+        6,
+        24,
+        27
+      ],
+      "artBounds": [
+        35,
+        6,
+        24,
+        27
+      ],
+      "parts": [
+        {
+          "y": 3,
+          "tile": 73,
+          "attr": 3,
+          "x": 51,
+          "oam": 14
+        },
+        {
+          "y": 3,
+          "tile": 232,
+          "attr": 3,
+          "x": 43,
+          "oam": 29
+        },
+        {
+          "y": 19,
+          "tile": 89,
+          "attr": 3,
+          "x": 51,
+          "oam": 33
+        },
+        {
+          "y": 3,
+          "tile": 230,
+          "attr": 3,
+          "x": 35,
+          "oam": 44
+        },
+        {
+          "y": 19,
+          "tile": 77,
+          "attr": 3,
+          "x": 43,
+          "oam": 48
+        },
+        {
+          "y": 19,
+          "tile": 75,
+          "attr": 3,
+          "x": 35,
+          "oam": 63
+        }
+      ],
+      "code": 74,
+      "routine": 2,
+      "hp": 5,
+      "name": "route",
+      "f": 256,
+      "source": "v011-campaign/waterfall-hazards-fixed-0.png"
+    },
+    {
+      "e": 23,
+      "type": 19,
+      "index": "waterfall-hazards-0/2",
+      "bounds": [
+        36,
+        42,
+        24,
+        27
+      ],
+      "artBounds": [
+        36,
+        42,
+        24,
+        27
+      ],
+      "parts": [
+        {
+          "y": 55,
+          "tile": 75,
+          "attr": 67,
+          "x": 52,
+          "oam": 11
+        },
+        {
+          "y": 39,
+          "tile": 73,
+          "attr": 67,
+          "x": 36,
+          "oam": 26
+        },
+        {
+          "y": 39,
+          "tile": 232,
+          "attr": 67,
+          "x": 44,
+          "oam": 41
+        },
+        {
+          "y": 55,
+          "tile": 89,
+          "attr": 67,
+          "x": 36,
+          "oam": 45
+        },
+        {
+          "y": 39,
+          "tile": 230,
+          "attr": 67,
+          "x": 52,
+          "oam": 56
+        },
+        {
+          "y": 55,
+          "tile": 77,
+          "attr": 67,
+          "x": 44,
+          "oam": 60
+        }
+      ],
+      "code": 74,
+      "routine": 3,
+      "hp": 5,
+      "name": "route",
+      "f": 324,
+      "source": "v011-campaign/waterfall-hazards-fixed-0.png"
+    },
+    {
+      "e": 23,
+      "type": 19,
+      "index": "waterfall-hazards-0/2",
+      "bounds": [
+        36,
+        57,
+        24,
+        27
+      ],
+      "artBounds": [
+        36,
+        57,
+        24,
+        27
+      ],
+      "parts": [
+        {
+          "y": 71,
+          "tile": 230,
+          "attr": 195,
+          "x": 52,
+          "oam": 4
+        },
+        {
+          "y": 55,
+          "tile": 77,
+          "attr": 195,
+          "x": 44,
+          "oam": 8
+        },
+        {
+          "y": 55,
+          "tile": 75,
+          "attr": 195,
+          "x": 52,
+          "oam": 23
+        },
+        {
+          "y": 71,
+          "tile": 73,
+          "attr": 195,
+          "x": 36,
+          "oam": 38
+        },
+        {
+          "y": 71,
+          "tile": 232,
+          "attr": 195,
+          "x": 44,
+          "oam": 53
+        },
+        {
+          "y": 55,
+          "tile": 89,
+          "attr": 195,
+          "x": 36,
+          "oam": 57
+        }
+      ],
+      "code": 74,
+      "routine": 3,
+      "hp": 5,
+      "name": "route",
+      "f": 328,
+      "source": "v011-campaign/waterfall-hazards-fixed-0.png"
+    },
+    {
+      "e": 23,
+      "type": 19,
+      "index": "waterfall-hazards-0/2",
+      "bounds": [
+        36,
+        72,
+        24,
+        27
+      ],
+      "artBounds": [
+        36,
+        72,
+        24,
+        27
+      ],
+      "parts": [
+        {
+          "y": 86,
+          "tile": 232,
+          "attr": 131,
+          "x": 44,
+          "oam": 1
+        },
+        {
+          "y": 70,
+          "tile": 89,
+          "attr": 131,
+          "x": 52,
+          "oam": 5
+        },
+        {
+          "y": 86,
+          "tile": 230,
+          "attr": 131,
+          "x": 36,
+          "oam": 16
+        },
+        {
+          "y": 70,
+          "tile": 77,
+          "attr": 131,
+          "x": 44,
+          "oam": 20
+        },
+        {
+          "y": 70,
+          "tile": 75,
+          "attr": 131,
+          "x": 36,
+          "oam": 35
+        },
+        {
+          "y": 86,
+          "tile": 73,
+          "attr": 131,
+          "x": 52,
+          "oam": 50
+        }
+      ],
+      "code": 74,
+      "routine": 3,
+      "hp": 5,
+      "name": "route",
+      "f": 332,
+      "source": "v011-campaign/waterfall-hazards-fixed-0.png"
+    }
+  ],
+  "tiles": [],
+  "passed": true
+}

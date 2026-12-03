@@ -1,0 +1,766 @@
+{
+  "kind": "production-resource-inventory",
+  "gameplayTests": "deferred at user request",
+  "files": [
+    {
+      "file": "soldiers-fixed-0.png",
+      "kind": "sprite",
+      "cells": 16,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 886213,
+      "sha256": "f25e4faf0c264f63db089996187afe5e798fc60d5cee03bb1f6e7e6d7ba83103",
+      "prompt": "soldiers-fix-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-2465c97f-8758-4bd5-a1cb-45e7b4292609.png"
+    },
+    {
+      "file": "weapons-effects-0.png",
+      "kind": "sprite",
+      "cells": 16,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 512315,
+      "sha256": "e55e96183339885f877f8c397351cb94c7894d131be8b68777c123a5ecf5a64f",
+      "prompt": "weapons-effects-0-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-a365ec68-0ef8-4fd3-90ae-9cec4f8fb59c.png"
+    },
+    {
+      "file": "weapons-effects-fixed-1.png",
+      "kind": "sprite",
+      "cells": 10,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 543855,
+      "sha256": "9b2a3c946d23c320ff4676ff6f8c7c3e2ae788cbdbc121663723b254187b24be",
+      "prompt": "weapons-effects-fix-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-31b72ce6-5386-4ba8-91d4-014a2d1b7515.png"
+    },
+    {
+      "file": "waterfall-hazards-fixed-0.png",
+      "kind": "sprite",
+      "cells": 8,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 457602,
+      "sha256": "f1cc3af53808914ac18c9b483f8bd14560fbb47971f4320d30ca8b67300c6489",
+      "prompt": "waterfall-hazards-fix-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-25d41d2d-f64a-4db4-8c13-dcb7d28680fa.png"
+    },
+    {
+      "file": "base-hall-clean-0.png",
+      "kind": "sprite",
+      "cells": 16,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 459683,
+      "sha256": "0b549449068a0dd043e7f8a58cfba107dc9172f641454e491ae012e11b0ace8b",
+      "prompt": "base-hall-clean-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-3349ed9f-2c05-4a39-9bdc-3cae4cd4d2ea.png"
+    },
+    {
+      "file": "base-hall-1.png",
+      "kind": "sprite",
+      "cells": 7,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 114894,
+      "sha256": "d8f85b0cf6173db19456fdeea9ae5ec0f51c8aa92612f47346214fca85b03f1f",
+      "prompt": "base-hall-1-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-21e90010-9665-41f4-be7b-e12373ff649c.png"
+    },
+    {
+      "file": "base1-boss-0.png",
+      "kind": "sprite",
+      "cells": 16,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 1286232,
+      "sha256": "b59606dbaa94aa538044134340ef15d58e7e8802d756eba16cb4e33af901f320",
+      "prompt": "base1-boss-0-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-f9bd571e-5d2b-4b94-8194-07d27880bdc0.png"
+    },
+    {
+      "file": "base2-boss-0.png",
+      "kind": "sprite",
+      "cells": 12,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 923602,
+      "sha256": "798ea118bcfe33665e4f6041676eff998dd3d5c1347f495a93c93e2121af63e0",
+      "prompt": "base2-boss-0-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c9e2889f-65c3-464a-b92e-96ed41f6c5d8.png"
+    },
+    {
+      "file": "energy-boss-0.png",
+      "kind": "sprite",
+      "cells": 6,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 475365,
+      "sha256": "d03bdcd1ec5339b63d40af51704d2def72950d534bc6e59086bbae78217eaa16",
+      "prompt": "energy-boss-0-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-429f6ce3-0fcf-49d6-a7f7-f0c0d2293e67.png"
+    },
+    {
+      "file": "alien-creatures-0.png",
+      "kind": "sprite",
+      "cells": 11,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 856277,
+      "sha256": "62f64f7cc496d581cd911f6a88c0f62ba87af14d385a0d7b759bf580af1531b4",
+      "prompt": "alien-creatures-0-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-d93079f4-08cb-4bbf-9589-4f8e19896c98.png"
+    },
+    {
+      "file": "campaign-details.png",
+      "kind": "sprite",
+      "cells": 14,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 608474,
+      "sha256": "40685171e33fcd486a50ca0e8d15f18d5df823ff8d202962b5c1d1dd75855e9b",
+      "prompt": "campaign-details-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-8d1733c3-cc82-416f-bb9f-295f4c0b8113.png"
+    },
+    {
+      "file": "cold-heat-hazards.png",
+      "kind": "sprite",
+      "cells": 14,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 542911,
+      "sha256": "0411a30ab80a6192a14ff9066da1abfcd7d2621c63905f3edd45618e803c03c6",
+      "prompt": "cold-heat-hazards-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-e79d1e4c-7acf-4a89-b3d5-db61980bfaf4.png"
+    },
+    {
+      "file": "mechanism-supplement-clean.png",
+      "kind": "sprite",
+      "cells": 4,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bytes": 172229,
+      "sha256": "e5b80a49f3cc159bbced2f5610ebc5950ac15df6c261280353d6dc8e10d521db",
+      "prompt": "mechanism-supplement-clean-prompt.txt",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-45be47ce-c123-4815-874e-52fc88deb699.png"
+    },
+    {
+      "file": "bg-stage-2-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1988236,
+      "sha256": "fef53504c1b244358ec74000c7ea3bcee62a9f13ec94b361acef7d1a15bbd232",
+      "prompt": "bg-stage-2-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c6baf01f-6d32-4c9f-9a6c-fd91bccfd901.png"
+    },
+    {
+      "file": "bg-stage-2-1.png",
+      "kind": "background",
+      "cells": 54,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2124217,
+      "sha256": "43d58b171bf54d7a9e2c9d44931c350359a4e4385dffaafa29111173670c7ca4",
+      "prompt": "bg-stage-2-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-7055347a-808c-41b6-ba6a-fabf6a1c1964.png"
+    },
+    {
+      "file": "bg-stage-3-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2729047,
+      "sha256": "0091ed8b1af7aa7f4cea9a18464b84081eb95a32dcbc27745f4f69c9a41cb354",
+      "prompt": "bg-stage-3-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-e20c87ec-b73e-4076-be40-161a7be7460f.png"
+    },
+    {
+      "file": "bg-stage-3-1.png",
+      "kind": "background",
+      "cells": 51,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2306820,
+      "sha256": "0c0a9d4691105e2587cd9abd7dc83a680267830f319f422d0ef1cf3a3e8dd408",
+      "prompt": "bg-stage-3-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-068f897f-3b99-4c25-a29a-d0af6845768d.png"
+    },
+    {
+      "file": "bg-stage-4-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2135334,
+      "sha256": "4caff3805efabd5eccba47971e2550356e720646692c0822f7762bcf13c9e38c",
+      "prompt": "bg-stage-4-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-912bfeb7-c814-4865-99aa-6d7f36503983.png"
+    },
+    {
+      "file": "bg-stage-4-1.png",
+      "kind": "background",
+      "cells": 52,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1801986,
+      "sha256": "0b38ad4e778b574b980f5c9eac22f851b58102b540a4c420bd1381a0be8e89b5",
+      "prompt": "bg-stage-4-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-8e5e2a29-7362-434a-b67e-86415bf33793.png"
+    },
+    {
+      "file": "bg-stage-5-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2434814,
+      "sha256": "2e10dda83760cd9ed19af422d4673061372a654268f1c02cbef4f40a1b3339da",
+      "prompt": "bg-stage-5-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-4ef0894e-d767-48ce-80b9-b35a8dc07d22.png"
+    },
+    {
+      "file": "bg-stage-5-1.png",
+      "kind": "background",
+      "cells": 34,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1722855,
+      "sha256": "a01331a2cb74e27819ef5faedac585c2f2741da0a2b76a92210ee0fb3d0c6f8d",
+      "prompt": "bg-stage-5-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-86d66f5f-84cd-405c-9523-751cab6c445d.png"
+    },
+    {
+      "file": "bg-stage-6-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1779543,
+      "sha256": "fea7a82f55d175c91510b6b868e1d617aeb92765a575cdcf76350d33be207014",
+      "prompt": "bg-stage-6-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c2b1ca51-f1a8-41dd-9b23-2b6318da8d69.png"
+    },
+    {
+      "file": "bg-stage-6-1.png",
+      "kind": "background",
+      "cells": 41,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1407916,
+      "sha256": "c7bb3315578e9344770c41c72d4a4a67d6b890d3f1d4e9e8a430aae32bc848f7",
+      "prompt": "bg-stage-6-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-4c809e80-08d9-4b29-960f-e24c85d435e2.png"
+    },
+    {
+      "file": "bg-stage-7-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1853454,
+      "sha256": "0194a0881aa4f2aac3250bdd1f69e2a882886ad7ed4857e49fe85101502facf9",
+      "prompt": "bg-stage-7-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-87ac8e35-3b81-4ef7-8845-3c16017d3449.png"
+    },
+    {
+      "file": "bg-stage-7-1.png",
+      "kind": "background",
+      "cells": 54,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1924610,
+      "sha256": "0d5fd0bd24fc6bd6582f9b077be058e573d1d0f89fdd2fc310040dbb76a1b1dd",
+      "prompt": "bg-stage-7-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-384c9aef-6c36-4a7d-937c-79fb8baa51cd.png"
+    },
+    {
+      "file": "bg-stage-8-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2490423,
+      "sha256": "de33bf372624243ffdf314f9edbf7577c89598163c24f0d616b6047f100b0abf",
+      "prompt": "bg-stage-8-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-d32f5a64-2eb7-4790-bda6-62c7b499b034.png"
+    },
+    {
+      "file": "bg-stage-8-1.png",
+      "kind": "background",
+      "cells": 55,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2158113,
+      "sha256": "68dec380750267f8f5d776531261b6ae700a7e5f220a995359cac9e37b06bd1b",
+      "prompt": "bg-stage-8-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-259d4594-c40b-4730-a9f3-4fdd2b6c892f.png"
+    },
+    {
+      "file": "bg-stage-2-boss-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1770740,
+      "sha256": "bf98e09bdab4825cb271af11e38a3648dc4d4347ee21df1341ab99434ea1fd3b",
+      "prompt": "bg-stage-2-boss-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-9c442997-4941-4e32-b3fc-b12337fffd03.png"
+    },
+    {
+      "file": "bg-stage-2-boss-1.png",
+      "kind": "background",
+      "cells": 62,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2082083,
+      "sha256": "a6f29205f132421ca53ed2ce3e88135806350188a65453a981a415519311d315",
+      "prompt": "bg-stage-2-boss-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-6c4eaeee-582a-4681-b075-21213bedbaa1.png"
+    },
+    {
+      "file": "bg-stage-4-boss-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1627139,
+      "sha256": "e6bd27baa36d60315ffa1fa6ffb3a09ce13f07d622c7e05fb4a7ea8cc9c9c266",
+      "prompt": "bg-stage-4-boss-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-3588d44f-b439-4c0c-9fac-aa97dbc17626.png"
+    },
+    {
+      "file": "bg-stage-4-boss-1.png",
+      "kind": "background",
+      "cells": 62,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1984349,
+      "sha256": "b805f8ee2aace53ff27244f9be736b309042e0adcafaa7bcf5bd9b34868aa69b",
+      "prompt": "bg-stage-4-boss-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-9c0cae8a-a052-45df-91ad-aac3a10aa4af.png"
+    },
+    {
+      "file": "bg-stage-1-boss-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2665928,
+      "sha256": "b26d82f7326981eea78d2079f170ef6dfbd3fc71f9688a8537134892f0f74108",
+      "prompt": "bg-stage-1-boss-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-6e46f33d-c45f-4755-8d69-62d27437b2ed.png"
+    },
+    {
+      "file": "bg-stage-1-boss-1.png",
+      "kind": "background",
+      "cells": 26,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1270752,
+      "sha256": "a15061547b4a3ed1912deefaf66051d7ea6a93ff528429c468fe8b44c41a6603",
+      "prompt": "bg-stage-1-boss-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-fb8c1c06-c292-47d7-8d43-d78b6d099585.png"
+    },
+    {
+      "file": "bg-stage-3-boss-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2622916,
+      "sha256": "d8be0072bb345f9dbacf4d94d2e6cd8112d5ac924a3fc004d629c6cd5d7a982e",
+      "prompt": "bg-stage-3-boss-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-4d6ca455-d9d2-4206-a3ee-00597309453e.png"
+    },
+    {
+      "file": "bg-stage-3-boss-1.png",
+      "kind": "background",
+      "cells": 44,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1913604,
+      "sha256": "f158f7b88e7262fb6dc4be1f84d94e495a1b4694479131f355cd9fafc09325ac",
+      "prompt": "bg-stage-3-boss-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-a016a821-4fcb-4b92-97f0-181195a5e14c.png"
+    },
+    {
+      "file": "bg-stage-5-boss-0.png",
+      "kind": "background",
+      "cells": 30,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1382112,
+      "sha256": "968e8295843fad04e7c0e6d10628dacacdeea03d50ab26a4e5001bfcb4a22fc9",
+      "prompt": "bg-stage-5-boss-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-361c722f-050f-49be-b208-89c1fd8cd48a.png"
+    },
+    {
+      "file": "bg-stage-6-boss-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1803200,
+      "sha256": "8798fb16ef6809f28ce6afeebf78b22ebed73af545f7c54f087770d9a0b74299",
+      "prompt": "bg-stage-6-boss-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c75b1a35-84de-4f5f-8162-5ad26a338a6f.png"
+    },
+    {
+      "file": "bg-stage-6-boss-1.png",
+      "kind": "background",
+      "cells": 40,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1404317,
+      "sha256": "d1d4c386591d87924d09d5a2e94f9feff119504757e137ec0f3e5aba171e7e9b",
+      "prompt": "bg-stage-6-boss-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-3718802f-7808-43d9-b077-6ece24a73b40.png"
+    },
+    {
+      "file": "bg-stage-8-boss-0.png",
+      "kind": "background",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2470711,
+      "sha256": "8791f4069ef9da0c01435049589ecf8992c24d24ca75e38f91c609976cdef087",
+      "prompt": "bg-stage-8-boss-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-29d27e43-8da2-4521-aaea-d84c5c123e0d.png"
+    },
+    {
+      "file": "bg-stage-8-boss-1.png",
+      "kind": "background",
+      "cells": 16,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 855861,
+      "sha256": "9fe2d126a9656e20189630e826eab198cdb4e706615ea8d4f77cd07ae5cf18bd",
+      "prompt": "bg-stage-8-boss-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c7233f0b-12c3-485b-80a2-e181cf49a775.png"
+    },
+    {
+      "file": "animated-tiles-0.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1774318,
+      "sha256": "9114b11ffa0b0e1a8f89905447c7744c88d6f7e91716e12cf6a4867562c1fb23",
+      "prompt": "animated-tiles-0-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-ddb96913-9e42-497e-9ab5-51c56dc58602.png"
+    },
+    {
+      "file": "animated-tiles-1.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2191503,
+      "sha256": "9fa2f758f66881178546250554b07a77f80863d17959a6393e7263485d41683b",
+      "prompt": "animated-tiles-1-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-1989b0a9-635a-4144-bad5-f722e5d9ef5d.png"
+    },
+    {
+      "file": "animated-tiles-2.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2487231,
+      "sha256": "f0f0a96e34e6106f55cdafe183534e9e79ef798cf1c4c05e28b37e3ac4dc7206",
+      "prompt": "animated-tiles-2-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-81de0c10-dcc6-4a47-9e72-73e2893bf4b7.png"
+    },
+    {
+      "file": "animated-tiles-3.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2321400,
+      "sha256": "c7e6ef2e59f9cc0fc8c28a18ef99a1848c41cd7a8c6361aa45d0224986905ce1",
+      "prompt": "animated-tiles-3-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-737bf7af-0af0-4c5b-9590-6d61fca2db9b.png"
+    },
+    {
+      "file": "animated-tiles-4.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2304980,
+      "sha256": "6c0610a3213f5833ae5de94a49a616ff1d1fb40b1689301f2dfad1fc444cb29b",
+      "prompt": "animated-tiles-4-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-e20486d3-9ab3-44bb-9287-199468726694.png"
+    },
+    {
+      "file": "animated-tiles-5.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2369415,
+      "sha256": "3e191bc767980b20cccb74710de437e3bce087dfde1cf76d500ffe97359e4d01",
+      "prompt": "animated-tiles-5-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-17699967-76cf-49da-a27f-6bf052bab5ff.png"
+    },
+    {
+      "file": "animated-tiles-6.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2305207,
+      "sha256": "ab15418fe035cd97454861c4f017304338d3951fccc577010faf4d67c9022b9d",
+      "prompt": "animated-tiles-6-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-2acf2178-d94c-405f-be04-4899f3be53cb.png"
+    },
+    {
+      "file": "animated-tiles-7.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2284582,
+      "sha256": "6bea47b7a4e9acaa6dd31298d7d9205a494ffce75cecae9e662a6920ad7366d4",
+      "prompt": "animated-tiles-7-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-68ef2057-4750-4ffd-b2ea-c0016d5e2927.png"
+    },
+    {
+      "file": "animated-tiles-8.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 2010464,
+      "sha256": "7e9b4f1884f28eb5558efc53613ed92219342f9151c6620532b4c2eed2a49880",
+      "prompt": "animated-tiles-8-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-c2000bec-3e14-43a4-be80-812947d30d1b.png"
+    },
+    {
+      "file": "animated-tiles-9.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1926366,
+      "sha256": "d3f2f596ec918eb055b92113b9206ff58fe1063e54d613ac58285fb2441990d1",
+      "prompt": "animated-tiles-9-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-d5d0c3c8-03e8-4d4a-a410-642ac21e01d4.png"
+    },
+    {
+      "file": "animated-tiles-10.png",
+      "kind": "animated",
+      "cells": 64,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 1916732,
+      "sha256": "1082c7078a74b7f136974cdb14df146c946366e60fe7c0d01b8cdb77e9bcc467",
+      "prompt": "animated-tiles-10-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-918eb226-db5b-493a-a8de-ccf6b9f08696.png"
+    },
+    {
+      "file": "animated-tiles-11.png",
+      "kind": "animated",
+      "cells": 12,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bytes": 653639,
+      "sha256": "0dc4ad6672bfa94d5350d9f7be4414df0caa058c2dd553159825a391c24830e8",
+      "prompt": "animated-tiles-11-prompt.txt",
+      "generator_original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-085f9f06-2805-4a7b-9774-d647a9dc67aa.png"
+    }
+  ],
+  "sprite_sheets": 13,
+  "sprite_poses": 150,
+  "background_sheets": 27,
+  "background_cells": 1453,
+  "animated_sheets": 12,
+  "animated_cells": 716
+}

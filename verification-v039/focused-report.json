@@ -1,0 +1,1147 @@
+{
+  "passed": true,
+  "build": "v038 inspection for v039",
+  "nativeFrames": 320,
+  "pairedCheckpoints": 42,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "cases": [
+    {
+      "name": "fix-missing-background-1-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 0,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-1-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 0,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-1-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 1,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-1-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 3,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-2-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 3,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-2-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 3,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-2-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 4,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-2-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 6,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-3-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 6,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-3-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 6,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-3-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 7,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-3-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 9,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-4-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 9,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-4-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 9,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-4-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 10,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-4-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 12,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-5-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 12,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-5-12",
+      "f": 12,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 13,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-5-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 14,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-5-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 158,
+          "bounds": [
+            98,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 22,
+          "code": 157,
+          "bounds": [
+            106,
+            87,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 16,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-5-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 18,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-6-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 18,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-6-12",
+      "f": 12,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 19,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-6-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 20,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-6-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 158,
+          "bounds": [
+            98,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 22,
+          "code": 157,
+          "bounds": [
+            106,
+            87,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 22,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-6-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 24,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-7-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 24,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-7-12",
+      "f": 12,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 25,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-7-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 26,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-7-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 158,
+          "bounds": [
+            98,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 22,
+          "code": 157,
+          "bounds": [
+            106,
+            87,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 28,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-7-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 30,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-8-0",
+      "f": 0,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 30,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-8-12",
+      "f": 12,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 157,
+          "bounds": [
+            100,
+            93,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 31,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-8-16",
+      "f": 16,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 32,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-8-24",
+      "f": 24,
+      "stage": 2,
+      "blast": [
+        {
+          "e": 17,
+          "code": 158,
+          "bounds": [
+            98,
+            91,
+            10,
+            10
+          ],
+          "source": "v033-campaign/combat-1.png"
+        },
+        {
+          "e": 22,
+          "code": 157,
+          "bounds": [
+            106,
+            87,
+            6,
+            6
+          ],
+          "source": "v033-campaign/combat-1.png"
+        }
+      ],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 34,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-background-8-31",
+      "f": 31,
+      "stage": 2,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 36,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-actor-1-0",
+      "f": 0,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 2145,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 36,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-actor-1-16",
+      "f": 16,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 2161,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 36,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-actor-1-31",
+      "f": 31,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 2176,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 36,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-actor-2-0",
+      "f": 0,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 2262,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 36,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-actor-2-16",
+      "f": 16,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 2278,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 36,
+        "partialMasks": 0
+      }
+    },
+    {
+      "name": "fix-missing-actor-2-31",
+      "f": 31,
+      "stage": 7,
+      "blast": [],
+      "depth": {
+        "enabled": false,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false
+      },
+      "origin": {
+        "x": 2278,
+        "y": 0
+      },
+      "softCombat": {
+        "frames": 36,
+        "partialMasks": 0
+      }
+    }
+  ],
+  "stages": [
+    {
+      "name": "fix-missing-background-1",
+      "frames": 32,
+      "blastCodes": [
+        157
+      ],
+      "blastSamples": 1,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-background-2",
+      "frames": 32,
+      "blastCodes": [
+        157
+      ],
+      "blastSamples": 1,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-background-3",
+      "frames": 32,
+      "blastCodes": [
+        157
+      ],
+      "blastSamples": 1,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-background-4",
+      "frames": 32,
+      "blastCodes": [
+        157
+      ],
+      "blastSamples": 1,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-background-5",
+      "frames": 32,
+      "blastCodes": [
+        157,
+        158
+      ],
+      "blastSamples": 2,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-background-6",
+      "frames": 32,
+      "blastCodes": [
+        157,
+        158
+      ],
+      "blastSamples": 2,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-background-7",
+      "frames": 32,
+      "blastCodes": [
+        157,
+        158
+      ],
+      "blastSamples": 2,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-background-8",
+      "frames": 32,
+      "blastCodes": [
+        157,
+        158
+      ],
+      "blastSamples": 2,
+      "mechanismStates": [],
+      "finalStage": 2
+    },
+    {
+      "name": "fix-missing-actor-1",
+      "frames": 32,
+      "blastCodes": [],
+      "blastSamples": 0,
+      "mechanismStates": [],
+      "finalStage": 7
+    },
+    {
+      "name": "fix-missing-actor-2",
+      "frames": 32,
+      "blastCodes": [],
+      "blastSamples": 0,
+      "mechanismStates": [
+        "16/2",
+        "18/2"
+      ],
+      "finalStage": 7
+    }
+  ],
+  "missingBlastShapes": [],
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false
+}

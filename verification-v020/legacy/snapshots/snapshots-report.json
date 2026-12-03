@@ -1,0 +1,1010 @@
+{
+  "mode": "snapshots",
+  "nativeFrames": 34,
+  "paintSamples": 34,
+  "cases": [
+    {
+      "name": "missing-actor-1",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 18,
+      "missing": 2,
+      "screenPositions": [
+        "4/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        5,
+        17,
+        1,
+        14,
+        15
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "missing-actor-1-1"
+      ],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "missing-actor-10",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 22,
+      "missing": 2,
+      "screenPositions": [
+        "2/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        0,
+        5,
+        1,
+        6,
+        12,
+        19
+      ],
+      "minSourceRatio": 0.9838709677419355,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "missing-actor-10-1"
+      ],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "missing-actor-2",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "4/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        5,
+        17,
+        14
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "missing-actor-2-1"
+      ],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "missing-actor-3",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 8,
+      "missing": 2,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        6
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "missing-actor-3-1"
+      ],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "missing-actor-4",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 8,
+      "missing": 2,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        6
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "missing-actor-4-1"
+      ],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "missing-actor-5",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 16,
+      "missing": 2,
+      "screenPositions": [
+        "5/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        15,
+        14,
+        6
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "missing-actor-5-1"
+      ],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "missing-actor-6",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 13,
+      "missing": 2,
+      "screenPositions": [
+        "5/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        15,
+        14,
+        6
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "missing-actor-6-1"
+      ],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "missing-actor-7",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 20,
+      "missing": 2,
+      "screenPositions": [
+        "2/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        0,
+        19,
+        6,
+        5,
+        2
+      ],
+      "minSourceRatio": 0.9838709677419355,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "missing-actor-7-1"
+      ],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "missing-actor-8",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 17,
+      "missing": 2,
+      "screenPositions": [
+        "2/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        0,
+        6,
+        19,
+        5,
+        2
+      ],
+      "minSourceRatio": 0.9833333333333333,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "missing-actor-8-1"
+      ],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "missing-actor-9",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 21,
+      "missing": 2,
+      "screenPositions": [
+        "2/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        0,
+        1,
+        6,
+        19,
+        5,
+        12
+      ],
+      "minSourceRatio": 0.9838709677419355,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "missing-actor-9-1"
+      ],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "missing-background-1",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "5/3"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9783549783549783,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "missing-background-1-1"
+      ],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "stage-5-1142",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 8,
+      "missing": 0,
+      "screenPositions": [
+        "4/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        15,
+        14
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "stage-5-1142-1"
+      ],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "stage-6-1453",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 5,
+      "missing": 0,
+      "screenPositions": [
+        "5/3"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9653679653679653,
+      "dirtyMax": 5,
+      "unowned": [],
+      "captures": [
+        "stage-6-1453-1"
+      ],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "stage-7-1139",
+      "mechanismStates": [
+        "17/2",
+        "16/2"
+      ],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 12,
+      "missing": 0,
+      "screenPositions": [
+        "6/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        15,
+        14,
+        21
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "stage-7-1139-1"
+      ],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "stage-7-1138",
+      "mechanismStates": [
+        "17/2",
+        "16/2"
+      ],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 12,
+      "missing": 0,
+      "screenPositions": [
+        "6/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        15,
+        14,
+        21
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "stage-7-1138-1"
+      ],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "stage-8-894",
+      "mechanismStates": [],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 7,
+      "missing": 0,
+      "screenPositions": [
+        "7/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        17
+      ],
+      "minSourceRatio": 0.9772727272727273,
+      "dirtyMax": 3,
+      "unowned": [],
+      "captures": [
+        "stage-8-894-1"
+      ],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "falling-enemy",
+      "mechanismStates": [
+        "17/3",
+        "16/2",
+        "17/2"
+      ],
+      "frames": 2,
+      "paints": 2,
+      "actorSamples": 10,
+      "missing": 2,
+      "screenPositions": [
+        "6/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        5,
+        3
+      ],
+      "minSourceRatio": 0.9837662337662337,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "falling-enemy-1"
+      ],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 1
+      }
+    }
+  ],
+  "missingActors": [
+    {
+      "name": "missing-actor-1",
+      "f": 0,
+      "entity": 22,
+      "type": 1,
+      "code": 7,
+      "key": "22/[1,421568375,[{\"tile\":236,\"attr\":0,\"x\":-2,\"y\":-6}]]",
+      "parts": [
+        {
+          "y": 116,
+          "tile": 236,
+          "attr": 2,
+          "x": 17,
+          "oam": 39
+        }
+      ],
+      "bounds": [
+        19,
+        122,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "missing-actor-10",
+      "f": 0,
+      "entity": 17,
+      "type": 6,
+      "code": 41,
+      "key": "17/[1,705981289,[{\"tile\":174,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":176,\"attr\":64,\"x\":0,\"y\":0},{\"tile\":186,\"attr\":64,\"x\":8,\"y\":16},{\"tile\":188,\"attr\":64,\"x\":0,\"y\":16}]]",
+      "parts": [
+        {
+          "y": 116,
+          "tile": 176,
+          "attr": 65,
+          "x": 217,
+          "oam": 9
+        },
+        {
+          "y": 116,
+          "tile": 174,
+          "attr": 65,
+          "x": 225,
+          "oam": 24
+        },
+        {
+          "y": 132,
+          "tile": 188,
+          "attr": 65,
+          "x": 217,
+          "oam": 43
+        },
+        {
+          "y": 132,
+          "tile": 186,
+          "attr": 65,
+          "x": 225,
+          "oam": 58
+        }
+      ],
+      "bounds": [
+        217,
+        116,
+        16,
+        32
+      ]
+    },
+    {
+      "name": "missing-actor-3",
+      "f": 0,
+      "entity": 24,
+      "type": 6,
+      "code": 67,
+      "key": "24/[1,3001736328,[{\"tile\":180,\"attr\":64,\"x\":16,\"y\":0},{\"tile\":182,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":184,\"attr\":64,\"x\":0,\"y\":0},{\"tile\":186,\"attr\":64,\"x\":16,\"y\":16},{\"tile\":188,\"attr\":64,\"x\":8,\"y\":16}]]",
+      "parts": [
+        {
+          "y": 101,
+          "tile": 186,
+          "attr": 65,
+          "x": 235,
+          "oam": 6
+        },
+        {
+          "y": 85,
+          "tile": 184,
+          "attr": 65,
+          "x": 219,
+          "oam": 21
+        },
+        {
+          "y": 85,
+          "tile": 182,
+          "attr": 65,
+          "x": 227,
+          "oam": 36
+        },
+        {
+          "y": 85,
+          "tile": 180,
+          "attr": 65,
+          "x": 235,
+          "oam": 51
+        },
+        {
+          "y": 101,
+          "tile": 188,
+          "attr": 65,
+          "x": 227,
+          "oam": 55
+        }
+      ],
+      "bounds": [
+        219,
+        85,
+        24,
+        32
+      ]
+    },
+    {
+      "name": "missing-actor-4",
+      "f": 0,
+      "entity": 24,
+      "type": 6,
+      "code": 41,
+      "key": "24/[1,705981289,[{\"tile\":174,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":176,\"attr\":64,\"x\":0,\"y\":0},{\"tile\":186,\"attr\":64,\"x\":8,\"y\":16},{\"tile\":188,\"attr\":64,\"x\":0,\"y\":16}]]",
+      "parts": [
+        {
+          "y": 78,
+          "tile": 174,
+          "attr": 65,
+          "x": 227,
+          "oam": 11
+        },
+        {
+          "y": 94,
+          "tile": 188,
+          "attr": 65,
+          "x": 219,
+          "oam": 30
+        },
+        {
+          "y": 94,
+          "tile": 186,
+          "attr": 65,
+          "x": 227,
+          "oam": 45
+        },
+        {
+          "y": 78,
+          "tile": 176,
+          "attr": 65,
+          "x": 219,
+          "oam": 60
+        }
+      ],
+      "bounds": [
+        219,
+        78,
+        16,
+        32
+      ]
+    },
+    {
+      "name": "missing-actor-5",
+      "f": 0,
+      "entity": 25,
+      "type": 6,
+      "code": 67,
+      "key": "25/[1,3001736328,[{\"tile\":180,\"attr\":64,\"x\":16,\"y\":0},{\"tile\":182,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":184,\"attr\":64,\"x\":0,\"y\":0},{\"tile\":186,\"attr\":64,\"x\":16,\"y\":16},{\"tile\":188,\"attr\":64,\"x\":8,\"y\":16}]]",
+      "parts": [
+        {
+          "y": 133,
+          "tile": 180,
+          "attr": 65,
+          "x": 234,
+          "oam": 2
+        },
+        {
+          "y": 149,
+          "tile": 188,
+          "attr": 65,
+          "x": 226,
+          "oam": 6
+        },
+        {
+          "y": 149,
+          "tile": 186,
+          "attr": 65,
+          "x": 234,
+          "oam": 21
+        },
+        {
+          "y": 133,
+          "tile": 184,
+          "attr": 65,
+          "x": 218,
+          "oam": 36
+        },
+        {
+          "y": 133,
+          "tile": 182,
+          "attr": 65,
+          "x": 226,
+          "oam": 51
+        }
+      ],
+      "bounds": [
+        218,
+        133,
+        24,
+        32
+      ]
+    },
+    {
+      "name": "missing-actor-6",
+      "f": 0,
+      "entity": 25,
+      "type": 6,
+      "code": 41,
+      "key": "25/[1,705981289,[{\"tile\":174,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":176,\"attr\":64,\"x\":0,\"y\":0},{\"tile\":186,\"attr\":64,\"x\":8,\"y\":16},{\"tile\":188,\"attr\":64,\"x\":0,\"y\":16}]]",
+      "parts": [
+        {
+          "y": 139,
+          "tile": 186,
+          "attr": 65,
+          "x": 197,
+          "oam": 0
+        },
+        {
+          "y": 123,
+          "tile": 176,
+          "attr": 65,
+          "x": 189,
+          "oam": 15
+        },
+        {
+          "y": 123,
+          "tile": 174,
+          "attr": 65,
+          "x": 197,
+          "oam": 30
+        },
+        {
+          "y": 139,
+          "tile": 188,
+          "attr": 65,
+          "x": 189,
+          "oam": 49
+        }
+      ],
+      "bounds": [
+        189,
+        123,
+        16,
+        32
+      ]
+    },
+    {
+      "name": "missing-actor-7",
+      "f": 0,
+      "entity": 17,
+      "type": 6,
+      "code": 67,
+      "key": "17/[1,3369988651,[{\"tile\":186,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":188,\"attr\":64,\"x\":0,\"y\":0}]]",
+      "parts": [
+        {
+          "y": 6,
+          "tile": 186,
+          "attr": 65,
+          "x": 224,
+          "oam": 9
+        },
+        {
+          "y": 6,
+          "tile": 188,
+          "attr": 65,
+          "x": 216,
+          "oam": 58
+        }
+      ],
+      "bounds": [
+        216,
+        6,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "missing-actor-8",
+      "f": 0,
+      "entity": 17,
+      "type": 6,
+      "code": 67,
+      "key": "17/[1,3001736328,[{\"tile\":180,\"attr\":64,\"x\":16,\"y\":0},{\"tile\":182,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":184,\"attr\":64,\"x\":0,\"y\":0},{\"tile\":186,\"attr\":64,\"x\":16,\"y\":16},{\"tile\":188,\"attr\":64,\"x\":8,\"y\":16}]]",
+      "parts": [
+        {
+          "y": 5,
+          "tile": 184,
+          "attr": 65,
+          "x": 208,
+          "oam": 14
+        },
+        {
+          "y": 5,
+          "tile": 182,
+          "attr": 65,
+          "x": 216,
+          "oam": 29
+        },
+        {
+          "y": 5,
+          "tile": 180,
+          "attr": 65,
+          "x": 224,
+          "oam": 44
+        },
+        {
+          "y": 21,
+          "tile": 188,
+          "attr": 65,
+          "x": 216,
+          "oam": 48
+        },
+        {
+          "y": 21,
+          "tile": 186,
+          "attr": 65,
+          "x": 224,
+          "oam": 63
+        }
+      ],
+      "bounds": [
+        208,
+        5,
+        24,
+        32
+      ]
+    },
+    {
+      "name": "missing-actor-9",
+      "f": 0,
+      "entity": 17,
+      "type": 6,
+      "code": 67,
+      "key": "17/[1,3001736328,[{\"tile\":180,\"attr\":64,\"x\":16,\"y\":0},{\"tile\":182,\"attr\":64,\"x\":8,\"y\":0},{\"tile\":184,\"attr\":64,\"x\":0,\"y\":0},{\"tile\":186,\"attr\":64,\"x\":16,\"y\":15},{\"tile\":188,\"attr\":64,\"x\":8,\"y\":15}]]",
+      "parts": [
+        {
+          "y": 42,
+          "tile": 180,
+          "attr": 73,
+          "x": 224,
+          "oam": 2
+        },
+        {
+          "y": 57,
+          "tile": 188,
+          "attr": 65,
+          "x": 216,
+          "oam": 6
+        },
+        {
+          "y": 57,
+          "tile": 186,
+          "attr": 65,
+          "x": 224,
+          "oam": 21
+        },
+        {
+          "y": 42,
+          "tile": 184,
+          "attr": 73,
+          "x": 208,
+          "oam": 36
+        },
+        {
+          "y": 42,
+          "tile": 182,
+          "attr": 73,
+          "x": 216,
+          "oam": 51
+        }
+      ],
+      "bounds": [
+        208,
+        42,
+        24,
+        31
+      ]
+    },
+    {
+      "name": "falling-enemy",
+      "f": 0,
+      "entity": 16,
+      "type": 5,
+      "code": 38,
+      "key": "16/[1,3835630884,[{\"tile\":220,\"attr\":0,\"x\":0,\"y\":-2},{\"tile\":222,\"attr\":0,\"x\":8,\"y\":-2},{\"tile\":224,\"attr\":0,\"x\":16,\"y\":-2},{\"tile\":226,\"attr\":0,\"x\":24,\"y\":-2}]]",
+      "parts": [
+        {
+          "y": 101,
+          "tile": 220,
+          "attr": 3,
+          "x": 14,
+          "oam": 1
+        },
+        {
+          "y": 101,
+          "tile": 226,
+          "attr": 3,
+          "x": 38,
+          "oam": 20
+        },
+        {
+          "y": 101,
+          "tile": 224,
+          "attr": 1,
+          "x": 30,
+          "oam": 35
+        },
+        {
+          "y": 101,
+          "tile": 222,
+          "attr": 1,
+          "x": 22,
+          "oam": 50
+        }
+      ],
+      "bounds": [
+        14,
+        103,
+        32,
+        14
+      ]
+    }
+  ],
+  "missingBackground": [
+    {
+      "name": "missing-background-1",
+      "f": 0,
+      "stage": 6,
+      "x": 144,
+      "y": 32,
+      "id": 24,
+      "key": "6/2929849002/12"
+    },
+    {
+      "name": "missing-background-1",
+      "f": 0,
+      "stage": 6,
+      "x": 152,
+      "y": 32,
+      "id": 25,
+      "key": "6/3827898824/12"
+    },
+    {
+      "name": "missing-background-1",
+      "f": 0,
+      "stage": 6,
+      "x": 144,
+      "y": 40,
+      "id": 22,
+      "key": "6/2992580558/12"
+    },
+    {
+      "name": "missing-background-1",
+      "f": 0,
+      "stage": 6,
+      "x": 152,
+      "y": 40,
+      "id": 23,
+      "key": "6/767908199/12"
+    },
+    {
+      "name": "missing-background-1",
+      "f": 0,
+      "stage": 6,
+      "x": 144,
+      "y": 80,
+      "id": 20,
+      "key": "6/1122835422/12"
+    },
+    {
+      "name": "missing-background-1",
+      "f": 0,
+      "stage": 6,
+      "x": 152,
+      "y": 80,
+      "id": 21,
+      "key": "6/1352214516/12"
+    }
+  ],
+  "ramMismatch": 0,
+  "cpuMismatch": 0,
+  "oamMismatch": 0,
+  "vramMismatch": 0,
+  "paintMutation": 0,
+  "glErrors": 0,
+  "unownedSpriteFrames": 0,
+  "fullCampaignClear": false,
+  "geometryAccepted": false,
+  "nativeParityPassed": true,
+  "visualCoveragePassed": false
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "duration": 5.083333333333333,
+  "loop": false,
+  "nativeSignalRetained": true,
+  "nativeGain": 1.346224211839456,
+  "nativeResidualMax": 0.0,
+  "gateErrors": 0,
+  "peak": 0.8016641736030579,
+  "stemsRMS": {
+    "native": 0.105,
+    "guitar-0": 0.026162950903902252,
+    "guitar-1": 0.02616295090390226,
+    "drums": 0.07500000000000001
+  },
+  "newHarmony": false,
+  "stageOneSplice": false,
+  "gameplayTracksChanged": false,
+  "listeningApproved": false
+}

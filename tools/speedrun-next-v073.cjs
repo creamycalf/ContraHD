@@ -1,0 +1,3 @@
+const {fs,path,R,O}=require('./speedrun-core-v073.cjs'),{spawnSync}=require('node:child_process');
+const start=Number(process.argv[2]||4);
+(async()=>{for(let wait=0;wait<2400;wait++){let r;try{r=JSON.parse(fs.readFileSync(path.join(O,`clear${start-1}.json`)));}catch{}if(r?.completed&&r.guide==='reference-contra.fm2'&&r.zeroDeaths){console.log('PREVIOUS COMPLETE, planning from',start);const r=spawnSync(process.execPath,[path.join(R,'tools/speedrun-direct-v073.cjs'),String(start)],{cwd:R,env:process.env,stdio:'inherit',windowsHide:true});process.exitCode=r.status||0;return;}await new Promise(r=>setTimeout(r,1000));}throw Error('Previous stage deadline');})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,294 @@
+{
+  "cases": 9,
+  "rows": [
+    {
+      "case": "双人：二号玩家漏回像素版",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/two-before/two-player-move-jump-180-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/two-player/two-player-move-jump-180-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "双人：二号玩家漏回像素版",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/two-before/two-player-move-jump-180-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/two-player/two-player-move-jump-180-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "枪兵：水平射击姿态",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-actor-3-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-actor-3-1-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "枪兵：水平射击姿态",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-actor-3-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-actor-3-1-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "枪兵：斜上射击姿态",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-actor-4-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-actor-4-1-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "枪兵：斜上射击姿态",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-actor-4-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-actor-4-1-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "第五关：紧凑小弹丸",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-actor-1-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-actor-1-1-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "第五关：紧凑小弹丸",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-actor-1-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-actor-1-1-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "第六关：喷火机关",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-background-1-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-background-1-1-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "第六关：喷火机关",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/missing-background-1-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/missing-background-1-1-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "敌人受击翻倒姿态",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/falling-enemy-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/falling-enemy-1-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "敌人受击翻倒姿态",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/legacy/snapshots/falling-enemy-1-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/snapshots/falling-enemy-1-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "通关过场：头顶悬空碎片",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/before/stage1-full-route-5400-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/final/presentation/clear-5400.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "通关过场：头顶悬空碎片",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/before/stage1-full-route-5400-hd.png",
+          "width": 1024,
+          "height": 960
+        },
+        {
+          "file": "../../verification-v020/before/stage1-full-route-5400-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "覆盖检查：第七关升起侧刺墙",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/final/mechanisms/hangar-sidewalls-1000-original.png",
+          "width": 256,
+          "height": 240
+        },
+        {
+          "file": "../../verification-v020/final/mechanisms/hangar-sidewalls-1000-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "覆盖检查：第七关升起侧刺墙",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/final/mechanisms/hangar-sidewalls-1000-original.png",
+          "width": 256,
+          "height": 240
+        },
+        {
+          "file": "../../verification-v020/final/mechanisms/hangar-sidewalls-1000-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    },
+    {
+      "case": "覆盖检查：第一关关底",
+      "mode": 0,
+      "images": [
+        {
+          "file": "../../verification-v020/final/routes/stage1-full-route-4800-original.png",
+          "width": 256,
+          "height": 240
+        },
+        {
+          "file": "../../verification-v020/final/routes/stage1-full-route-4800-hd.png",
+          "width": 1024,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "case": "覆盖检查：第一关关底",
+      "mode": 1,
+      "images": [
+        {
+          "file": "../../verification-v020/final/routes/stage1-full-route-4800-original.png",
+          "width": 256,
+          "height": 240
+        },
+        {
+          "file": "../../verification-v020/final/routes/stage1-full-route-4800-original.png",
+          "width": 256,
+          "height": 240
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

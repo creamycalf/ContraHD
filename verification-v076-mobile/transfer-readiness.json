@@ -1,0 +1,18 @@
+{
+  "portableRuntimeSourcesVerified": 702,
+  "originalProductOverrides": [
+    "art/v032-combat/production-manifest.json"
+  ],
+  "ROMsha1": "376836361f404c815d404e1d5903d5d11f4eff0e",
+  "ios": {
+    "plistRead": true,
+    "pbxUniqueObjects": 26,
+    "allReferencesResolve": true,
+    "resourceHashesMatch": 725,
+    "zipCRC": true,
+    "macOSCompiled": false,
+    "signedIPA": false,
+    "physicalDeviceTested": false
+  },
+  "babelLicenseCopied": true
+}

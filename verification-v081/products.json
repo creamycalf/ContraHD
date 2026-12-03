@@ -1,0 +1,12 @@
+[
+  {
+    "file": "dist\\ContraHD-PC-v081-Trial\\ContraHD.exe",
+    "bytes": 250155008,
+    "sha256": "fe3624e53cf77c016b039e0ee48a907181070b8b9a43cbe0497371787cd1cbb6"
+  },
+  {
+    "file": "dist\\ContraHD-Android-v081-Trial.apk",
+    "bytes": 466863132,
+    "sha256": "1f6ed31da11f3b81978233d16443b2ad21197da2560ef0227681db25a9464ac1"
+  }
+]

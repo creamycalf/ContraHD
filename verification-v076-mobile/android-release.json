@@ -1,0 +1,21 @@
+{
+  "file": "ContraHD-Android-v076.apk",
+  "bytes": 434937875,
+  "sha256": "018a7ae215657b9a541f93b0878885b47fc1d8b1af0dcc51ab0ca3d5a8defcab",
+  "assetFilesVerified": 717,
+  "aaptGzipEquivalent": [
+    "art/v048-entries/entry-1.json.gz",
+    "art/v048-entries/entry-2.json.gz",
+    "art/v048-entries/entry-3.json.gz",
+    "art/v048-entries/entry-4.json.gz",
+    "art/v048-entries/entry-5.json.gz",
+    "art/v048-entries/entry-6.json.gz",
+    "art/v048-entries/entry-7.json.gz",
+    "art/v048-entries/entry-8.json.gz"
+  ],
+  "gzipNote": "AAPT omits .gz when equivalent raw JSON is present. Runtime JS uses raw JSON; all eight decompressed files match.",
+  "zipCRC": true,
+  "signatureVerified": true,
+  "lint": "mobile/android-v076/app/build/reports/lint-results-release.html",
+  "physicalDeviceTested": false
+}

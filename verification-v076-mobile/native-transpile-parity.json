@@ -1,0 +1,70 @@
+{
+  "description": "Original JSNES/ContraJP source versus Babel mobile output. Controller input only, no HP/AI edits.",
+  "stages": [
+    {
+      "stage": 1,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    },
+    {
+      "stage": 2,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    },
+    {
+      "stage": 3,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    },
+    {
+      "stage": 4,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    },
+    {
+      "stage": 5,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    },
+    {
+      "stage": 6,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    },
+    {
+      "stage": 7,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    },
+    {
+      "stage": 8,
+      "pairedFrames": 400,
+      "ram": true,
+      "registers": true,
+      "spriteOAM": true,
+      "rasterSamples": 20
+    }
+  ],
+  "passed": true
+}

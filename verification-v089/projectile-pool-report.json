@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "scope": "Execution pool acceptance only; native-core firing ownership and enemy damage not integrated",
+  "slots": 16,
+  "duplicateSlotRejected": true,
+  "projectileAt280RemainsAlive": true,
+  "saveResumeEveryFrameMatches": true,
+  "invalidRestoreAtomic": true,
+  "wideBoundaryRetirement": true,
+  "deliveryReady": false
+}

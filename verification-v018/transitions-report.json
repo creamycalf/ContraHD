@@ -1,0 +1,568 @@
+{
+  "frames": 2548,
+  "cases": [
+    {
+      "stage": 2,
+      "frames": 315,
+      "mismatch": 0,
+      "glErrors": 0,
+      "views": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mixedViewFrames": 102,
+      "coreOpened": true,
+      "samples": [
+        {
+          "f": 60,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 892,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 120,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 892,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 160,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 848,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 180,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 848,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 190,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 848,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 200,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 848,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 210,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 59392,
+          "dynamicPixels": 0,
+          "dirtyBlocks": 0,
+          "sourceMatches": 896,
+          "sourceSamples": 896,
+          "views": [
+            0,
+            1
+          ]
+        },
+        {
+          "f": 220,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 59392,
+          "dynamicPixels": 0,
+          "dirtyBlocks": 0,
+          "sourceMatches": 896,
+          "sourceSamples": 896,
+          "views": [
+            0,
+            1
+          ]
+        },
+        {
+          "f": 240,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 53248,
+          "dynamicPixels": 6144,
+          "dirtyBlocks": 6,
+          "sourceMatches": 886,
+          "sourceSamples": 896,
+          "views": [
+            0,
+            2
+          ]
+        },
+        {
+          "f": 300,
+          "stage": 2,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 57344,
+          "dynamicPixels": 2048,
+          "dirtyBlocks": 2,
+          "sourceMatches": 892,
+          "sourceSamples": 896,
+          "views": [
+            0,
+            2,
+            3
+          ]
+        }
+      ],
+      "dynamicMissing": [],
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "frames": 643,
+      "mismatch": 0,
+      "glErrors": 0,
+      "views": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mixedViewFrames": 102,
+      "coreOpened": true,
+      "samples": [
+        {
+          "f": 60,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 120,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 160,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 180,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 190,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 200,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 210,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 220,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 240,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        },
+        {
+          "f": 300,
+          "stage": 4,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "masterPixels": 55296,
+          "dynamicPixels": 4096,
+          "dirtyBlocks": 4,
+          "sourceMatches": 884,
+          "sourceSamples": 896,
+          "views": [
+            0
+          ]
+        }
+      ],
+      "dynamicMissing": [],
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "frames": 1590,
+      "mismatch": 0,
+      "glErrors": 0,
+      "minimumSourceRatio": 0.9274193548387096,
+      "pageResets": [
+        {
+          "f": 649,
+          "screen": 1,
+          "offset": 0,
+          "origin": {
+            "x": 0,
+            "y": 1681
+          }
+        },
+        {
+          "f": 925,
+          "screen": 2,
+          "offset": 0,
+          "origin": {
+            "x": 0,
+            "y": 1441
+          }
+        }
+      ],
+      "samples": [
+        {
+          "f": 240,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1891
+          },
+          "masterPixels": 57792,
+          "dynamicPixels": 3648,
+          "dirtyBlocks": 6,
+          "sourceMatches": 972,
+          "sourceSamples": 992,
+          "views": []
+        },
+        {
+          "f": 590,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1729
+          },
+          "masterPixels": 58784,
+          "dynamicPixels": 2656,
+          "dirtyBlocks": 4,
+          "sourceMatches": 980,
+          "sourceSamples": 992,
+          "views": []
+        },
+        {
+          "f": 648,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1682
+          },
+          "masterPixels": 61312,
+          "dynamicPixels": 128,
+          "dirtyBlocks": 2,
+          "sourceMatches": 984,
+          "sourceSamples": 992,
+          "views": []
+        },
+        {
+          "f": 649,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1681
+          },
+          "masterPixels": 61376,
+          "dynamicPixels": 64,
+          "dirtyBlocks": 2,
+          "sourceMatches": 984,
+          "sourceSamples": 992,
+          "views": []
+        },
+        {
+          "f": 650,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1680
+          },
+          "masterPixels": 61440,
+          "dynamicPixels": 0,
+          "dirtyBlocks": 0,
+          "sourceMatches": 960,
+          "sourceSamples": 960,
+          "views": []
+        },
+        {
+          "f": 783,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1585
+          },
+          "masterPixels": 56363,
+          "dynamicPixels": 5077,
+          "dirtyBlocks": 8,
+          "sourceMatches": 950,
+          "sourceSamples": 992,
+          "views": []
+        },
+        {
+          "f": 924,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1443
+          },
+          "masterPixels": 60672,
+          "dynamicPixels": 768,
+          "dirtyBlocks": 8,
+          "sourceMatches": 960,
+          "sourceSamples": 992,
+          "views": []
+        },
+        {
+          "f": 925,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1441
+          },
+          "masterPixels": 61184,
+          "dynamicPixels": 256,
+          "dirtyBlocks": 8,
+          "sourceMatches": 960,
+          "sourceSamples": 992,
+          "views": []
+        },
+        {
+          "f": 926,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1440
+          },
+          "masterPixels": 61440,
+          "dynamicPixels": 0,
+          "dirtyBlocks": 0,
+          "sourceMatches": 960,
+          "sourceSamples": 960,
+          "views": []
+        },
+        {
+          "f": 1385,
+          "stage": 3,
+          "boss": false,
+          "origin": {
+            "x": 0,
+            "y": 1281
+          },
+          "masterPixels": 57696,
+          "dynamicPixels": 3744,
+          "dirtyBlocks": 6,
+          "sourceMatches": 970,
+          "sourceSamples": 992,
+          "views": []
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "fullCampaignClear": false,
+  "passed": true
+}

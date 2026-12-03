@@ -1,0 +1,9 @@
+﻿/* Resource-decoder equivalence only. Isolated native 6502 RLE subroutine calls
+ * are NOT gameplay/clear tests and do not enter the game or write user saves. */
+'use strict';const fs=require('node:fs'),path=require('node:path'),jsnes=require('../playtest/vendor/jsnes.js');require('../playtest/jp-core.js');const R=path.resolve(__dirname,'..'),O=path.join(R,'art/v018-worlds/reference'),layout=JSON.parse(fs.readFileSync(path.join(O,'campaign-layout.json'))),rom=fs.readFileSync(path.resolve(R,'../contra80s/local-roms/Contra-Japan-source.nes'));
+const report={kind:'isolated-original-6502-resource-decoder-equivalence',gameplayTest:false,cases:[],blocks:0};
+for(const stage of layout.stages){for(const source of stage.screens){const n=new jsnes.NES({emulateSound:false,onFrame:()=>{}});ContraJP.loadJapan(n,rom);ContraJP.restoreState(n,JSON.parse(fs.readFileSync(path.join(R,`tools/stage-${stage.stage}.json`))));n.mmap.load8kRomBank(4,0x8000);n.mmap.load8kRomBank(5,0xa000);const c=n.cpu;c.mem[0]=source.address&255;c.mem[1]=source.address>>8;c.mem[0x69]=0;c.REG_X=0;c.REG_Y=0;c.REG_PC=0xe0b1;c.irqRequested=false;c.cyclesToHalt=0;c.nmiImmediate=false;c.nmiPending=false;c.nmiRaised=false;c.F_INTERRUPT=1;n.ppu.f_nmiOnVblank=0;let steps=0;while(c.REG_PC!==0xf996&&steps++<20000)c.emulate();const actual=Array.from(c.mem.slice(0x600,0x600+stage.blocks_per_screen));const mismatches=actual.map((v,i)=>v===source.supertiles[i]?null:{i,actual:v,expected:source.supertiles[i]}).filter(Boolean);report.blocks+=actual.length;report.cases.push({stage:stage.stage,index:source.index,address:source.address,blocks:actual.length,steps,mismatches,passed:steps<20000&&!mismatches.length});}}
+report.passed=report.cases.every(c=>c.passed);fs.writeFileSync(path.join(O,'decoder-equivalence.json'),JSON.stringify(report,null,2));console.log(JSON.stringify({passed:report.passed,cases:report.cases.length,blocks:report.blocks,failed:report.cases.filter(c=>!c.passed).slice(0,2)}));
+
+
+

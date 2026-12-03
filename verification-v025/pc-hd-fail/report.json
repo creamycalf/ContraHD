@@ -1,0 +1,41 @@
+{
+  "mobileEmulation": false,
+  "physicalAndroidTested": false,
+  "fault": "hd-fail",
+  "checks": [
+    {
+      "name": "core ready enables start independently of HD",
+      "passed": true
+    },
+    {
+      "name": "HD failure keeps compatible start available",
+      "passed": true
+    },
+    {
+      "name": "HD failure reports the actual resource",
+      "passed": true
+    },
+    {
+      "name": "real input starts native campaign with 99 total lives",
+      "passed": true
+    },
+    {
+      "name": "failed HD uses the entire original presentation consistently",
+      "passed": true
+    },
+    {
+      "name": "compatible mode keeps original actors and HUD visible",
+      "passed": true
+    },
+    {
+      "name": "game advances after startup",
+      "passed": true
+    },
+    {
+      "name": "save/load preserves remaining lives",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

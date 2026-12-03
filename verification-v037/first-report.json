@@ -1,0 +1,34 @@
+{
+  "mode": "first",
+  "build": "v037 first-stage isolated experiment",
+  "passed": true,
+  "nativeFrames": 181,
+  "paintSamples": 1,
+  "nativeMutations": 0,
+  "protectedPixelChanges": 0,
+  "glErrors": 0,
+  "outputFrames": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "artAccepted": false,
+  "cases": [
+    {
+      "f": 180,
+      "origin": {
+        "x": 98,
+        "y": 0
+      },
+      "changed": 50275,
+      "protectedChanges": 0,
+      "maxProtectedDelta": 0,
+      "changes": [],
+      "depth": {
+        "enabled": true,
+        "protectedPixels": 9173,
+        "rearPixels": 24065,
+        "foregroundWarp": false
+      }
+    }
+  ],
+  "meanPaintMs": 21.200000047683716
+}

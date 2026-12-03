@@ -1,0 +1,247 @@
+{
+  "passed": true,
+  "captures": [
+    {
+      "name": "capture-after-1-4500.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-1-4800.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-1-4872.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-1-5100.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-1-6600.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-2-3114.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-2-3473.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-2-4200.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-3-1800.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-3-5200.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-3-96.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-5-3000.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-5-780.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-5-96.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-after-8-780.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-barrier-timer-fixture.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-core-variant-0.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-core-variant-12.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-core-variant-4.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-core-variant-8.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-dread-stage-6.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-dread-stage-7.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-dread-stage-8.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-erased-layout-stage-3-page-8.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-erased-layout-stage-8-page-2.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-full-erased-alien.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-2-boss.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-3-page-8.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-4-boss.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-5-page-0.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-5-page-3.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-5-page-5.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-fixture-layout-stage-8-page-2.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-guardian-entrance.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-1-moving.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-1.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-2.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-3.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-4.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-5.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-6-moving.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-6.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-7-moving.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-7.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-8-moving.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-stage-8.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-water-moving-3-1800.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-water-moving-3-5200.png",
+      "changedPixels": 0
+    },
+    {
+      "name": "capture-water-moving-3-96.png",
+      "changedPixels": 0
+    }
+  ],
+  "atlasCanvases": 32,
+  "atlasGraphSHA256": "e95f4eb483f50f754997878644c7fea45025d74b9e1d7be25b2909b862da2c0e",
+  "bootMedian": {
+    "baseline": 7926.5,
+    "boot": 6929.099999904633
+  },
+  "bootReductionPercent": 12.583107299506302,
+  "rendering": [
+    {
+      "stage": 1,
+      "beforeMedian": 26.5,
+      "afterMedian": 23.700000047683716,
+      "reductionPercent": 10.566037555910501
+    },
+    {
+      "stage": 3,
+      "beforeMedian": 22.5,
+      "afterMedian": 19.09999990463257,
+      "reductionPercent": 15.111111534966359
+    },
+    {
+      "stage": 5,
+      "beforeMedian": 26.90000009536743,
+      "afterMedian": 23.899999856948853,
+      "reductionPercent": 11.152417203653552
+    },
+    {
+      "stage": 6,
+      "beforeMedian": 37.30000019073486,
+      "afterMedian": 33.799999952316284,
+      "reductionPercent": 9.383378607295455
+    },
+    {
+      "stage": 7,
+      "beforeMedian": 29.90000009536743,
+      "afterMedian": 26.200000047683716,
+      "reductionPercent": 12.374582059807338
+    },
+    {
+      "stage": 8,
+      "beforeMedian": 39.40000009536743,
+      "afterMedian": 38.5,
+      "reductionPercent": 2.2842641959111343
+    }
+  ],
+  "notes": "Fresh isolated browser profiles on the same machine, alternating three source-page boot launches. OS disk cache not flushed. Rendering native seed/inputs matched and GPU completion included. Not a universal FPS or phone guarantee."
+}

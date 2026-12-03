@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "preservedGameFiles": 727,
+  "sourceFiles": {
+    "preview-v065.html": "cf8af2504affc12fa49df05dec39848b596afcc116beb88dd8f2b4a7dd16f52b",
+    "game-modern-v065.js": "6a8801311b98f27cac818820d1f8e2f356ef8247b71c55335647c8b8332c536b",
+    "repairs-v065.js": "94d71ab7e515964b6e024c7d7bb3f68514204c9539e0d9a4372d130baedd2aba",
+    "campaign-v065-test99.js": "de68570243539ec67685b9998ac1c9f409b844d0680864bd0b9389d057375913"
+  },
+  "assets": {
+    "guardian-atlas-original.png": "513cc3b8a150d94c1203c2796eb3899137e02768733d5b556a413100c5b361dc",
+    "robot-sheet-original.png": "285d5d4cd9d3161f832167c6c86aa4b3c368456fbb0ebd5df1e74185bdb80e87",
+    "ice-material-original.png": "d7e215195f2ad23c2e50b7f7478ddc23d959ebe8922372358f0880bca4521d6f",
+    "stage-5-native-clean.webp": "d87e3206a84a34de776be302a95685c5284ee8943495351cc693de9b191e6cb0",
+    "stage-5-native-far.webp": "23a95a250dd70d2de62b22d7ee2064cb1af74234147b5e600c945e3b4cb2dd00",
+    "stage-5-materials.bin": "3c6a07255eafabe86c0f55236a8e67d95e56d7fb9f4b87ad0904fd39b71b01c7",
+    "stage-5-floor.bin": "009cdfaa37819dfdd25e5e93fe50acf18602334678e728cdd4213511ae2a325a",
+    "snow-geometry.json": "2bc5748da0ba44cfd5783b33fb54e6fb9e4ff475b3d4a122df234309dec1f80b",
+    "production.json": "ed084b6ffd31ca47fbfec83907c4c162d8ec3493efbac47eb1e1909bd44b11ce",
+    "prompts.txt": "e5d6f0b0a2e734173e30e3e3ad251d6a059d62e60fe6c5e01ff5da87218918e5"
+  },
+  "previousZipSHA256": "28fa1600d5b4fc84babdb4c51a4506574e83b66896de01cd20e27b397168c8f2",
+  "sameTestUserData": "ContraHD-99Life-Test-v064"
+}

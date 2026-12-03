@@ -1,0 +1,51 @@
+{
+  "assets": [
+    {
+      "file": "jungle-source-redraw-v009.png",
+      "dimensions": [
+        1295,
+        1214
+      ],
+      "mode": "RGB",
+      "alpha": null,
+      "sha256": "267d151a75d77085b3099554c335f4af1cbdad725cfd50ae9f2bf0291443becf",
+      "passed": true
+    },
+    {
+      "file": "player-source-poses-v009.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "14b52483e08ec86400edf193467aa5b0caf506adb1f04dcfb092102ce09bd804",
+      "passed": true
+    },
+    {
+      "file": "enemy-source-poses-v009.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha": [
+        0,
+        255
+      ],
+      "sha256": "a851c60e41f23c6c2725f24a24766bc09367ef04306d61e950747a65a302e39a",
+      "passed": true
+    }
+  ],
+  "documents": {
+    "handoff_count": 9,
+    "missing_principle": [],
+    "legacy_rig_loaded": false
+  },
+  "userVisualApproval": false,
+  "fullHDComplete": false,
+  "passed": true
+}

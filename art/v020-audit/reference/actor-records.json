@@ -1,0 +1,285 @@
+[
+  {
+    "cell": 0,
+    "index": "v020/0",
+    "code": 67,
+    "bounds": [
+      0,
+      0,
+      24,
+      32
+    ],
+    "parts": [
+      {
+        "x": 0,
+        "y": 0,
+        "tile": 184,
+        "attr": 65,
+        "hashes": [
+          1516903552,
+          1182454726
+        ],
+        "recoil": true
+      },
+      {
+        "x": 8,
+        "y": 0,
+        "tile": 182,
+        "attr": 65,
+        "hashes": [
+          56818116,
+          1127641392
+        ],
+        "recoil": true
+      },
+      {
+        "x": 16,
+        "y": 0,
+        "tile": 180,
+        "attr": 65,
+        "hashes": [
+          3878415561,
+          2482725492
+        ],
+        "recoil": true
+      },
+      {
+        "x": 8,
+        "y": 16,
+        "tile": 188,
+        "attr": 65,
+        "hashes": [
+          397664352,
+          997968725
+        ],
+        "recoil": false
+      },
+      {
+        "x": 16,
+        "y": 16,
+        "tile": 186,
+        "attr": 65,
+        "hashes": [
+          3778289221,
+          3189692034
+        ],
+        "recoil": false
+      }
+    ],
+    "palette": [
+      0,
+      10148607,
+      14421538,
+      0,
+      0,
+      13095423,
+      6588,
+      0,
+      0,
+      16316664,
+      4681215,
+      6588,
+      0,
+      16316664,
+      5395026,
+      0
+    ],
+    "source_state": "verification-v020/before/missing-actor-3.json"
+  },
+  {
+    "cell": 1,
+    "index": "v020/1",
+    "code": 41,
+    "bounds": [
+      0,
+      0,
+      16,
+      32
+    ],
+    "parts": [
+      {
+        "x": 0,
+        "y": 16,
+        "tile": 188,
+        "attr": 65,
+        "hashes": [
+          397664352,
+          997968725
+        ],
+        "recoil": false
+      },
+      {
+        "x": 8,
+        "y": 16,
+        "tile": 186,
+        "attr": 65,
+        "hashes": [
+          3778289221,
+          3189692034
+        ],
+        "recoil": false
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "tile": 176,
+        "attr": 65,
+        "hashes": [
+          1339862295,
+          240091532
+        ],
+        "recoil": true
+      },
+      {
+        "x": 8,
+        "y": 0,
+        "tile": 174,
+        "attr": 65,
+        "hashes": [
+          3782535968,
+          391212161
+        ],
+        "recoil": true
+      }
+    ],
+    "palette": [
+      0,
+      10148607,
+      14421538,
+      0,
+      0,
+      13095423,
+      6588,
+      0,
+      0,
+      16316664,
+      4681215,
+      6588,
+      0,
+      16316664,
+      5395026,
+      0
+    ],
+    "source_state": "verification-v020/before/missing-actor-4.json"
+  },
+  {
+    "cell": 2,
+    "index": "v020/2",
+    "code": 7,
+    "bounds": [
+      2,
+      6,
+      3,
+      3
+    ],
+    "parts": [
+      {
+        "x": 0,
+        "y": 0,
+        "tile": 236,
+        "attr": 2,
+        "hashes": [
+          2658853265,
+          3114512299
+        ],
+        "recoil": false
+      }
+    ],
+    "palette": [
+      0,
+      10148607,
+      14421538,
+      0,
+      0,
+      13095423,
+      6588,
+      0,
+      0,
+      16316664,
+      4681215,
+      6588,
+      0,
+      16316664,
+      5395026,
+      0
+    ],
+    "source_state": "verification-v020/before/missing-actor-1.json"
+  },
+  {
+    "cell": 0,
+    "singleImage": "falling-enemy.png",
+    "index": "v020/falling-enemy",
+    "code": 38,
+    "bounds": [
+      0,
+      2,
+      32,
+      14
+    ],
+    "parts": [
+      {
+        "x": 24,
+        "y": 0,
+        "tile": 226,
+        "attr": 3,
+        "hashes": [
+          334005504,
+          4201156244
+        ],
+        "recoil": false
+      },
+      {
+        "x": 16,
+        "y": 0,
+        "tile": 224,
+        "attr": 1,
+        "hashes": [
+          1381742083,
+          2520456047
+        ],
+        "recoil": false
+      },
+      {
+        "x": 8,
+        "y": 0,
+        "tile": 222,
+        "attr": 1,
+        "hashes": [
+          3311513764,
+          2113555706
+        ],
+        "recoil": false
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "tile": 220,
+        "attr": 3,
+        "hashes": [
+          179696178,
+          2414884513
+        ],
+        "recoil": false
+      }
+    ],
+    "palette": [
+      0,
+      10148607,
+      14421538,
+      0,
+      0,
+      13095423,
+      6588,
+      0,
+      0,
+      16316664,
+      4681215,
+      6588,
+      0,
+      16316664,
+      5395026,
+      0
+    ],
+    "source_state": "verification-v020/final/mechanisms/missing-actor-1.json"
+  }
+]

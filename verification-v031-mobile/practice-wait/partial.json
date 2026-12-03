@@ -1,0 +1,141 @@
+{
+  "platform": "Chromium touch emulation, not a physical Android device",
+  "stages": [
+    {
+      "requestedStage": 2,
+      "samples": [
+        {
+          "advance": 12,
+          "frame": 963,
+          "stage": 2,
+          "routine": 4,
+          "location": 1,
+          "mode": 5,
+          "bank0": 1,
+          "play": true,
+          "hd": true,
+          "showHD": true,
+          "materials": true,
+          "coreUnchanged": true,
+          "changed": 58242,
+          "whole": {
+            "stage": 2,
+            "boss": false,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "masterPixels": 55296,
+            "dynamicPixels": 4096,
+            "dirtyBlocks": 4,
+            "sourceMatches": 892,
+            "sourceSamples": 896,
+            "views": [
+              0
+            ]
+          },
+          "actor": {
+            "visible": false,
+            "label": "original-hidden"
+          },
+          "webglError": 0
+        },
+        {
+          "advance": 108,
+          "frame": 1071,
+          "stage": 2,
+          "routine": 4,
+          "location": 1,
+          "mode": 5,
+          "bank0": 1,
+          "play": true,
+          "hd": true,
+          "showHD": true,
+          "materials": true,
+          "coreUnchanged": true,
+          "changed": 58242,
+          "whole": {
+            "stage": 2,
+            "boss": false,
+            "origin": {
+              "x": 0,
+              "y": 0
+            },
+            "masterPixels": 55296,
+            "dynamicPixels": 4096,
+            "dirtyBlocks": 4,
+            "sourceMatches": 892,
+            "sourceSamples": 896,
+            "views": [
+              0
+            ]
+          },
+          "actor": {
+            "visible": true,
+            "label": "source-pose-hd",
+            "index": "base-player/0",
+            "source": "v018-worlds/base-player.png",
+            "flip": false,
+            "x": 102,
+            "y": 143,
+            "w": 19,
+            "h": 45,
+            "parts": [
+              {
+                "y": 135,
+                "tile": 124,
+                "attr": 1,
+                "x": 106,
+                "oam": 3
+              },
+              {
+                "y": 167,
+                "tile": 120,
+                "attr": 64,
+                "x": 111,
+                "oam": 7
+              },
+              {
+                "y": 167,
+                "tile": 120,
+                "attr": 0,
+                "x": 104,
+                "oam": 22
+              },
+              {
+                "y": 151,
+                "tile": 128,
+                "attr": 1,
+                "x": 112,
+                "oam": 37
+              },
+              {
+                "y": 183,
+                "tile": 122,
+                "attr": 64,
+                "x": 113,
+                "oam": 41
+              },
+              {
+                "y": 151,
+                "tile": 126,
+                "attr": 1,
+                "x": 104,
+                "oam": 52
+              },
+              {
+                "y": 183,
+                "tile": 122,
+                "attr": 0,
+                "x": 102,
+                "oam": 56
+              }
+            ]
+          },
+          "webglError": 0
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,8085 @@
+{
+  "version": "0.9.0",
+  "checks": [
+    {
+      "name": "idle-native-animation",
+      "passed": true
+    },
+    {
+      "name": "idle-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "idle-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "idleleft-native-animation",
+      "passed": true
+    },
+    {
+      "name": "idleleft-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "idleleft-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "aimup-native-animation",
+      "passed": true
+    },
+    {
+      "name": "aimup-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "aimup-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "aimupleft-native-animation",
+      "passed": true
+    },
+    {
+      "name": "aimupleft-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "aimupleft-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "aimrun-native-animation",
+      "passed": true
+    },
+    {
+      "name": "aimrun-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "aimrun-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "aimrunleft-native-animation",
+      "passed": true
+    },
+    {
+      "name": "aimrunleft-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "aimrunleft-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "prone-native-animation",
+      "passed": true
+    },
+    {
+      "name": "prone-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "prone-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "jumpflat-native-animation",
+      "passed": true
+    },
+    {
+      "name": "jumpflat-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "jumpflat-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "jumpup-native-animation",
+      "passed": true
+    },
+    {
+      "name": "jumpup-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "jumpup-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "jumpdiag-native-animation",
+      "passed": true
+    },
+    {
+      "name": "jumpdiag-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "jumpdiag-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "jumpdown-native-animation",
+      "passed": true
+    },
+    {
+      "name": "jumpdown-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "jumpdown-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "jumpdowndiag-native-animation",
+      "passed": true
+    },
+    {
+      "name": "jumpdowndiag-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "jumpdowndiag-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "waterup-native-animation",
+      "passed": true
+    },
+    {
+      "name": "waterup-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "waterup-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "waterleft-native-animation",
+      "passed": true
+    },
+    {
+      "name": "waterleft-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "waterleft-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "submerged-native-animation",
+      "passed": true
+    },
+    {
+      "name": "submerged-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "submerged-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code59routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code59routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code59routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code60routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code60routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code60routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code61routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code61routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code61routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code63routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code63routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code63routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code62routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code62routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code62routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "deathleft-native-animation",
+      "passed": true
+    },
+    {
+      "name": "deathleft-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "deathleft-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code39routine6-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code39routine6-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code39routine6-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code39routine7-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code39routine7-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code39routine7-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code1routine8-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code1routine8-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code1routine8-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code56routine8-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code56routine8-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code56routine8-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code57routine8-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code57routine8-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code57routine8-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code58routine8-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code58routine8-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code58routine8-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code58routine9-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code58routine9-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code58routine9-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code67routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code67routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code67routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code65routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code65routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code65routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code66routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code66routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code66routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "deathright-native-animation",
+      "passed": true
+    },
+    {
+      "name": "deathright-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "deathright-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code40routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code40routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code40routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code40routine10-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code40routine10-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code40routine10-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code115routine11-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code115routine11-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code115routine11-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy5code24routine11-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy5code24routine11-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy5code24routine11-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret4routine4phase3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret4routine4phase3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret4routine4phase3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret4routine5phase3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret4routine5phase3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret4routine5phase3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code68routine2-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code68routine2-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code68routine2-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code69routine2-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code69routine2-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code69routine2-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine2-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine2-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine2-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine4-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine4-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code70routine4-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret4routine6phase3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret4routine6phase3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret4routine6phase3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "waterexit-native-animation",
+      "passed": true
+    },
+    {
+      "name": "waterexit-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "waterexit-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "enemy6code69routine4-native-animation",
+      "passed": true
+    },
+    {
+      "name": "enemy6code69routine4-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "enemy6code69routine4-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase0-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase0-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase0-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase1-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase1-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase1-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase2-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase2-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret4routine3phase2-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "fall-native-animation",
+      "passed": true
+    },
+    {
+      "name": "fall-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "fall-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase0-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase0-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase0-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase1-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase1-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase1-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase2-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase2-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase2-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase3-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase3-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret7routine3phase3-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "turret7routine4phase4-native-animation",
+      "passed": true
+    },
+    {
+      "name": "turret7routine4phase4-presentation-only",
+      "passed": true
+    },
+    {
+      "name": "turret7routine4phase4-no-missing-enemies",
+      "passed": true
+    },
+    {
+      "name": "jump-fire-all-original-frames",
+      "passed": true
+    },
+    {
+      "name": "jump-down-fire-all-original-frames",
+      "passed": true
+    },
+    {
+      "name": "scroll-all-original-frames",
+      "passed": true
+    },
+    {
+      "name": "water-all-original-frames",
+      "passed": true
+    },
+    {
+      "name": "effects-off-static",
+      "passed": true
+    },
+    {
+      "name": "environment-dynamics",
+      "passed": true
+    },
+    {
+      "name": "original-mode-ram",
+      "passed": true
+    },
+    {
+      "name": "original-redraw-tiles-present",
+      "passed": true,
+      "details": 79
+    }
+  ],
+  "cases": [
+    {
+      "name": "idle",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 1,
+        "flip": false,
+        "x": 93,
+        "y": 84,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 83,
+            "tile": 150,
+            "attr": 1,
+            "x": 100,
+            "oam": 14
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 97,
+            "oam": 18
+          },
+          {
+            "y": 83,
+            "tile": 148,
+            "attr": 1,
+            "x": 92,
+            "oam": 29
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 98,
+            "oam": 33
+          },
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 90,
+            "oam": 48
+          },
+          {
+            "y": 83,
+            "tile": 152,
+            "attr": 1,
+            "x": 108,
+            "oam": 63
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "idleleft",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 2,
+        "flip": true,
+        "x": 79,
+        "y": 86,
+        "w": 20,
+        "h": 31,
+        "parts": [
+          {
+            "y": 84,
+            "tile": 46,
+            "attr": 65,
+            "x": 79,
+            "oam": 14
+          },
+          {
+            "y": 84,
+            "tile": 44,
+            "attr": 65,
+            "x": 87,
+            "oam": 29
+          },
+          {
+            "y": 114,
+            "tile": 66,
+            "attr": 64,
+            "x": 79,
+            "oam": 33
+          },
+          {
+            "y": 98,
+            "tile": 58,
+            "attr": 64,
+            "x": 83,
+            "oam": 48
+          },
+          {
+            "y": 98,
+            "tile": 56,
+            "attr": 64,
+            "x": 91,
+            "oam": 63
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "aimup",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 94,
+        "y": 73,
+        "w": 14,
+        "h": 45,
+        "parts": [
+          {
+            "y": 83,
+            "tile": 128,
+            "attr": 1,
+            "x": 92,
+            "oam": 14
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 97,
+            "oam": 18
+          },
+          {
+            "y": 67,
+            "tile": 130,
+            "attr": 1,
+            "x": 100,
+            "oam": 29
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 98,
+            "oam": 33
+          },
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 90,
+            "oam": 48
+          },
+          {
+            "y": 83,
+            "tile": 132,
+            "attr": 1,
+            "x": 100,
+            "oam": 63
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "aimupleft",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 79,
+        "y": 84,
+        "w": 20,
+        "h": 33,
+        "parts": [
+          {
+            "y": 84,
+            "tile": 142,
+            "attr": 65,
+            "x": 80,
+            "oam": 14
+          },
+          {
+            "y": 84,
+            "tile": 140,
+            "attr": 65,
+            "x": 88,
+            "oam": 29
+          },
+          {
+            "y": 114,
+            "tile": 66,
+            "attr": 64,
+            "x": 79,
+            "oam": 33
+          },
+          {
+            "y": 98,
+            "tile": 58,
+            "attr": 64,
+            "x": 83,
+            "oam": 48
+          },
+          {
+            "y": 98,
+            "tile": 56,
+            "attr": 64,
+            "x": 91,
+            "oam": 63
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "aimrun",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 103,
+        "y": 84,
+        "w": 20,
+        "h": 33,
+        "parts": [
+          {
+            "y": 84,
+            "tile": 142,
+            "attr": 1,
+            "x": 114,
+            "oam": 11
+          },
+          {
+            "y": 84,
+            "tile": 140,
+            "attr": 1,
+            "x": 106,
+            "oam": 26
+          },
+          {
+            "y": 114,
+            "tile": 66,
+            "attr": 0,
+            "x": 115,
+            "oam": 30
+          },
+          {
+            "y": 98,
+            "tile": 58,
+            "attr": 0,
+            "x": 111,
+            "oam": 45
+          },
+          {
+            "y": 98,
+            "tile": 56,
+            "attr": 0,
+            "x": 103,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "aimrunleft",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 75,
+        "y": 84,
+        "w": 20,
+        "h": 33,
+        "parts": [
+          {
+            "y": 84,
+            "tile": 142,
+            "attr": 65,
+            "x": 76,
+            "oam": 11
+          },
+          {
+            "y": 84,
+            "tile": 140,
+            "attr": 65,
+            "x": 84,
+            "oam": 26
+          },
+          {
+            "y": 114,
+            "tile": 66,
+            "attr": 64,
+            "x": 75,
+            "oam": 30
+          },
+          {
+            "y": 98,
+            "tile": 58,
+            "attr": 64,
+            "x": 79,
+            "oam": 45
+          },
+          {
+            "y": 98,
+            "tile": 56,
+            "attr": 64,
+            "x": 87,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "prone",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 12,
+        "flip": false,
+        "x": 83,
+        "y": 101,
+        "w": 32,
+        "h": 16,
+        "parts": [
+          {
+            "y": 101,
+            "tile": 156,
+            "attr": 0,
+            "x": 83,
+            "oam": 14
+          },
+          {
+            "y": 101,
+            "tile": 162,
+            "attr": 1,
+            "x": 107,
+            "oam": 33
+          },
+          {
+            "y": 101,
+            "tile": 160,
+            "attr": 1,
+            "x": 99,
+            "oam": 48
+          },
+          {
+            "y": 101,
+            "tile": 158,
+            "attr": 0,
+            "x": 91,
+            "oam": 63
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "jumpflat",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 8,
+        "flip": false,
+        "x": 91,
+        "y": 55,
+        "w": 16,
+        "h": 20,
+        "parts": [
+          {
+            "y": 64,
+            "tile": 72,
+            "attr": 193,
+            "x": 91,
+            "oam": 11
+          },
+          {
+            "y": 64,
+            "tile": 68,
+            "attr": 193,
+            "x": 99,
+            "oam": 26
+          },
+          {
+            "y": 48,
+            "tile": 74,
+            "attr": 192,
+            "x": 91,
+            "oam": 45
+          },
+          {
+            "y": 48,
+            "tile": 70,
+            "attr": 192,
+            "x": 99,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "jumpup",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 8,
+        "flip": false,
+        "x": 91,
+        "y": 55,
+        "w": 16,
+        "h": 20,
+        "parts": [
+          {
+            "y": 64,
+            "tile": 72,
+            "attr": 193,
+            "x": 91,
+            "oam": 11
+          },
+          {
+            "y": 64,
+            "tile": 68,
+            "attr": 193,
+            "x": 99,
+            "oam": 26
+          },
+          {
+            "y": 48,
+            "tile": 74,
+            "attr": 192,
+            "x": 91,
+            "oam": 45
+          },
+          {
+            "y": 48,
+            "tile": 70,
+            "attr": 192,
+            "x": 99,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "jumpdiag",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 8,
+        "flip": false,
+        "x": 102,
+        "y": 55,
+        "w": 16,
+        "h": 20,
+        "parts": [
+          {
+            "y": 64,
+            "tile": 72,
+            "attr": 193,
+            "x": 102,
+            "oam": 11
+          },
+          {
+            "y": 64,
+            "tile": 68,
+            "attr": 193,
+            "x": 110,
+            "oam": 26
+          },
+          {
+            "y": 48,
+            "tile": 74,
+            "attr": 192,
+            "x": 102,
+            "oam": 45
+          },
+          {
+            "y": 48,
+            "tile": 70,
+            "attr": 192,
+            "x": 110,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "jumpdown",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 4,
+        "flip": false,
+        "x": 91,
+        "y": 93,
+        "w": 18,
+        "h": 34,
+        "parts": [
+          {
+            "y": 92,
+            "tile": 50,
+            "attr": 1,
+            "x": 101,
+            "oam": 11
+          },
+          {
+            "y": 92,
+            "tile": 48,
+            "attr": 1,
+            "x": 93,
+            "oam": 26
+          },
+          {
+            "y": 124,
+            "tile": 64,
+            "attr": 0,
+            "x": 91,
+            "oam": 30
+          },
+          {
+            "y": 108,
+            "tile": 54,
+            "attr": 0,
+            "x": 99,
+            "oam": 45
+          },
+          {
+            "y": 108,
+            "tile": 52,
+            "attr": 0,
+            "x": 91,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "jumpdowndiag",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 8,
+        "flip": false,
+        "x": 102,
+        "y": 55,
+        "w": 16,
+        "h": 20,
+        "parts": [
+          {
+            "y": 64,
+            "tile": 72,
+            "attr": 193,
+            "x": 102,
+            "oam": 11
+          },
+          {
+            "y": 64,
+            "tile": 68,
+            "attr": 193,
+            "x": 110,
+            "oam": 26
+          },
+          {
+            "y": 48,
+            "tile": 74,
+            "attr": 192,
+            "x": 102,
+            "oam": 45
+          },
+          {
+            "y": 48,
+            "tile": 70,
+            "attr": 192,
+            "x": 110,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "waterup",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 1,
+            "x": 128,
+            "oam": 12
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 1,
+            "x": 120,
+            "oam": 27
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "waterleft",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 112,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 65,
+            "x": 112,
+            "oam": 12
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 65,
+            "x": 120,
+            "oam": 27
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "submerged",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 207,
+        "w": 16,
+        "h": 7,
+        "parts": [
+          {
+            "y": 207,
+            "tile": 220,
+            "attr": 65,
+            "x": 128,
+            "oam": 13
+          },
+          {
+            "y": 207,
+            "tile": 220,
+            "attr": 1,
+            "x": 120,
+            "oam": 28
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "enemy5code59routine3",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 0,
+        "flip": false,
+        "x": 120,
+        "y": 83,
+        "w": 19,
+        "h": 35,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 14
+          },
+          {
+            "y": 83,
+            "tile": 42,
+            "attr": 1,
+            "x": 131,
+            "oam": 29
+          },
+          {
+            "y": 83,
+            "tile": 40,
+            "attr": 1,
+            "x": 123,
+            "oam": 44
+          },
+          {
+            "y": 115,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 48
+          },
+          {
+            "y": 99,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 63
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 0,
+          "flip": false,
+          "x": 227,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 235,
+              "oam": 10
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 227,
+              "oam": 25
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 235,
+              "oam": 40
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 227,
+              "oam": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code60routine3",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 2,
+        "flip": false,
+        "x": 120,
+        "y": 86,
+        "w": 20,
+        "h": 31,
+        "parts": [
+          {
+            "y": 98,
+            "tile": 56,
+            "attr": 0,
+            "x": 120,
+            "oam": 0
+          },
+          {
+            "y": 84,
+            "tile": 46,
+            "attr": 1,
+            "x": 132,
+            "oam": 15
+          },
+          {
+            "y": 84,
+            "tile": 44,
+            "attr": 1,
+            "x": 124,
+            "oam": 30
+          },
+          {
+            "y": 114,
+            "tile": 66,
+            "attr": 0,
+            "x": 132,
+            "oam": 34
+          },
+          {
+            "y": 98,
+            "tile": 58,
+            "attr": 0,
+            "x": 128,
+            "oam": 49
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 215,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 215,
+              "oam": 11
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 223,
+              "oam": 26
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 215,
+              "oam": 45
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 223,
+              "oam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code61routine3",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 3,
+        "flip": false,
+        "x": 122,
+        "y": 84,
+        "w": 16,
+        "h": 34,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 127,
+            "oam": 9
+          },
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 119,
+            "oam": 24
+          },
+          {
+            "y": 83,
+            "tile": 50,
+            "attr": 1,
+            "x": 130,
+            "oam": 39
+          },
+          {
+            "y": 83,
+            "tile": 48,
+            "attr": 1,
+            "x": 122,
+            "oam": 54
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 126,
+            "oam": 58
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 199,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 199,
+              "oam": 5
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 207,
+              "oam": 20
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 199,
+              "oam": 35
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 207,
+              "oam": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code63routine3",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 4,
+        "flip": false,
+        "x": 120,
+        "y": 84,
+        "w": 18,
+        "h": 34,
+        "parts": [
+          {
+            "y": 83,
+            "tile": 48,
+            "attr": 1,
+            "x": 122,
+            "oam": 14
+          },
+          {
+            "y": 115,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 18
+          },
+          {
+            "y": 99,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 33
+          },
+          {
+            "y": 99,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 48
+          },
+          {
+            "y": 83,
+            "tile": 50,
+            "attr": 1,
+            "x": 130,
+            "oam": 63
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 183,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 191,
+              "oam": 10
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 183,
+              "oam": 29
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 191,
+              "oam": 44
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 183,
+              "oam": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code62routine3",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 5,
+        "flip": false,
+        "x": 123,
+        "y": 83,
+        "w": 16,
+        "h": 35,
+        "parts": [
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 126,
+            "oam": 2
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 127,
+            "oam": 17
+          },
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 119,
+            "oam": 32
+          },
+          {
+            "y": 83,
+            "tile": 42,
+            "attr": 1,
+            "x": 131,
+            "oam": 47
+          },
+          {
+            "y": 83,
+            "tile": 40,
+            "attr": 1,
+            "x": 123,
+            "oam": 62
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 4,
+          "flip": false,
+          "x": 151,
+          "y": 85,
+          "w": 15,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 151,
+              "oam": 13
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 159,
+              "oam": 28
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 151,
+              "oam": 43
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 159,
+              "oam": 58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "deathleft",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 83,
+        "w": 19,
+        "h": 35,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 8
+          },
+          {
+            "y": 83,
+            "tile": 42,
+            "attr": 1,
+            "x": 131,
+            "oam": 23
+          },
+          {
+            "y": 83,
+            "tile": 40,
+            "attr": 1,
+            "x": 123,
+            "oam": 38
+          },
+          {
+            "y": 115,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 42
+          },
+          {
+            "y": 99,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 57
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": 0,
+          "flip": false,
+          "x": 223,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 231,
+              "oam": 4
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 223,
+              "oam": 19
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 231,
+              "oam": 34
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 223,
+              "oam": 53
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 0,
+          "flip": false,
+          "x": 127,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 135,
+              "oam": 0
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 127,
+              "oam": 15
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 135,
+              "oam": 30
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 127,
+              "oam": 49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code39routine6",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 6,
+        "flip": false,
+        "x": 120,
+        "y": 41,
+        "w": 16,
+        "h": 20,
+        "parts": [
+          {
+            "y": 52,
+            "tile": 74,
+            "attr": 0,
+            "x": 128,
+            "oam": 3
+          },
+          {
+            "y": 52,
+            "tile": 70,
+            "attr": 0,
+            "x": 120,
+            "oam": 18
+          },
+          {
+            "y": 36,
+            "tile": 72,
+            "attr": 1,
+            "x": 128,
+            "oam": 33
+          },
+          {
+            "y": 36,
+            "tile": 68,
+            "attr": 1,
+            "x": 120,
+            "oam": 48
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 229,
+          "y": 81,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 97,
+              "tile": 204,
+              "attr": 67,
+              "x": 229,
+              "oam": 14
+            },
+            {
+              "y": 97,
+              "tile": 206,
+              "attr": 67,
+              "x": 237,
+              "oam": 29
+            },
+            {
+              "y": 81,
+              "tile": 216,
+              "attr": 65,
+              "x": 229,
+              "oam": 44
+            },
+            {
+              "y": 81,
+              "tile": 214,
+              "attr": 65,
+              "x": 237,
+              "oam": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code39routine7",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 9,
+        "flip": false,
+        "x": 119,
+        "y": 37,
+        "w": 19,
+        "h": 16,
+        "parts": [
+          {
+            "y": 37,
+            "tile": 78,
+            "attr": 193,
+            "x": 122,
+            "oam": 13
+          },
+          {
+            "y": 37,
+            "tile": 76,
+            "attr": 192,
+            "x": 130,
+            "oam": 28
+          },
+          {
+            "y": 37,
+            "tile": 80,
+            "attr": 193,
+            "x": 114,
+            "oam": 62
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 220,
+          "y": 54,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 54,
+              "tile": 216,
+              "attr": 65,
+              "x": 220,
+              "oam": 9
+            },
+            {
+              "y": 54,
+              "tile": 214,
+              "attr": 65,
+              "x": 228,
+              "oam": 24
+            },
+            {
+              "y": 70,
+              "tile": 204,
+              "attr": 67,
+              "x": 220,
+              "oam": 43
+            },
+            {
+              "y": 70,
+              "tile": 206,
+              "attr": 67,
+              "x": 228,
+              "oam": 58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code1routine8",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 9,
+        "flip": false,
+        "x": 119,
+        "y": 37,
+        "w": 19,
+        "h": 16,
+        "parts": [
+          {
+            "y": 37,
+            "tile": 80,
+            "attr": 193,
+            "x": 114,
+            "oam": 13
+          },
+          {
+            "y": 37,
+            "tile": 78,
+            "attr": 193,
+            "x": 122,
+            "oam": 28
+          },
+          {
+            "y": 37,
+            "tile": 76,
+            "attr": 192,
+            "x": 130,
+            "oam": 43
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "enemy5code56routine8",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 9,
+        "flip": false,
+        "x": 119,
+        "y": 39,
+        "w": 19,
+        "h": 16,
+        "parts": [
+          {
+            "y": 39,
+            "tile": 80,
+            "attr": 193,
+            "x": 114,
+            "oam": 25
+          },
+          {
+            "y": 39,
+            "tile": 78,
+            "attr": 193,
+            "x": 122,
+            "oam": 40
+          },
+          {
+            "y": 39,
+            "tile": 76,
+            "attr": 192,
+            "x": 130,
+            "oam": 55
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 5,
+          "flip": false,
+          "x": 213,
+          "y": 58,
+          "w": 24,
+          "h": 24,
+          "parts": [
+            {
+              "y": 54,
+              "tile": 94,
+              "attr": 2,
+              "x": 217,
+              "oam": 2
+            },
+            {
+              "y": 70,
+              "tile": 94,
+              "attr": 130,
+              "x": 217,
+              "oam": 6
+            },
+            {
+              "y": 54,
+              "tile": 94,
+              "attr": 66,
+              "x": 225,
+              "oam": 17
+            },
+            {
+              "y": 70,
+              "tile": 94,
+              "attr": 194,
+              "x": 225,
+              "oam": 21
+            },
+            {
+              "y": 62,
+              "tile": 92,
+              "attr": 130,
+              "x": 209,
+              "oam": 36
+            },
+            {
+              "y": 62,
+              "tile": 92,
+              "attr": 66,
+              "x": 233,
+              "oam": 51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code57routine8",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 7,
+        "flip": false,
+        "x": 118,
+        "y": 54,
+        "w": 19,
+        "h": 16,
+        "parts": [
+          {
+            "y": 54,
+            "tile": 76,
+            "attr": 0,
+            "x": 118,
+            "oam": 4
+          },
+          {
+            "y": 54,
+            "tile": 80,
+            "attr": 1,
+            "x": 134,
+            "oam": 38
+          },
+          {
+            "y": 54,
+            "tile": 78,
+            "attr": 1,
+            "x": 126,
+            "oam": 53
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 6,
+          "flip": false,
+          "x": 202,
+          "y": 56,
+          "w": 28,
+          "h": 28,
+          "parts": [
+            {
+              "y": 70,
+              "tile": 96,
+              "attr": 194,
+              "x": 224,
+              "oam": 0
+            },
+            {
+              "y": 54,
+              "tile": 96,
+              "attr": 2,
+              "x": 200,
+              "oam": 15
+            },
+            {
+              "y": 70,
+              "tile": 96,
+              "attr": 130,
+              "x": 200,
+              "oam": 19
+            },
+            {
+              "y": 54,
+              "tile": 98,
+              "attr": 2,
+              "x": 208,
+              "oam": 30
+            },
+            {
+              "y": 70,
+              "tile": 98,
+              "attr": 130,
+              "x": 208,
+              "oam": 34
+            },
+            {
+              "y": 54,
+              "tile": 98,
+              "attr": 66,
+              "x": 216,
+              "oam": 45
+            },
+            {
+              "y": 70,
+              "tile": 98,
+              "attr": 194,
+              "x": 216,
+              "oam": 49
+            },
+            {
+              "y": 54,
+              "tile": 96,
+              "attr": 66,
+              "x": 224,
+              "oam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code58routine8",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 9,
+        "flip": false,
+        "x": 119,
+        "y": 84,
+        "w": 19,
+        "h": 16,
+        "parts": [
+          {
+            "y": 84,
+            "tile": 76,
+            "attr": 192,
+            "x": 130,
+            "oam": 2
+          },
+          {
+            "y": 84,
+            "tile": 80,
+            "attr": 193,
+            "x": 114,
+            "oam": 36
+          },
+          {
+            "y": 84,
+            "tile": 78,
+            "attr": 193,
+            "x": 122,
+            "oam": 51
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 7,
+          "flip": false,
+          "x": 190,
+          "y": 54,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 54,
+              "tile": 100,
+              "attr": 2,
+              "x": 190,
+              "oam": 13
+            },
+            {
+              "y": 70,
+              "tile": 100,
+              "attr": 130,
+              "x": 190,
+              "oam": 17
+            },
+            {
+              "y": 54,
+              "tile": 102,
+              "attr": 2,
+              "x": 198,
+              "oam": 28
+            },
+            {
+              "y": 70,
+              "tile": 102,
+              "attr": 130,
+              "x": 198,
+              "oam": 32
+            },
+            {
+              "y": 54,
+              "tile": 102,
+              "attr": 66,
+              "x": 206,
+              "oam": 43
+            },
+            {
+              "y": 70,
+              "tile": 102,
+              "attr": 194,
+              "x": 206,
+              "oam": 47
+            },
+            {
+              "y": 54,
+              "tile": 100,
+              "attr": 66,
+              "x": 214,
+              "oam": 58
+            },
+            {
+              "y": 70,
+              "tile": 100,
+              "attr": 194,
+              "x": 214,
+              "oam": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code58routine9",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 0,
+        "flip": false,
+        "x": 120,
+        "y": 83,
+        "w": 19,
+        "h": 35,
+        "parts": [
+          {
+            "y": 83,
+            "tile": 40,
+            "attr": 1,
+            "x": 123,
+            "oam": 4
+          },
+          {
+            "y": 115,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 8
+          },
+          {
+            "y": 99,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 23
+          },
+          {
+            "y": 99,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 38
+          },
+          {
+            "y": 83,
+            "tile": 42,
+            "attr": 1,
+            "x": 131,
+            "oam": 53
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": 0,
+          "flip": false,
+          "x": 229,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 237,
+              "oam": 0
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 229,
+              "oam": 19
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 237,
+              "oam": 34
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 229,
+              "oam": 49
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 7,
+          "flip": false,
+          "x": 180,
+          "y": 54,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 54,
+              "tile": 100,
+              "attr": 2,
+              "x": 180,
+              "oam": 11
+            },
+            {
+              "y": 70,
+              "tile": 100,
+              "attr": 130,
+              "x": 180,
+              "oam": 15
+            },
+            {
+              "y": 54,
+              "tile": 102,
+              "attr": 2,
+              "x": 188,
+              "oam": 26
+            },
+            {
+              "y": 70,
+              "tile": 102,
+              "attr": 130,
+              "x": 188,
+              "oam": 30
+            },
+            {
+              "y": 54,
+              "tile": 102,
+              "attr": 66,
+              "x": 196,
+              "oam": 41
+            },
+            {
+              "y": 70,
+              "tile": 102,
+              "attr": 194,
+              "x": 196,
+              "oam": 45
+            },
+            {
+              "y": 54,
+              "tile": 100,
+              "attr": 66,
+              "x": 204,
+              "oam": 56
+            },
+            {
+              "y": 70,
+              "tile": 100,
+              "attr": 194,
+              "x": 204,
+              "oam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code67routine3",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 3,
+        "flip": false,
+        "x": 122,
+        "y": 84,
+        "w": 16,
+        "h": 34,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 119,
+            "oam": 3
+          },
+          {
+            "y": 83,
+            "tile": 50,
+            "attr": 1,
+            "x": 130,
+            "oam": 18
+          },
+          {
+            "y": 83,
+            "tile": 48,
+            "attr": 1,
+            "x": 122,
+            "oam": 33
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 126,
+            "oam": 37
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 127,
+            "oam": 52
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 197,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 197,
+              "oam": 14
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 205,
+              "oam": 29
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 197,
+              "oam": 48
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 205,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 8,
+          "flip": false,
+          "x": 222,
+          "y": 181,
+          "w": 24,
+          "h": 32,
+          "parts": [
+            {
+              "y": 181,
+              "tile": 184,
+              "attr": 65,
+              "x": 222,
+              "oam": 10
+            },
+            {
+              "y": 181,
+              "tile": 182,
+              "attr": 65,
+              "x": 230,
+              "oam": 25
+            },
+            {
+              "y": 181,
+              "tile": 180,
+              "attr": 65,
+              "x": 238,
+              "oam": 40
+            },
+            {
+              "y": 197,
+              "tile": 188,
+              "attr": 65,
+              "x": 230,
+              "oam": 44
+            },
+            {
+              "y": 197,
+              "tile": 186,
+              "attr": 65,
+              "x": 238,
+              "oam": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code65routine3",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 92,
+        "y": 77,
+        "w": 15,
+        "h": 23,
+        "parts": [
+          {
+            "y": 94,
+            "tile": 114,
+            "attr": 192,
+            "x": 95,
+            "oam": 3
+          },
+          {
+            "y": 78,
+            "tile": 116,
+            "attr": 192,
+            "x": 92,
+            "oam": 18
+          },
+          {
+            "y": 79,
+            "tile": 112,
+            "attr": 192,
+            "x": 99,
+            "oam": 33
+          },
+          {
+            "y": 73,
+            "tile": 118,
+            "attr": 193,
+            "x": 97,
+            "oam": 52
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 98,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 98,
+              "oam": 14
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 106,
+              "oam": 29
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 98,
+              "oam": 48
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 106,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 9,
+          "flip": false,
+          "x": 187,
+          "y": 182,
+          "w": 24,
+          "h": 31,
+          "parts": [
+            {
+              "y": 189,
+              "tile": 172,
+              "attr": 65,
+              "x": 187,
+              "oam": 10
+            },
+            {
+              "y": 181,
+              "tile": 170,
+              "attr": 65,
+              "x": 195,
+              "oam": 25
+            },
+            {
+              "y": 181,
+              "tile": 168,
+              "attr": 65,
+              "x": 203,
+              "oam": 40
+            },
+            {
+              "y": 197,
+              "tile": 188,
+              "attr": 65,
+              "x": 195,
+              "oam": 44
+            },
+            {
+              "y": 197,
+              "tile": 186,
+              "attr": 65,
+              "x": 203,
+              "oam": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code66routine3",
+      "player": {
+        "visible": true,
+        "label": "source-pose-hd",
+        "index": 1,
+        "flip": false,
+        "x": 42,
+        "y": 84,
+        "w": 23,
+        "h": 34,
+        "parts": [
+          {
+            "y": 99,
+            "tile": 60,
+            "attr": 0,
+            "x": 39,
+            "oam": 8
+          },
+          {
+            "y": 83,
+            "tile": 152,
+            "attr": 1,
+            "x": 57,
+            "oam": 23
+          },
+          {
+            "y": 83,
+            "tile": 150,
+            "attr": 1,
+            "x": 49,
+            "oam": 38
+          },
+          {
+            "y": 115,
+            "tile": 66,
+            "attr": 0,
+            "x": 46,
+            "oam": 42
+          },
+          {
+            "y": 83,
+            "tile": 148,
+            "attr": 1,
+            "x": 41,
+            "oam": 53
+          },
+          {
+            "y": 99,
+            "tile": 62,
+            "attr": 0,
+            "x": 47,
+            "oam": 57
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 14,
+          "label": "original-frame",
+          "x": 186,
+          "y": 176,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 170,
+              "tile": 14,
+              "attr": 3,
+              "x": 184,
+              "oam": 4
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 10,
+          "flip": false,
+          "x": 193,
+          "y": 175,
+          "w": 18,
+          "h": 38,
+          "parts": [
+            {
+              "y": 182,
+              "tile": 176,
+              "attr": 73,
+              "x": 195,
+              "oam": 0
+            },
+            {
+              "y": 182,
+              "tile": 174,
+              "attr": 73,
+              "x": 203,
+              "oam": 15
+            },
+            {
+              "y": 197,
+              "tile": 188,
+              "attr": 65,
+              "x": 195,
+              "oam": 19
+            },
+            {
+              "y": 197,
+              "tile": 186,
+              "attr": 65,
+              "x": 203,
+              "oam": 34
+            },
+            {
+              "y": 166,
+              "tile": 178,
+              "attr": 73,
+              "x": 193,
+              "oam": 49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "deathright",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 14,
+        "y": 89,
+        "w": 22,
+        "h": 18,
+        "parts": [
+          {
+            "y": 90,
+            "tile": 110,
+            "attr": 64,
+            "x": 12,
+            "oam": 1
+          },
+          {
+            "y": 90,
+            "tile": 108,
+            "attr": 64,
+            "x": 20,
+            "oam": 16
+          },
+          {
+            "y": 102,
+            "tile": 106,
+            "attr": 64,
+            "x": 28,
+            "oam": 31
+          },
+          {
+            "y": 86,
+            "tile": 104,
+            "attr": 65,
+            "x": 28,
+            "oam": 46
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 4,
+          "flip": false,
+          "x": 24,
+          "y": 85,
+          "w": 15,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 32,
+              "oam": 12
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 24,
+              "oam": 27
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 32,
+              "oam": 42
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 24,
+              "oam": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code40routine3",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 27
+          },
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 42
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 11,
+          "flip": false,
+          "x": 173,
+          "y": 81,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 97,
+              "tile": 206,
+              "attr": 67,
+              "x": 181,
+              "oam": 8
+            },
+            {
+              "y": 81,
+              "tile": 192,
+              "attr": 65,
+              "x": 173,
+              "oam": 23
+            },
+            {
+              "y": 81,
+              "tile": 190,
+              "attr": 65,
+              "x": 181,
+              "oam": 38
+            },
+            {
+              "y": 97,
+              "tile": 204,
+              "attr": 67,
+              "x": 173,
+              "oam": 57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code40routine10",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 44
+          },
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 59
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 228,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 228,
+              "oam": 10
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 236,
+              "oam": 25
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 228,
+              "oam": 40
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 236,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 11,
+          "flip": false,
+          "x": 105,
+          "y": 182,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 198,
+              "tile": 204,
+              "attr": 67,
+              "x": 105,
+              "oam": 6
+            },
+            {
+              "y": 198,
+              "tile": 206,
+              "attr": 67,
+              "x": 113,
+              "oam": 21
+            },
+            {
+              "y": 182,
+              "tile": 192,
+              "attr": 65,
+              "x": 105,
+              "oam": 36
+            },
+            {
+              "y": 182,
+              "tile": 190,
+              "attr": 65,
+              "x": 113,
+              "oam": 51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code115routine11",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 29
+          },
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 44
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 227,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 235,
+              "oam": 10
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 227,
+              "oam": 25
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 235,
+              "oam": 40
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 227,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "original-frame",
+          "x": 105,
+          "y": 207,
+          "w": 16,
+          "h": 15,
+          "parts": [
+            {
+              "y": 206,
+              "tile": 230,
+              "attr": 64,
+              "x": 113,
+              "oam": 6
+            },
+            {
+              "y": 206,
+              "tile": 230,
+              "attr": 0,
+              "x": 105,
+              "oam": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy5code24routine11",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 4
+          },
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 53
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 219,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 227,
+              "oam": 0
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 219,
+              "oam": 19
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 227,
+              "oam": 34
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 219,
+              "oam": 49
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "original-frame",
+          "x": 105,
+          "y": 216,
+          "w": 16,
+          "h": 7,
+          "parts": [
+            {
+              "y": 216,
+              "tile": 220,
+              "attr": 1,
+              "x": 105,
+              "oam": 15
+            },
+            {
+              "y": 216,
+              "tile": 220,
+              "attr": 65,
+              "x": 113,
+              "oam": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turret4routine4phase3",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 31
+          },
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 46
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 96,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 104,
+              "oam": 12
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 96,
+              "oam": 27
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 104,
+              "oam": 42
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 96,
+              "oam": 61
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 110,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 118,
+              "oam": 8
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 110,
+              "oam": 23
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 118,
+              "oam": 38
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 110,
+              "oam": 57
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 126,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 134,
+              "oam": 4
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 126,
+              "oam": 19
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 134,
+              "oam": 34
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 126,
+              "oam": 53
+            }
+          ]
+        },
+        {
+          "slot": 10,
+          "label": "original-frame",
+          "x": 93,
+          "y": 119,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 121,
+              "tile": 82,
+              "attr": 130,
+              "x": 93,
+              "oam": 0
+            },
+            {
+              "y": 117,
+              "tile": 90,
+              "attr": 2,
+              "x": 101,
+              "oam": 49
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": 8,
+          "flip": false,
+          "x": 215,
+          "y": 85,
+          "w": 24,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 180,
+              "attr": 65,
+              "x": 231,
+              "oam": 11
+            },
+            {
+              "y": 101,
+              "tile": 188,
+              "attr": 65,
+              "x": 223,
+              "oam": 15
+            },
+            {
+              "y": 101,
+              "tile": 186,
+              "attr": 65,
+              "x": 231,
+              "oam": 30
+            },
+            {
+              "y": 85,
+              "tile": 184,
+              "attr": 65,
+              "x": 215,
+              "oam": 45
+            },
+            {
+              "y": 85,
+              "tile": 182,
+              "attr": 65,
+              "x": 223,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "original-frame",
+          "x": 70,
+          "y": 98,
+          "w": 30,
+          "h": 30,
+          "parts": [
+            {
+              "y": 97,
+              "tile": 84,
+              "attr": 2,
+              "x": 69,
+              "oam": 3
+            },
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 194,
+              "x": 69,
+              "oam": 7
+            },
+            {
+              "y": 97,
+              "tile": 90,
+              "attr": 2,
+              "x": 93,
+              "oam": 22
+            },
+            {
+              "y": 113,
+              "tile": 84,
+              "attr": 194,
+              "x": 93,
+              "oam": 26
+            },
+            {
+              "y": 97,
+              "tile": 88,
+              "attr": 2,
+              "x": 85,
+              "oam": 37
+            },
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 194,
+              "x": 85,
+              "oam": 41
+            },
+            {
+              "y": 97,
+              "tile": 86,
+              "attr": 2,
+              "x": 77,
+              "oam": 52
+            },
+            {
+              "y": 113,
+              "tile": 88,
+              "attr": 194,
+              "x": 77,
+              "oam": 56
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "original-frame",
+          "x": 54,
+          "y": 114,
+          "w": 30,
+          "h": 30,
+          "parts": [
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 2,
+              "x": 77,
+              "oam": 14
+            },
+            {
+              "y": 129,
+              "tile": 84,
+              "attr": 194,
+              "x": 77,
+              "oam": 18
+            },
+            {
+              "y": 113,
+              "tile": 88,
+              "attr": 2,
+              "x": 69,
+              "oam": 29
+            },
+            {
+              "y": 129,
+              "tile": 86,
+              "attr": 194,
+              "x": 69,
+              "oam": 33
+            },
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 2,
+              "x": 61,
+              "oam": 44
+            },
+            {
+              "y": 129,
+              "tile": 88,
+              "attr": 194,
+              "x": 61,
+              "oam": 48
+            },
+            {
+              "y": 113,
+              "tile": 84,
+              "attr": 2,
+              "x": 53,
+              "oam": 59
+            },
+            {
+              "y": 129,
+              "tile": 90,
+              "attr": 194,
+              "x": 53,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 78,
+          "y": 119,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 117,
+              "tile": 90,
+              "attr": 2,
+              "x": 86,
+              "oam": 10
+            },
+            {
+              "y": 121,
+              "tile": 82,
+              "attr": 130,
+              "x": 78,
+              "oam": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turret4routine5phase3",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 29
+          },
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 44
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": true,
+          "x": 100,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 3,
+              "x": 100,
+              "oam": 10
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 1,
+              "x": 108,
+              "oam": 25
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 1,
+              "x": 100,
+              "oam": 40
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 3,
+              "x": 108,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 103,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 111,
+              "oam": 6
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 103,
+              "oam": 21
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 111,
+              "oam": 36
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 103,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 119,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 127,
+              "oam": 2
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 119,
+              "oam": 17
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 127,
+              "oam": 32
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 119,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 10,
+          "label": "original-frame",
+          "x": 86,
+          "y": 114,
+          "w": 30,
+          "h": 30,
+          "parts": [
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 2,
+              "x": 93,
+              "oam": 9
+            },
+            {
+              "y": 129,
+              "tile": 88,
+              "attr": 194,
+              "x": 93,
+              "oam": 13
+            },
+            {
+              "y": 113,
+              "tile": 84,
+              "attr": 2,
+              "x": 85,
+              "oam": 24
+            },
+            {
+              "y": 129,
+              "tile": 90,
+              "attr": 194,
+              "x": 85,
+              "oam": 28
+            },
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 2,
+              "x": 109,
+              "oam": 43
+            },
+            {
+              "y": 129,
+              "tile": 84,
+              "attr": 194,
+              "x": 109,
+              "oam": 47
+            },
+            {
+              "y": 113,
+              "tile": 88,
+              "attr": 2,
+              "x": 101,
+              "oam": 58
+            },
+            {
+              "y": 129,
+              "tile": 86,
+              "attr": 194,
+              "x": 101,
+              "oam": 62
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": 8,
+          "flip": false,
+          "x": 215,
+          "y": 85,
+          "w": 24,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 184,
+              "attr": 65,
+              "x": 215,
+              "oam": 5
+            },
+            {
+              "y": 85,
+              "tile": 182,
+              "attr": 65,
+              "x": 223,
+              "oam": 20
+            },
+            {
+              "y": 85,
+              "tile": 180,
+              "attr": 65,
+              "x": 231,
+              "oam": 35
+            },
+            {
+              "y": 101,
+              "tile": 188,
+              "attr": 65,
+              "x": 223,
+              "oam": 39
+            },
+            {
+              "y": 101,
+              "tile": 186,
+              "attr": 65,
+              "x": 231,
+              "oam": 54
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "original-frame",
+          "x": 70,
+          "y": 98,
+          "w": 30,
+          "h": 30,
+          "parts": [
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 194,
+              "x": 85,
+              "oam": 1
+            },
+            {
+              "y": 97,
+              "tile": 86,
+              "attr": 2,
+              "x": 77,
+              "oam": 12
+            },
+            {
+              "y": 113,
+              "tile": 88,
+              "attr": 194,
+              "x": 77,
+              "oam": 16
+            },
+            {
+              "y": 97,
+              "tile": 84,
+              "attr": 2,
+              "x": 69,
+              "oam": 27
+            },
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 194,
+              "x": 69,
+              "oam": 31
+            },
+            {
+              "y": 97,
+              "tile": 90,
+              "attr": 2,
+              "x": 93,
+              "oam": 46
+            },
+            {
+              "y": 113,
+              "tile": 84,
+              "attr": 194,
+              "x": 93,
+              "oam": 50
+            },
+            {
+              "y": 97,
+              "tile": 88,
+              "attr": 2,
+              "x": 85,
+              "oam": 61
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "original-frame",
+          "x": 57,
+          "y": 115,
+          "w": 23,
+          "h": 27,
+          "parts": [
+            {
+              "y": 121,
+              "tile": 82,
+              "attr": 2,
+              "x": 57,
+              "oam": 8
+            },
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 2,
+              "x": 73,
+              "oam": 23
+            },
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 2,
+              "x": 65,
+              "oam": 38
+            },
+            {
+              "y": 129,
+              "tile": 84,
+              "attr": 194,
+              "x": 73,
+              "oam": 42
+            },
+            {
+              "y": 129,
+              "tile": 86,
+              "attr": 194,
+              "x": 65,
+              "oam": 57
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 71,
+          "y": 114,
+          "w": 30,
+          "h": 30,
+          "parts": [
+            {
+              "y": 113,
+              "tile": 88,
+              "attr": 2,
+              "x": 86,
+              "oam": 0
+            },
+            {
+              "y": 129,
+              "tile": 86,
+              "attr": 194,
+              "x": 86,
+              "oam": 4
+            },
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 2,
+              "x": 78,
+              "oam": 15
+            },
+            {
+              "y": 129,
+              "tile": 88,
+              "attr": 194,
+              "x": 78,
+              "oam": 19
+            },
+            {
+              "y": 113,
+              "tile": 84,
+              "attr": 2,
+              "x": 70,
+              "oam": 30
+            },
+            {
+              "y": 129,
+              "tile": 90,
+              "attr": 194,
+              "x": 70,
+              "oam": 34
+            },
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 2,
+              "x": 94,
+              "oam": 49
+            },
+            {
+              "y": 129,
+              "tile": 84,
+              "attr": 194,
+              "x": 94,
+              "oam": 53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code68routine2",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 1,
+            "x": 128,
+            "oam": 38
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 1,
+            "x": 120,
+            "oam": 53
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 1,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 179,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 179,
+              "oam": 4
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 187,
+              "oam": 19
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 179,
+              "oam": 34
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 187,
+              "oam": 49
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 193,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 193,
+              "oam": 0
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 201,
+              "oam": 15
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 193,
+              "oam": 30
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 201,
+              "oam": 45
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": true,
+          "x": 102,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 3,
+              "x": 102,
+              "oam": 11
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 1,
+              "x": 110,
+              "oam": 26
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 1,
+              "x": 102,
+              "oam": 41
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 3,
+              "x": 110,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": true,
+          "x": 84,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 3,
+              "x": 84,
+              "oam": 7
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 1,
+              "x": 92,
+              "oam": 22
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 1,
+              "x": 84,
+              "oam": 37
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 3,
+              "x": 92,
+              "oam": 56
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": 11,
+          "flip": false,
+          "x": 19,
+          "y": 54,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 70,
+              "tile": 206,
+              "attr": 67,
+              "x": 27,
+              "oam": 3
+            },
+            {
+              "y": 54,
+              "tile": 192,
+              "attr": 65,
+              "x": 19,
+              "oam": 18
+            },
+            {
+              "y": 54,
+              "tile": 190,
+              "attr": 65,
+              "x": 27,
+              "oam": 33
+            },
+            {
+              "y": 70,
+              "tile": 204,
+              "attr": 67,
+              "x": 19,
+              "oam": 52
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 209,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 209,
+              "oam": 14
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 217,
+              "oam": 29
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 209,
+              "oam": 48
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 217,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "original-frame",
+          "x": 156,
+          "y": 106,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 100,
+              "tile": 14,
+              "attr": 3,
+              "x": 154,
+              "oam": 44
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 12,
+          "flip": false,
+          "x": 234,
+          "y": 99,
+          "w": 8,
+          "h": 7,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 234,
+              "attr": 1,
+              "x": 234,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 9,
+          "label": "original-frame",
+          "x": 89,
+          "y": 196,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 190,
+              "tile": 14,
+              "attr": 3,
+              "x": 87,
+              "oam": 10
+            }
+          ]
+        },
+        {
+          "slot": 10,
+          "label": "original-frame",
+          "x": 68,
+          "y": 119,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 117,
+              "tile": 90,
+              "attr": 2,
+              "x": 76,
+              "oam": 25
+            },
+            {
+              "y": 121,
+              "tile": 82,
+              "attr": 130,
+              "x": 68,
+              "oam": 40
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "original-frame",
+          "x": 158,
+          "y": 87,
+          "w": 24,
+          "h": 31,
+          "parts": [
+            {
+              "y": 102,
+              "tile": 186,
+              "attr": 73,
+              "x": 174,
+              "oam": 6
+            },
+            {
+              "y": 94,
+              "tile": 172,
+              "attr": 73,
+              "x": 158,
+              "oam": 21
+            },
+            {
+              "y": 86,
+              "tile": 170,
+              "attr": 73,
+              "x": 166,
+              "oam": 36
+            },
+            {
+              "y": 86,
+              "tile": 168,
+              "attr": 73,
+              "x": 174,
+              "oam": 51
+            },
+            {
+              "y": 102,
+              "tile": 188,
+              "attr": 73,
+              "x": 166,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "original-frame",
+          "x": 45,
+          "y": 98,
+          "w": 30,
+          "h": 30,
+          "parts": [
+            {
+              "y": 113,
+              "tile": 84,
+              "attr": 194,
+              "x": 68,
+              "oam": 2
+            },
+            {
+              "y": 97,
+              "tile": 88,
+              "attr": 2,
+              "x": 60,
+              "oam": 13
+            },
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 194,
+              "x": 60,
+              "oam": 17
+            },
+            {
+              "y": 97,
+              "tile": 86,
+              "attr": 2,
+              "x": 52,
+              "oam": 28
+            },
+            {
+              "y": 113,
+              "tile": 88,
+              "attr": 194,
+              "x": 52,
+              "oam": 32
+            },
+            {
+              "y": 97,
+              "tile": 84,
+              "attr": 2,
+              "x": 44,
+              "oam": 43
+            },
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 194,
+              "x": 44,
+              "oam": 47
+            },
+            {
+              "y": 97,
+              "tile": 90,
+              "attr": 2,
+              "x": 68,
+              "oam": 62
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "original-frame",
+          "x": 29,
+          "y": 114,
+          "w": 30,
+          "h": 30,
+          "parts": [
+            {
+              "y": 113,
+              "tile": 88,
+              "attr": 2,
+              "x": 44,
+              "oam": 5
+            },
+            {
+              "y": 129,
+              "tile": 86,
+              "attr": 194,
+              "x": 44,
+              "oam": 9
+            },
+            {
+              "y": 113,
+              "tile": 86,
+              "attr": 2,
+              "x": 36,
+              "oam": 20
+            },
+            {
+              "y": 129,
+              "tile": 88,
+              "attr": 194,
+              "x": 36,
+              "oam": 24
+            },
+            {
+              "y": 113,
+              "tile": 84,
+              "attr": 2,
+              "x": 28,
+              "oam": 35
+            },
+            {
+              "y": 129,
+              "tile": 90,
+              "attr": 194,
+              "x": 28,
+              "oam": 39
+            },
+            {
+              "y": 113,
+              "tile": 90,
+              "attr": 2,
+              "x": 52,
+              "oam": 54
+            },
+            {
+              "y": 129,
+              "tile": 84,
+              "attr": 194,
+              "x": 52,
+              "oam": 58
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 53,
+          "y": 119,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 121,
+              "tile": 82,
+              "attr": 130,
+              "x": 53,
+              "oam": 1
+            },
+            {
+              "y": 117,
+              "tile": 90,
+              "attr": 2,
+              "x": 61,
+              "oam": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code69routine2",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 0
+          },
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 15
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 0,
+          "label": "original-frame",
+          "x": 110,
+          "y": 134,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 128,
+              "tile": 14,
+              "attr": 3,
+              "x": 108,
+              "oam": 30
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 85,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 85,
+              "oam": 11
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 93,
+              "oam": 26
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 85,
+              "oam": 45
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 93,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 99,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 99,
+              "oam": 7
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 107,
+              "oam": 22
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 99,
+              "oam": 41
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 107,
+              "oam": 56
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": true,
+          "x": 114,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 1,
+              "x": 122,
+              "oam": 3
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 1,
+              "x": 114,
+              "oam": 18
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 3,
+              "x": 122,
+              "oam": 37
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 3,
+              "x": 114,
+              "oam": 52
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": true,
+          "x": 96,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 1,
+              "x": 96,
+              "oam": 14
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 3,
+              "x": 104,
+              "oam": 33
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 3,
+              "x": 96,
+              "oam": 48
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 1,
+              "x": 104,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 20,
+          "y": 27,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 26,
+              "tile": 164,
+              "attr": 65,
+              "x": 36,
+              "oam": 29
+            },
+            {
+              "y": 26,
+              "tile": 166,
+              "attr": 1,
+              "x": 28,
+              "oam": 44
+            },
+            {
+              "y": 26,
+              "tile": 164,
+              "attr": 1,
+              "x": 20,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 115,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 115,
+              "oam": 10
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 123,
+              "oam": 25
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 115,
+              "oam": 40
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 123,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "original-frame",
+          "x": 94,
+          "y": 162,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 156,
+              "tile": 14,
+              "attr": 3,
+              "x": 92,
+              "oam": 6
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 13,
+          "flip": false,
+          "x": 175,
+          "y": 94,
+          "w": 23,
+          "h": 12,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 236,
+              "attr": 1,
+              "x": 175,
+              "oam": 21
+            },
+            {
+              "y": 90,
+              "tile": 238,
+              "attr": 1,
+              "x": 183,
+              "oam": 36
+            },
+            {
+              "y": 90,
+              "tile": 240,
+              "attr": 1,
+              "x": 191,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": 9,
+          "flip": false,
+          "x": 111,
+          "y": 86,
+          "w": 24,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 188,
+              "attr": 65,
+              "x": 119,
+              "oam": 2
+            },
+            {
+              "y": 101,
+              "tile": 186,
+              "attr": 65,
+              "x": 127,
+              "oam": 17
+            },
+            {
+              "y": 93,
+              "tile": 172,
+              "attr": 65,
+              "x": 111,
+              "oam": 32
+            },
+            {
+              "y": 85,
+              "tile": 170,
+              "attr": 65,
+              "x": 119,
+              "oam": 47
+            },
+            {
+              "y": 85,
+              "tile": 168,
+              "attr": 65,
+              "x": 127,
+              "oam": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code70routine2",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 1,
+            "x": 128,
+            "oam": 9
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 1,
+            "x": 120,
+            "oam": 24
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 0,
+          "label": "original-frame",
+          "x": 102,
+          "y": 144,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 138,
+              "tile": 14,
+              "attr": 3,
+              "x": 100,
+              "oam": 39
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 69,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 77,
+              "oam": 5
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 69,
+              "oam": 20
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 77,
+              "oam": 35
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 69,
+              "oam": 54
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 83,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 91,
+              "oam": 1
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 83,
+              "oam": 16
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 91,
+              "oam": 31
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 83,
+              "oam": 50
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 4,
+          "flip": true,
+          "x": 117,
+          "y": 85,
+          "w": 15,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 1,
+              "x": 124,
+              "oam": 12
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 1,
+              "x": 116,
+              "oam": 27
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 3,
+              "x": 124,
+              "oam": 46
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 3,
+              "x": 116,
+              "oam": 61
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": true,
+          "x": 98,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 1,
+              "x": 106,
+              "oam": 8
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 1,
+              "x": 98,
+              "oam": 23
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 3,
+              "x": 106,
+              "oam": 42
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 3,
+              "x": 98,
+              "oam": 57
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 24,
+          "y": 31,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 30,
+              "tile": 164,
+              "attr": 1,
+              "x": 24,
+              "oam": 4
+            },
+            {
+              "y": 30,
+              "tile": 164,
+              "attr": 65,
+              "x": 40,
+              "oam": 38
+            },
+            {
+              "y": 30,
+              "tile": 166,
+              "attr": 1,
+              "x": 32,
+              "oam": 53
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 99,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 107,
+              "oam": 0
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 99,
+              "oam": 19
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 107,
+              "oam": 34
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 99,
+              "oam": 49
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "original-frame",
+          "x": 84,
+          "y": 172,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 166,
+              "tile": 14,
+              "attr": 3,
+              "x": 82,
+              "oam": 15
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 167,
+          "y": 90,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 184,
+              "attr": 65,
+              "x": 167,
+              "oam": 30
+            },
+            {
+              "y": 90,
+              "tile": 182,
+              "attr": 65,
+              "x": 175,
+              "oam": 45
+            },
+            {
+              "y": 90,
+              "tile": 180,
+              "attr": 65,
+              "x": 183,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": 9,
+          "flip": true,
+          "x": 111,
+          "y": 86,
+          "w": 24,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 168,
+              "attr": 1,
+              "x": 111,
+              "oam": 7
+            },
+            {
+              "y": 101,
+              "tile": 188,
+              "attr": 1,
+              "x": 119,
+              "oam": 11
+            },
+            {
+              "y": 101,
+              "tile": 186,
+              "attr": 1,
+              "x": 111,
+              "oam": 26
+            },
+            {
+              "y": 93,
+              "tile": 172,
+              "attr": 1,
+              "x": 127,
+              "oam": 41
+            },
+            {
+              "y": 85,
+              "tile": 170,
+              "attr": 1,
+              "x": 119,
+              "oam": 56
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 133,
+          "y": 113,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 107,
+              "tile": 14,
+              "attr": 3,
+              "x": 131,
+              "oam": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code70routine3",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 1,
+            "x": 128,
+            "oam": 14
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 1,
+            "x": 120,
+            "oam": 29
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 0,
+          "label": "original-frame",
+          "x": 95,
+          "y": 153,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 147,
+              "tile": 14,
+              "attr": 3,
+              "x": 93,
+              "oam": 44
+            }
+          ]
+        },
+        {
+          "slot": 1,
+          "label": "source-pose-hd",
+          "index": 4,
+          "flip": false,
+          "x": 55,
+          "y": 85,
+          "w": 15,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 63,
+              "oam": 10
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 55,
+              "oam": 25
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 63,
+              "oam": 40
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 55,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 69,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 77,
+              "oam": 6
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 69,
+              "oam": 21
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 77,
+              "oam": 36
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 69,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 0,
+          "flip": true,
+          "x": 117,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 3,
+              "x": 117,
+              "oam": 2
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 1,
+              "x": 125,
+              "oam": 17
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 1,
+              "x": 117,
+              "oam": 32
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 3,
+              "x": 125,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 4,
+          "flip": true,
+          "x": 101,
+          "y": 85,
+          "w": 15,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 1,
+              "x": 108,
+              "oam": 13
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 1,
+              "x": 100,
+              "oam": 28
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 3,
+              "x": 108,
+              "oam": 47
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 3,
+              "x": 100,
+              "oam": 62
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 28,
+          "y": 45,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 44,
+              "tile": 164,
+              "attr": 1,
+              "x": 28,
+              "oam": 9
+            },
+            {
+              "y": 44,
+              "tile": 164,
+              "attr": 65,
+              "x": 44,
+              "oam": 43
+            },
+            {
+              "y": 44,
+              "tile": 166,
+              "attr": 1,
+              "x": 36,
+              "oam": 58
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": false,
+          "x": 85,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 93,
+              "oam": 5
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 85,
+              "oam": 24
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 93,
+              "oam": 39
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 85,
+              "oam": 54
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "original-frame",
+          "x": 74,
+          "y": 180,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 174,
+              "tile": 14,
+              "attr": 3,
+              "x": 72,
+              "oam": 20
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 160,
+          "y": 90,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 180,
+              "attr": 65,
+              "x": 176,
+              "oam": 1
+            },
+            {
+              "y": 90,
+              "tile": 184,
+              "attr": 65,
+              "x": 160,
+              "oam": 35
+            },
+            {
+              "y": 90,
+              "tile": 182,
+              "attr": 65,
+              "x": 168,
+              "oam": 50
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": 9,
+          "flip": true,
+          "x": 104,
+          "y": 86,
+          "w": 24,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 168,
+              "attr": 1,
+              "x": 104,
+              "oam": 12
+            },
+            {
+              "y": 101,
+              "tile": 188,
+              "attr": 1,
+              "x": 112,
+              "oam": 16
+            },
+            {
+              "y": 101,
+              "tile": 186,
+              "attr": 1,
+              "x": 104,
+              "oam": 31
+            },
+            {
+              "y": 93,
+              "tile": 172,
+              "attr": 1,
+              "x": 120,
+              "oam": 46
+            },
+            {
+              "y": 85,
+              "tile": 170,
+              "attr": 1,
+              "x": 112,
+              "oam": 61
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 126,
+          "y": 122,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 116,
+              "tile": 14,
+              "attr": 3,
+              "x": 124,
+              "oam": 27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code70routine4",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 1,
+            "x": 128,
+            "oam": 15
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 1,
+            "x": 120,
+            "oam": 30
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 0,
+          "label": "original-frame",
+          "x": 67,
+          "y": 188,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 182,
+              "tile": 14,
+              "attr": 3,
+              "x": 65,
+              "oam": 45
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": false,
+          "x": 13,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 21,
+              "oam": 11
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 65,
+              "x": 13,
+              "oam": 26
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 65,
+              "x": 21,
+              "oam": 41
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 13,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": true,
+          "x": 124,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 3,
+              "x": 124,
+              "oam": 7
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 1,
+              "x": 132,
+              "oam": 22
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 1,
+              "x": 124,
+              "oam": 37
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 3,
+              "x": 132,
+              "oam": 56
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": true,
+          "x": 107,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 3,
+              "x": 107,
+              "oam": 3
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 1,
+              "x": 115,
+              "oam": 18
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 1,
+              "x": 107,
+              "oam": 33
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 3,
+              "x": 115,
+              "oam": 52
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 42,
+          "y": 86,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 164,
+              "attr": 1,
+              "x": 42,
+              "oam": 14
+            },
+            {
+              "y": 85,
+              "tile": 164,
+              "attr": 65,
+              "x": 58,
+              "oam": 48
+            },
+            {
+              "y": 85,
+              "tile": 166,
+              "attr": 1,
+              "x": 50,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 29,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 37,
+              "oam": 10
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 29,
+              "oam": 29
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 37,
+              "oam": 44
+            },
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 29,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "original-frame",
+          "x": 37,
+          "y": 214,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 208,
+              "tile": 14,
+              "attr": 3,
+              "x": 35,
+              "oam": 25
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 132,
+          "y": 90,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 180,
+              "attr": 65,
+              "x": 148,
+              "oam": 6
+            },
+            {
+              "y": 90,
+              "tile": 184,
+              "attr": 65,
+              "x": 132,
+              "oam": 40
+            },
+            {
+              "y": 90,
+              "tile": 182,
+              "attr": 65,
+              "x": 140,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": 9,
+          "flip": true,
+          "x": 76,
+          "y": 86,
+          "w": 24,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 170,
+              "attr": 1,
+              "x": 84,
+              "oam": 2
+            },
+            {
+              "y": 85,
+              "tile": 168,
+              "attr": 1,
+              "x": 76,
+              "oam": 17
+            },
+            {
+              "y": 101,
+              "tile": 188,
+              "attr": 1,
+              "x": 84,
+              "oam": 21
+            },
+            {
+              "y": 101,
+              "tile": 186,
+              "attr": 1,
+              "x": 76,
+              "oam": 36
+            },
+            {
+              "y": 93,
+              "tile": 172,
+              "attr": 1,
+              "x": 92,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "original-frame",
+          "x": 94,
+          "y": 93,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 87,
+              "tile": 14,
+              "attr": 3,
+              "x": 92,
+              "oam": 32
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 98,
+          "y": 157,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 151,
+              "tile": 14,
+              "attr": 3,
+              "x": 96,
+              "oam": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turret4routine6phase3",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 7
+          },
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 56
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 3,
+          "flip": true,
+          "x": 135,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 1,
+              "x": 135,
+              "oam": 3
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 3,
+              "x": 143,
+              "oam": 22
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 3,
+              "x": 135,
+              "oam": 37
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 1,
+              "x": 143,
+              "oam": 52
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": true,
+          "x": 118,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 3,
+              "x": 126,
+              "oam": 18
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 3,
+              "x": 118,
+              "oam": 33
+            },
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 1,
+              "x": 126,
+              "oam": 48
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 1,
+              "x": 118,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 64,
+          "y": 47,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 46,
+              "tile": 164,
+              "attr": 65,
+              "x": 80,
+              "oam": 14
+            },
+            {
+              "y": 46,
+              "tile": 166,
+              "attr": 1,
+              "x": 72,
+              "oam": 29
+            },
+            {
+              "y": 46,
+              "tile": 164,
+              "attr": 1,
+              "x": 64,
+              "oam": 44
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 88,
+          "y": 90,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 182,
+              "attr": 65,
+              "x": 96,
+              "oam": 10
+            },
+            {
+              "y": 90,
+              "tile": 180,
+              "attr": 65,
+              "x": 104,
+              "oam": 25
+            },
+            {
+              "y": 90,
+              "tile": 184,
+              "attr": 65,
+              "x": 88,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": 9,
+          "flip": true,
+          "x": 32,
+          "y": 86,
+          "w": 24,
+          "h": 31,
+          "parts": [
+            {
+              "y": 93,
+              "tile": 172,
+              "attr": 1,
+              "x": 48,
+              "oam": 6
+            },
+            {
+              "y": 85,
+              "tile": 170,
+              "attr": 1,
+              "x": 40,
+              "oam": 21
+            },
+            {
+              "y": 85,
+              "tile": 168,
+              "attr": 1,
+              "x": 32,
+              "oam": 36
+            },
+            {
+              "y": 101,
+              "tile": 188,
+              "attr": 1,
+              "x": 40,
+              "oam": 40
+            },
+            {
+              "y": 101,
+              "tile": 186,
+              "attr": 1,
+              "x": 32,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "original-frame",
+          "x": 54,
+          "y": 211,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 205,
+              "tile": 14,
+              "attr": 3,
+              "x": 52,
+              "oam": 51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "waterexit",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 208,
+        "w": 16,
+        "h": 16,
+        "parts": [
+          {
+            "y": 208,
+            "tile": 228,
+            "attr": 9,
+            "x": 128,
+            "oam": 14
+          },
+          {
+            "y": 208,
+            "tile": 226,
+            "attr": 9,
+            "x": 120,
+            "oam": 29
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 2,
+          "flip": true,
+          "x": 145,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 200,
+              "attr": 1,
+              "x": 153,
+              "oam": 10
+            },
+            {
+              "y": 85,
+              "tile": 198,
+              "attr": 1,
+              "x": 145,
+              "oam": 25
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 3,
+              "x": 153,
+              "oam": 44
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 3,
+              "x": 145,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": true,
+          "x": 128,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 1,
+              "x": 136,
+              "oam": 6
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 1,
+              "x": 128,
+              "oam": 21
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 3,
+              "x": 136,
+              "oam": 40
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 3,
+              "x": 128,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 84,
+          "y": 57,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 56,
+              "tile": 164,
+              "attr": 1,
+              "x": 84,
+              "oam": 2
+            },
+            {
+              "y": 56,
+              "tile": 164,
+              "attr": 65,
+              "x": 100,
+              "oam": 36
+            },
+            {
+              "y": 56,
+              "tile": 166,
+              "attr": 1,
+              "x": 92,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 223,
+          "y": 134,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 149,
+              "tile": 208,
+              "attr": 67,
+              "x": 223,
+              "oam": 17
+            },
+            {
+              "y": 149,
+              "tile": 206,
+              "attr": 67,
+              "x": 231,
+              "oam": 32
+            },
+            {
+              "y": 133,
+              "tile": 196,
+              "attr": 65,
+              "x": 223,
+              "oam": 47
+            },
+            {
+              "y": 133,
+              "tile": 194,
+              "attr": 65,
+              "x": 231,
+              "oam": 62
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 48,
+          "y": 90,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 184,
+              "attr": 65,
+              "x": 48,
+              "oam": 13
+            },
+            {
+              "y": 90,
+              "tile": 182,
+              "attr": 65,
+              "x": 56,
+              "oam": 28
+            },
+            {
+              "y": 90,
+              "tile": 180,
+              "attr": 65,
+              "x": 64,
+              "oam": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "enemy6code69routine4",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 180,
+        "w": 19,
+        "h": 34,
+        "parts": [
+          {
+            "y": 195,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 3
+          },
+          {
+            "y": 180,
+            "tile": 142,
+            "attr": 9,
+            "x": 131,
+            "oam": 18
+          },
+          {
+            "y": 180,
+            "tile": 140,
+            "attr": 9,
+            "x": 123,
+            "oam": 33
+          },
+          {
+            "y": 211,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 37
+          },
+          {
+            "y": 195,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 52
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": 1,
+          "flip": false,
+          "x": 79,
+          "y": 86,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 196,
+              "attr": 65,
+              "x": 79,
+              "oam": 14
+            },
+            {
+              "y": 85,
+              "tile": 194,
+              "attr": 65,
+              "x": 87,
+              "oam": 29
+            },
+            {
+              "y": 101,
+              "tile": 208,
+              "attr": 67,
+              "x": 79,
+              "oam": 48
+            },
+            {
+              "y": 101,
+              "tile": 206,
+              "attr": 67,
+              "x": 87,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": 0,
+          "flip": false,
+          "x": 91,
+          "y": 85,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 91,
+              "oam": 10
+            },
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 99,
+              "oam": 25
+            },
+            {
+              "y": 101,
+              "tile": 204,
+              "attr": 67,
+              "x": 91,
+              "oam": 44
+            },
+            {
+              "y": 101,
+              "tile": 202,
+              "attr": 67,
+              "x": 99,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 119,
+          "y": 80,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 79,
+              "tile": 164,
+              "attr": 1,
+              "x": 119,
+              "oam": 6
+            },
+            {
+              "y": 79,
+              "tile": 164,
+              "attr": 65,
+              "x": 135,
+              "oam": 40
+            },
+            {
+              "y": 79,
+              "tile": 166,
+              "attr": 1,
+              "x": 127,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 11,
+          "flip": false,
+          "x": 158,
+          "y": 100,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 100,
+              "tile": 190,
+              "attr": 65,
+              "x": 166,
+              "oam": 2
+            },
+            {
+              "y": 116,
+              "tile": 204,
+              "attr": 67,
+              "x": 158,
+              "oam": 21
+            },
+            {
+              "y": 116,
+              "tile": 206,
+              "attr": 67,
+              "x": 166,
+              "oam": 36
+            },
+            {
+              "y": 100,
+              "tile": 192,
+              "attr": 65,
+              "x": 158,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": 13,
+          "flip": false,
+          "x": 17,
+          "y": 94,
+          "w": 23,
+          "h": 12,
+          "parts": [
+            {
+              "y": 90,
+              "tile": 236,
+              "attr": 1,
+              "x": 17,
+              "oam": 17
+            },
+            {
+              "y": 90,
+              "tile": 238,
+              "attr": 1,
+              "x": 25,
+              "oam": 32
+            },
+            {
+              "y": 90,
+              "tile": 240,
+              "attr": 1,
+              "x": 33,
+              "oam": 47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turret4routine3phase0",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 201,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 200,
+            "tile": 224,
+            "attr": 9,
+            "x": 128,
+            "oam": 45
+          },
+          {
+            "y": 200,
+            "tile": 222,
+            "attr": 9,
+            "x": 120,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 192,
+          "y": 27,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 26,
+              "tile": 164,
+              "attr": 65,
+              "x": 208,
+              "oam": 11
+            },
+            {
+              "y": 26,
+              "tile": 166,
+              "attr": 1,
+              "x": 200,
+              "oam": 26
+            },
+            {
+              "y": 26,
+              "tile": 164,
+              "attr": 1,
+              "x": 192,
+              "oam": 41
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "original-frame",
+          "x": 53,
+          "y": 61,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 55,
+              "tile": 14,
+              "attr": 3,
+              "x": 51,
+              "oam": 56
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 127,
+          "y": 58,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 58,
+              "tile": 184,
+              "attr": 65,
+              "x": 127,
+              "oam": 7
+            },
+            {
+              "y": 58,
+              "tile": 182,
+              "attr": 65,
+              "x": 135,
+              "oam": 22
+            },
+            {
+              "y": 58,
+              "tile": 180,
+              "attr": 65,
+              "x": 143,
+              "oam": 37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turret4routine3phase1",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 1,
+            "x": 128,
+            "oam": 5
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 1,
+            "x": 120,
+            "oam": 20
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 196,
+          "y": 32,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 31,
+              "tile": 164,
+              "attr": 1,
+              "x": 196,
+              "oam": 1
+            },
+            {
+              "y": 31,
+              "tile": 164,
+              "attr": 65,
+              "x": 212,
+              "oam": 35
+            },
+            {
+              "y": 31,
+              "tile": 166,
+              "attr": 1,
+              "x": 204,
+              "oam": 50
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "original-frame",
+          "x": 32,
+          "y": 61,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 55,
+              "tile": 14,
+              "attr": 3,
+              "x": 30,
+              "oam": 16
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 119,
+          "y": 58,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 58,
+              "tile": 184,
+              "attr": 65,
+              "x": 119,
+              "oam": 31
+            },
+            {
+              "y": 58,
+              "tile": 182,
+              "attr": 65,
+              "x": 127,
+              "oam": 46
+            },
+            {
+              "y": 58,
+              "tile": 180,
+              "attr": 65,
+              "x": 135,
+              "oam": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turret4routine3phase2",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 200,
+        "w": 16,
+        "h": 15,
+        "parts": [
+          {
+            "y": 199,
+            "tile": 224,
+            "attr": 1,
+            "x": 128,
+            "oam": 29
+          },
+          {
+            "y": 199,
+            "tile": 222,
+            "attr": 1,
+            "x": 120,
+            "oam": 44
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 5,
+          "label": "original-frame",
+          "x": 200,
+          "y": 49,
+          "w": 24,
+          "h": 14,
+          "parts": [
+            {
+              "y": 48,
+              "tile": 166,
+              "attr": 1,
+              "x": 208,
+              "oam": 10
+            },
+            {
+              "y": 48,
+              "tile": 164,
+              "attr": 1,
+              "x": 200,
+              "oam": 25
+            },
+            {
+              "y": 48,
+              "tile": 164,
+              "attr": 65,
+              "x": 216,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "original-frame",
+          "x": 11,
+          "y": 61,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 55,
+              "tile": 14,
+              "attr": 3,
+              "x": 9,
+              "oam": 40
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": 14,
+          "flip": false,
+          "x": 111,
+          "y": 58,
+          "w": 24,
+          "h": 16,
+          "parts": [
+            {
+              "y": 58,
+              "tile": 182,
+              "attr": 65,
+              "x": 119,
+              "oam": 6
+            },
+            {
+              "y": 58,
+              "tile": 180,
+              "attr": 65,
+              "x": 127,
+              "oam": 21
+            },
+            {
+              "y": 58,
+              "tile": 184,
+              "attr": 65,
+              "x": 111,
+              "oam": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fall",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 182,
+        "w": 18,
+        "h": 33,
+        "parts": [
+          {
+            "y": 181,
+            "tile": 48,
+            "attr": 9,
+            "x": 122,
+            "oam": 13
+          },
+          {
+            "y": 212,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 17
+          },
+          {
+            "y": 196,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 32
+          },
+          {
+            "y": 196,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 47
+          },
+          {
+            "y": 181,
+            "tile": 50,
+            "attr": 9,
+            "x": 130,
+            "oam": 62
+          }
+        ]
+      },
+      "enemies": [
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": 4,
+          "flip": false,
+          "x": 163,
+          "y": 85,
+          "w": 15,
+          "h": 32,
+          "parts": [
+            {
+              "y": 85,
+              "tile": 190,
+              "attr": 65,
+              "x": 171,
+              "oam": 9
+            },
+            {
+              "y": 101,
+              "tile": 212,
+              "attr": 67,
+              "x": 163,
+              "oam": 28
+            },
+            {
+              "y": 101,
+              "tile": 210,
+              "attr": 67,
+              "x": 171,
+              "oam": 43
+            },
+            {
+              "y": 85,
+              "tile": 192,
+              "attr": 65,
+              "x": 163,
+              "oam": 58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "turret7routine3phase0",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 149,
+        "w": 18,
+        "h": 33,
+        "parts": [
+          {
+            "y": 148,
+            "tile": 48,
+            "attr": 9,
+            "x": 122,
+            "oam": 7
+          },
+          {
+            "y": 179,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 11
+          },
+          {
+            "y": 163,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 26
+          },
+          {
+            "y": 163,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 41
+          },
+          {
+            "y": 148,
+            "tile": 50,
+            "attr": 9,
+            "x": 130,
+            "oam": 56
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "turret7routine3phase1",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 149,
+        "w": 18,
+        "h": 33,
+        "parts": [
+          {
+            "y": 148,
+            "tile": 50,
+            "attr": 9,
+            "x": 130,
+            "oam": 11
+          },
+          {
+            "y": 148,
+            "tile": 48,
+            "attr": 9,
+            "x": 122,
+            "oam": 26
+          },
+          {
+            "y": 179,
+            "tile": 64,
+            "attr": 0,
+            "x": 120,
+            "oam": 30
+          },
+          {
+            "y": 163,
+            "tile": 54,
+            "attr": 0,
+            "x": 128,
+            "oam": 45
+          },
+          {
+            "y": 163,
+            "tile": 52,
+            "attr": 0,
+            "x": 120,
+            "oam": 60
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "turret7routine3phase2",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 118,
+        "y": 151,
+        "w": 19,
+        "h": 16,
+        "parts": [
+          {
+            "y": 151,
+            "tile": 80,
+            "attr": 9,
+            "x": 134,
+            "oam": 8
+          },
+          {
+            "y": 151,
+            "tile": 78,
+            "attr": 9,
+            "x": 126,
+            "oam": 23
+          },
+          {
+            "y": 151,
+            "tile": 76,
+            "attr": 8,
+            "x": 118,
+            "oam": 38
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "turret7routine3phase3",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 118,
+        "y": 137,
+        "w": 19,
+        "h": 16,
+        "parts": [
+          {
+            "y": 137,
+            "tile": 80,
+            "attr": 9,
+            "x": 134,
+            "oam": 20
+          },
+          {
+            "y": 137,
+            "tile": 78,
+            "attr": 9,
+            "x": 126,
+            "oam": 35
+          },
+          {
+            "y": 137,
+            "tile": 76,
+            "attr": 8,
+            "x": 118,
+            "oam": 50
+          }
+        ]
+      },
+      "enemies": []
+    },
+    {
+      "name": "turret7routine4phase4",
+      "player": {
+        "visible": true,
+        "label": "original-frame",
+        "x": 120,
+        "y": 120,
+        "w": 16,
+        "h": 20,
+        "parts": [
+          {
+            "y": 113,
+            "tile": 74,
+            "attr": 200,
+            "x": 120,
+            "oam": 17
+          },
+          {
+            "y": 113,
+            "tile": 70,
+            "attr": 200,
+            "x": 128,
+            "oam": 32
+          },
+          {
+            "y": 129,
+            "tile": 72,
+            "attr": 201,
+            "x": 120,
+            "oam": 47
+          },
+          {
+            "y": 129,
+            "tile": 68,
+            "attr": 201,
+            "x": 128,
+            "oam": 62
+          }
+        ]
+      },
+      "enemies": []
+    }
+  ],
+  "sequences": [
+    {
+      "name": "jump-fire",
+      "frames": 110,
+      "originalPoseSelections": 110,
+      "hdFrames": 110,
+      "distinctOriginalPoses": 6
+    },
+    {
+      "name": "jump-down-fire",
+      "frames": 100,
+      "originalPoseSelections": 100,
+      "hdFrames": 98,
+      "distinctOriginalPoses": 7
+    },
+    {
+      "name": "scroll",
+      "frames": 800,
+      "originalPoseSelections": 800,
+      "hdFrames": 0,
+      "distinctOriginalPoses": 11
+    },
+    {
+      "name": "water",
+      "frames": 90,
+      "originalPoseSelections": 90,
+      "hdFrames": 0,
+      "distinctOriginalPoses": 8
+    }
+  ],
+  "acceptedRedrawTiles": [
+    {
+      "id": 224,
+      "x": 16,
+      "y": 32
+    },
+    {
+      "id": 203,
+      "x": 144,
+      "y": 32
+    },
+    {
+      "id": 204,
+      "x": 152,
+      "y": 32
+    },
+    {
+      "id": 198,
+      "x": 112,
+      "y": 40
+    },
+    {
+      "id": 199,
+      "x": 120,
+      "y": 40
+    },
+    {
+      "id": 217,
+      "x": 128,
+      "y": 40
+    },
+    {
+      "id": 229,
+      "x": 136,
+      "y": 40
+    },
+    {
+      "id": 219,
+      "x": 144,
+      "y": 40
+    },
+    {
+      "id": 230,
+      "x": 152,
+      "y": 40
+    },
+    {
+      "id": 222,
+      "x": 160,
+      "y": 40
+    },
+    {
+      "id": 214,
+      "x": 112,
+      "y": 48
+    },
+    {
+      "id": 244,
+      "x": 128,
+      "y": 48
+    },
+    {
+      "id": 221,
+      "x": 136,
+      "y": 48
+    },
+    {
+      "id": 240,
+      "x": 160,
+      "y": 48
+    },
+    {
+      "id": 231,
+      "x": 120,
+      "y": 56
+    },
+    {
+      "id": 232,
+      "x": 128,
+      "y": 56
+    },
+    {
+      "id": 226,
+      "x": 144,
+      "y": 56
+    },
+    {
+      "id": 225,
+      "x": 96,
+      "y": 64
+    },
+    {
+      "id": 228,
+      "x": 112,
+      "y": 64
+    },
+    {
+      "id": 242,
+      "x": 144,
+      "y": 64
+    },
+    {
+      "id": 220,
+      "x": 32,
+      "y": 80
+    },
+    {
+      "id": 193,
+      "x": 40,
+      "y": 80
+    },
+    {
+      "id": 235,
+      "x": 48,
+      "y": 80
+    },
+    {
+      "id": 200,
+      "x": 32,
+      "y": 88
+    },
+    {
+      "id": 218,
+      "x": 40,
+      "y": 88
+    },
+    {
+      "id": 236,
+      "x": 48,
+      "y": 88
+    },
+    {
+      "id": 223,
+      "x": 120,
+      "y": 88
+    },
+    {
+      "id": 249,
+      "x": 32,
+      "y": 96
+    },
+    {
+      "id": 250,
+      "x": 40,
+      "y": 96
+    },
+    {
+      "id": 52,
+      "x": 32,
+      "y": 104
+    },
+    {
+      "id": 53,
+      "x": 40,
+      "y": 104
+    },
+    {
+      "id": 50,
+      "x": 48,
+      "y": 104
+    },
+    {
+      "id": 2,
+      "x": 32,
+      "y": 112
+    },
+    {
+      "id": 3,
+      "x": 40,
+      "y": 112
+    },
+    {
+      "id": 4,
+      "x": 48,
+      "y": 112
+    },
+    {
+      "id": 5,
+      "x": 56,
+      "y": 112
+    },
+    {
+      "id": 18,
+      "x": 32,
+      "y": 120
+    },
+    {
+      "id": 19,
+      "x": 40,
+      "y": 120
+    },
+    {
+      "id": 20,
+      "x": 48,
+      "y": 120
+    },
+    {
+      "id": 21,
+      "x": 56,
+      "y": 120
+    },
+    {
+      "id": 14,
+      "x": 32,
+      "y": 128
+    },
+    {
+      "id": 15,
+      "x": 40,
+      "y": 128
+    },
+    {
+      "id": 59,
+      "x": 48,
+      "y": 128
+    },
+    {
+      "id": 57,
+      "x": 56,
+      "y": 128
+    },
+    {
+      "id": 16,
+      "x": 80,
+      "y": 128
+    },
+    {
+      "id": 28,
+      "x": 32,
+      "y": 136
+    },
+    {
+      "id": 29,
+      "x": 40,
+      "y": 136
+    },
+    {
+      "id": 30,
+      "x": 48,
+      "y": 136
+    },
+    {
+      "id": 31,
+      "x": 56,
+      "y": 136
+    },
+    {
+      "id": 63,
+      "x": 80,
+      "y": 136
+    },
+    {
+      "id": 195,
+      "x": 8,
+      "y": 144
+    },
+    {
+      "id": 6,
+      "x": 32,
+      "y": 144
+    },
+    {
+      "id": 7,
+      "x": 40,
+      "y": 144
+    },
+    {
+      "id": 10,
+      "x": 48,
+      "y": 144
+    },
+    {
+      "id": 11,
+      "x": 56,
+      "y": 144
+    },
+    {
+      "id": 8,
+      "x": 64,
+      "y": 144
+    },
+    {
+      "id": 9,
+      "x": 72,
+      "y": 144
+    },
+    {
+      "id": 22,
+      "x": 32,
+      "y": 152
+    },
+    {
+      "id": 23,
+      "x": 40,
+      "y": 152
+    },
+    {
+      "id": 26,
+      "x": 48,
+      "y": 152
+    },
+    {
+      "id": 27,
+      "x": 56,
+      "y": 152
+    },
+    {
+      "id": 24,
+      "x": 64,
+      "y": 152
+    },
+    {
+      "id": 25,
+      "x": 72,
+      "y": 152
+    },
+    {
+      "id": 54,
+      "x": 32,
+      "y": 160
+    },
+    {
+      "id": 55,
+      "x": 40,
+      "y": 160
+    },
+    {
+      "id": 12,
+      "x": 64,
+      "y": 160
+    },
+    {
+      "id": 13,
+      "x": 72,
+      "y": 160
+    },
+    {
+      "id": 60,
+      "x": 112,
+      "y": 160
+    },
+    {
+      "id": 61,
+      "x": 120,
+      "y": 160
+    },
+    {
+      "id": 205,
+      "x": 24,
+      "y": 176
+    },
+    {
+      "id": 216,
+      "x": 24,
+      "y": 184
+    },
+    {
+      "id": 233,
+      "x": 24,
+      "y": 192
+    },
+    {
+      "id": 234,
+      "x": 32,
+      "y": 192
+    },
+    {
+      "id": 237,
+      "x": 40,
+      "y": 192
+    },
+    {
+      "id": 201,
+      "x": 152,
+      "y": 192
+    },
+    {
+      "id": 254,
+      "x": 8,
+      "y": 208
+    },
+    {
+      "id": 255,
+      "x": 152,
+      "y": 208
+    },
+    {
+      "id": 252,
+      "x": 160,
+      "y": 208
+    },
+    {
+      "id": 251,
+      "x": 176,
+      "y": 208
+    }
+  ],
+  "fullHDComplete": false,
+  "passed": true
+}

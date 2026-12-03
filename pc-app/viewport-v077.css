@@ -1,0 +1,23 @@
+html,body{width:100%;height:100%;overflow:hidden}
+main{position:fixed;inset:0;width:100%;height:100%!important;padding:0!important}
+.stage-frame{width:100%;height:100%!important;max-width:none;aspect-ratio:auto;box-shadow:none}
+#screen{width:100%;height:100%;object-fit:fill}
+body[data-display="original"] #screen{object-fit:contain}
+footer{display:none!important}
+header{position:fixed;top:0;left:0;right:0;height:auto!important;min-height:0;z-index:6;border:0;background:transparent;padding:max(8px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 6px max(12px,env(safe-area-inset-left));pointer-events:none;justify-content:flex-end}
+header .brand,header #level-name,header #lives-count{display:none}
+header>div:last-child{font-size:0;gap:8px}
+header button{pointer-events:auto;font-size:13px;background:#0b1729b8;backdrop-filter:blur(8px)}
+body:not([data-front="game"]) header{display:none}
+#mobile-controls{inset:0!important;height:auto!important}
+.touch-pad{left:max(18px,env(safe-area-inset-left));bottom:max(20px,env(safe-area-inset-bottom));background:radial-gradient(circle,#49656b35,#0b1a2640);opacity:.8}
+.touch-actions{right:max(18px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));opacity:.8}
+#pause-menu{z-index:12;background:#030914a8;backdrop-filter:blur(6px);padding:16px;overflow:auto}
+#pause-menu[hidden]{display:none}
+.pause-card{width:min(420px,94vw);max-height:calc(100dvh - 32px);overflow:auto;border:1px solid #718b91;border-radius:18px;padding:28px;background:linear-gradient(145deg,#172b35f5,#08131df5);box-shadow:0 24px 90px #0009;text-align:center}
+.pause-card h2{font-size:28px;letter-spacing:5px;margin:0 0 10px}
+.pause-card p{color:#adc2c8;font-size:12px;margin:0 0 22px}
+.pause-actions{display:grid;gap:10px}.pause-actions button{min-height:44px;border-radius:8px}
+#pause-status{min-height:16px;margin:14px 0 0;color:#e5bc86}
+#settings-menu{z-index:13}#settings-menu .front-dialog{max-height:calc(100dvh - 24px);overflow:auto}
+@media(max-height:480px){.pause-card{padding:18px 24px;width:min(400px,94vw)}.pause-card h2{font-size:22px}.pause-card p{margin-bottom:12px}.pause-actions{gap:7px}.pause-actions button{min-height:36px;padding:7px 16px}#pause-status{margin-top:8px}}

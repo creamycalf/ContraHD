@@ -1,0 +1,46 @@
+{
+  "platform": "Chromium touch emulation, not a physical Android device",
+  "stages": [
+    {
+      "requestedStage": 2,
+      "samples": [
+        {
+          "advance": 12,
+          "frame": 963,
+          "stage": 2,
+          "routine": 4,
+          "location": 1,
+          "mode": 5,
+          "bank0": 1,
+          "play": true,
+          "hd": false,
+          "showHD": true,
+          "materials": true,
+          "coreUnchanged": true,
+          "changed": 0,
+          "actor": {},
+          "webglError": 0
+        },
+        {
+          "advance": 108,
+          "frame": 1071,
+          "stage": 2,
+          "routine": 4,
+          "location": 1,
+          "mode": 5,
+          "bank0": 1,
+          "play": true,
+          "hd": false,
+          "showHD": true,
+          "materials": true,
+          "coreUnchanged": true,
+          "changed": 0,
+          "actor": {},
+          "webglError": 0
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": false
+}

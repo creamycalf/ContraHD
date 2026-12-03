@@ -1,0 +1,275 @@
+{
+  "frames": 3200,
+  "ramMismatches": 0,
+  "hiddenEnemyFrames": 1490,
+  "nativeEnemyPartsPreserved": 10731,
+  "enemyPartsChecked": 25418,
+  "enemyPartsClassifiedAsPlayer": 0,
+  "restores": [
+    {
+      "name": "idle",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "idleleft",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "aimup",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "aimupleft",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "aimrun",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "aimrunleft",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "prone",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "jumpflat",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "jumpup",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "jumpdiag",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "jumpdown",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "jumpdowndiag",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "waterup",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "waterleft",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "submerged",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code59routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code60routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code61routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code63routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code62routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "deathleft",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code39routine6",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code39routine7",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code1routine8",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code56routine8",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code57routine8",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code58routine8",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code58routine9",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code67routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code65routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code66routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "deathright",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code40routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code40routine10",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code115routine11",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy5code24routine11",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code68routine2",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code69routine2",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code70routine2",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code70routine3",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code70routine4",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "waterexit",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "enemy6code69routine4",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    },
+    {
+      "name": "fall",
+      "frames": 30,
+      "ramMismatches": 0,
+      "videoMismatches": 0
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,4446 @@
+{
+  "mode": "actions",
+  "nativeFrames": 6364,
+  "paintSamples": 1774,
+  "cases": [
+    {
+      "name": "fixture-idle",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-idle-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-idleleft",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-idleleft-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-aimup",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-aimup-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-aimupleft",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-aimupleft-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-aimrun",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-aimrun-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-aimrunleft",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-aimrunleft-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-prone",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-prone-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-jumpflat",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-jumpflat-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-jumpup",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-jumpup-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-jumpdiag",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-jumpdiag-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-jumpdown",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-jumpdown-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-jumpdowndiag",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-jumpdowndiag-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-waterup",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/2"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 0.9307359307359307,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-waterup-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-waterleft",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/2"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 0.9307359307359307,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-waterleft-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-submerged",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/2"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 0.9307359307359307,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-submerged-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy5code59routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code59routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code60routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code60routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code61routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code61routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code63routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code63routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code62routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code62routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-deathleft",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-deathleft-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code39routine6",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 5,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code39routine6-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code39routine7",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code39routine7-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code1routine8",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 3,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code1routine8-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code56routine8",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code56routine8-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code57routine8",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code57routine8-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code58routine8",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code58routine8-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code58routine9",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 5,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code58routine9-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy6code67routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        6
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code67routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy6code65routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        6
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code65routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy6code66routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        1,
+        6
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code66routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "fixture-deathright",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-deathright-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "fixture-enemy5code40routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 0.9307359307359307,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code40routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy5code40routine10",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "0/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 0.9307359307359307,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code40routine10-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy5code115routine11",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "0/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 0.9307359307359307,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code115routine11-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy5code24routine11",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 6,
+      "missing": 0,
+      "screenPositions": [
+        "0/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 0.9307359307359307,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy5code24routine11-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret4routine4phase3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 18,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        2,
+        6,
+        18
+      ],
+      "minSourceRatio": 0.9415584415584416,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-turret4routine4phase3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret4routine5phase3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 18,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        2,
+        6,
+        18
+      ],
+      "minSourceRatio": 0.9426406926406926,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-turret4routine5phase3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy6code68routine2",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 30,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        1,
+        6,
+        2,
+        18
+      ],
+      "minSourceRatio": 0.9512987012987013,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code68routine2-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy6code69routine2",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 23,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        1,
+        5,
+        3,
+        6
+      ],
+      "minSourceRatio": 0.9772727272727273,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code69routine2-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy6code70routine2",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        1,
+        5,
+        3,
+        6
+      ],
+      "minSourceRatio": 0.9816017316017316,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code70routine2-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy6code70routine3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        1,
+        5,
+        3,
+        6
+      ],
+      "minSourceRatio": 0.9859307359307359,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code70routine3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy6code70routine4",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        1,
+        5,
+        3,
+        6
+      ],
+      "minSourceRatio": 0.9945887445887446,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code70routine4-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret4routine6phase3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "0/4"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        3,
+        6,
+        1
+      ],
+      "minSourceRatio": 0.9945887445887446,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-turret4routine6phase3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-waterexit",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 12,
+      "missing": 0,
+      "screenPositions": [
+        "0/5"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        3,
+        6
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-waterexit-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-enemy6code69routine4",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "0/5"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5,
+        3,
+        6
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-enemy6code69routine4-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret4routine3phase0",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 8,
+      "missing": 0,
+      "screenPositions": [
+        "0/5"
+      ],
+      "enemyTypes": [
+        "player-0",
+        3,
+        1,
+        6
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-turret4routine3phase0-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret4routine3phase1",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 8,
+      "missing": 0,
+      "screenPositions": [
+        "0/5"
+      ],
+      "enemyTypes": [
+        "player-0",
+        3,
+        1,
+        6
+      ],
+      "minSourceRatio": 0.9956709956709957,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-turret4routine3phase1-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret4routine3phase2",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 8,
+      "missing": 0,
+      "screenPositions": [
+        "0/5"
+      ],
+      "enemyTypes": [
+        "player-0",
+        3,
+        1,
+        6
+      ],
+      "minSourceRatio": 0.9913419913419913,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "fixture-turret4routine3phase2-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-fall",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 4,
+      "missing": 0,
+      "screenPositions": [
+        "0/7"
+      ],
+      "enemyTypes": [
+        "player-0",
+        5
+      ],
+      "minSourceRatio": 0.9945887445887446,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-fall-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret7routine3phase0",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/7"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-turret7routine3phase0-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret7routine3phase1",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/7"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "fixture-turret7routine3phase1-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret7routine3phase2",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/7"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 0.9913419913419913,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-turret7routine3phase2-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret7routine3phase3",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/7"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 0.9826839826839827,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-turret7routine3phase3-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "fixture-turret7routine4phase4",
+      "frames": 4,
+      "paints": 2,
+      "actorSamples": 2,
+      "missing": 0,
+      "screenPositions": [
+        "0/7"
+      ],
+      "enemyTypes": [
+        "player-0"
+      ],
+      "minSourceRatio": 0.9826839826839827,
+      "dirtyMax": 1,
+      "unowned": [],
+      "captures": [
+        "fixture-turret7routine4phase4-0"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 0
+      }
+    },
+    {
+      "name": "action-1--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 21,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 18,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 21,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "action-1-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-1-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "0/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 1,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-2--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 70,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 70,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 56,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        1,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "action-2-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 70,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 70,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 70,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-2-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 70,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        21,
+        "bullet",
+        1
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-3--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "action-3-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 21,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 25,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-3-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "2/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 3,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-4--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "action-4-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-4-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        22,
+        "bullet",
+        "player-0"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 1
+      }
+    },
+    {
+      "name": "action-5--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "action-5-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-5-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "4/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 5,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "action-6-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 19,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 23,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-6-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "5/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 6,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "action-7-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-7-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "6/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 7,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8--jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8--jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-4-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-4-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-4-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-4-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [
+        "action-8-4-7-jump1-16"
+      ],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-4-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-4-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-5-7-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 19,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-5-7-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 23,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-5-6-jump0",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    },
+    {
+      "name": "action-8-5-6-jump1",
+      "frames": 48,
+      "paints": 13,
+      "actorSamples": 14,
+      "missing": 0,
+      "screenPositions": [
+        "7/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 1,
+      "dirtyMax": 0,
+      "unowned": [],
+      "captures": [],
+      "final": {
+        "stage": 8,
+        "routine": 4,
+        "lives": 2
+      }
+    }
+  ],
+  "missingActors": [],
+  "missingBackground": [],
+  "ramMismatch": 0,
+  "cpuMismatch": 0,
+  "oamMismatch": 0,
+  "vramMismatch": 0,
+  "paintMutation": 0,
+  "glErrors": 0,
+  "unownedSpriteFrames": 0,
+  "fullCampaignClear": false,
+  "geometryAccepted": false,
+  "nativeParityPassed": true,
+  "visualCoveragePassed": true
+}

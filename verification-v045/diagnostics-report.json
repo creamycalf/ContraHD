@@ -1,0 +1,5612 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "name": "1-4500",
+      "stage": 1,
+      "f": 4500,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        6,
+        7,
+        68,
+        33,
+        103,
+        98
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": {
+        "x": 128,
+        "y": 181,
+        "w": 20,
+        "h": 32,
+        "bottom": 213
+      },
+      "sprite": {
+        "code": 17,
+        "index": "stage1-player/20",
+        "source": "v010-complete/player-ground-0.png",
+        "x": 128,
+        "y": 181,
+        "w": 20,
+        "h": 33
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        81,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        106,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        16,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 149,
+          "y": 221,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 215,
+              "tile": 14,
+              "attr": 3,
+              "x": 147,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/14",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 149,
+          "y": 176,
+          "w": 7,
+          "h": 7,
+          "parts": [
+            {
+              "y": 170,
+              "tile": 12,
+              "attr": 2,
+              "x": 148,
+              "oam": 44
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 115,
+          "y": 122,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 118,
+              "tile": 20,
+              "attr": 2,
+              "x": 115,
+              "oam": 40
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 126,
+          "y": 158,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 152,
+              "tile": 14,
+              "attr": 3,
+              "x": 124,
+              "oam": 32
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 149,
+          "y": 191,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 185,
+              "tile": 14,
+              "attr": 3,
+              "x": 147,
+              "oam": 25
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 97,
+          "y": 152,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 148,
+              "tile": 20,
+              "attr": 2,
+              "x": 97,
+              "oam": 17
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": "combat-0/10",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 77,
+          "y": 200,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 202,
+              "tile": 82,
+              "attr": 130,
+              "x": 77,
+              "oam": 10
+            },
+            {
+              "y": 198,
+              "tile": 90,
+              "attr": 2,
+              "x": 85,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 9,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/4",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 150,
+          "y": 55,
+          "w": 18,
+          "h": 32,
+          "parts": [
+            {
+              "y": 55,
+              "tile": 242,
+              "attr": 1,
+              "x": 166,
+              "oam": 2
+            },
+            {
+              "y": 71,
+              "tile": 188,
+              "attr": 65,
+              "x": 158,
+              "oam": 6
+            },
+            {
+              "y": 71,
+              "tile": 244,
+              "attr": 1,
+              "x": 166,
+              "oam": 21
+            },
+            {
+              "y": 55,
+              "tile": 184,
+              "attr": 65,
+              "x": 150,
+              "oam": 36
+            },
+            {
+              "y": 55,
+              "tile": 182,
+              "attr": 65,
+              "x": 158,
+              "oam": 51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1-4800",
+      "stage": 1,
+      "f": 4800,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        6,
+        7,
+        68,
+        69,
+        103,
+        98
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": {
+        "x": 131,
+        "y": 179,
+        "w": 16,
+        "h": 35,
+        "bottom": 214
+      },
+      "sprite": {
+        "code": 18,
+        "index": "stage1-player/21",
+        "source": "v010-complete/player-ground-0.png",
+        "x": 131,
+        "y": 179,
+        "w": 16,
+        "h": 35
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        137,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        44,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/14",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 148,
+          "y": 177,
+          "w": 7,
+          "h": 7,
+          "parts": [
+            {
+              "y": 171,
+              "tile": 12,
+              "attr": 2,
+              "x": 147,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 158,
+          "y": 122,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 118,
+              "tile": 20,
+              "attr": 2,
+              "x": 158,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 99,
+          "y": 134,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 130,
+              "tile": 20,
+              "attr": 2,
+              "x": 99,
+              "oam": 36
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 106,
+          "y": 203,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 199,
+              "tile": 20,
+              "attr": 2,
+              "x": 106,
+              "oam": 10
+            }
+          ]
+        },
+        {
+          "slot": 9,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/5",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 150,
+          "y": 56,
+          "w": 18,
+          "h": 31,
+          "parts": [
+            {
+              "y": 55,
+              "tile": 170,
+              "attr": 65,
+              "x": 158,
+              "oam": 6
+            },
+            {
+              "y": 55,
+              "tile": 246,
+              "attr": 1,
+              "x": 166,
+              "oam": 21
+            },
+            {
+              "y": 71,
+              "tile": 188,
+              "attr": 65,
+              "x": 158,
+              "oam": 25
+            },
+            {
+              "y": 71,
+              "tile": 244,
+              "attr": 1,
+              "x": 166,
+              "oam": 40
+            },
+            {
+              "y": 63,
+              "tile": 172,
+              "attr": 65,
+              "x": 150,
+              "oam": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1-4872",
+      "stage": 1,
+      "f": 4872,
+      "routine": 8,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        6,
+        7,
+        68,
+        69,
+        103,
+        98
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": {
+        "x": 131,
+        "y": 179,
+        "w": 16,
+        "h": 35,
+        "bottom": 214
+      },
+      "sprite": {
+        "code": 18,
+        "index": "stage1-player/21",
+        "source": "v010-complete/player-ground-0.png",
+        "x": 131,
+        "y": 179,
+        "w": 16,
+        "h": 35
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        137,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        115,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/14",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 148,
+          "y": 177,
+          "w": 7,
+          "h": 7,
+          "parts": [
+            {
+              "y": 171,
+              "tile": 12,
+              "attr": 2,
+              "x": 147,
+              "oam": 53
+            }
+          ]
+        },
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": "combat-0/10",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 40,
+          "y": 183,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 181,
+              "tile": 90,
+              "attr": 2,
+              "x": 48,
+              "oam": 30
+            },
+            {
+              "y": 185,
+              "tile": 82,
+              "attr": 130,
+              "x": 40,
+              "oam": 45
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "combat-0/10",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 145,
+          "y": 119,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 121,
+              "tile": 82,
+              "attr": 130,
+              "x": 145,
+              "oam": 11
+            },
+            {
+              "y": 117,
+              "tile": 90,
+              "attr": 2,
+              "x": 153,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": 9,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/3",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 159,
+          "y": 45,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 61,
+              "tile": 188,
+              "attr": 65,
+              "x": 159,
+              "oam": 4
+            },
+            {
+              "y": 61,
+              "tile": 186,
+              "attr": 65,
+              "x": 167,
+              "oam": 19
+            },
+            {
+              "y": 45,
+              "tile": 176,
+              "attr": 65,
+              "x": 159,
+              "oam": 34
+            },
+            {
+              "y": 45,
+              "tile": 174,
+              "attr": 65,
+              "x": 167,
+              "oam": 49
+            }
+          ]
+        },
+        {
+          "slot": 10,
+          "label": "source-pose-hd",
+          "index": "combat-0/10",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 153,
+          "y": 167,
+          "w": 15,
+          "h": 18,
+          "parts": [
+            {
+              "y": 165,
+              "tile": 90,
+              "attr": 2,
+              "x": 161,
+              "oam": 0
+            },
+            {
+              "y": 169,
+              "tile": 82,
+              "attr": 130,
+              "x": 153,
+              "oam": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1-5100",
+      "stage": 1,
+      "f": 5100,
+      "routine": 9,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        6,
+        7,
+        68,
+        34,
+        103,
+        98
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": {
+        "x": 169,
+        "y": 132,
+        "w": 19,
+        "h": 16,
+        "bottom": 148
+      },
+      "sprite": {
+        "code": 9,
+        "index": "stage1-player/7",
+        "source": "v009-faithful/player-source-poses-v009.png",
+        "x": 169,
+        "y": 132,
+        "w": 19,
+        "h": 16
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        123,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        49,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        185,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": []
+    },
+    {
+      "name": "1-5460",
+      "stage": 1,
+      "f": 5460,
+      "routine": 10,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        49,
+        51,
+        49,
+        49,
+        122,
+        41,
+        42,
+        43
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": {
+        "x": 5,
+        "y": 188,
+        "w": 7,
+        "h": 15,
+        "bottom": 203
+      },
+      "sprite": null,
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        222,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        51,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": []
+    },
+    {
+      "name": "1-6034",
+      "stage": 2,
+      "f": 6034,
+      "routine": 0,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        49,
+        51,
+        49,
+        49,
+        122,
+        41,
+        42,
+        43
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": {
+        "x": 5,
+        "y": 188,
+        "w": 7,
+        "h": 15,
+        "bottom": 203
+      },
+      "sprite": null,
+      "ram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": []
+    },
+    {
+      "name": "1-6600",
+      "stage": 2,
+      "f": 6600,
+      "routine": 1,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        50,
+        0,
+        0,
+        27,
+        0,
+        38,
+        39,
+        40
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": {
+        "x": 80,
+        "y": 62,
+        "w": 7,
+        "h": 15,
+        "bottom": 77
+      },
+      "sprite": null,
+      "ram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": []
+    },
+    {
+      "name": "1-7100",
+      "stage": 2,
+      "f": 7100,
+      "routine": 11,
+      "game": 5,
+      "location": 1,
+      "chr": [
+        1,
+        5,
+        8,
+        9,
+        72,
+        73,
+        74,
+        105
+      ],
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "player": null,
+      "sprite": null,
+      "ram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": []
+    },
+    {
+      "name": "2-3113",
+      "stage": 2,
+      "f": 3113,
+      "routine": 4,
+      "game": 5,
+      "location": 128,
+      "chr": [
+        1,
+        5,
+        8,
+        9,
+        72,
+        73,
+        74,
+        75
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": {
+        "x": 120,
+        "y": 135,
+        "w": 19,
+        "h": 39,
+        "bottom": 174
+      },
+      "sprite": {
+        "code": 88,
+        "index": "base-player/8",
+        "source": "v018-worlds/base-player.png",
+        "x": 120,
+        "y": 135,
+        "w": 19,
+        "h": 39
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        192,
+        0,
+        0,
+        0,
+        0,
+        1,
+        80,
+        80,
+        255,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        168,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        13,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 127,
+          "y": 86,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 80,
+              "tile": 14,
+              "attr": 2,
+              "x": 125,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 127,
+          "y": 120,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 114,
+              "tile": 14,
+              "attr": 2,
+              "x": 125,
+              "oam": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2-3114",
+      "stage": 2,
+      "f": 3114,
+      "routine": 4,
+      "game": 5,
+      "location": 128,
+      "chr": [
+        1,
+        5,
+        12,
+        13,
+        76,
+        77,
+        78,
+        79
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": {
+        "x": 116,
+        "y": 133,
+        "w": 24,
+        "h": 43,
+        "bottom": 176
+      },
+      "sprite": null,
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        192,
+        0,
+        0,
+        0,
+        0,
+        1,
+        80,
+        80,
+        255,
+        255,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        168,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        5,
+        128,
+        0,
+        1,
+        0,
+        1,
+        0,
+        240,
+        0,
+        251,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        12,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 127,
+          "y": 122,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 116,
+              "tile": 14,
+              "attr": 2,
+              "x": 125,
+              "oam": 15
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 127,
+          "y": 117,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 111,
+              "tile": 14,
+              "attr": 2,
+              "x": 125,
+              "oam": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2-3233",
+      "stage": 2,
+      "f": 3233,
+      "routine": 4,
+      "game": 5,
+      "location": 128,
+      "chr": [
+        1,
+        5,
+        12,
+        13,
+        76,
+        77,
+        78,
+        79
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": {
+        "x": 165,
+        "y": 177,
+        "w": 19,
+        "h": 45,
+        "bottom": 222
+      },
+      "sprite": {
+        "code": 80,
+        "index": "base-player/0",
+        "source": "v018-worlds/base-player.png",
+        "x": 165,
+        "y": 177,
+        "w": 19,
+        "h": 45
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        233,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        80,
+        0,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        168,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        13,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 200,
+          "y": 136,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 132,
+              "tile": 20,
+              "attr": 2,
+              "x": 200,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 172,
+          "y": 141,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 137,
+              "tile": 20,
+              "attr": 2,
+              "x": 172,
+              "oam": 40
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 104,
+          "y": 136,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 132,
+              "tile": 20,
+              "attr": 2,
+              "x": 104,
+              "oam": 36
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 143,
+          "y": 136,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 132,
+              "tile": 20,
+              "attr": 2,
+              "x": 143,
+              "oam": 25
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 76,
+          "y": 141,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 137,
+              "tile": 20,
+              "attr": 2,
+              "x": 76,
+              "oam": 21
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 172,
+          "y": 176,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 170,
+              "tile": 14,
+              "attr": 2,
+              "x": 170,
+              "oam": 10
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 47,
+          "y": 136,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 132,
+              "tile": 20,
+              "attr": 2,
+              "x": 47,
+              "oam": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2-3473",
+      "stage": 2,
+      "f": 3473,
+      "routine": 4,
+      "game": 5,
+      "location": 128,
+      "chr": [
+        1,
+        5,
+        12,
+        13,
+        76,
+        77,
+        78,
+        79
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": null,
+      "sprite": null,
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        164,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        80,
+        0,
+        255,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        13,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 171,
+          "y": 152,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 146,
+              "tile": 14,
+              "attr": 2,
+              "x": 169,
+              "oam": 52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2-3600",
+      "stage": 2,
+      "f": 3600,
+      "routine": 4,
+      "game": 5,
+      "location": 128,
+      "chr": [
+        1,
+        5,
+        12,
+        13,
+        76,
+        77,
+        78,
+        79
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": {
+        "x": 120,
+        "y": 176,
+        "w": 19,
+        "h": 45,
+        "bottom": 221
+      },
+      "sprite": {
+        "code": 80,
+        "index": "base-player/0",
+        "source": "v018-worlds/base-player.png",
+        "x": 120,
+        "y": 176,
+        "w": 19,
+        "h": 45
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        164,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        80,
+        0,
+        255,
+        66,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        14,
+        0
+      ],
+      "enemies": []
+    },
+    {
+      "name": "2-4200",
+      "stage": 2,
+      "f": 4200,
+      "routine": 4,
+      "game": 5,
+      "location": 128,
+      "chr": [
+        1,
+        5,
+        12,
+        13,
+        76,
+        77,
+        78,
+        79
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": {
+        "x": 116,
+        "y": 205,
+        "w": 24,
+        "h": 22,
+        "bottom": 227
+      },
+      "sprite": {
+        "code": 86,
+        "index": "base-player/6",
+        "source": "v018-worlds/base-player.png",
+        "x": 116,
+        "y": 205,
+        "w": 24,
+        "h": 22
+      },
+      "ram": [
+        2,
+        0,
+        0,
+        0,
+        65,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        80,
+        0,
+        255,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        143,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "base1-boss-0/1",
+          "source": "v011-campaign/base1-boss-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 157,
+          "y": 52,
+          "w": 24,
+          "h": 25,
+          "parts": [
+            {
+              "y": 55,
+              "tile": 156,
+              "attr": 67,
+              "x": 177,
+              "oam": 0
+            },
+            {
+              "y": 63,
+              "tile": 160,
+              "attr": 3,
+              "x": 161,
+              "oam": 11
+            },
+            {
+              "y": 55,
+              "tile": 156,
+              "attr": 3,
+              "x": 153,
+              "oam": 15
+            },
+            {
+              "y": 63,
+              "tile": 166,
+              "attr": 66,
+              "x": 169,
+              "oam": 26
+            },
+            {
+              "y": 47,
+              "tile": 154,
+              "attr": 67,
+              "x": 169,
+              "oam": 30
+            },
+            {
+              "y": 63,
+              "tile": 166,
+              "attr": 2,
+              "x": 161,
+              "oam": 41
+            },
+            {
+              "y": 47,
+              "tile": 154,
+              "attr": 3,
+              "x": 161,
+              "oam": 45
+            },
+            {
+              "y": 63,
+              "tile": 160,
+              "attr": 67,
+              "x": 169,
+              "oam": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2-5400",
+      "stage": 2,
+      "f": 5400,
+      "routine": 4,
+      "game": 5,
+      "location": 128,
+      "chr": [
+        1,
+        5,
+        12,
+        13,
+        76,
+        77,
+        78,
+        79
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": {
+        "x": 113,
+        "y": 163,
+        "w": 24,
+        "h": 45,
+        "bottom": 208
+      },
+      "sprite": {
+        "code": 85,
+        "index": "base-player/5",
+        "source": "v018-worlds/base-player.png",
+        "x": 113,
+        "y": 163,
+        "w": 24,
+        "h": 45
+      },
+      "ram": [
+        2,
+        0,
+        0,
+        0,
+        248,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        80,
+        0,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        117,
+        0,
+        254,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        6,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 125,
+          "y": 155,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 149,
+              "tile": 14,
+              "attr": 2,
+              "x": 123,
+              "oam": 54
+            }
+          ]
+        },
+        {
+          "slot": 9,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 14,
+          "y": 192,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 188,
+              "tile": 20,
+              "attr": 2,
+              "x": 14,
+              "oam": 50
+            }
+          ]
+        },
+        {
+          "slot": 8,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 233,
+          "y": 192,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 188,
+              "tile": 20,
+              "attr": 2,
+              "x": 233,
+              "oam": 35
+            }
+          ]
+        },
+        {
+          "slot": 7,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 172,
+          "y": 206,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 202,
+              "tile": 20,
+              "attr": 2,
+              "x": 172,
+              "oam": 20
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "base1-boss-0/1",
+          "source": "v011-campaign/base1-boss-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 79,
+          "y": 52,
+          "w": 24,
+          "h": 25,
+          "parts": [
+            {
+              "y": 63,
+              "tile": 160,
+              "attr": 67,
+              "x": 91,
+              "oam": 12
+            },
+            {
+              "y": 55,
+              "tile": 156,
+              "attr": 67,
+              "x": 99,
+              "oam": 16
+            },
+            {
+              "y": 63,
+              "tile": 160,
+              "attr": 3,
+              "x": 83,
+              "oam": 27
+            },
+            {
+              "y": 55,
+              "tile": 156,
+              "attr": 3,
+              "x": 75,
+              "oam": 31
+            },
+            {
+              "y": 63,
+              "tile": 166,
+              "attr": 66,
+              "x": 91,
+              "oam": 42
+            },
+            {
+              "y": 47,
+              "tile": 154,
+              "attr": 67,
+              "x": 91,
+              "oam": 46
+            },
+            {
+              "y": 63,
+              "tile": 166,
+              "attr": 2,
+              "x": 83,
+              "oam": 57
+            },
+            {
+              "y": 47,
+              "tile": 154,
+              "attr": 3,
+              "x": 83,
+              "oam": 61
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 110,
+          "y": 192,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 188,
+              "tile": 20,
+              "attr": 2,
+              "x": 110,
+              "oam": 5
+            }
+          ]
+        },
+        {
+          "slot": 10,
+          "label": "source-pose-hd",
+          "index": "combat-0/3",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 76,
+          "y": 206,
+          "w": 8,
+          "h": 8,
+          "parts": [
+            {
+              "y": 202,
+              "tile": 20,
+              "attr": 2,
+              "x": 76,
+              "oam": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3-96",
+      "stage": 3,
+      "f": 96,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        10,
+        11,
+        96,
+        97,
+        70,
+        99
+      ],
+      "origin": {
+        "x": 0,
+        "y": 1920
+      },
+      "player": {
+        "x": 134,
+        "y": 124,
+        "w": 19,
+        "h": 16,
+        "bottom": 140
+      },
+      "sprite": {
+        "index": 9,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        94,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        49,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        102,
+        0,
+        254,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 170,
+          "y": 148,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 142,
+              "tile": 14,
+              "attr": 2,
+              "x": 168,
+              "oam": 42
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 203,
+          "y": 174,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 168,
+              "tile": 14,
+              "attr": 2,
+              "x": 201,
+              "oam": 27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3-1800",
+      "stage": 3,
+      "f": 1800,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        10,
+        11,
+        96,
+        97,
+        70,
+        99
+      ],
+      "origin": {
+        "x": 0,
+        "y": 1378
+      },
+      "player": {
+        "x": 62,
+        "y": 68,
+        "w": 16,
+        "h": 20,
+        "bottom": 88
+      },
+      "sprite": {
+        "index": 8,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        127,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        148,
+        0,
+        253,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 126,
+          "y": 105,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 99,
+              "tile": 14,
+              "attr": 2,
+              "x": 124,
+              "oam": 50
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "combat-0/2",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 162,
+          "y": 79,
+          "w": 6,
+          "h": 6,
+          "parts": [
+            {
+              "y": 74,
+              "tile": 18,
+              "attr": 6,
+              "x": 161,
+              "oam": 34
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/10",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 211,
+          "y": 99,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 115,
+              "tile": 202,
+              "attr": 67,
+              "x": 219,
+              "oam": 8
+            },
+            {
+              "y": 99,
+              "tile": 200,
+              "attr": 65,
+              "x": 211,
+              "oam": 23
+            },
+            {
+              "y": 99,
+              "tile": 198,
+              "attr": 65,
+              "x": 219,
+              "oam": 38
+            },
+            {
+              "y": 115,
+              "tile": 204,
+              "attr": 67,
+              "x": 211,
+              "oam": 57
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": "waterfall-hazards-0/4",
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 152,
+          "y": 181,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 196,
+              "tile": 224,
+              "attr": 1,
+              "x": 152,
+              "oam": 4
+            },
+            {
+              "y": 180,
+              "tile": 226,
+              "attr": 3,
+              "x": 160,
+              "oam": 19
+            },
+            {
+              "y": 196,
+              "tile": 228,
+              "attr": 1,
+              "x": 160,
+              "oam": 53
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": "combat-0/13",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 112,
+          "y": 68,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 84,
+              "tile": 100,
+              "attr": 194,
+              "x": 136,
+              "oam": 1
+            },
+            {
+              "y": 68,
+              "tile": 102,
+              "attr": 66,
+              "x": 128,
+              "oam": 12
+            },
+            {
+              "y": 84,
+              "tile": 102,
+              "attr": 194,
+              "x": 128,
+              "oam": 16
+            },
+            {
+              "y": 68,
+              "tile": 102,
+              "attr": 2,
+              "x": 120,
+              "oam": 27
+            },
+            {
+              "y": 84,
+              "tile": 102,
+              "attr": 130,
+              "x": 120,
+              "oam": 31
+            },
+            {
+              "y": 68,
+              "tile": 100,
+              "attr": 2,
+              "x": 112,
+              "oam": 42
+            },
+            {
+              "y": 84,
+              "tile": 100,
+              "attr": 130,
+              "x": 112,
+              "oam": 46
+            },
+            {
+              "y": 68,
+              "tile": 100,
+              "attr": 66,
+              "x": 136,
+              "oam": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3-5200",
+      "stage": 3,
+      "f": 5200,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        10,
+        11,
+        96,
+        97,
+        70,
+        35
+      ],
+      "origin": {
+        "x": 0,
+        "y": 1066
+      },
+      "player": {
+        "x": 46,
+        "y": 77,
+        "w": 16,
+        "h": 20,
+        "bottom": 97
+      },
+      "sprite": {
+        "index": 10,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        0,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        209,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        7,
+        0,
+        7,
+        0,
+        242,
+        0,
+        254,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 199,
+          "y": 101,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 95,
+              "tile": 14,
+              "attr": 2,
+              "x": 197,
+              "oam": 37
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "waterfall-hazards-0/0",
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 131,
+          "y": 7,
+          "w": 24,
+          "h": 15,
+          "parts": [
+            {
+              "y": 7,
+              "tile": 242,
+              "attr": 67,
+              "x": 147,
+              "oam": 32
+            },
+            {
+              "y": 7,
+              "tile": 252,
+              "attr": 3,
+              "x": 139,
+              "oam": 47
+            },
+            {
+              "y": 7,
+              "tile": 242,
+              "attr": 3,
+              "x": 131,
+              "oam": 62
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 23,
+          "y": 97,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 91,
+              "tile": 14,
+              "attr": 2,
+              "x": 21,
+              "oam": 22
+            }
+          ]
+        },
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 75,
+          "y": 43,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 37,
+              "tile": 14,
+              "attr": 3,
+              "x": 73,
+              "oam": 17
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/10",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 163,
+          "y": 171,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 171,
+              "tile": 200,
+              "attr": 65,
+              "x": 163,
+              "oam": 14
+            },
+            {
+              "y": 171,
+              "tile": 198,
+              "attr": 65,
+              "x": 171,
+              "oam": 29
+            },
+            {
+              "y": 187,
+              "tile": 204,
+              "attr": 67,
+              "x": 163,
+              "oam": 48
+            },
+            {
+              "y": 187,
+              "tile": 202,
+              "attr": 67,
+              "x": 171,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/9",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 242,
+          "y": 171,
+          "w": 15,
+          "h": 32,
+          "parts": [
+            {
+              "y": 171,
+              "tile": 192,
+              "attr": 65,
+              "x": 242,
+              "oam": 10
+            },
+            {
+              "y": 171,
+              "tile": 190,
+              "attr": 65,
+              "x": 250,
+              "oam": 25
+            },
+            {
+              "y": 187,
+              "tile": 212,
+              "attr": 67,
+              "x": 242,
+              "oam": 44
+            },
+            {
+              "y": 187,
+              "tile": 210,
+              "attr": 67,
+              "x": 250,
+              "oam": 59
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/2",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 136,
+          "y": 142,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 158,
+              "tile": 206,
+              "attr": 67,
+              "x": 144,
+              "oam": 3
+            },
+            {
+              "y": 142,
+              "tile": 192,
+              "attr": 65,
+              "x": 136,
+              "oam": 18
+            },
+            {
+              "y": 142,
+              "tile": 190,
+              "attr": 65,
+              "x": 144,
+              "oam": 33
+            },
+            {
+              "y": 158,
+              "tile": 204,
+              "attr": 67,
+              "x": 136,
+              "oam": 52
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "waterfall-hazards-0/0",
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 141,
+          "y": 103,
+          "w": 32,
+          "h": 31,
+          "parts": [
+            {
+              "y": 103,
+              "tile": 238,
+              "attr": 3,
+              "x": 141,
+              "oam": 2
+            },
+            {
+              "y": 119,
+              "tile": 242,
+              "attr": 3,
+              "x": 145,
+              "oam": 6
+            },
+            {
+              "y": 103,
+              "tile": 238,
+              "attr": 67,
+              "x": 165,
+              "oam": 21
+            },
+            {
+              "y": 103,
+              "tile": 240,
+              "attr": 67,
+              "x": 157,
+              "oam": 36
+            },
+            {
+              "y": 119,
+              "tile": 242,
+              "attr": 67,
+              "x": 161,
+              "oam": 40
+            },
+            {
+              "y": 103,
+              "tile": 240,
+              "attr": 3,
+              "x": 149,
+              "oam": 51
+            },
+            {
+              "y": 119,
+              "tile": 252,
+              "attr": 3,
+              "x": 153,
+              "oam": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3-9000",
+      "stage": 3,
+      "f": 9000,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        10,
+        11,
+        96,
+        97,
+        70,
+        36
+      ],
+      "origin": {
+        "x": 0,
+        "y": 1065
+      },
+      "player": {
+        "x": 61,
+        "y": 93,
+        "w": 18,
+        "h": 34,
+        "bottom": 127
+      },
+      "sprite": {
+        "index": 4,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        233,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        127,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        210,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 164,
+          "y": 80,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 74,
+              "tile": 14,
+              "attr": 2,
+              "x": 162,
+              "oam": 60
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/2",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 142,
+          "y": 163,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 179,
+              "tile": 204,
+              "attr": 67,
+              "x": 142,
+              "oam": 11
+            },
+            {
+              "y": 179,
+              "tile": 206,
+              "attr": 67,
+              "x": 150,
+              "oam": 26
+            },
+            {
+              "y": 163,
+              "tile": 192,
+              "attr": 65,
+              "x": 142,
+              "oam": 41
+            },
+            {
+              "y": 163,
+              "tile": 190,
+              "attr": 65,
+              "x": 150,
+              "oam": 56
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "waterfall-hazards-0/0",
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 111,
+          "y": 104,
+          "w": 32,
+          "h": 31,
+          "parts": [
+            {
+              "y": 104,
+              "tile": 240,
+              "attr": 3,
+              "x": 119,
+              "oam": 10
+            },
+            {
+              "y": 120,
+              "tile": 252,
+              "attr": 3,
+              "x": 123,
+              "oam": 14
+            },
+            {
+              "y": 104,
+              "tile": 238,
+              "attr": 3,
+              "x": 111,
+              "oam": 25
+            },
+            {
+              "y": 120,
+              "tile": 242,
+              "attr": 3,
+              "x": 115,
+              "oam": 29
+            },
+            {
+              "y": 104,
+              "tile": 238,
+              "attr": 67,
+              "x": 135,
+              "oam": 44
+            },
+            {
+              "y": 104,
+              "tile": 240,
+              "attr": 67,
+              "x": 127,
+              "oam": 59
+            },
+            {
+              "y": 120,
+              "tile": 242,
+              "attr": 67,
+              "x": 131,
+              "oam": 63
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/8",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 43,
+          "y": 28,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 44,
+              "tile": 212,
+              "attr": 67,
+              "x": 43,
+              "oam": 7
+            },
+            {
+              "y": 44,
+              "tile": 210,
+              "attr": 67,
+              "x": 51,
+              "oam": 22
+            },
+            {
+              "y": 28,
+              "tile": 200,
+              "attr": 65,
+              "x": 43,
+              "oam": 37
+            },
+            {
+              "y": 28,
+              "tile": 198,
+              "attr": 65,
+              "x": 51,
+              "oam": 52
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "waterfall-hazards-0/0",
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 163,
+          "y": 8,
+          "w": 24,
+          "h": 15,
+          "parts": [
+            {
+              "y": 8,
+              "tile": 242,
+              "attr": 3,
+              "x": 163,
+              "oam": 6
+            },
+            {
+              "y": 8,
+              "tile": 242,
+              "attr": 67,
+              "x": 179,
+              "oam": 40
+            },
+            {
+              "y": 8,
+              "tile": 252,
+              "attr": 3,
+              "x": 171,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/2",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": true,
+          "flipY": false,
+          "x": 116,
+          "y": 134,
+          "w": 16,
+          "h": 28,
+          "parts": [
+            {
+              "y": 150,
+              "tile": 204,
+              "attr": 67,
+              "x": 116,
+              "oam": 3
+            },
+            {
+              "y": 150,
+              "tile": 206,
+              "attr": 67,
+              "x": 124,
+              "oam": 18
+            },
+            {
+              "y": 134,
+              "tile": 192,
+              "attr": 65,
+              "x": 116,
+              "oam": 33
+            },
+            {
+              "y": 134,
+              "tile": 190,
+              "attr": 65,
+              "x": 124,
+              "oam": 48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3-11999",
+      "stage": 3,
+      "f": 11999,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        10,
+        11,
+        96,
+        97,
+        70,
+        99
+      ],
+      "origin": {
+        "x": 0,
+        "y": 1065
+      },
+      "player": {
+        "x": 50,
+        "y": 71,
+        "w": 16,
+        "h": 20,
+        "bottom": 91
+      },
+      "sprite": {
+        "index": 8,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        163,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        177,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        115,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "waterfall-hazards-0/0",
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 144,
+          "y": 8,
+          "w": 24,
+          "h": 15,
+          "parts": [
+            {
+              "y": 8,
+              "tile": 252,
+              "attr": 3,
+              "x": 152,
+              "oam": 12
+            },
+            {
+              "y": 8,
+              "tile": 242,
+              "attr": 3,
+              "x": 144,
+              "oam": 27
+            },
+            {
+              "y": 8,
+              "tile": 242,
+              "attr": 67,
+              "x": 160,
+              "oam": 61
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "waterfall-hazards-0/0",
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 66,
+          "y": 104,
+          "w": 32,
+          "h": 31,
+          "parts": [
+            {
+              "y": 104,
+              "tile": 238,
+              "attr": 67,
+              "x": 90,
+              "oam": 1
+            },
+            {
+              "y": 104,
+              "tile": 240,
+              "attr": 67,
+              "x": 82,
+              "oam": 16
+            },
+            {
+              "y": 120,
+              "tile": 242,
+              "attr": 67,
+              "x": 86,
+              "oam": 20
+            },
+            {
+              "y": 104,
+              "tile": 240,
+              "attr": 3,
+              "x": 74,
+              "oam": 31
+            },
+            {
+              "y": 120,
+              "tile": 252,
+              "attr": 3,
+              "x": 78,
+              "oam": 35
+            },
+            {
+              "y": 104,
+              "tile": 238,
+              "attr": 3,
+              "x": 66,
+              "oam": 46
+            },
+            {
+              "y": 120,
+              "tile": 242,
+              "attr": 3,
+              "x": 70,
+              "oam": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4-3000",
+      "stage": 4,
+      "f": 3000,
+      "routine": 4,
+      "game": 5,
+      "location": 1,
+      "chr": [
+        1,
+        5,
+        8,
+        9,
+        72,
+        73,
+        104,
+        105
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": null,
+      "sprite": null,
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        208,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        80,
+        0,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        49,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        7,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        14,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 130,
+          "y": 136,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 130,
+              "tile": 14,
+              "attr": 2,
+              "x": 128,
+              "oam": 54
+            }
+          ]
+        },
+        {
+          "slot": 9,
+          "label": "source-pose-hd",
+          "index": "base-hall-0/0",
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 123,
+          "y": 98,
+          "w": 17,
+          "h": 24,
+          "parts": [
+            {
+              "y": 105,
+              "tile": 172,
+              "attr": 3,
+              "x": 131,
+              "oam": 5
+            },
+            {
+              "y": 106,
+              "tile": 170,
+              "attr": 3,
+              "x": 123,
+              "oam": 20
+            },
+            {
+              "y": 90,
+              "tile": 168,
+              "attr": 3,
+              "x": 128,
+              "oam": 35
+            },
+            {
+              "y": 89,
+              "tile": 206,
+              "attr": 1,
+              "x": 132,
+              "oam": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4-5700",
+      "stage": 4,
+      "f": 5700,
+      "routine": 4,
+      "game": 5,
+      "location": 1,
+      "chr": [
+        1,
+        5,
+        8,
+        9,
+        72,
+        73,
+        104,
+        105
+      ],
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "player": {
+        "x": 132,
+        "y": 144,
+        "w": 19,
+        "h": 45,
+        "bottom": 189
+      },
+      "sprite": {
+        "code": 80,
+        "index": "base-player/0",
+        "source": "v018-worlds/base-player.png",
+        "x": 132,
+        "y": 144,
+        "w": 19,
+        "h": 45
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        208,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        80,
+        0,
+        255,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        10,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": 9,
+          "label": "source-pose-hd",
+          "index": "base-hall-0/14",
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 146,
+          "y": 110,
+          "w": 8,
+          "h": 9,
+          "parts": [
+            {
+              "y": 107,
+              "tile": 240,
+              "attr": 1,
+              "x": 146,
+              "oam": 22
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 139,
+          "y": 132,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 126,
+              "tile": 14,
+              "attr": 2,
+              "x": 137,
+              "oam": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5-96",
+      "stage": 5,
+      "f": 96,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        14,
+        15,
+        80,
+        110,
+        82,
+        83
+      ],
+      "origin": {
+        "x": 14,
+        "y": 0
+      },
+      "player": {
+        "x": 120,
+        "y": 64,
+        "w": 16,
+        "h": 20,
+        "bottom": 84
+      },
+      "sprite": {
+        "index": 8,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        154,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        49,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 156,
+          "y": 75,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 69,
+              "tile": 14,
+              "attr": 2,
+              "x": 154,
+              "oam": 42
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 187,
+          "y": 106,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 100,
+              "tile": 14,
+              "attr": 2,
+              "x": 185,
+              "oam": 27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5-780",
+      "stage": 5,
+      "f": 780,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        14,
+        15,
+        80,
+        110,
+        82,
+        83
+      ],
+      "origin": {
+        "x": 383,
+        "y": 0
+      },
+      "player": null,
+      "sprite": null,
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        170,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        115,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        164,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": 13,
+          "label": "source-pose-hd",
+          "index": "combat-0/1",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 48,
+          "y": 122,
+          "w": 5,
+          "h": 5,
+          "parts": [
+            {
+              "y": 117,
+              "tile": 16,
+              "attr": 2,
+              "x": 46,
+              "oam": 39
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/0",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": true,
+          "flipY": false,
+          "x": 126,
+          "y": 124,
+          "w": 12,
+          "h": 12,
+          "parts": [
+            {
+              "y": 122,
+              "tile": 230,
+              "attr": 64,
+              "x": 132,
+              "oam": 31
+            },
+            {
+              "y": 122,
+              "tile": 230,
+              "attr": 128,
+              "x": 124,
+              "oam": 46
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/8",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 142,
+          "y": 117,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 133,
+              "tile": 212,
+              "attr": 3,
+              "x": 150,
+              "oam": 17
+            },
+            {
+              "y": 133,
+              "tile": 210,
+              "attr": 3,
+              "x": 142,
+              "oam": 32
+            },
+            {
+              "y": 117,
+              "tile": 200,
+              "attr": 1,
+              "x": 150,
+              "oam": 47
+            },
+            {
+              "y": 117,
+              "tile": 198,
+              "attr": 1,
+              "x": 142,
+              "oam": 62
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/6",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 122,
+          "y": 117,
+          "w": 16,
+          "h": 32,
+          "parts": [
+            {
+              "y": 133,
+              "tile": 204,
+              "attr": 3,
+              "x": 130,
+              "oam": 13
+            },
+            {
+              "y": 133,
+              "tile": 202,
+              "attr": 3,
+              "x": 122,
+              "oam": 28
+            },
+            {
+              "y": 117,
+              "tile": 192,
+              "attr": 1,
+              "x": 130,
+              "oam": 43
+            },
+            {
+              "y": 117,
+              "tile": 190,
+              "attr": 1,
+              "x": 122,
+              "oam": 58
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/0",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": false,
+          "flipY": false,
+          "x": 149,
+          "y": 44,
+          "w": 12,
+          "h": 12,
+          "parts": [
+            {
+              "y": 42,
+              "tile": 230,
+              "attr": 192,
+              "x": 155,
+              "oam": 9
+            },
+            {
+              "y": 42,
+              "tile": 230,
+              "attr": 0,
+              "x": 147,
+              "oam": 24
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/7",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 155,
+          "y": 118,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 117,
+              "tile": 194,
+              "attr": 1,
+              "x": 155,
+              "oam": 2
+            },
+            {
+              "y": 133,
+              "tile": 208,
+              "attr": 3,
+              "x": 163,
+              "oam": 21
+            },
+            {
+              "y": 133,
+              "tile": 206,
+              "attr": 3,
+              "x": 155,
+              "oam": 36
+            },
+            {
+              "y": 117,
+              "tile": 196,
+              "attr": 1,
+              "x": 163,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/8",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": false,
+          "flipY": false,
+          "x": 98,
+          "y": 117,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 117,
+              "tile": 242,
+              "attr": 3,
+              "x": 106,
+              "oam": 1
+            },
+            {
+              "y": 117,
+              "tile": 246,
+              "attr": 1,
+              "x": 114,
+              "oam": 5
+            },
+            {
+              "y": 117,
+              "tile": 238,
+              "attr": 3,
+              "x": 98,
+              "oam": 16
+            },
+            {
+              "y": 133,
+              "tile": 248,
+              "attr": 0,
+              "x": 114,
+              "oam": 20
+            },
+            {
+              "y": 133,
+              "tile": 244,
+              "attr": 3,
+              "x": 106,
+              "oam": 35
+            },
+            {
+              "y": 133,
+              "tile": 240,
+              "attr": 3,
+              "x": 98,
+              "oam": 50
+            },
+            {
+              "y": 117,
+              "tile": 250,
+              "attr": 1,
+              "x": 122,
+              "oam": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5-1800",
+      "stage": 5,
+      "f": 1800,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        14,
+        15,
+        80,
+        109,
+        82,
+        83
+      ],
+      "origin": {
+        "x": 804,
+        "y": 0
+      },
+      "player": null,
+      "sprite": null,
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        55,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        49,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        70,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        8,
+        0,
+        253,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 211,
+          "y": 35,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 29,
+              "tile": 14,
+              "attr": 2,
+              "x": 209,
+              "oam": 58
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "combat-0/1",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 49,
+          "y": 74,
+          "w": 5,
+          "h": 5,
+          "parts": [
+            {
+              "y": 69,
+              "tile": 16,
+              "attr": 2,
+              "x": 47,
+              "oam": 39
+            }
+          ]
+        },
+        {
+          "slot": 11,
+          "label": "source-pose-hd",
+          "index": "combat-0/1",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 19,
+          "y": 122,
+          "w": 5,
+          "h": 5,
+          "parts": [
+            {
+              "y": 117,
+              "tile": 16,
+              "attr": 2,
+              "x": 17,
+              "oam": 24
+            }
+          ]
+        },
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/8",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": false,
+          "flipY": false,
+          "x": 125,
+          "y": 165,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 181,
+              "tile": 244,
+              "attr": 3,
+              "x": 133,
+              "oam": 12
+            },
+            {
+              "y": 181,
+              "tile": 240,
+              "attr": 3,
+              "x": 125,
+              "oam": 27
+            },
+            {
+              "y": 165,
+              "tile": 250,
+              "attr": 1,
+              "x": 149,
+              "oam": 31
+            },
+            {
+              "y": 165,
+              "tile": 242,
+              "attr": 3,
+              "x": 133,
+              "oam": 42
+            },
+            {
+              "y": 165,
+              "tile": 246,
+              "attr": 1,
+              "x": 141,
+              "oam": 46
+            },
+            {
+              "y": 165,
+              "tile": 238,
+              "attr": 3,
+              "x": 125,
+              "oam": 57
+            },
+            {
+              "y": 181,
+              "tile": 248,
+              "attr": 0,
+              "x": 141,
+              "oam": 61
+            }
+          ]
+        },
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 179,
+          "y": 72,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 66,
+              "tile": 14,
+              "attr": 2,
+              "x": 177,
+              "oam": 9
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/8",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": false,
+          "flipY": false,
+          "x": 29,
+          "y": 117,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 133,
+              "tile": 240,
+              "attr": 3,
+              "x": 29,
+              "oam": 4
+            },
+            {
+              "y": 117,
+              "tile": 250,
+              "attr": 1,
+              "x": 53,
+              "oam": 8
+            },
+            {
+              "y": 117,
+              "tile": 242,
+              "attr": 3,
+              "x": 37,
+              "oam": 19
+            },
+            {
+              "y": 117,
+              "tile": 246,
+              "attr": 1,
+              "x": 45,
+              "oam": 23
+            },
+            {
+              "y": 117,
+              "tile": 238,
+              "attr": 3,
+              "x": 29,
+              "oam": 34
+            },
+            {
+              "y": 133,
+              "tile": 248,
+              "attr": 0,
+              "x": 45,
+              "oam": 38
+            },
+            {
+              "y": 133,
+              "tile": 244,
+              "attr": 3,
+              "x": 37,
+              "oam": 53
+            }
+          ]
+        },
+        {
+          "slot": 13,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/9",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": false,
+          "flipY": false,
+          "x": 223,
+          "y": 69,
+          "w": 31,
+          "h": 32,
+          "parts": [
+            {
+              "y": 69,
+              "tile": 242,
+              "attr": 3,
+              "x": 231,
+              "oam": 1
+            },
+            {
+              "y": 69,
+              "tile": 246,
+              "attr": 1,
+              "x": 238,
+              "oam": 5
+            },
+            {
+              "y": 69,
+              "tile": 238,
+              "attr": 3,
+              "x": 223,
+              "oam": 16
+            },
+            {
+              "y": 85,
+              "tile": 248,
+              "attr": 0,
+              "x": 238,
+              "oam": 20
+            },
+            {
+              "y": 85,
+              "tile": 244,
+              "attr": 3,
+              "x": 231,
+              "oam": 35
+            },
+            {
+              "y": 85,
+              "tile": 240,
+              "attr": 3,
+              "x": 223,
+              "oam": 50
+            },
+            {
+              "y": 69,
+              "tile": 250,
+              "attr": 1,
+              "x": 246,
+              "oam": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5-3000",
+      "stage": 5,
+      "f": 3000,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        14,
+        15,
+        80,
+        110,
+        82,
+        83
+      ],
+      "origin": {
+        "x": 1403,
+        "y": 0
+      },
+      "player": {
+        "x": 120,
+        "y": 119,
+        "w": 18,
+        "h": 34,
+        "bottom": 153
+      },
+      "sprite": {
+        "index": 4,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        202,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        33,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        104,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        212,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 204,
+          "y": 71,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 65,
+              "tile": 14,
+              "attr": 2,
+              "x": 202,
+              "oam": 55
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 236,
+          "y": 32,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 26,
+              "tile": 14,
+              "attr": 2,
+              "x": 234,
+              "oam": 40
+            }
+          ]
+        },
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/1",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": false,
+          "flipY": false,
+          "x": 81,
+          "y": 32,
+          "w": 16,
+          "h": 6,
+          "parts": [
+            {
+              "y": 27,
+              "tile": 232,
+              "attr": 0,
+              "x": 81,
+              "oam": 9
+            },
+            {
+              "y": 27,
+              "tile": 232,
+              "attr": 64,
+              "x": 89,
+              "oam": 58
+            }
+          ]
+        },
+        {
+          "slot": 6,
+          "label": "source-pose-hd",
+          "index": "soldiers-0/7",
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 4,
+          "y": 118,
+          "w": 16,
+          "h": 31,
+          "parts": [
+            {
+              "y": 133,
+              "tile": 208,
+              "attr": 3,
+              "x": 12,
+              "oam": 6
+            },
+            {
+              "y": 133,
+              "tile": 206,
+              "attr": 3,
+              "x": 4,
+              "oam": 21
+            },
+            {
+              "y": 117,
+              "tile": 196,
+              "attr": 1,
+              "x": 12,
+              "oam": 36
+            },
+            {
+              "y": 117,
+              "tile": 194,
+              "attr": 1,
+              "x": 4,
+              "oam": 51
+            }
+          ]
+        },
+        {
+          "slot": 15,
+          "label": "source-pose-hd",
+          "index": "cold-heat-hazards/8",
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "flip": false,
+          "flipY": false,
+          "x": 54,
+          "y": 117,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 133,
+              "tile": 244,
+              "attr": 3,
+              "x": 62,
+              "oam": 5
+            },
+            {
+              "y": 133,
+              "tile": 240,
+              "attr": 3,
+              "x": 54,
+              "oam": 20
+            },
+            {
+              "y": 117,
+              "tile": 250,
+              "attr": 1,
+              "x": 78,
+              "oam": 24
+            },
+            {
+              "y": 117,
+              "tile": 242,
+              "attr": 3,
+              "x": 62,
+              "oam": 35
+            },
+            {
+              "y": 117,
+              "tile": 246,
+              "attr": 1,
+              "x": 70,
+              "oam": 39
+            },
+            {
+              "y": 117,
+              "tile": 238,
+              "attr": 3,
+              "x": 54,
+              "oam": 50
+            },
+            {
+              "y": 133,
+              "tile": 248,
+              "attr": 0,
+              "x": 70,
+              "oam": 54
+            }
+          ]
+        },
+        {
+          "slot": 12,
+          "label": "source-pose-hd",
+          "index": "combat-0/13",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 28,
+          "y": 79,
+          "w": 32,
+          "h": 32,
+          "parts": [
+            {
+              "y": 95,
+              "tile": 100,
+              "attr": 194,
+              "x": 52,
+              "oam": 2
+            },
+            {
+              "y": 79,
+              "tile": 102,
+              "attr": 66,
+              "x": 44,
+              "oam": 13
+            },
+            {
+              "y": 95,
+              "tile": 102,
+              "attr": 194,
+              "x": 44,
+              "oam": 17
+            },
+            {
+              "y": 79,
+              "tile": 102,
+              "attr": 2,
+              "x": 36,
+              "oam": 28
+            },
+            {
+              "y": 95,
+              "tile": 102,
+              "attr": 130,
+              "x": 36,
+              "oam": 32
+            },
+            {
+              "y": 79,
+              "tile": 100,
+              "attr": 2,
+              "x": 28,
+              "oam": 43
+            },
+            {
+              "y": 95,
+              "tile": 100,
+              "attr": 130,
+              "x": 28,
+              "oam": 47
+            },
+            {
+              "y": 79,
+              "tile": 100,
+              "attr": 66,
+              "x": 52,
+              "oam": 62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "8-780",
+      "stage": 8,
+      "f": 780,
+      "routine": 4,
+      "game": 5,
+      "location": 0,
+      "chr": [
+        1,
+        4,
+        20,
+        21,
+        117,
+        93,
+        94,
+        53
+      ],
+      "origin": {
+        "x": 478,
+        "y": 0
+      },
+      "player": {
+        "x": 119,
+        "y": 121,
+        "w": 16,
+        "h": 20,
+        "bottom": 141
+      },
+      "sprite": {
+        "index": 10,
+        "source": "v009-faithful/player-source-poses-v009.png"
+      },
+      "ram": [
+        1,
+        0,
+        0,
+        0,
+        68,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        49,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        172,
+        0,
+        254,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "enemies": [
+        {
+          "slot": -7,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 180,
+          "y": 174,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 168,
+              "tile": 14,
+              "attr": 2,
+              "x": 178,
+              "oam": 20
+            }
+          ]
+        },
+        {
+          "slot": -8,
+          "label": "source-pose-hd",
+          "index": "combat-0/0",
+          "source": "v032-combat/combat-0.png",
+          "flip": false,
+          "flipY": false,
+          "x": 212,
+          "y": 167,
+          "w": 3,
+          "h": 3,
+          "parts": [
+            {
+              "y": 161,
+              "tile": 14,
+              "attr": 2,
+              "x": 210,
+              "oam": 5
+            }
+          ]
+        },
+        {
+          "slot": 14,
+          "label": "source-pose-hd",
+          "index": "alien-creatures-0/0",
+          "source": "v011-campaign/alien-creatures-0.png",
+          "flip": true,
+          "flipY": true,
+          "x": 122,
+          "y": 87,
+          "w": 24,
+          "h": 24,
+          "parts": [
+            {
+              "y": 97,
+              "tile": 182,
+              "attr": 2,
+              "x": 122,
+              "oam": 1
+            },
+            {
+              "y": 81,
+              "tile": 180,
+              "attr": 2,
+              "x": 138,
+              "oam": 16
+            },
+            {
+              "y": 81,
+              "tile": 178,
+              "attr": 2,
+              "x": 130,
+              "oam": 31
+            },
+            {
+              "y": 97,
+              "tile": 186,
+              "attr": 2,
+              "x": 138,
+              "oam": 35
+            },
+            {
+              "y": 81,
+              "tile": 176,
+              "attr": 2,
+              "x": 122,
+              "oam": 46
+            },
+            {
+              "y": 97,
+              "tile": 184,
+              "attr": 2,
+              "x": 130,
+              "oam": 50
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nativeFrames": 36520,
+  "barriers": []
+}

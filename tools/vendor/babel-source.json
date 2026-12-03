@@ -1,0 +1,16 @@
+{
+  "version": "7.28.5",
+  "dist": {
+    "shasum": "4fced2b23f9670a04b30cc4942c3e4b87bce4eff",
+    "tarball": "https://registry.npmjs.org/@babel/standalone/-/standalone-7.28.5.tgz",
+    "fileCount": 7,
+    "integrity": "sha512-1DViPYJpRU50irpGMfLBQ9B4kyfQuL6X7SS7pwTeWeZX0mNkjzPi0XFqxCjSdddZXUQy4AhnQnnesA/ZHnvAdw==",
+    "signatures": [
+      {
+        "sig": "MEQCIAhdgIkX9naiSZPKKYXk11LWBJeerc2I63k27i25FTW6AiBpOW1t+WHnW+5QMRQrtjMipZFJHgL7b5wowxsT2V2XBw==",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "unpackedSize": 38341439
+  }
+}

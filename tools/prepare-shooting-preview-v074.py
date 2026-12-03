@@ -1,0 +1,18 @@
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+s=(R/'tools/record-speedrun-v073.cjs').read_text('utf8')
+s=s.replace("O=path.join(R,'video/eight-speedrun-v073/source')","O=path.join(R,'video/shooting-audit-v074/capture')")
+s=s.replace("'-framerate','30'","'-framerate','60'").replace("'-r','30'","'-r','60'")
+s=s.replace("'stage'+stage+'-v073'","'stage'+stage+'-60fps-preview'")
+s=s.replace("for(let f=0;f<route.inputs.length;f++){","const ranges=[[0,600],[3000,3486]],limit=3486;for(let f=0;f<limit;f++){")
+s=s.replace("if(f%2===0){","if(ranges.some(([a,b])=>f>=a&&f<b)){")
+s=s.replace("const capturing=(captureStartFrame!==null||nes.cpu.mem[0x2c]===4)&&(stage===8||defeatFrame===null||f<defeatFrame+120);","const capturing=true;")
+s=s.replace("captureEndFrame=f+2","captureEndFrame=f+1")
+s=s.replace("fps:30,","fps:60,preview:true,ranges,")
+s=s.replace("completed:nes.cpu.mem[0x30]===stage||stage===8&&nes.cpu.mem[0x18]===6,","captureCompleted:true,nativeCompleted:nes.cpu.mem[0x30]===stage||stage===8&&nes.cpu.mem[0x18]===6,")
+s=s.replace("if(!result.completed)throw Error('Stage did not clear');","if(!result.captureCompleted)throw Error('Preview not captured');")
+s=s.replace("`stage${stage}-recording.json`","`stage${stage}-preview-report.json`")
+s=s.replace("completed:result.completed","captureCompleted:result.captureCompleted")
+s=s.replace('/* Actual packaged v060 renderer, native controller replays, isolated profile.\n * Two separate saved/native stage entries; no continuous-campaign claim. */','/* Diagnostic excerpts: identical native inputs, capture all 60 native frames. */')
+(R/'tools/record-shooting-preview-v074.cjs').write_text(s,encoding='utf8')
+print('Prepared 60fps diagnostic recorder: native first 10s + Boss excerpt.')

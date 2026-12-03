@@ -1,0 +1,86 @@
+{
+  "updated": "2026-11-28",
+  "userDirection": "热血摇滚；以下两条视频均由用户指定为可接受的音乐参考。",
+  "references": [
+    {
+      "url": "https://www.youtube.com/watch?v=SINjsb3plWI",
+      "title": "Contra. All stages soundtrack Metal cover. (nes/dendy) With gameplay, contra nes music",
+      "creator": "Michael Sobin (ProgMuz)",
+      "verified": "YouTube搜索结果返回作者简介及分曲章节；未直接听到音频。",
+      "chaptersFromCreator": {
+        "0:00": "Title Theme",
+        "0:06": "Jungle Theme",
+        "0:58": "Waterfall Theme",
+        "1:52": "Enemy Base",
+        "3:16": "Boss Battle",
+        "3:56": "Snow Field Theme",
+        "5:11": "Energy Zone Theme",
+        "6:13": "Aliens Lair Theme",
+        "6:40": "Stage Clear"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fed7LP7KQRU",
+      "title": "Contra ost cover [Nes 1&2 stages]",
+      "creator": null,
+      "verified": "YouTube页面标题可核实；页面正文只有站点页脚，oEmbed读取受到限流。未直接听到音频，不能据此声称已对比演奏、节奏、音色或混音。"
+    }
+  ],
+  "status": "v051用户反馈仍缺乏参考视频的热血感；v052为新的独立音箱建模试听，待用户听感判断，未替换游戏。",
+  "nextEvaluation": "尚未取得参考音轨，无法作真实节奏/音色/混音对比；不能把v052技术检查当成参考匹配或听感通过。",
+  "extractionAttempt": {
+    "date": "2026-11-28",
+    "installed_isolated": {
+      "yt-dlp": "2026.11.23",
+      "yt-dlp-ejs": "0.8.0",
+      "runtime": "Existing Electron 45.4.1 in Node mode, Node 24.22.3"
+    },
+    "test": {
+      "url": "https://www.youtube.com/watch?v=SINjsb3plWI",
+      "mode": "anonymous metadata only; ignore-config; normal yt-dlp default extraction",
+      "runtime_detected": true,
+      "status": "LOGIN_REQUIRED",
+      "error": "Sign in to confirm you're not a bot",
+      "audio_obtained": false,
+      "stopped_after_authentication_wall": true,
+      "second_url_not_retried_after_same_auth_wall": "https://www.youtube.com/watch?v=fed7LP7KQRU",
+      "browser_cookies_accessed": false,
+      "proxy_configuration_altered": false,
+      "game_source_changed": false
+    },
+    "official_projects": [
+      {
+        "url": "https://github.com/yt-dlp/yt-dlp",
+        "role": "Primary video metadata/download and FFmpeg-assisted audio extraction"
+      },
+      {
+        "url": "https://github.com/yt-dlp/yt-dlp/wiki/EJS",
+        "role": "Required JS runtime setup documentation"
+      },
+      {
+        "url": "https://github.com/FFmpeg/FFmpeg",
+        "role": "Local audio stream extraction/conversion; not a YouTube authentication solution"
+      },
+      {
+        "url": "https://github.com/axcore/tartube",
+        "role": "GUI frontend around download tools; does not establish a new extraction path"
+      },
+      {
+        "url": "https://github.com/TeamNewPipe/NewPipeExtractor",
+        "role": "Alternative Java extraction library; not tested and no verified solution to the current login requirement"
+      },
+      {
+        "url": "https://github.com/JuanBindez/pytubefix",
+        "role": "Alternative Python YouTube library; not tested and no verified solution to the current login requirement"
+      },
+      {
+        "url": "https://github.com/librosa/librosa",
+        "role": "Music analysis after a real audio file becomes available"
+      },
+      {
+        "url": "https://github.com/adefossez/demucs",
+        "role": "Optional local instrument stem separation; cannot fetch blocked video audio"
+      }
+    ]
+  }
+}

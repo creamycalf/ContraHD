@@ -1,0 +1,9 @@
+{
+  "method": "Visual inspection of decoded final stage clip frames and actual capture frames; native HP and controller causality checked separately.",
+  "openingShotReviewed": true,
+  "bossShotsReviewed": true,
+  "endingReviewed": true,
+  "samples": [[1,2.1],[1,53],[1,55],[3,47],[6,63],[6,65],[7,73.5],[8,30],[8,50],[8,71],[8,85],[8,94]],
+  "openingProof": "Native input 125 fires; bullet visible at 126; enemy hit at 133 with 41px horizontal hero/enemy separation.",
+  "notes": "Visible native projectile volleys at reviewed Boss frames. Ending shows hero at helicopter, helicopter over island, and native game credits. This is sampled frame review, not a claim that all art defects have been fixed or every point-blank projectile has visible flight. Existing clipped-pose/pixel fallback defects remain. User acceptance pending."
+}

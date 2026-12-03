@@ -1,0 +1,181 @@
+{
+  "rows": [
+    {
+      "version": "048",
+      "stage": 1,
+      "samples": 1746667,
+      "peak": 0.6400147080421448,
+      "rms": 0.14529217779636383,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.004229045007377863,
+      "adjacentSampleJump99": 0.09361515194177628
+    },
+    {
+      "version": "048",
+      "stage": 2,
+      "samples": 1574400,
+      "peak": 0.5705178380012512,
+      "rms": 0.13066858053207397,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.0011506862938404083,
+      "adjacentSampleJump99": 0.10060252994298935
+    },
+    {
+      "version": "048",
+      "stage": 3,
+      "samples": 1314667,
+      "peak": 0.7221869826316833,
+      "rms": 0.14821472764015198,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.04237566143274307,
+      "adjacentSampleJump99": 0.09495292603969574
+    },
+    {
+      "version": "048",
+      "stage": 4,
+      "samples": 1574400,
+      "peak": 0.5698969960212708,
+      "rms": 0.1306653767824173,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.0014182422310113907,
+      "adjacentSampleJump99": 0.10128771513700485
+    },
+    {
+      "version": "048",
+      "stage": 5,
+      "samples": 1154667,
+      "peak": 0.6861746907234192,
+      "rms": 0.12614399194717407,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.0209365114569664,
+      "adjacentSampleJump99": 0.09777181595563889
+    },
+    {
+      "version": "048",
+      "stage": 6,
+      "samples": 825067,
+      "peak": 0.7540148496627808,
+      "rms": 0.14511443674564362,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.01534532755613327,
+      "adjacentSampleJump99": 0.09645971655845642
+    },
+    {
+      "version": "048",
+      "stage": 7,
+      "samples": 1746667,
+      "peak": 0.6448006629943848,
+      "rms": 0.14584165811538696,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.004834047518670559,
+      "adjacentSampleJump99": 0.0938754677772522
+    },
+    {
+      "version": "048",
+      "stage": 8,
+      "samples": 1071467,
+      "peak": 0.7834200859069824,
+      "rms": 0.15828214585781097,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.0558173693716526,
+      "adjacentSampleJump99": 0.0944540873169899
+    },
+    {
+      "version": "049",
+      "stage": 1,
+      "samples": 1746667,
+      "peak": 0.9387366771697998,
+      "rms": 0.1627536118030548,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.003159304615110159,
+      "adjacentSampleJump99": 0.16802972555160522
+    },
+    {
+      "version": "049",
+      "stage": 2,
+      "samples": 1574400,
+      "peak": 0.8851381540298462,
+      "rms": 0.13882814347743988,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.004191309679299593,
+      "adjacentSampleJump99": 0.19089479744434357
+    },
+    {
+      "version": "049",
+      "stage": 3,
+      "samples": 1314667,
+      "peak": 0.8859870433807373,
+      "rms": 0.15357540547847748,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.006322832778096199,
+      "adjacentSampleJump99": 0.15772473812103271
+    },
+    {
+      "version": "049",
+      "stage": 4,
+      "samples": 1574400,
+      "peak": 0.8387909531593323,
+      "rms": 0.13882188498973846,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.0043969592079520226,
+      "adjacentSampleJump99": 0.19100816547870636
+    },
+    {
+      "version": "049",
+      "stage": 5,
+      "samples": 1154667,
+      "peak": 0.8619123697280884,
+      "rms": 0.1309298276901245,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.007737277075648308,
+      "adjacentSampleJump99": 0.1774010956287384
+    },
+    {
+      "version": "049",
+      "stage": 6,
+      "samples": 825067,
+      "peak": 0.9179785251617432,
+      "rms": 0.16653969883918762,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.005764576606452465,
+      "adjacentSampleJump99": 0.17893829941749573
+    },
+    {
+      "version": "049",
+      "stage": 7,
+      "samples": 1746667,
+      "peak": 0.9029825329780579,
+      "rms": 0.1607714742422104,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.002410947112366557,
+      "adjacentSampleJump99": 0.1667419970035553
+    },
+    {
+      "version": "049",
+      "stage": 8,
+      "samples": 1071467,
+      "peak": 0.9208208322525024,
+      "rms": 0.14754049479961395,
+      "clipped": 0,
+      "nonfinite": 0,
+      "loopBoundaryJump": 0.0015070433728396893,
+      "adjacentSampleJump99": 0.15487581491470337
+    }
+  ],
+  "passed": true
+}

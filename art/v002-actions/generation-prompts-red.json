@@ -1,0 +1,100 @@
+{
+  "jobs": [
+    {
+      "id": "lance-run-idle-v002",
+      "character": "lance",
+      "family": "run-idle",
+      "cells": [
+        "run_right_01_contact",
+        "run_right_02_down",
+        "run_right_03_pass",
+        "run_right_04_up",
+        "run_right_05_opposite_contact",
+        "run_right_06_opposite_down",
+        "run_right_07_opposite_pass",
+        "run_right_08_opposite_up",
+        "idle_aim_right",
+        "idle_breathe_right",
+        "run_aim_up45",
+        "run_aim_up90"
+      ],
+      "references": [
+        "C:\\Users\\Administrator\\.codex\\generated_images\\01a1f467-d459-7e72-9cf8-06528632a635\\exec-c73c89a8-477f-4ae4-a4f2-e243b157450e.png",
+        "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\lance-character-study-v001.png"
+      ],
+      "prompt": "Edit IMAGE 1, the existing 12-cell transparent blue-trouser game character action sheet. IMAGE 2 is the approved RED-TROUSER character identity reference. Produce the corresponding RED-TROUSER version of IMAGE 1.\nPreserve ALL twelve exact poses, row/column layout, figure locations, figure scale, silhouettes, limbs, hand positions, equipment directions and illustration rendering from image 1. Change ONLY the blue trousers to the deep red cloth of image 2, and match the slightly darker hair and face identity of image 2. Keep skin, red headband, black boots and carried equipment consistent. Do not add any figures, body parts, effects, background colors, labels, or grid lines. Do not rearrange or re-pose the figures.\nMaintain the original landscape 4:3, four columns by three rows, and genuine transparent background. Remove stray colored speckling outside the solid sprite silhouettes; clean alpha edges without halos. Every isolated sprite must remain complete. This is a non-graphic animation art study for a classic 2D video game. Sheet family: run-idle."
+    },
+    {
+      "id": "lance-aim-prone-v002",
+      "character": "lance",
+      "family": "aim-prone",
+      "cells": [
+        "stand_aim_right",
+        "stand_aim_up45",
+        "stand_aim_up90",
+        "stand_ready_variant",
+        "prone_aim_right",
+        "prone_ready_variant",
+        "prone_enter",
+        "prone_exit",
+        "air_aim_up45",
+        "air_aim_up90",
+        "air_aim_down45",
+        "air_aim_down90"
+      ],
+      "references": [
+        "C:\\Users\\Administrator\\.codex\\generated_images\\01a1f467-d459-7e72-9cf8-06528632a635\\exec-0290de04-69ae-4512-871c-83d86b9a8794.png",
+        "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\lance-character-study-v001.png"
+      ],
+      "prompt": "Edit IMAGE 1, the existing 12-cell transparent blue-trouser game character action sheet. IMAGE 2 is the approved RED-TROUSER character identity reference. Produce the corresponding RED-TROUSER version of IMAGE 1.\nPreserve ALL twelve exact poses, row/column layout, figure locations, figure scale, silhouettes, limbs, hand positions, equipment directions and illustration rendering from image 1. Change ONLY the blue trousers to the deep red cloth of image 2, and match the slightly darker hair and face identity of image 2. Keep skin, red headband, black boots and carried equipment consistent. Do not add any figures, body parts, effects, background colors, labels, or grid lines. Do not rearrange or re-pose the figures.\nMaintain the original landscape 4:3, four columns by three rows, and genuine transparent background. Remove stray colored speckling outside the solid sprite silhouettes; clean alpha edges without halos. Every isolated sprite must remain complete. This is a non-graphic animation art study for a classic 2D video game. Sheet family: aim-prone."
+    },
+    {
+      "id": "lance-jump-v002",
+      "character": "lance",
+      "family": "jump",
+      "cells": [
+        "somersault_000",
+        "somersault_045",
+        "somersault_090",
+        "somersault_135",
+        "somersault_180",
+        "somersault_225",
+        "somersault_270",
+        "somersault_315",
+        "jump_takeoff",
+        "jump_open_air",
+        "jump_descend",
+        "jump_land"
+      ],
+      "references": [
+        "C:\\Users\\Administrator\\.codex\\generated_images\\01a1f467-d459-7e72-9cf8-06528632a635\\exec-3fc093a1-c078-451d-94fa-4fe144a431c7.png",
+        "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\lance-character-study-v001.png"
+      ],
+      "prompt": "Edit IMAGE 1, the existing 12-cell transparent blue-trouser game character action sheet. IMAGE 2 is the approved RED-TROUSER character identity reference. Produce the corresponding RED-TROUSER version of IMAGE 1.\nPreserve ALL twelve exact poses, row/column layout, figure locations, figure scale, silhouettes, limbs, hand positions, equipment directions and illustration rendering from image 1. Change ONLY the blue trousers to the deep red cloth of image 2, and match the slightly darker hair and face identity of image 2. Keep skin, red headband, black boots and carried equipment consistent. Do not add any figures, body parts, effects, background colors, labels, or grid lines. Do not rearrange or re-pose the figures.\nMaintain the original landscape 4:3, four columns by three rows, and genuine transparent background. Remove stray colored speckling outside the solid sprite silhouettes; clean alpha edges without halos. Every isolated sprite must remain complete. This is a non-graphic animation art study for a classic 2D video game. Sheet family: jump."
+    },
+    {
+      "id": "lance-water-fall-v002",
+      "character": "lance",
+      "family": "water-fall",
+      "cells": [
+        "water_idle_head_shoulders",
+        "water_ready_horizontal",
+        "water_ready_up45",
+        "water_ready_up90",
+        "water_exit_low",
+        "water_exit_high",
+        "lose_balance_start",
+        "fall_back_lean",
+        "fall_back_horizontal",
+        "fall_back_descend",
+        "ground_contact",
+        "lying_still"
+      ],
+      "references": [
+        "C:\\Users\\Administrator\\.codex\\generated_images\\01a1f467-d459-7e72-9cf8-06528632a635\\exec-3da5c0b1-4239-4cc4-a8cd-d57619dc7f9a.png",
+        "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\art\\v001\\accepted\\lance-character-study-v001.png"
+      ],
+      "prompt": "Edit IMAGE 1, the existing 12-cell transparent blue-trouser game character action sheet. IMAGE 2 is the approved RED-TROUSER character identity reference. Produce the corresponding RED-TROUSER version of IMAGE 1.\nPreserve ALL twelve exact poses, row/column layout, figure locations, figure scale, silhouettes, limbs, hand positions, equipment directions and illustration rendering from image 1. Change ONLY the blue trousers to the deep red cloth of image 2, and match the slightly darker hair and face identity of image 2. Keep skin, red headband, black boots and carried equipment consistent. Do not add any figures, body parts, effects, background colors, labels, or grid lines. Do not rearrange or re-pose the figures.\nMaintain the original landscape 4:3, four columns by three rows, and genuine transparent background. Remove stray colored speckling outside the solid sprite silhouettes; clean alpha edges without halos. Every isolated sprite must remain complete. This is a non-graphic animation art study for a classic 2D video game. Sheet family: water-fall."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+v065 production notes
+
+guardian-atlas-original.png — edit. Reference: art/v018-worlds/stage-3-master.png.
+Design brief retained after generation (summary, not a verbatim prompt): keep the original atlas layout, guardian pose, silhouette and joints; replace the upper-left guardian material with aged gunmetal, bronze, titanium, red inset eyes, roughness and metallic edge highlights. Only this boss region is adopted by the runtime; incidental changes elsewhere in the returned atlas are excluded.
+
+robot-sheet-original.png — edit. Reference: art/v011-campaign/energy-boss-0.png.
+Design brief retained after generation (summary, not a verbatim prompt): retain the original 4×4 cells, native standing/walking/attack poses and framing. Replace the blue plastic appearance with believable mechanical gunmetal limbs, hydraulic joints, worn crimson armor, machined plates and restrained highlights. Runtime retains the original source sheet's alpha silhouette and crop coordinates; generated halos are excluded.
+
+ice-material-original.png — generate. Exact submitted prompt:
+Production game MATERIAL TEXTURE, square seamless blue frozen rock cliff face for a modern realistic 2.5D side scrolling action game in a snowy night environment. Fill the entire image edge to edge with varied angular slate boulders embedded in blue-gray ice, crevices, subtle frosty sparkling roughness, convincing volumetric chiseled rock facets and cold soft upper left lighting. Medium and small scale irregular geological details, many differently sized asymmetrical rocks and branching cracks. Rich dark blue crevices but readable, restrained white highlights. Orthographic straight-on, consistent material detail scale across entire image. This is only a seamless cliff surface/albedo material swatch, NO sky, NO horizon, NO terrain outline, NO large white snow cap, NO platforms, NO trees, NO figures, NO buildings, NO text, no borders, no symmetry and no repeated ornamental pattern. Tile seamlessly in both axes.
+
+All originals were visually inspected and their true raster dimensions verified before adoption. Originals are preserved byte-for-byte. The snow scene composition is deterministic repository code: tools/build-snow-geometry-v065.py. It uses decoded original ROM terrain records as the geometry authority, a single fixed four-pixel display contact offset, the reviewed ice material, existing snowy pine artwork and existing water/remote-scenery assets. No game collision/map data is changed.

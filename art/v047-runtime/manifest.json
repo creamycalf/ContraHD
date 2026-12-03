@@ -1,0 +1,338 @@
+{
+  "format": 1,
+  "source": "build-time v046 canvas export; runtime PNG lossless",
+  "notAIGenerated": true,
+  "sourceHashes": {
+    "materials-v010.js": "4f8854eeaa1755cba92b33e9ed11f2215265bc04dc2e01047f975687510ee3c6",
+    "campaign-materials-v011.js": "b024e7c4fb0b1966303abc32ae9f06c70e97225ba5c2c9b7bad7b0554fd3e1eb",
+    "stage1-materials-v013.js": "ba62bb0b1172c286b6f5d8abab52416676a13aa69d1e79f241bc5ba3ce1f2686",
+    "stage1-surface-v016.js": "1ab528236b8f0dca67242c7f0f39d52805647f1b85d266e8896186bfb0c15daa"
+  },
+  "images": [
+    {
+      "name": "canvas-1.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 8312856,
+      "after": 6600092,
+      "rgbaSHA256": "3242bdfc30b5bb726cf3dc74b38e05e6ae10d898e1b3a29962bddb2e77acfb22"
+    },
+    {
+      "name": "canvas-2.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 92607,
+      "after": 45402,
+      "rgbaSHA256": "126abe1838d05ff651769824e1a249412eef23c20dbf9d0dc3ae9d67a7893232"
+    },
+    {
+      "name": "canvas-3.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 1466659,
+      "after": 1194271,
+      "rgbaSHA256": "9875d8097bc9851aaab49f4d4345c2b7fa75a1e610d2d1a6c52c0366156d18af"
+    },
+    {
+      "name": "canvas-4.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 27538,
+      "after": 15558,
+      "rgbaSHA256": "44495ea04f53543106602293c517d06e2750232a968fd6397f8340eb74fd516b"
+    },
+    {
+      "name": "canvas-5.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 7971912,
+      "after": 5770409,
+      "rgbaSHA256": "47e156e06d9d3f4fcc11a9ee1d79c718b42d5aebfc05d8c975fe9c078696b55f"
+    },
+    {
+      "name": "canvas-6.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 59094,
+      "after": 31051,
+      "rgbaSHA256": "df70e71b416a3beb248f82069d92da13a1c8e0eb9274702ac8557d58ea1cc2e0"
+    },
+    {
+      "name": "canvas-7.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 1121179,
+      "after": 848449,
+      "rgbaSHA256": "b3536b5752fd969c28051ebaf9424b97d62d97a76f091f33e1d070f9680b6074"
+    },
+    {
+      "name": "canvas-8.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 17605,
+      "after": 10513,
+      "rgbaSHA256": "b666cd64b86854ca0d12d815cb6e13fdc4d3185b16ca6facd0c9c0c7bd8b9241"
+    },
+    {
+      "name": "canvas-9.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 8581224,
+      "after": 7014156,
+      "rgbaSHA256": "9ee1887e0d743cf111b1b84e28d09d4216a135145f2bba540d4a7cac373b05bf"
+    },
+    {
+      "name": "canvas-10.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 117021,
+      "after": 63188,
+      "rgbaSHA256": "525311a56adcc4d42ffe416df88b48eb66630d4bbade4d997ee7c604a271509c"
+    },
+    {
+      "name": "canvas-11.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 2645316,
+      "after": 2215055,
+      "rgbaSHA256": "3c85549720f5490f57e2ff0613a0acaef423f9535ce070642b8164c35ae5c741"
+    },
+    {
+      "name": "canvas-12.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 53327,
+      "after": 33519,
+      "rgbaSHA256": "218ccfcb03c6348ec08338010a98fd111ca892d3d3510773c120bbf9cd73b635"
+    },
+    {
+      "name": "canvas-13.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 7827041,
+      "after": 5539855,
+      "rgbaSHA256": "e4d4d4ef22b080c48157b94fab722ebcceff6bc40ef03dda64779406ae8d0ffe"
+    },
+    {
+      "name": "canvas-14.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 54836,
+      "after": 29542,
+      "rgbaSHA256": "5fed656869dc968f066de1ee2dad9bfb0258c8582eb939d77a17af1c27c11bdb"
+    },
+    {
+      "name": "canvas-15.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 1119621,
+      "after": 840395,
+      "rgbaSHA256": "79424cce835c93c4e3dcebe26c29c9d3effecb8d6ab0908df4fbe592f8ddbccd"
+    },
+    {
+      "name": "canvas-16.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 16664,
+      "after": 10521,
+      "rgbaSHA256": "20d70c606d24459243b95fd0feeafeedea2eb9b40c10319edaf4eaf950462bcf"
+    },
+    {
+      "name": "canvas-17.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 4758887,
+      "after": 3670283,
+      "rgbaSHA256": "e22673cb8264486ba5fa45e0d4df672bf8be8acded9efdd92254e16be617a63d"
+    },
+    {
+      "name": "canvas-18.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 65477,
+      "after": 33592,
+      "rgbaSHA256": "603bc0508bc52110424f951fbc11f1176e9cfc22d9bf796b2edc80431f07bb5f"
+    },
+    {
+      "name": "canvas-19.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 1063058,
+      "after": 833562,
+      "rgbaSHA256": "c52a23231a05813c9fb38668c83f47a0aa4cd5d2ccfcaa5710491e5eafbb1f08"
+    },
+    {
+      "name": "canvas-20.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 21025,
+      "after": 12096,
+      "rgbaSHA256": "be84d23e193320d04998069fd5c21f57bd9a9d6f757ea6446ae2c138ee4426f6"
+    },
+    {
+      "name": "canvas-21.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 6775432,
+      "after": 4686370,
+      "rgbaSHA256": "261fc3631d16c7784f2e6ecee1e1582195bccf487f92fcdf0a70f74314733571"
+    },
+    {
+      "name": "canvas-22.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 54714,
+      "after": 26791,
+      "rgbaSHA256": "185d603efe1ab441437f0eec86906742c0e45a68a5b705287f4ae4f89b851e5b"
+    },
+    {
+      "name": "canvas-23.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 521819,
+      "after": 379085,
+      "rgbaSHA256": "b011d08d69e7f62db6790aff3cefa9e1f51b66e5920d9e4f4e57211df8f1a6cc"
+    },
+    {
+      "name": "canvas-24.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 8928,
+      "after": 4267,
+      "rgbaSHA256": "3f3cbb5f38dcbdc2efb7c488afd2410065b769667fb31489d4299d5aa587aab8"
+    },
+    {
+      "name": "canvas-25.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 4181738,
+      "after": 2944158,
+      "rgbaSHA256": "f2af2f5f10a3594660864a6d411a3819e399d1c685e7f680f5404a3bc9f88ed7"
+    },
+    {
+      "name": "canvas-26.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 44012,
+      "after": 19468,
+      "rgbaSHA256": "d201818ca51f98c4bb3f0cc664a8abc8531a6be21b37b5e63babd965a8541107"
+    },
+    {
+      "name": "canvas-27.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 702385,
+      "after": 504253,
+      "rgbaSHA256": "514951cc43e56f4f7e044cab322918c4ec83541c9241a698a5d7d1ebe83d69f2"
+    },
+    {
+      "name": "canvas-28.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 11803,
+      "after": 6257,
+      "rgbaSHA256": "8c49629c0f584c86c9f871fde97214b169446e135a49f76a9e6922d86f681e41"
+    },
+    {
+      "name": "canvas-29.png",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "before": 6970292,
+      "after": 5708041,
+      "rgbaSHA256": "54cc32d28d37ed408e9596d09b69b20f35bb118aedcf9cc4a2b96d6088b9b7df"
+    },
+    {
+      "name": "canvas-30.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "before": 96778,
+      "after": 49086,
+      "rgbaSHA256": "81cfa706aa732c6b77228a5717eb31a64b480525267f0a764cc421ff112e729c"
+    },
+    {
+      "name": "canvas-31.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "before": 1564000,
+      "after": 1301207,
+      "rgbaSHA256": "ac8c9866319937d48d2eb09924c2775c173f89dbf950ac1bbd6fef1b362ca42c"
+    },
+    {
+      "name": "canvas-32.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "before": 30485,
+      "after": 19972,
+      "rgbaSHA256": "5c334dcef57919d87939ee35a6bdb632fa50259d9a897b6ecf914b506830f215"
+    }
+  ],
+  "bytesBefore": 66355333,
+  "bytesAfter": 50460464,
+  "unusedExportNotLoaded": "canvas-0.png and continuousArt original pictures; retained build export evidence, not runtime prerequisites",
+  "nodes": 38772,
+  "sameDecodedRGBA": true
+}

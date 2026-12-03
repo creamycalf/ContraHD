@@ -1,0 +1,3780 @@
+{
+  "mode": "deep",
+  "nativeFrames": 2016,
+  "paintSamples": 588,
+  "cases": [
+    {
+      "name": "deep-2-0",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 33,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        22,
+        21
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-0-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-5",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 34,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        22,
+        "bullet",
+        21
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-5-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-113",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 40,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        20,
+        22
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-113-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-114",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 41,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        20,
+        22
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-114-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-115",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 37,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        20,
+        22
+      ],
+      "minSourceRatio": 0.9955357142857143,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-115-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-146",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 38,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        22,
+        20,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-146-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-147",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 36,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        22,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-147-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-154",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 43,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        2,
+        22
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-154-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-163",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 43,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        2,
+        22,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-163-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-164",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 46,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        2,
+        22,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-164-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-165",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 43,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        2,
+        22,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-165-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-196",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 22,
+      "missing": 0,
+      "screenPositions": [
+        "1/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        22
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-196-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-306",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 18,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-306-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-307",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 21,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-307-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-387",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 17,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-387-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-404",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 21,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-404-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-531",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 49,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22,
+        24
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-531-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-532",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 46,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22,
+        24
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-532-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-547",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 50,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-547-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-553",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 47,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-553-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-554",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 44,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-554-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-561",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 44,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-561-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-570",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 42,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-570-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-571",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 41,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-571-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-602",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 32,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        22
+      ],
+      "minSourceRatio": 0.9910714285714286,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-602-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-2-835",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 48,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        21,
+        19,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-835-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-2-836",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 42,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        21,
+        19,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-836-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-2-851",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 49,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        21,
+        2,
+        19
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-851-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-2-852",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 45,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        2,
+        19,
+        21
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-852-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-2-867",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 30,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        21,
+        2,
+        19
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-867-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-2-883",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 9,
+      "missing": 0,
+      "screenPositions": [
+        "1/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        21,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-883-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-2-1088",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 21,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1088-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1313",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 52,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        21,
+        23
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1313-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1409",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 40,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        23
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1409-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1410",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 39,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        23
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1410-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1426",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 38,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        23
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1426-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1427",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 35,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        23
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1427-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1458",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 22,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23,
+        1
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1458-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1569",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 54,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        21
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1569-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1719",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 47,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        23,
+        18
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1719-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1846",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        18,
+        21
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1846-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1847",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        21,
+        18
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1847-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-2-1878",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 15,
+      "missing": 0,
+      "screenPositions": [
+        "1/2"
+      ],
+      "enemyTypes": [
+        "player-0",
+        18,
+        21
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-2-1878-0"
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 4,
+        "lives": 96
+      }
+    },
+    {
+      "name": "deep-4-0",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 22,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        22
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-0-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-4-89",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 39,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-89-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-4-163",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 37,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22,
+        21
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-163-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 98
+      }
+    },
+    {
+      "name": "deep-4-451",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 41,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        1,
+        24,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-451-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-452",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 44,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        24
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-452-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-538",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 86,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        24,
+        20
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-538-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-539",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 87,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        24,
+        20
+      ],
+      "minSourceRatio": 0.9866071428571429,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-539-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-570",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        1,
+        24,
+        20,
+        19,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-570-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-571",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 67,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        19,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-571-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-572",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 63,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        19,
+        2
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-572-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-578",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 76,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        24,
+        2,
+        19
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-578-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-587",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 74,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        2,
+        24,
+        19,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-587-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-588",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 71,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        2,
+        19,
+        24,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-588-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-603",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 52,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        2,
+        24,
+        19,
+        "bullet"
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-603-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-619",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "3/0"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        2,
+        24
+      ],
+      "minSourceRatio": 0.9464285714285714,
+      "dirtyMax": 4,
+      "unowned": [],
+      "captures": [
+        "deep-4-619-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-730",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 18,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-730-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-731",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 21,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet"
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-731-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-859",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 25,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-859-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-913",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 32,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-913-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-914",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 29,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-914-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-930",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-930-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-931",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-931-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-932",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 27,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        1,
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-932-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-963",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 19,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-963-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1019",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1019-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1145",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 24,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1145-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1146",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 26,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1146-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1162",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 28,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1162-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1163",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 25,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1163-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1194",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 17,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1194-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1459",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 33,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        21,
+        17
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1459-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1473",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 33,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        17,
+        21
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1473-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1474",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 30,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        17,
+        21
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1474-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1490",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 37,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        17,
+        21
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1490-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1491",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 36,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        17,
+        21
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1491-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1522",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 42,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        21,
+        17
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1522-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-1523",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 40,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        21,
+        17
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-1523-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 97
+      }
+    },
+    {
+      "name": "deep-4-5591",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 33,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        23,
+        18
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-5591-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 91
+      }
+    },
+    {
+      "name": "deep-4-5718",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 22,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        18
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-5718-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 91
+      }
+    },
+    {
+      "name": "deep-4-5719",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 25,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        "bullet",
+        18
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-5719-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 91
+      }
+    },
+    {
+      "name": "deep-4-5750",
+      "mechanismStates": [],
+      "frames": 24,
+      "paints": 7,
+      "actorSamples": 13,
+      "missing": 0,
+      "screenPositions": [
+        "3/1"
+      ],
+      "enemyTypes": [
+        "player-0",
+        18,
+        22
+      ],
+      "minSourceRatio": 0.9821428571428571,
+      "dirtyMax": 2,
+      "unowned": [],
+      "captures": [
+        "deep-4-5750-0"
+      ],
+      "final": {
+        "stage": 4,
+        "routine": 4,
+        "lives": 91
+      }
+    }
+  ],
+  "missingActors": [],
+  "missingBackground": [],
+  "ramMismatch": 0,
+  "cpuMismatch": 0,
+  "oamMismatch": 0,
+  "vramMismatch": 0,
+  "paintMutation": 0,
+  "glErrors": 0,
+  "unownedSpriteFrames": 0,
+  "fullCampaignClear": false,
+  "geometryAccepted": false,
+  "nativeParityPassed": true,
+  "visualCoveragePassed": true,
+  "inspection": {
+    "frames": 672,
+    "fallbacks": [],
+    "bounds": [],
+    "layers": {
+      "2/6/1/105": 441,
+      "2/6/1/12": 444,
+      "2/6/1/106": 634,
+      "2/6/1/111": 634,
+      "2/0/1/105": 630,
+      "2/0/1/12": 616,
+      "2/0/1/106": 435,
+      "2/0/1/111": 435,
+      "4/6/3/105": 189,
+      "4/6/3/12": 192,
+      "4/6/3/106": 1827,
+      "4/6/3/111": 1827,
+      "4/0/3/105": 371,
+      "4/0/3/12": 364,
+      "4/0/3/106": 255,
+      "4/0/3/111": 255
+    },
+    "waterLegacyPixels": 0
+  },
+  "survey": {
+    "changed": {
+      "2/1/105": {
+        "stage": 2,
+        "config": 1,
+        "id": 105,
+        "mutations": {
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 58,
+            "atlas": true
+          },
+          "222/12/3928364523": {
+            "id": 222,
+            "pal": 12,
+            "hash": 3928364523,
+            "count": 31,
+            "atlas": true
+          },
+          "90/4/3317257252": {
+            "id": 90,
+            "pal": 4,
+            "hash": 3317257252,
+            "count": 90,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 270,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 270,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 810,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 47,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 47,
+            "atlas": true
+          },
+          "242/12/56169458": {
+            "id": 242,
+            "pal": 12,
+            "hash": 56169458,
+            "count": 11,
+            "atlas": true
+          },
+          "243/12/2977354591": {
+            "id": 243,
+            "pal": 12,
+            "hash": 2977354591,
+            "count": 11,
+            "atlas": true
+          },
+          "246/12/2452242076": {
+            "id": 246,
+            "pal": 12,
+            "hash": 2452242076,
+            "count": 8,
+            "atlas": true
+          },
+          "247/12/3846029625": {
+            "id": 247,
+            "pal": 12,
+            "hash": 3846029625,
+            "count": 8,
+            "atlas": true
+          },
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 40,
+            "atlas": true
+          },
+          "223/12/878434133": {
+            "id": 223,
+            "pal": 12,
+            "hash": 878434133,
+            "count": 4,
+            "atlas": true
+          },
+          "206/12/1556072744": {
+            "id": 206,
+            "pal": 12,
+            "hash": 1556072744,
+            "count": 88,
+            "atlas": true
+          },
+          "207/12/3839818045": {
+            "id": 207,
+            "pal": 12,
+            "hash": 3839818045,
+            "count": 88,
+            "atlas": true
+          }
+        },
+        "samples": 1881
+      },
+      "2/1/12": {
+        "stage": 2,
+        "config": 1,
+        "id": 12,
+        "mutations": {
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 18,
+            "atlas": true
+          },
+          "223/12/878434133": {
+            "id": 223,
+            "pal": 12,
+            "hash": 878434133,
+            "count": 33,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 264,
+            "atlas": true
+          },
+          "92/4/997514347": {
+            "id": 92,
+            "pal": 4,
+            "hash": 997514347,
+            "count": 88,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 792,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 264,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 20,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 20,
+            "atlas": true
+          },
+          "242/12/56169458": {
+            "id": 242,
+            "pal": 12,
+            "hash": 56169458,
+            "count": 2,
+            "atlas": true
+          },
+          "243/12/2977354591": {
+            "id": 243,
+            "pal": 12,
+            "hash": 2977354591,
+            "count": 2,
+            "atlas": true
+          },
+          "250/12/605484270": {
+            "id": 250,
+            "pal": 12,
+            "hash": 605484270,
+            "count": 2,
+            "atlas": true
+          },
+          "251/12/4152101872": {
+            "id": 251,
+            "pal": 12,
+            "hash": 4152101872,
+            "count": 2,
+            "atlas": true
+          },
+          "206/12/1556072744": {
+            "id": 206,
+            "pal": 12,
+            "hash": 1556072744,
+            "count": 170,
+            "atlas": true
+          },
+          "207/12/3839818045": {
+            "id": 207,
+            "pal": 12,
+            "hash": 3839818045,
+            "count": 170,
+            "atlas": true
+          },
+          "222/12/3928364523": {
+            "id": 222,
+            "pal": 12,
+            "hash": 3928364523,
+            "count": 5,
+            "atlas": true
+          }
+        },
+        "samples": 1852
+      },
+      "2/1/106": {
+        "stage": 2,
+        "config": 1,
+        "id": 106,
+        "mutations": {
+          "204/12/3522407375": {
+            "id": 204,
+            "pal": 12,
+            "hash": 3522407375,
+            "count": 138,
+            "atlas": true
+          },
+          "224/12/3504383220": {
+            "id": 224,
+            "pal": 12,
+            "hash": 3504383220,
+            "count": 34,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 87,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 261,
+            "atlas": true
+          },
+          "75/4/255150307": {
+            "id": 75,
+            "pal": 4,
+            "hash": 255150307,
+            "count": 87,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 261,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 59,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 47,
+            "atlas": true
+          },
+          "244/12/1018666943": {
+            "id": 244,
+            "pal": 12,
+            "hash": 1018666943,
+            "count": 13,
+            "atlas": true
+          },
+          "245/12/281418390": {
+            "id": 245,
+            "pal": 12,
+            "hash": 281418390,
+            "count": 11,
+            "atlas": true
+          },
+          "248/12/2743782241": {
+            "id": 248,
+            "pal": 12,
+            "hash": 2743782241,
+            "count": 8,
+            "atlas": true
+          },
+          "249/12/1757947246": {
+            "id": 249,
+            "pal": 12,
+            "hash": 1757947246,
+            "count": 8,
+            "atlas": true
+          },
+          "205/12/2185171635": {
+            "id": 205,
+            "pal": 12,
+            "hash": 2185171635,
+            "count": 40,
+            "atlas": true
+          },
+          "225/12/2600795795": {
+            "id": 225,
+            "pal": 12,
+            "hash": 2600795795,
+            "count": 6,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 12,
+            "atlas": true
+          },
+          "208/12/3819217568": {
+            "id": 208,
+            "pal": 12,
+            "hash": 3819217568,
+            "count": 88,
+            "atlas": true
+          },
+          "209/12/1946743975": {
+            "id": 209,
+            "pal": 12,
+            "hash": 1946743975,
+            "count": 88,
+            "atlas": true
+          },
+          "242/12/56169458": {
+            "id": 242,
+            "pal": 12,
+            "hash": 56169458,
+            "count": 2,
+            "atlas": true
+          },
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 80,
+            "atlas": true
+          }
+        },
+        "samples": 1330
+      },
+      "2/1/111": {
+        "stage": 2,
+        "config": 1,
+        "id": 111,
+        "mutations": {
+          "205/12/2185171635": {
+            "id": 205,
+            "pal": 12,
+            "hash": 2185171635,
+            "count": 98,
+            "atlas": true
+          },
+          "225/12/2600795795": {
+            "id": 225,
+            "pal": 12,
+            "hash": 2600795795,
+            "count": 34,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 261,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 87,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 261,
+            "atlas": true
+          },
+          "155/4/3602500911": {
+            "id": 155,
+            "pal": 4,
+            "hash": 3602500911,
+            "count": 87,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 20,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 32,
+            "atlas": true
+          },
+          "244/12/1018666943": {
+            "id": 244,
+            "pal": 12,
+            "hash": 1018666943,
+            "count": 2,
+            "atlas": true
+          },
+          "245/12/281418390": {
+            "id": 245,
+            "pal": 12,
+            "hash": 281418390,
+            "count": 4,
+            "atlas": true
+          },
+          "83/12/314242576": {
+            "id": 83,
+            "pal": 12,
+            "hash": 314242576,
+            "count": 2,
+            "atlas": true
+          },
+          "84/12/3370523816": {
+            "id": 84,
+            "pal": 12,
+            "hash": 3370523816,
+            "count": 2,
+            "atlas": true
+          },
+          "208/12/3819217568": {
+            "id": 208,
+            "pal": 12,
+            "hash": 3819217568,
+            "count": 170,
+            "atlas": true
+          },
+          "209/12/1946743975": {
+            "id": 209,
+            "pal": 12,
+            "hash": 1946743975,
+            "count": 170,
+            "atlas": true
+          },
+          "224/12/3504383220": {
+            "id": 224,
+            "pal": 12,
+            "hash": 3504383220,
+            "count": 6,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 12,
+            "atlas": true
+          },
+          "243/12/2977354591": {
+            "id": 243,
+            "pal": 12,
+            "hash": 2977354591,
+            "count": 2,
+            "atlas": true
+          },
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 80,
+            "atlas": true
+          }
+        },
+        "samples": 1330
+      },
+      "2/1/21": {
+        "stage": 2,
+        "config": 1,
+        "id": 21,
+        "mutations": {
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 130,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 130,
+            "atlas": true
+          },
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 159,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 159,
+            "atlas": true
+          }
+        },
+        "samples": 578
+      },
+      "2/1/22": {
+        "stage": 2,
+        "config": 1,
+        "id": 22,
+        "mutations": {
+          "254/4/242310735": {
+            "id": 254,
+            "pal": 4,
+            "hash": 242310735,
+            "count": 130,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 910,
+            "atlas": true
+          },
+          "254/4/721423659": {
+            "id": 254,
+            "pal": 4,
+            "hash": 721423659,
+            "count": 159,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 1113,
+            "atlas": true
+          }
+        },
+        "samples": 2312
+      },
+      "2/1/20": {
+        "stage": 2,
+        "config": 1,
+        "id": 20,
+        "mutations": {
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 2080,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 2544,
+            "atlas": true
+          }
+        },
+        "samples": 4624
+      },
+      "2/1/18": {
+        "stage": 2,
+        "config": 1,
+        "id": 18,
+        "mutations": {
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 910,
+            "atlas": true
+          },
+          "255/4/247792578": {
+            "id": 255,
+            "pal": 4,
+            "hash": 247792578,
+            "count": 130,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 1113,
+            "atlas": true
+          },
+          "255/4/365094854": {
+            "id": 255,
+            "pal": 4,
+            "hash": 365094854,
+            "count": 159,
+            "atlas": true
+          }
+        },
+        "samples": 2312
+      },
+      "2/1/19": {
+        "stage": 2,
+        "config": 1,
+        "id": 19,
+        "mutations": {
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 130,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 130,
+            "atlas": true
+          },
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 159,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 159,
+            "atlas": true
+          }
+        },
+        "samples": 578
+      },
+      "4/3/105": {
+        "stage": 4,
+        "config": 3,
+        "id": 105,
+        "mutations": {
+          "206/12/1556072744": {
+            "id": 206,
+            "pal": 12,
+            "hash": 1556072744,
+            "count": 58,
+            "atlas": true
+          },
+          "207/12/3839818045": {
+            "id": 207,
+            "pal": 12,
+            "hash": 3839818045,
+            "count": 58,
+            "atlas": true
+          },
+          "226/12/1177697597": {
+            "id": 226,
+            "pal": 12,
+            "hash": 1177697597,
+            "count": 10,
+            "atlas": true
+          },
+          "230/12/175908981": {
+            "id": 230,
+            "pal": 12,
+            "hash": 175908981,
+            "count": 14,
+            "atlas": true
+          },
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 16,
+            "atlas": true
+          },
+          "222/12/3928364523": {
+            "id": 222,
+            "pal": 12,
+            "hash": 3928364523,
+            "count": 28,
+            "atlas": true
+          },
+          "223/12/878434133": {
+            "id": 223,
+            "pal": 12,
+            "hash": 878434133,
+            "count": 5,
+            "atlas": true
+          },
+          "90/4/3317257252": {
+            "id": 90,
+            "pal": 4,
+            "hash": 3317257252,
+            "count": 53,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 159,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 159,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 477,
+            "atlas": true
+          }
+        },
+        "samples": 1037
+      },
+      "4/3/12": {
+        "stage": 4,
+        "config": 3,
+        "id": 12,
+        "mutations": {
+          "227/12/966211600": {
+            "id": 227,
+            "pal": 12,
+            "hash": 966211600,
+            "count": 10,
+            "atlas": true
+          },
+          "206/12/1556072744": {
+            "id": 206,
+            "pal": 12,
+            "hash": 1556072744,
+            "count": 58,
+            "atlas": true
+          },
+          "207/12/3839818045": {
+            "id": 207,
+            "pal": 12,
+            "hash": 3839818045,
+            "count": 58,
+            "atlas": true
+          },
+          "231/12/2758690859": {
+            "id": 231,
+            "pal": 12,
+            "hash": 2758690859,
+            "count": 14,
+            "atlas": true
+          },
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 16,
+            "atlas": true
+          },
+          "223/12/878434133": {
+            "id": 223,
+            "pal": 12,
+            "hash": 878434133,
+            "count": 30,
+            "atlas": true
+          },
+          "222/12/3928364523": {
+            "id": 222,
+            "pal": 12,
+            "hash": 3928364523,
+            "count": 6,
+            "atlas": true
+          },
+          "91/4/1321551796": {
+            "id": 91,
+            "pal": 4,
+            "hash": 1321551796,
+            "count": 156,
+            "atlas": true
+          },
+          "92/4/997514347": {
+            "id": 92,
+            "pal": 4,
+            "hash": 997514347,
+            "count": 52,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 468,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 156,
+            "atlas": true
+          }
+        },
+        "samples": 1024
+      },
+      "4/3/106": {
+        "stage": 4,
+        "config": 3,
+        "id": 106,
+        "mutations": {
+          "208/12/3819217568": {
+            "id": 208,
+            "pal": 12,
+            "hash": 3819217568,
+            "count": 58,
+            "atlas": true
+          },
+          "209/12/1946743975": {
+            "id": 209,
+            "pal": 12,
+            "hash": 1946743975,
+            "count": 58,
+            "atlas": true
+          },
+          "228/12/3793523296": {
+            "id": 228,
+            "pal": 12,
+            "hash": 3793523296,
+            "count": 10,
+            "atlas": true
+          },
+          "232/12/833942553": {
+            "id": 232,
+            "pal": 12,
+            "hash": 833942553,
+            "count": 14,
+            "atlas": true
+          },
+          "204/12/3522407375": {
+            "id": 204,
+            "pal": 12,
+            "hash": 3522407375,
+            "count": 338,
+            "atlas": true
+          },
+          "224/12/3504383220": {
+            "id": 224,
+            "pal": 12,
+            "hash": 3504383220,
+            "count": 32,
+            "atlas": true
+          },
+          "225/12/2600795795": {
+            "id": 225,
+            "pal": 12,
+            "hash": 2600795795,
+            "count": 7,
+            "atlas": true
+          },
+          "93/4/939950975": {
+            "id": 93,
+            "pal": 4,
+            "hash": 939950975,
+            "count": 51,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 153,
+            "atlas": true
+          },
+          "75/4/255150307": {
+            "id": 75,
+            "pal": 4,
+            "hash": 255150307,
+            "count": 51,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 153,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 78,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 78,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 78,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 78,
+            "atlas": true
+          },
+          "242/12/56169458": {
+            "id": 242,
+            "pal": 12,
+            "hash": 56169458,
+            "count": 4,
+            "atlas": true
+          },
+          "243/12/2977354591": {
+            "id": 243,
+            "pal": 12,
+            "hash": 2977354591,
+            "count": 4,
+            "atlas": true
+          },
+          "244/12/1018666943": {
+            "id": 244,
+            "pal": 12,
+            "hash": 1018666943,
+            "count": 4,
+            "atlas": true
+          },
+          "245/12/281418390": {
+            "id": 245,
+            "pal": 12,
+            "hash": 281418390,
+            "count": 4,
+            "atlas": true
+          },
+          "246/12/2452242076": {
+            "id": 246,
+            "pal": 12,
+            "hash": 2452242076,
+            "count": 4,
+            "atlas": true
+          },
+          "247/12/3846029625": {
+            "id": 247,
+            "pal": 12,
+            "hash": 3846029625,
+            "count": 4,
+            "atlas": true
+          },
+          "248/12/2743782241": {
+            "id": 248,
+            "pal": 12,
+            "hash": 2743782241,
+            "count": 4,
+            "atlas": true
+          },
+          "249/12/1757947246": {
+            "id": 249,
+            "pal": 12,
+            "hash": 1757947246,
+            "count": 4,
+            "atlas": true
+          },
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 322,
+            "atlas": true
+          },
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 322,
+            "atlas": true
+          },
+          "205/12/2185171635": {
+            "id": 205,
+            "pal": 12,
+            "hash": 2185171635,
+            "count": 322,
+            "atlas": true
+          }
+        },
+        "samples": 2235
+      },
+      "4/3/111": {
+        "stage": 4,
+        "config": 3,
+        "id": 111,
+        "mutations": {
+          "229/12/65576377": {
+            "id": 229,
+            "pal": 12,
+            "hash": 65576377,
+            "count": 10,
+            "atlas": true
+          },
+          "208/12/3819217568": {
+            "id": 208,
+            "pal": 12,
+            "hash": 3819217568,
+            "count": 58,
+            "atlas": true
+          },
+          "209/12/1946743975": {
+            "id": 209,
+            "pal": 12,
+            "hash": 1946743975,
+            "count": 58,
+            "atlas": true
+          },
+          "233/12/1692250350": {
+            "id": 233,
+            "pal": 12,
+            "hash": 1692250350,
+            "count": 14,
+            "atlas": true
+          },
+          "205/12/2185171635": {
+            "id": 205,
+            "pal": 12,
+            "hash": 2185171635,
+            "count": 338,
+            "atlas": true
+          },
+          "225/12/2600795795": {
+            "id": 225,
+            "pal": 12,
+            "hash": 2600795795,
+            "count": 32,
+            "atlas": true
+          },
+          "224/12/3504383220": {
+            "id": 224,
+            "pal": 12,
+            "hash": 3504383220,
+            "count": 7,
+            "atlas": true
+          },
+          "0/4/3755895493": {
+            "id": 0,
+            "pal": 4,
+            "hash": 3755895493,
+            "count": 153,
+            "atlas": true
+          },
+          "94/4/3672361450": {
+            "id": 94,
+            "pal": 4,
+            "hash": 3672361450,
+            "count": 51,
+            "atlas": true
+          },
+          "95/4/1893930380": {
+            "id": 95,
+            "pal": 4,
+            "hash": 1893930380,
+            "count": 153,
+            "atlas": true
+          },
+          "155/4/3602500911": {
+            "id": 155,
+            "pal": 4,
+            "hash": 3602500911,
+            "count": 51,
+            "atlas": true
+          },
+          "238/12/1953972706": {
+            "id": 238,
+            "pal": 12,
+            "hash": 1953972706,
+            "count": 78,
+            "atlas": true
+          },
+          "239/12/3016720531": {
+            "id": 239,
+            "pal": 12,
+            "hash": 3016720531,
+            "count": 78,
+            "atlas": true
+          },
+          "240/12/1800821678": {
+            "id": 240,
+            "pal": 12,
+            "hash": 1800821678,
+            "count": 78,
+            "atlas": true
+          },
+          "241/12/1230375402": {
+            "id": 241,
+            "pal": 12,
+            "hash": 1230375402,
+            "count": 78,
+            "atlas": true
+          },
+          "242/12/56169458": {
+            "id": 242,
+            "pal": 12,
+            "hash": 56169458,
+            "count": 4,
+            "atlas": true
+          },
+          "243/12/2977354591": {
+            "id": 243,
+            "pal": 12,
+            "hash": 2977354591,
+            "count": 4,
+            "atlas": true
+          },
+          "244/12/1018666943": {
+            "id": 244,
+            "pal": 12,
+            "hash": 1018666943,
+            "count": 4,
+            "atlas": true
+          },
+          "245/12/281418390": {
+            "id": 245,
+            "pal": 12,
+            "hash": 281418390,
+            "count": 4,
+            "atlas": true
+          },
+          "246/12/2452242076": {
+            "id": 246,
+            "pal": 12,
+            "hash": 2452242076,
+            "count": 4,
+            "atlas": true
+          },
+          "247/12/3846029625": {
+            "id": 247,
+            "pal": 12,
+            "hash": 3846029625,
+            "count": 4,
+            "atlas": true
+          },
+          "248/12/2743782241": {
+            "id": 248,
+            "pal": 12,
+            "hash": 2743782241,
+            "count": 4,
+            "atlas": true
+          },
+          "249/12/1757947246": {
+            "id": 249,
+            "pal": 12,
+            "hash": 1757947246,
+            "count": 4,
+            "atlas": true
+          },
+          "202/12/3116150497": {
+            "id": 202,
+            "pal": 12,
+            "hash": 3116150497,
+            "count": 322,
+            "atlas": true
+          },
+          "203/12/1781632233": {
+            "id": 203,
+            "pal": 12,
+            "hash": 1781632233,
+            "count": 322,
+            "atlas": true
+          },
+          "204/12/3522407375": {
+            "id": 204,
+            "pal": 12,
+            "hash": 3522407375,
+            "count": 322,
+            "atlas": true
+          }
+        },
+        "samples": 2235
+      },
+      "4/3/21": {
+        "stage": 4,
+        "config": 3,
+        "id": 21,
+        "mutations": {
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 142,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 142,
+            "atlas": true
+          },
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 155,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 155,
+            "atlas": true
+          }
+        },
+        "samples": 594
+      },
+      "4/3/22": {
+        "stage": 4,
+        "config": 3,
+        "id": 22,
+        "mutations": {
+          "254/4/242310735": {
+            "id": 254,
+            "pal": 4,
+            "hash": 242310735,
+            "count": 142,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 994,
+            "atlas": true
+          },
+          "254/4/721423659": {
+            "id": 254,
+            "pal": 4,
+            "hash": 721423659,
+            "count": 155,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 1085,
+            "atlas": true
+          }
+        },
+        "samples": 2376
+      },
+      "4/3/20": {
+        "stage": 4,
+        "config": 3,
+        "id": 20,
+        "mutations": {
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 2272,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 2480,
+            "atlas": true
+          }
+        },
+        "samples": 4752
+      },
+      "4/3/18": {
+        "stage": 4,
+        "config": 3,
+        "id": 18,
+        "mutations": {
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 994,
+            "atlas": true
+          },
+          "255/4/247792578": {
+            "id": 255,
+            "pal": 4,
+            "hash": 247792578,
+            "count": 142,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 1085,
+            "atlas": true
+          },
+          "255/4/365094854": {
+            "id": 255,
+            "pal": 4,
+            "hash": 365094854,
+            "count": 155,
+            "atlas": true
+          }
+        },
+        "samples": 2376
+      },
+      "4/3/19": {
+        "stage": 4,
+        "config": 3,
+        "id": 19,
+        "mutations": {
+          "252/4/2376971643": {
+            "id": 252,
+            "pal": 4,
+            "hash": 2376971643,
+            "count": 142,
+            "atlas": true
+          },
+          "253/4/2518100864": {
+            "id": 253,
+            "pal": 4,
+            "hash": 2518100864,
+            "count": 142,
+            "atlas": true
+          },
+          "252/4/3474342661": {
+            "id": 252,
+            "pal": 4,
+            "hash": 3474342661,
+            "count": 155,
+            "atlas": true
+          },
+          "253/4/773121887": {
+            "id": 253,
+            "pal": 4,
+            "hash": 773121887,
+            "count": 155,
+            "atlas": true
+          }
+        },
+        "samples": 594
+      }
+    },
+    "seen": 34020
+  }
+}

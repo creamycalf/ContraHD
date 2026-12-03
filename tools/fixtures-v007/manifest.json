@@ -1,0 +1,1613 @@
+{
+  "inputOnly": true,
+  "records": [
+    {
+      "name": "idle",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 99,
+        "y": 100
+      },
+      "buttons": []
+    },
+    {
+      "name": "idleleft",
+      "player": {
+        "state": 1,
+        "aim": 7,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 91,
+        "y": 100
+      },
+      "buttons": [
+        "LEFT"
+      ]
+    },
+    {
+      "name": "aimup",
+      "player": {
+        "state": 1,
+        "aim": 0,
+        "sequence": 1,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 99,
+        "y": 100
+      },
+      "buttons": [
+        "UP"
+      ]
+    },
+    {
+      "name": "aimupleft",
+      "player": {
+        "state": 1,
+        "aim": 8,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 91,
+        "y": 100
+      },
+      "buttons": [
+        "LEFT",
+        "UP"
+      ]
+    },
+    {
+      "name": "aimrun",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 111,
+        "y": 100
+      },
+      "buttons": [
+        "RIGHT",
+        "UP",
+        "B"
+      ]
+    },
+    {
+      "name": "aimrunleft",
+      "player": {
+        "state": 1,
+        "aim": 8,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 87,
+        "y": 100
+      },
+      "buttons": [
+        "LEFT",
+        "UP",
+        "B"
+      ]
+    },
+    {
+      "name": "prone",
+      "player": {
+        "state": 1,
+        "aim": 4,
+        "sequence": 2,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 99,
+        "y": 100
+      },
+      "buttons": [
+        "DOWN",
+        "B"
+      ]
+    },
+    {
+      "name": "jumpflat",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 17,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 99,
+        "y": 65
+      },
+      "buttons": [
+        "B"
+      ]
+    },
+    {
+      "name": "jumpup",
+      "player": {
+        "state": 1,
+        "aim": 0,
+        "sequence": 3,
+        "jump": 17,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 99,
+        "y": 65
+      },
+      "buttons": [
+        "UP",
+        "B"
+      ]
+    },
+    {
+      "name": "jumpdiag",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 110,
+        "y": 65
+      },
+      "buttons": [
+        "UP",
+        "RIGHT",
+        "B"
+      ]
+    },
+    {
+      "name": "jumpdown",
+      "player": {
+        "state": 1,
+        "aim": 4,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 129,
+        "water": 0,
+        "death": 0,
+        "x": 99,
+        "y": 109
+      },
+      "buttons": [
+        "DOWN",
+        "B"
+      ]
+    },
+    {
+      "name": "jumpdowndiag",
+      "player": {
+        "state": 1,
+        "aim": 3,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 110,
+        "y": 65
+      },
+      "buttons": [
+        "DOWN",
+        "RIGHT",
+        "B"
+      ]
+    },
+    {
+      "name": "waterup",
+      "player": {
+        "state": 1,
+        "aim": 0,
+        "sequence": 1,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "buttons": [
+        "UP",
+        "B"
+      ]
+    },
+    {
+      "name": "waterleft",
+      "player": {
+        "state": 1,
+        "aim": 7,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 120,
+        "y": 212
+      },
+      "buttons": [
+        "LEFT",
+        "B"
+      ]
+    },
+    {
+      "name": "submerged",
+      "player": {
+        "state": 1,
+        "aim": 4,
+        "sequence": 2,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "buttons": [
+        "DOWN"
+      ]
+    },
+    {
+      "name": "enemy5code59routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 48,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code60routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 54,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code61routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 62,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code63routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 70,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code62routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 86,
+      "slot": 15
+    },
+    {
+      "name": "deathleft",
+      "player": {
+        "state": 2,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 1,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 98
+    },
+    {
+      "name": "enemy5code39routine6",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 49
+      },
+      "seed": "run",
+      "frame": 49,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code39routine7",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 44
+      },
+      "seed": "run",
+      "frame": 64,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code1routine8",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 44
+      },
+      "seed": "run",
+      "frame": 65,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code56routine8",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 46
+      },
+      "seed": "run",
+      "frame": 67,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code57routine8",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 61
+      },
+      "seed": "run",
+      "frame": 76,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code58routine8",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 91
+      },
+      "seed": "run",
+      "frame": 86,
+      "slot": 15
+    },
+    {
+      "name": "enemy5code58routine9",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 96,
+      "slot": 15
+    },
+    {
+      "name": "enemy6code67routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 112,
+      "slot": 15
+    },
+    {
+      "name": "enemy6code65routine3",
+      "player": {
+        "state": 2,
+        "aim": 2,
+        "sequence": 4,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 1,
+        "x": 99,
+        "y": 87
+      },
+      "seed": "run",
+      "frame": 176,
+      "slot": 15
+    },
+    {
+      "name": "enemy6code66routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 48,
+        "y": 100
+      },
+      "seed": "run",
+      "frame": 376,
+      "slot": 15
+    },
+    {
+      "name": "deathright",
+      "player": {
+        "state": 2,
+        "aim": 7,
+        "sequence": 4,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 3,
+        "x": 26,
+        "y": 98
+      },
+      "seed": "run",
+      "frame": 230
+    },
+    {
+      "name": "enemy5code40routine3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "water",
+      "frame": 496,
+      "slot": 6
+    },
+    {
+      "name": "enemy5code40routine10",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "water",
+      "frame": 591,
+      "slot": 6
+    },
+    {
+      "name": "enemy5code115routine11",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "water",
+      "frame": 592,
+      "slot": 6
+    },
+    {
+      "name": "enemy5code24routine11",
+      "player": {
+        "state": 1,
+        "aim": 0,
+        "sequence": 1,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "water",
+      "frame": 600,
+      "slot": 6
+    },
+    {
+      "name": "turret4routine4phase3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 0,
+      "slot": 14
+    },
+    {
+      "name": "turret4routine5phase3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 0,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 7,
+      "slot": 14
+    },
+    {
+      "name": "enemy6code68routine2",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 56,
+      "slot": 8
+    },
+    {
+      "name": "enemy6code69routine2",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 106,
+      "slot": 8
+    },
+    {
+      "name": "enemy6code70routine2",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 114,
+      "slot": 8
+    },
+    {
+      "name": "enemy6code70routine3",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 121,
+      "slot": 8
+    },
+    {
+      "name": "enemy6code70routine4",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 149,
+      "slot": 8
+    },
+    {
+      "name": "turret4routine6phase3",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 193,
+      "slot": 14
+    },
+    {
+      "name": "waterexit",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 157,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 233,
+      "buttons": [
+        "RIGHT"
+      ]
+    },
+    {
+      "name": "enemy6code69routine4",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 196
+      },
+      "seed": "turret",
+      "frame": 277,
+      "slot": 8
+    },
+    {
+      "name": "turret4routine3phase0",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 391,
+      "slot": 12
+    },
+    {
+      "name": "turret4routine3phase1",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 399,
+      "slot": 12
+    },
+    {
+      "name": "turret4routine3phase2",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 21,
+        "death": 0,
+        "x": 128,
+        "y": 212
+      },
+      "seed": "turret",
+      "frame": 407,
+      "slot": 12
+    },
+    {
+      "name": "fall",
+      "player": {
+        "state": 1,
+        "aim": 1,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 33,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 197
+      },
+      "seed": "turret",
+      "frame": 787
+    },
+    {
+      "name": "turret7routine3phase0",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 164
+      },
+      "seed": "turret",
+      "frame": 797,
+      "slot": 15
+    },
+    {
+      "name": "turret7routine3phase1",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 0,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 164
+      },
+      "seed": "turret",
+      "frame": 798,
+      "slot": 15
+    },
+    {
+      "name": "turret7routine3phase2",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 157
+      },
+      "seed": "turret",
+      "frame": 802,
+      "slot": 15
+    },
+    {
+      "name": "turret7routine3phase3",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 143
+      },
+      "seed": "turret",
+      "frame": 806,
+      "slot": 15
+    },
+    {
+      "name": "turret7routine4phase4",
+      "player": {
+        "state": 1,
+        "aim": 2,
+        "sequence": 3,
+        "jump": 49,
+        "fall": 0,
+        "water": 0,
+        "death": 0,
+        "x": 128,
+        "y": 131
+      },
+      "seed": "turret",
+      "frame": 810,
+      "slot": 15
+    }
+  ],
+  "enemyStates": [
+    {
+      "type": 5,
+      "routine": 1,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 44
+    },
+    {
+      "type": 5,
+      "routine": 2,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 45
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 46
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 59,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 47
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 60,
+      "phase": 1,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 54
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 61,
+      "phase": 2,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 62
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 63,
+      "phase": 3,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 70
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 60,
+      "phase": 4,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 78
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 62,
+      "phase": 5,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 86
+    },
+    {
+      "type": 5,
+      "routine": 5,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 47
+    },
+    {
+      "type": 5,
+      "routine": 6,
+      "code": 39,
+      "phase": 11,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 48
+    },
+    {
+      "type": 5,
+      "routine": 7,
+      "code": 39,
+      "phase": 11,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 64
+    },
+    {
+      "type": 5,
+      "routine": 8,
+      "code": 1,
+      "phase": 255,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 65
+    },
+    {
+      "type": 5,
+      "routine": 8,
+      "code": 56,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 66
+    },
+    {
+      "type": 5,
+      "routine": 8,
+      "code": 57,
+      "phase": 1,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 76
+    },
+    {
+      "type": 5,
+      "routine": 8,
+      "code": 58,
+      "phase": 2,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 86
+    },
+    {
+      "type": 5,
+      "routine": 9,
+      "code": 58,
+      "phase": 3,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 96
+    },
+    {
+      "type": 6,
+      "routine": 1,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 109
+    },
+    {
+      "type": 6,
+      "routine": 2,
+      "code": 1,
+      "phase": 3,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 110
+    },
+    {
+      "type": 6,
+      "routine": 3,
+      "code": 67,
+      "phase": 3,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 111
+    },
+    {
+      "type": 6,
+      "routine": 3,
+      "code": 67,
+      "phase": 5,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 175
+    },
+    {
+      "type": 6,
+      "routine": 3,
+      "code": 65,
+      "phase": 5,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 176
+    },
+    {
+      "type": 6,
+      "routine": 3,
+      "code": 65,
+      "phase": 4,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 375
+    },
+    {
+      "type": 6,
+      "routine": 3,
+      "code": 66,
+      "phase": 4,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 376
+    },
+    {
+      "type": 6,
+      "routine": 3,
+      "code": 66,
+      "phase": 5,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "run",
+      "frame": 575
+    },
+    {
+      "type": 5,
+      "routine": 3,
+      "code": 40,
+      "phase": 10,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "water",
+      "frame": 496
+    },
+    {
+      "type": 5,
+      "routine": 10,
+      "code": 40,
+      "phase": 10,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "water",
+      "frame": 591
+    },
+    {
+      "type": 5,
+      "routine": 11,
+      "code": 115,
+      "phase": 8,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "water",
+      "frame": 592
+    },
+    {
+      "type": 5,
+      "routine": 11,
+      "code": 24,
+      "phase": 9,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "water",
+      "frame": 600
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 0
+    },
+    {
+      "type": 4,
+      "routine": 5,
+      "code": 1,
+      "phase": 3,
+      "aim": 5,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 7
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 5,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 15
+    },
+    {
+      "type": 6,
+      "routine": 2,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 54
+    },
+    {
+      "type": 6,
+      "routine": 2,
+      "code": 68,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 55
+    },
+    {
+      "type": 6,
+      "routine": 2,
+      "code": 68,
+      "phase": 1,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 105
+    },
+    {
+      "type": 6,
+      "routine": 2,
+      "code": 69,
+      "phase": 1,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 106
+    },
+    {
+      "type": 6,
+      "routine": 2,
+      "code": 69,
+      "phase": 2,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 113
+    },
+    {
+      "type": 6,
+      "routine": 2,
+      "code": 70,
+      "phase": 2,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 114
+    },
+    {
+      "type": 6,
+      "routine": 3,
+      "code": 70,
+      "phase": 2,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 121
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 4,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 146
+    },
+    {
+      "type": 6,
+      "routine": 4,
+      "code": 70,
+      "phase": 2,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 149
+    },
+    {
+      "type": 4,
+      "routine": 6,
+      "code": 1,
+      "phase": 3,
+      "aim": 4,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 193
+    },
+    {
+      "type": 6,
+      "routine": 4,
+      "code": 69,
+      "phase": 1,
+      "aim": 0,
+      "attributes": 1,
+      "seed": "turret",
+      "frame": 277
+    },
+    {
+      "type": 4,
+      "routine": 1,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 389
+    },
+    {
+      "type": 4,
+      "routine": 2,
+      "code": 1,
+      "phase": 0,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 390
+    },
+    {
+      "type": 4,
+      "routine": 3,
+      "code": 1,
+      "phase": 0,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 391
+    },
+    {
+      "type": 4,
+      "routine": 3,
+      "code": 1,
+      "phase": 1,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 399
+    },
+    {
+      "type": 4,
+      "routine": 3,
+      "code": 1,
+      "phase": 2,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 407
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 3,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 607
+    },
+    {
+      "type": 4,
+      "routine": 6,
+      "code": 1,
+      "phase": 3,
+      "aim": 3,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 619
+    },
+    {
+      "type": 4,
+      "routine": 5,
+      "code": 1,
+      "phase": 3,
+      "aim": 2,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 847
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 2,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 855
+    },
+    {
+      "type": 4,
+      "routine": 5,
+      "code": 1,
+      "phase": 3,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 408
+    },
+    {
+      "type": 4,
+      "routine": 5,
+      "code": 1,
+      "phase": 3,
+      "aim": 7,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 603
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 7,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 611
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 8,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 739
+    },
+    {
+      "type": 4,
+      "routine": 4,
+      "code": 1,
+      "phase": 3,
+      "aim": 9,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 787
+    },
+    {
+      "type": 4,
+      "routine": 6,
+      "code": 1,
+      "phase": 3,
+      "aim": 9,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 788
+    },
+    {
+      "type": 7,
+      "routine": 1,
+      "code": 1,
+      "phase": 0,
+      "aim": 0,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 795
+    },
+    {
+      "type": 7,
+      "routine": 2,
+      "code": 1,
+      "phase": 0,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 796
+    },
+    {
+      "type": 7,
+      "routine": 3,
+      "code": 1,
+      "phase": 0,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 797
+    },
+    {
+      "type": 7,
+      "routine": 3,
+      "code": 1,
+      "phase": 1,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 798
+    },
+    {
+      "type": 7,
+      "routine": 3,
+      "code": 1,
+      "phase": 2,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 802
+    },
+    {
+      "type": 7,
+      "routine": 3,
+      "code": 1,
+      "phase": 3,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 806
+    },
+    {
+      "type": 7,
+      "routine": 4,
+      "code": 1,
+      "phase": 4,
+      "aim": 6,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 810
+    },
+    {
+      "type": 7,
+      "routine": 4,
+      "code": 1,
+      "phase": 4,
+      "aim": 7,
+      "attributes": 0,
+      "seed": "turret",
+      "frame": 826
+    }
+  ]
+}

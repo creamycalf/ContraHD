@@ -1,0 +1,27 @@
+{
+  "generator": "built-in image_gen",
+  "date": "2026-11-21",
+  "records": [
+    {
+      "file": "enemy-states-v007.png",
+      "prompt": "Use case: stylized-concept. Production sprite sheet for faithful Contra 1 HD remake, matching the input image's red enemy soldier identity and hand-painted 1980s arcade appearance. Input is visual identity reference ONLY. Create a NEW transparent sheet exactly 4 columns x 2 rows, 8 EQUAL cells. All figures face LEFT. Each pose centered independently in cell with 12 percent transparent padding; complete rifle and boots fully inside cell; absolutely no overlap between cells. Same helmet, dark red sleeveless vest, red trousers, black boots, muscular light-skinned soldier and black rifle. Top row cells: 0 standing with rifle horizontal LEFT; 1 standing with rifle aimed UP-LEFT 45 degrees, torso upright and both boots planted; 2 standing rifle aimed DOWN-LEFT 35 degrees, torso upright boots planted; 3 kneeling on one knee rifle horizontal LEFT. Bottom row: 4 crouched very LOW hiding with rifle horizontal left, compact low silhouette; 5 half-rising from hiding with knees bent rifle horizontal left; 6 soldier HIT recoiling backward toward RIGHT, chest upwards, knees loose, rifle still held, no blood; 7 soldier horizontal on his BACK head LEFT, boots RIGHT, chest upwards, rifle held close, no blood. Use consistent BODY SCALE, not fitting every pose to the same height. Strict side view, no perspective rotation. Crisp detailed illustrative 2D cutout assets readable at 32px display. Actual TRANSPARENT RGBA alpha ZERO outside silhouettes. NO white/gray matte, colored speckles, painted checkerboard, text, borders, grids, floor, ground shadows, muzzle flashes, smoke, environment or extra equipment.",
+      "source": "exec-098f99d8-3557-41d7-8931-2174890d7fa7.png",
+      "status": "rejected-background-alpha-min-71",
+      "followup": {
+        "prompt": "Use case: background-extraction. Edit target is the provided 8-pose enemy sprite sheet. KEEP all eight soldier poses, exact positions, scale, colors, clothing, rifles, anatomy and equal-cell layout UNCHANGED. ONLY remove the entire pale white/gray background AND the soft external shadows around every character. Output must have genuinely clean FULL TRANSPARENCY: alpha EXACTLY ZERO everywhere outside the eight solid character silhouettes and rifles; all corners and spaces between cells are alpha 0. There must be no translucent white matte, no checkerboard, no floor or floating shadow, no glow or colored fringes. Keep opaque interior subject detail. Return transparent PNG RGBA, not a picture of a transparent background.",
+        "source": "exec-ff2246e2-7adc-4ddc-b510-69fcf9e9e3a3.png",
+        "status": "accepted-development-preview"
+      }
+    },
+    {
+      "file": "bill-aim-v007.png",
+      "prompt": "Use case: stylized-concept. New production animation atlas for Contra 1 HD, same character as reference only: bare-chested muscular Bill, brown short hair red headband tails, blue combat trousers black boots black rifle. Hand-painted realistic 1980s military arcade art, crisp clean silhouettes, true orthographic SIDE VIEW, all facing RIGHT. Exactly FOUR columns THREE rows, 12 EQUAL cells, wide 12 percent empty transparent margins per cell, never overlap or crop any boots/head/rifle. Use CONSISTENT BODY SCALE in all cells, not same bounding-box height, even standing versus prone. Top row cells 0 standing idle rifle horizontal right, 1 standing feet planted rifle diagonal UP-RIGHT 45 degrees, 2 standing feet planted rifle vertically UP, 3 prone on stomach head RIGHT boots LEFT rifle horizontal RIGHT. Middle row cells 4 5 6 7 are FOUR distinct phases of running while aiming rifle UP-RIGHT 45 degrees, torso stable, boots alternate contact passing flight opposite contact; NOT kneeling. Bottom row cells 8 airborne falling legs slightly bent rifle horizontal RIGHT, 9 airborne knees slightly bent rifle UP-RIGHT 45 degrees, 10 airborne knees bent rifle DOWN-RIGHT 45 degrees, 11 airborne knees bent rifle vertically DOWN. Same body proportions, anatomy, gun and face across sheet. Really transparent RGBA alpha zero in empty pixels, clean antialiased silhouette edges. NO colored fringe, stray speckles, white matte, gridlines, painted checkerboard, text, cell labels, shadows on ground, floor, environment, muzzle flashes or extra weapons.",
+      "source": "exec-8e1f266c-12d8-478c-aac1-5ff2e9c45b91.png",
+      "status": "accepted-development-preview",
+      "notes": [
+        "Top-row column boundary adjusted to 1048/1448 to preserve complete prone boots.",
+        "Minor colored edge pixels remain, further polish needed."
+      ]
+    }
+  ]
+}

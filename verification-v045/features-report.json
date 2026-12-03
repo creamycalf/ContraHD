@@ -1,0 +1,663 @@
+{
+  "passed": true,
+  "build": "v045",
+  "stages": [
+    {
+      "stage": 1,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 281175,
+        "max": 182
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": true,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 1,
+        "relief": {
+          "enabled": true,
+          "stage": 1,
+          "profile": "jungle",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 1,
+          "motion": false,
+          "far": true,
+          "waterPixels": 3584,
+          "foliagePixels": 0,
+          "farCandidatePixels": 14519,
+          "foregroundCoordinateWarp": false,
+          "foamPixels": 2816,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0.2
+        },
+        "cinematic": {
+          "stage": 1,
+          "enabled": true,
+          "shadowPixels": 6650,
+          "airPixels": 46896,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 1,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 2508,
+          "packedHeight": 1254,
+          "sourceWidth": 1254,
+          "sourceHeight": 1254
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 504782,
+        "max": 79
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 2,
+        "relief": {
+          "enabled": true,
+          "stage": 2,
+          "profile": "base-one",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 2,
+          "motion": false,
+          "far": false,
+          "waterPixels": 0,
+          "foliagePixels": 0,
+          "farCandidatePixels": 0,
+          "foamPixels": 0,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0
+        },
+        "cinematic": {
+          "stage": 2,
+          "enabled": true,
+          "shadowPixels": 0,
+          "airPixels": 52992,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 2,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 3172,
+          "packedHeight": 992,
+          "sourceWidth": 1586,
+          "sourceHeight": 992
+        }
+      }
+    },
+    {
+      "stage": 3,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 396343,
+        "max": 148
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 3,
+        "relief": {
+          "enabled": true,
+          "stage": 3,
+          "profile": "waterfall",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 3,
+          "motion": false,
+          "far": false,
+          "waterPixels": 2926,
+          "foliagePixels": 0,
+          "farCandidatePixels": 0,
+          "foregroundCoordinateWarp": false,
+          "foamPixels": 1012,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0
+        },
+        "cinematic": {
+          "stage": 3,
+          "enabled": true,
+          "shadowPixels": 16416,
+          "airPixels": 33536,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 3,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 2320,
+          "packedHeight": 1355,
+          "sourceWidth": 1160,
+          "sourceHeight": 1355
+        }
+      }
+    },
+    {
+      "stage": 4,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 362911,
+        "max": 76
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 4,
+        "relief": {
+          "enabled": true,
+          "stage": 4,
+          "profile": "base-two",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 4,
+          "motion": false,
+          "far": false,
+          "waterPixels": 0,
+          "foliagePixels": 0,
+          "farCandidatePixels": 0,
+          "foamPixels": 0,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0
+        },
+        "cinematic": {
+          "stage": 4,
+          "enabled": true,
+          "shadowPixels": 0,
+          "airPixels": 52480,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 4,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 3172,
+          "packedHeight": 992,
+          "sourceWidth": 1586,
+          "sourceHeight": 992
+        }
+      }
+    },
+    {
+      "stage": 5,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 299535,
+        "max": 72
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": true,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 5,
+        "relief": {
+          "enabled": true,
+          "stage": 5,
+          "profile": "snow",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 5,
+          "motion": false,
+          "far": true,
+          "waterPixels": 0,
+          "foliagePixels": 0,
+          "farCandidatePixels": 28698,
+          "foregroundCoordinateWarp": false,
+          "foamPixels": 0,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0.2
+        },
+        "cinematic": {
+          "stage": 5,
+          "enabled": true,
+          "shadowPixels": 4864,
+          "airPixels": 49152,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 5,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 2116,
+          "packedHeight": 1487,
+          "sourceWidth": 1058,
+          "sourceHeight": 1487
+        }
+      }
+    },
+    {
+      "stage": 6,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 337074,
+        "max": 79
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 6,
+        "relief": {
+          "enabled": true,
+          "stage": 6,
+          "profile": "energy",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 6,
+          "motion": false,
+          "far": false,
+          "waterPixels": 0,
+          "foliagePixels": 0,
+          "farCandidatePixels": 0,
+          "foamPixels": 0,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0
+        },
+        "cinematic": {
+          "stage": 6,
+          "enabled": true,
+          "shadowPixels": 4864,
+          "airPixels": 49152,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 6,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 2508,
+          "packedHeight": 1254,
+          "sourceWidth": 1254,
+          "sourceHeight": 1254
+        }
+      }
+    },
+    {
+      "stage": 7,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 352163,
+        "max": 79
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 7,
+        "relief": {
+          "enabled": true,
+          "stage": 7,
+          "profile": "hangar",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 7,
+          "motion": false,
+          "far": false,
+          "waterPixels": 0,
+          "foliagePixels": 0,
+          "farCandidatePixels": 0,
+          "foamPixels": 0,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0
+        },
+        "cinematic": {
+          "stage": 7,
+          "enabled": true,
+          "shadowPixels": 5141,
+          "airPixels": 44912,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 7,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 2670,
+          "packedHeight": 1178,
+          "sourceWidth": 1335,
+          "sourceHeight": 1178
+        }
+      }
+    },
+    {
+      "stage": 8,
+      "predecessor": {
+        "pixels": 0,
+        "max": 0
+      },
+      "restored": {
+        "pixels": 0,
+        "max": 0
+      },
+      "detail": {
+        "pixels": 407416,
+        "max": 148
+      },
+      "repeat": {
+        "pixels": 0,
+        "max": 0
+      },
+      "disabledMotion": {
+        "pixels": 0,
+        "max": 0
+      },
+      "protectedPixels": 0,
+      "protectedMax": 0,
+      "stats": {
+        "enabled": true,
+        "independentRearPlane": false,
+        "oldEdgeBand": false,
+        "foregroundWarp": false,
+        "stage": 8,
+        "relief": {
+          "enabled": true,
+          "stage": 8,
+          "profile": "alien",
+          "originalCoordinates": true,
+          "independentRearPlane": false,
+          "foregroundWarp": false,
+          "flashCount": 0,
+          "boss": false
+        },
+        "atmosphere": {
+          "stage": 8,
+          "motion": false,
+          "far": false,
+          "waterPixels": 0,
+          "foliagePixels": 0,
+          "farCandidatePixels": 0,
+          "foamPixels": 0,
+          "sourceUVDisplacement": 0,
+          "waterMethod": "advected procedural sheets, droplets and boundary foam",
+          "treeMotion": false,
+          "farCameraRate": 0
+        },
+        "cinematic": {
+          "stage": 8,
+          "enabled": true,
+          "shadowPixels": 6080,
+          "airPixels": 46336,
+          "sourceUVDisplacement": 0,
+          "nativeGeometryUnchanged": true,
+          "nativeHeatLights": 0
+        },
+        "surfaces": {
+          "enabled": true,
+          "stage": 8,
+          "sourceUVDisplacement": 0,
+          "samplers": 8,
+          "packedWidth": 3054,
+          "packedHeight": 1030,
+          "sourceWidth": 1527,
+          "sourceHeight": 1030
+        }
+      }
+    }
+  ],
+  "nativeFrames": 768,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "intros": [
+    {
+      "stage": 1,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    },
+    {
+      "stage": 2,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    },
+    {
+      "stage": 3,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    },
+    {
+      "stage": 4,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    },
+    {
+      "stage": 5,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    },
+    {
+      "stage": 6,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    },
+    {
+      "stage": 7,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    },
+    {
+      "stage": 8,
+      "n": 460,
+      "routine": 1,
+      "nativeScore": 0
+    }
+  ],
+  "introFrames": 7600,
+  "nativePause": {
+    "entered": true,
+    "frozen": true,
+    "frames": 30
+  }
+}

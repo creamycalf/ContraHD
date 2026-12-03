@@ -1,0 +1,26 @@
+{
+  "generator": "built-in image_gen, authorized fallback after AutoDoubao status connection refused",
+  "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-67c2512e-3eff-4c7d-8ba8-443d3ee5f312.png",
+  "file": "combat-0.png",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "sha256": "8635e830a54605e77ec0308f5e425a16e79b6de8759131ef7d877579a68fe005",
+  "byteIdenticalToGenerator": true,
+  "review": "16 cells maintain native order, directions and effect types. Contracting explosions share painted fire/smoke. No opaque red flecks. Faint ring alpha peak below 100 requires bounds threshold 16; threshold 180 would discard it. Runtime crops original RGBA without rewriting it. Native shapes/timing remain authoritative.",
+  "scope": "replace combat-0 only; combat-1 retained",
+  "cleanPlate": {
+    "original": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-89e514f5-2c40-4c17-985b-ce98af59fe3c.png",
+    "file": "stage-1-clean.png",
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "sha256": "9caefd76793be7c1847d298a8045aefca9bdf527de03f3dbd8d2485389489f86",
+    "byteIdenticalToGenerator": true,
+    "review": "All standalone terrain hatch/vent plates removed; four packed rows, platform layout, water, bridges, forest and fortress composition retained. Original registration retained; closed/live/damaged mechanism artwork rendered separately from native tiles. No new scenery or parallax.",
+    "promptFile": "clean-plate-prompt.txt"
+  },
+  "promptFile": "prompt.txt"
+}

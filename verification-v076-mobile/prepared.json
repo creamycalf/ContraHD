@@ -1,0 +1,29 @@
+{
+  "base": "PC v075",
+  "defaultLives": 3,
+  "challengeLives": 3,
+  "titleCheatLives": 30,
+  "allStagesOpen": true,
+  "runtimeFiles": 702,
+  "aacTracks": [
+    "base-boss.m4a",
+    "ending.m4a",
+    "failure.m4a",
+    "final-victory.m4a",
+    "stage-1-driven-rock.m4a",
+    "stage-2-driven-rock.m4a",
+    "stage-3-driven-rock.m4a",
+    "stage-4-driven-rock.m4a",
+    "stage-5-driven-rock.m4a",
+    "stage-6-driven-rock.m4a",
+    "stage-7-driven-rock.m4a",
+    "stage-8-driven-rock.m4a",
+    "title-fanfare.m4a",
+    "title-original.m4a",
+    "title.m4a",
+    "victory.m4a"
+  ],
+  "romSHA1": "376836361f404c815d404e1d5903d5d11f4eff0e",
+  "sourceUnchanged": true,
+  "staging": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\build-cache\\mobile-v076-assets\\www"
+}

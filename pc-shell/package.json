@@ -1,0 +1,6 @@
+{
+  "name": "contra-hd-local",
+  "version": "0.21.0",
+  "main": "main.cjs",
+  "private": true
+}

@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "format": "lossless WebP",
+  "notAIGenerated": true,
+  "sameDecodedRGBA": true,
+  "dimensionsUnchanged": true,
+  "pngBytes": 50460464,
+  "webpBytes": 34594250,
+  "images": [
+    {
+      "name": "canvas-1.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 6600092,
+      "bytes": 4673720,
+      "rgbaSHA256": "3242bdfc30b5bb726cf3dc74b38e05e6ae10d898e1b3a29962bddb2e77acfb22",
+      "sha256": "2d06629ab5c37b3e90b5ff5adf453d4fb87fff16986ee20f5c6c0ca64c78ab64"
+    },
+    {
+      "name": "canvas-2.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 45402,
+      "bytes": 16846,
+      "rgbaSHA256": "126abe1838d05ff651769824e1a249412eef23c20dbf9d0dc3ae9d67a7893232",
+      "sha256": "cfe909f78bfe160850451d0f053f808e1a921888ecd7b1c9c9b62a986093ceeb"
+    },
+    {
+      "name": "canvas-3.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 1194271,
+      "bytes": 844446,
+      "rgbaSHA256": "9875d8097bc9851aaab49f4d4345c2b7fa75a1e610d2d1a6c52c0366156d18af",
+      "sha256": "80b0784c29884dce83b804eb88d7a77204e828b9395e35a90f0ffe9747f0da4b"
+    },
+    {
+      "name": "canvas-4.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 15558,
+      "bytes": 7118,
+      "rgbaSHA256": "44495ea04f53543106602293c517d06e2750232a968fd6397f8340eb74fd516b",
+      "sha256": "e8ae5612748e04fada8d9a5c0683cc583779ed1b9e9e0fcd8369c30c88deeae9"
+    },
+    {
+      "name": "canvas-5.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 5770409,
+      "bytes": 3808308,
+      "rgbaSHA256": "47e156e06d9d3f4fcc11a9ee1d79c718b42d5aebfc05d8c975fe9c078696b55f",
+      "sha256": "6ffdc0b63e249778fa4f0f516ed26321c2028fd34bc9f13b774c4e45acc16604"
+    },
+    {
+      "name": "canvas-6.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 31051,
+      "bytes": 14034,
+      "rgbaSHA256": "df70e71b416a3beb248f82069d92da13a1c8e0eb9274702ac8557d58ea1cc2e0",
+      "sha256": "ce6393c89ffde340e9193321d9a0616821019649e976eaeadc857a804d6b8eb4"
+    },
+    {
+      "name": "canvas-7.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 848449,
+      "bytes": 555874,
+      "rgbaSHA256": "b3536b5752fd969c28051ebaf9424b97d62d97a76f091f33e1d070f9680b6074",
+      "sha256": "6b02a340468d7b306d7ca71d85bb7a8ba18625ccc7e62478982c49465b0f8472"
+    },
+    {
+      "name": "canvas-8.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 10513,
+      "bytes": 4550,
+      "rgbaSHA256": "b666cd64b86854ca0d12d815cb6e13fdc4d3185b16ca6facd0c9c0c7bd8b9241",
+      "sha256": "6f534af38388365a99c0df233faa9f2ee93d50219f763ab6676afc824e6b8f64"
+    },
+    {
+      "name": "canvas-9.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 7014156,
+      "bytes": 4910798,
+      "rgbaSHA256": "9ee1887e0d743cf111b1b84e28d09d4216a135145f2bba540d4a7cac373b05bf",
+      "sha256": "862b6254a934639ae7d8b06a6dd9887bee926410e46ca278bf1ee119e505045c"
+    },
+    {
+      "name": "canvas-10.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 63188,
+      "bytes": 23268,
+      "rgbaSHA256": "525311a56adcc4d42ffe416df88b48eb66630d4bbade4d997ee7c604a271509c",
+      "sha256": "ae7e69c51eb2ed36c711c850280b42989aded3386392e02bef2bd500da891e3b"
+    },
+    {
+      "name": "canvas-11.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 2215055,
+      "bytes": 1586194,
+      "rgbaSHA256": "3c85549720f5490f57e2ff0613a0acaef423f9535ce070642b8164c35ae5c741",
+      "sha256": "8ec5e4f8ee501387eeb2cf893a38b842e530e2acdf871bd6ade8f38da204f6d9"
+    },
+    {
+      "name": "canvas-12.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 33519,
+      "bytes": 14184,
+      "rgbaSHA256": "218ccfcb03c6348ec08338010a98fd111ca892d3d3510773c120bbf9cd73b635",
+      "sha256": "440642b92547d1677f104f08846e45d71a1db31492e445e70f7cc7debec15da4"
+    },
+    {
+      "name": "canvas-13.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 5539855,
+      "bytes": 3813786,
+      "rgbaSHA256": "e4d4d4ef22b080c48157b94fab722ebcceff6bc40ef03dda64779406ae8d0ffe",
+      "sha256": "918c3f3ab5645f8b07b8b4bb16e161005825ed03bd099679fb9c57e29cd6ad38"
+    },
+    {
+      "name": "canvas-14.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 29542,
+      "bytes": 13230,
+      "rgbaSHA256": "5fed656869dc968f066de1ee2dad9bfb0258c8582eb939d77a17af1c27c11bdb",
+      "sha256": "49647cf55fb4bd59d2cac0e385c6a7cb2fcb437d92e0018c09188c63fe03d9c3"
+    },
+    {
+      "name": "canvas-15.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 840395,
+      "bytes": 574632,
+      "rgbaSHA256": "79424cce835c93c4e3dcebe26c29c9d3effecb8d6ab0908df4fbe592f8ddbccd",
+      "sha256": "b6ac2d03de724c334fbf29bf875d708f3238b4b510a0deb569a98ca5a6ead288"
+    },
+    {
+      "name": "canvas-16.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 10521,
+      "bytes": 4548,
+      "rgbaSHA256": "20d70c606d24459243b95fd0feeafeedea2eb9b40c10319edaf4eaf950462bcf",
+      "sha256": "15591cefdeeadfaf3ad1df75c1ca9beba4e503ff5c31c88b437679c4472af1e6"
+    },
+    {
+      "name": "canvas-17.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 3670283,
+      "bytes": 2490236,
+      "rgbaSHA256": "e22673cb8264486ba5fa45e0d4df672bf8be8acded9efdd92254e16be617a63d",
+      "sha256": "d0d21e360277d3b99b4a086ca9ed035a02ab08d70df1023cc8b8649e1cc0ea28"
+    },
+    {
+      "name": "canvas-18.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 33592,
+      "bytes": 12650,
+      "rgbaSHA256": "603bc0508bc52110424f951fbc11f1176e9cfc22d9bf796b2edc80431f07bb5f",
+      "sha256": "5b2e98b11f9f43e204ffcdb174d5c35c18ca149ff2fd3030f6c788e860e516c8"
+    },
+    {
+      "name": "canvas-19.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 833562,
+      "bytes": 563038,
+      "rgbaSHA256": "c52a23231a05813c9fb38668c83f47a0aa4cd5d2ccfcaa5710491e5eafbb1f08",
+      "sha256": "e8c8a9a241eb77ba464d97ed182f3168bd65fe0ef7e446d49694933067f51d6e"
+    },
+    {
+      "name": "canvas-20.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 12096,
+      "bytes": 4988,
+      "rgbaSHA256": "be84d23e193320d04998069fd5c21f57bd9a9d6f757ea6446ae2c138ee4426f6",
+      "sha256": "9d3f5d725e1f5c753d4f4578f7fe827aec6ba22acf97775ce5bd25eb1eed2e89"
+    },
+    {
+      "name": "canvas-21.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 4686370,
+      "bytes": 3189092,
+      "rgbaSHA256": "261fc3631d16c7784f2e6ecee1e1582195bccf487f92fcdf0a70f74314733571",
+      "sha256": "0dbab4514e4c6ebd21766d45150b2ff09495ff4dc0f26dddad71f7b75ea81b6e"
+    },
+    {
+      "name": "canvas-22.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 26791,
+      "bytes": 11082,
+      "rgbaSHA256": "185d603efe1ab441437f0eec86906742c0e45a68a5b705287f4ae4f89b851e5b",
+      "sha256": "9030934bc877544e8311c74e90d440deadb3ca2cb8af72b2da8eef73a672f303"
+    },
+    {
+      "name": "canvas-23.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 379085,
+      "bytes": 255096,
+      "rgbaSHA256": "b011d08d69e7f62db6790aff3cefa9e1f51b66e5920d9e4f4e57211df8f1a6cc",
+      "sha256": "3bda2a0f2a80ec488ff4b514e4a48c2054f33e557d66f40ef3d55e4ec225dc64"
+    },
+    {
+      "name": "canvas-24.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 4267,
+      "bytes": 1764,
+      "rgbaSHA256": "3f3cbb5f38dcbdc2efb7c488afd2410065b769667fb31489d4299d5aa587aab8",
+      "sha256": "b578f7d853994f66fb7026e1b947f63ec01044358e00953905fa6b497b6fd74c"
+    },
+    {
+      "name": "canvas-25.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 2944158,
+      "bytes": 2075942,
+      "rgbaSHA256": "f2af2f5f10a3594660864a6d411a3819e399d1c685e7f680f5404a3bc9f88ed7",
+      "sha256": "363c53329ab00be12857a3d775ed86a599335e0a1b8ce76a0aab70a0991fe223"
+    },
+    {
+      "name": "canvas-26.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 19468,
+      "bytes": 8166,
+      "rgbaSHA256": "d201818ca51f98c4bb3f0cc664a8abc8531a6be21b37b5e63babd965a8541107",
+      "sha256": "384cf29dafa3ca75f27abe03b02d9416771c85bb69ae6e0996c874a745b75b7c"
+    },
+    {
+      "name": "canvas-27.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 504253,
+      "bytes": 347284,
+      "rgbaSHA256": "514951cc43e56f4f7e044cab322918c4ec83541c9241a698a5d7d1ebe83d69f2",
+      "sha256": "37125edcd266aa2dde7247843c5292b9bf75840f4379d8ed5031702f1e18f664"
+    },
+    {
+      "name": "canvas-28.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 6257,
+      "bytes": 2800,
+      "rgbaSHA256": "8c49629c0f584c86c9f871fde97214b169446e135a49f76a9e6922d86f681e41",
+      "sha256": "117dba7a7373a0327389051c2adde68251e67abc32bcda8d8c39187629719b53"
+    },
+    {
+      "name": "canvas-29.webp",
+      "width": 2048,
+      "height": 2048,
+      "pngBytes": 5708041,
+      "bytes": 3853262,
+      "rgbaSHA256": "54cc32d28d37ed408e9596d09b69b20f35bb118aedcf9cc4a2b96d6088b9b7df",
+      "sha256": "bfcd361f932f789a2bf7875c48344696cd29270fffa320eb673fa937689a58da"
+    },
+    {
+      "name": "canvas-30.webp",
+      "width": 512,
+      "height": 512,
+      "pngBytes": 49086,
+      "bytes": 20244,
+      "rgbaSHA256": "81cfa706aa732c6b77228a5717eb31a64b480525267f0a764cc421ff112e729c",
+      "sha256": "32cf6af0a05e975caa80bf3e073eaee0e55ca696ad02b05fac2b7ff0c2659dc6"
+    },
+    {
+      "name": "canvas-31.webp",
+      "width": 1024,
+      "height": 1024,
+      "pngBytes": 1301207,
+      "bytes": 884730,
+      "rgbaSHA256": "ac8c9866319937d48d2eb09924c2775c173f89dbf950ac1bbd6fef1b362ca42c",
+      "sha256": "c1646831635252f307b8af4dd649c1b14abd2cb4b1c65f0a8bde48bbcba1f27a"
+    },
+    {
+      "name": "canvas-32.webp",
+      "width": 256,
+      "height": 256,
+      "pngBytes": 19972,
+      "bytes": 8340,
+      "rgbaSHA256": "5c334dcef57919d87939ee35a6bdb632fa50259d9a897b6ecf914b506830f215",
+      "sha256": "8ccdc36438fab045d8fba4d48f11c1564b07e1b40f9110097285fa118263db6b"
+    }
+  ],
+  "sourceGraphSHA256": "d02613a34a70ddc031ccc66184ecf44879e25a5128552902055ddcdbe51b74ef"
+}

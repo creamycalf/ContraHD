@@ -1,0 +1,140 @@
+{
+  "kind": "decoded-ROM presentation fixtures; not a native playthrough",
+  "cases": [
+    {
+      "name": "layout-stage-2-view-0",
+      "stage": 2,
+      "config": 1,
+      "boss": false,
+      "source": {
+        "stage": 2,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 59392,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": [
+          0
+        ]
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      }
+    }
+  ],
+  "eraserCases": [
+    {
+      "name": "layout-stage-2-view-0",
+      "pixels": 0,
+      "staleOverlayPixels": 0
+    },
+    {
+      "name": "layout-stage-2-view-0-partial",
+      "pixels": 0,
+      "staleOverlayPixels": 0
+    }
+  ],
+  "alphaCases": [
+    {
+      "name": "small-core",
+      "minAlpha": 141,
+      "maxAlpha": 253,
+      "semiTransparentPixels": 190,
+      "opaquePixels": 3906,
+      "maxError": 60.62352941176469,
+      "wrongBackgroundPixels": 166
+    },
+    {
+      "name": "core-broken",
+      "minAlpha": 148,
+      "maxAlpha": 253,
+      "semiTransparentPixels": 224,
+      "opaquePixels": 3872,
+      "maxError": 43.941176470588246,
+      "wrongBackgroundPixels": 194
+    },
+    {
+      "name": "empty-frame",
+      "minAlpha": 129,
+      "maxAlpha": 253,
+      "semiTransparentPixels": 252,
+      "opaquePixels": 3844,
+      "maxError": 59.854901960784304,
+      "wrongBackgroundPixels": 217
+    },
+    {
+      "name": "fixed-gun",
+      "minAlpha": 167,
+      "maxAlpha": 253,
+      "semiTransparentPixels": 203,
+      "opaquePixels": 3893,
+      "maxError": 47.67376244291208,
+      "wrongBackgroundPixels": 154
+    },
+    {
+      "name": "sliding-target-closed",
+      "minAlpha": 167,
+      "maxAlpha": 253,
+      "semiTransparentPixels": 190,
+      "opaquePixels": 3906,
+      "maxError": 41.7921568627451,
+      "wrongBackgroundPixels": 147
+    },
+    {
+      "name": "sliding-target-open",
+      "minAlpha": 130,
+      "maxAlpha": 253,
+      "semiTransparentPixels": 141,
+      "opaquePixels": 3955,
+      "maxError": 58.88930571780486,
+      "wrongBackgroundPixels": 127
+    },
+    {
+      "name": "sliding-target-closing",
+      "minAlpha": 158,
+      "maxAlpha": 253,
+      "semiTransparentPixels": 191,
+      "opaquePixels": 3905,
+      "maxError": 44.21568627450979,
+      "wrongBackgroundPixels": 182
+    },
+    {
+      "name": "big-core",
+      "minAlpha": 145,
+      "maxAlpha": 254,
+      "semiTransparentPixels": 190,
+      "opaquePixels": 3906,
+      "maxError": 43.70191332248862,
+      "wrongBackgroundPixels": 182
+    },
+    {
+      "name": "big-core-cracked",
+      "minAlpha": 155,
+      "maxAlpha": 254,
+      "semiTransparentPixels": 128,
+      "opaquePixels": 3968,
+      "maxError": 47.903519588312776,
+      "wrongBackgroundPixels": 124
+    },
+    {
+      "name": "big-core-broken",
+      "minAlpha": 168,
+      "maxAlpha": 254,
+      "semiTransparentPixels": 109,
+      "opaquePixels": 3987,
+      "maxError": 37.76431383989015,
+      "wrongBackgroundPixels": 67
+    }
+  ],
+  "missing": [],
+  "glErrors": 0,
+  "coreUnchanged": true,
+  "passed": false
+}

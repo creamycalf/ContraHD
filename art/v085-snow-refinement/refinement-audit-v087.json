@@ -1,0 +1,768 @@
+{
+  "generatedRegions": [
+    {
+      "index": 0,
+      "left": 0,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-00.png",
+      "file": "art\\v085-snow-refinement\\refined-00.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "e56c7a2344468f511b4d1e702a5f5946e6a0ff0f59b62ff57c1aa937066fd1c4"
+    },
+    {
+      "index": 1,
+      "left": 448,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-01.png",
+      "file": "art\\v085-snow-refinement\\refined-01.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "23a0f499dd85b5c5a33205542092d266e86b41e51202cd6f9b77b28b8b197b8c"
+    },
+    {
+      "index": 2,
+      "left": 960,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-02.png",
+      "file": "art\\v085-snow-refinement\\refined-02.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "ac2191fa7bced114bee3debddbee0c659eb45cf7afd21bf4236d4477950fa650"
+    },
+    {
+      "index": 3,
+      "left": 1472,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-03.png",
+      "file": "art\\v085-snow-refinement\\refined-03.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "27b7f9ac7670d45e582a06d6ad8c2b40a5e03f496342e31865666f9e069f74dd"
+    },
+    {
+      "index": 4,
+      "left": 1984,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-04.png",
+      "file": "art\\v085-snow-refinement\\refined-04.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "130654b15bd13c2ed38276db7fdf9aa6fc516d2645f3842b93d2ed80aa39ad2b"
+    },
+    {
+      "index": 5,
+      "left": 2496,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-05.png",
+      "file": "art\\v085-snow-refinement\\refined-05.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "ddd253c0d7f3de170a7176c51b5b058dfead49d37ef49fedfb759442fd9c8a3a"
+    },
+    {
+      "index": 6,
+      "left": 3008,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-06.png",
+      "file": "art\\v085-snow-refinement\\refined-06.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "d0cfb0cbbbc84ac086a03200d06be9ec24b9c48e10d7b8b309cc0d672d3ee8c9"
+    },
+    {
+      "index": 7,
+      "left": 3520,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-07.png",
+      "file": "art\\v085-snow-refinement\\refined-07.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "87ce5318a3e38b1998bbdd81ad59d5c93c68410a30dff876e5387cc550b089e2"
+    },
+    {
+      "index": 8,
+      "left": 4032,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-08.png",
+      "file": "art\\v085-snow-refinement\\refined-08.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "c1613ef5c764df0ec2a2061114331ce18344a2bfd6ba49c862364f98ce5d89dd"
+    },
+    {
+      "index": 9,
+      "left": 4544,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-09.png",
+      "file": "art\\v085-snow-refinement\\refined-09.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "c0c71d86c2caf01e4f772e560194dcc6758ae81afea9de057a113bd13657fc19"
+    },
+    {
+      "index": 10,
+      "left": 4736,
+      "width": 640,
+      "guide": "art\\v085-snow-refinement\\guide-10.png",
+      "file": "art\\v085-snow-refinement\\refined-10.png",
+      "size": [
+        2048,
+        768
+      ],
+      "sha256": "af0296d834dd3258310cdfd4fe097101db8ee6d3babf1403f1ec98d59d6f812d"
+    }
+  ],
+  "contactMeasurements": [
+    {
+      "region": 0,
+      "world": [
+        576,
+        640,
+        116
+      ],
+      "detectedTop": 115,
+      "offset": -1,
+      "edgeScore": 99.69
+    },
+    {
+      "region": 0,
+      "world": [
+        0,
+        576,
+        148
+      ],
+      "detectedTop": 149,
+      "offset": 1,
+      "edgeScore": 28.21
+    },
+    {
+      "region": 0,
+      "world": [
+        576,
+        640,
+        196
+      ],
+      "detectedTop": 198,
+      "offset": 2,
+      "edgeScore": 33.26
+    },
+    {
+      "region": 1,
+      "world": [
+        960,
+        1088,
+        100
+      ],
+      "detectedTop": 101,
+      "offset": 1,
+      "edgeScore": 104.36
+    },
+    {
+      "region": 1,
+      "world": [
+        576,
+        688,
+        116
+      ],
+      "detectedTop": 114,
+      "offset": -2,
+      "edgeScore": 80.25
+    },
+    {
+      "region": 1,
+      "world": [
+        448,
+        576,
+        148
+      ],
+      "detectedTop": 147,
+      "offset": -1,
+      "edgeScore": 45.0
+    },
+    {
+      "region": 1,
+      "world": [
+        736,
+        864,
+        148
+      ],
+      "detectedTop": 149,
+      "offset": 1,
+      "edgeScore": 139.78
+    },
+    {
+      "region": 1,
+      "world": [
+        928,
+        1088,
+        148
+      ],
+      "detectedTop": 149,
+      "offset": 1,
+      "edgeScore": 47.34
+    },
+    {
+      "region": 1,
+      "world": [
+        576,
+        736,
+        196
+      ],
+      "detectedTop": 201,
+      "offset": 5,
+      "edgeScore": 43.94
+    },
+    {
+      "region": 1,
+      "world": [
+        832,
+        960,
+        196
+      ],
+      "detectedTop": 196,
+      "offset": 0,
+      "edgeScore": 104.55
+    },
+    {
+      "region": 2,
+      "world": [
+        960,
+        1088,
+        100
+      ],
+      "detectedTop": 88,
+      "offset": -12,
+      "edgeScore": 115.59
+    },
+    {
+      "region": 2,
+      "world": [
+        1168,
+        1312,
+        100
+      ],
+      "detectedTop": 91,
+      "offset": -9,
+      "edgeScore": 45.11
+    },
+    {
+      "region": 2,
+      "world": [
+        1344,
+        1504,
+        100
+      ],
+      "detectedTop": 91,
+      "offset": -9,
+      "edgeScore": 43.25
+    },
+    {
+      "region": 2,
+      "world": [
+        1568,
+        1600,
+        100
+      ],
+      "detectedTop": 88,
+      "offset": -12,
+      "edgeScore": 116.99
+    },
+    {
+      "region": 2,
+      "world": [
+        960,
+        1216,
+        148
+      ],
+      "detectedTop": 133,
+      "offset": -15,
+      "edgeScore": 79.03
+    },
+    {
+      "region": 2,
+      "world": [
+        1280,
+        1504,
+        148
+      ],
+      "detectedTop": 132,
+      "offset": -16,
+      "edgeScore": 41.89
+    },
+    {
+      "region": 2,
+      "world": [
+        1408,
+        1440,
+        180
+      ],
+      "detectedTop": 166,
+      "offset": -14,
+      "edgeScore": 80.54
+    },
+    {
+      "region": 2,
+      "world": [
+        1568,
+        1600,
+        180
+      ],
+      "detectedTop": 165,
+      "offset": -15,
+      "edgeScore": 121.4
+    },
+    {
+      "region": 2,
+      "world": [
+        1472,
+        1488,
+        212
+      ],
+      "detectedTop": 200,
+      "offset": -12,
+      "edgeScore": 53.1
+    },
+    {
+      "region": 2,
+      "world": [
+        1504,
+        1568,
+        212
+      ],
+      "detectedTop": 195,
+      "offset": -17,
+      "edgeScore": 150.96
+    },
+    {
+      "region": 3,
+      "world": [
+        1472,
+        1504,
+        100
+      ],
+      "detectedTop": 94,
+      "offset": -6,
+      "edgeScore": 101.51
+    },
+    {
+      "region": 3,
+      "world": [
+        1568,
+        1696,
+        100
+      ],
+      "detectedTop": 93,
+      "offset": -7,
+      "edgeScore": 148.62
+    },
+    {
+      "region": 3,
+      "world": [
+        1760,
+        1824,
+        116
+      ],
+      "detectedTop": 108,
+      "offset": -8,
+      "edgeScore": 136.59
+    },
+    {
+      "region": 3,
+      "world": [
+        2016,
+        2080,
+        116
+      ],
+      "detectedTop": 106,
+      "offset": -10,
+      "edgeScore": 106.1
+    },
+    {
+      "region": 3,
+      "world": [
+        1696,
+        1760,
+        132
+      ],
+      "detectedTop": 125,
+      "offset": -7,
+      "edgeScore": 124.35
+    },
+    {
+      "region": 3,
+      "world": [
+        1472,
+        1504,
+        148
+      ],
+      "detectedTop": 141,
+      "offset": -7,
+      "edgeScore": 71.05
+    },
+    {
+      "region": 3,
+      "world": [
+        1856,
+        1920,
+        148
+      ],
+      "detectedTop": 139,
+      "offset": -9,
+      "edgeScore": 95.24
+    },
+    {
+      "region": 3,
+      "world": [
+        1952,
+        1984,
+        148
+      ],
+      "detectedTop": 140,
+      "offset": -8,
+      "edgeScore": 99.44
+    },
+    {
+      "region": 3,
+      "world": [
+        1568,
+        1760,
+        180
+      ],
+      "detectedTop": 175,
+      "offset": -5,
+      "edgeScore": 50.46
+    },
+    {
+      "region": 3,
+      "world": [
+        1792,
+        1808,
+        180
+      ],
+      "detectedTop": 188,
+      "offset": 8,
+      "edgeScore": 37.91
+    },
+    {
+      "region": 3,
+      "world": [
+        2048,
+        2064,
+        180
+      ],
+      "detectedTop": 201,
+      "offset": 21,
+      "edgeScore": 49.42
+    },
+    {
+      "region": 3,
+      "world": [
+        1472,
+        1488,
+        212
+      ],
+      "detectedTop": 207,
+      "offset": -5,
+      "edgeScore": 57.57
+    },
+    {
+      "region": 3,
+      "world": [
+        1504,
+        1568,
+        212
+      ],
+      "detectedTop": 204,
+      "offset": -8,
+      "edgeScore": 116.82
+    },
+    {
+      "region": 3,
+      "world": [
+        1792,
+        1808,
+        212
+      ],
+      "detectedTop": 206,
+      "offset": -6,
+      "edgeScore": 53.65
+    },
+    {
+      "region": 4,
+      "world": [
+        2016,
+        2080,
+        116
+      ],
+      "detectedTop": 106,
+      "offset": -10,
+      "edgeScore": 105.04
+    },
+    {
+      "region": 4,
+      "world": [
+        2112,
+        2272,
+        148
+      ],
+      "detectedTop": 139,
+      "offset": -9,
+      "edgeScore": 148.86
+    },
+    {
+      "region": 4,
+      "world": [
+        2048,
+        2064,
+        180
+      ],
+      "detectedTop": 199,
+      "offset": 19,
+      "edgeScore": 53.01
+    },
+    {
+      "region": 4,
+      "world": [
+        2240,
+        2256,
+        212
+      ],
+      "detectedTop": 230,
+      "offset": 18,
+      "edgeScore": 46.23
+    },
+    {
+      "region": 5,
+      "world": [
+        3072,
+        3136,
+        180
+      ],
+      "detectedTop": 172,
+      "offset": -8,
+      "edgeScore": 68.18
+    },
+    {
+      "region": 6,
+      "world": [
+        3136,
+        3232,
+        132
+      ],
+      "detectedTop": 119,
+      "offset": -13,
+      "edgeScore": 135.33
+    },
+    {
+      "region": 6,
+      "world": [
+        3264,
+        3328,
+        148
+      ],
+      "detectedTop": 134,
+      "offset": -14,
+      "edgeScore": 129.21
+    },
+    {
+      "region": 6,
+      "world": [
+        3072,
+        3264,
+        180
+      ],
+      "detectedTop": 167,
+      "offset": -13,
+      "edgeScore": 33.2
+    },
+    {
+      "region": 6,
+      "world": [
+        3296,
+        3312,
+        212
+      ],
+      "detectedTop": 207,
+      "offset": -5,
+      "edgeScore": 52.81
+    },
+    {
+      "region": 7,
+      "world": [
+        4128,
+        4160,
+        148
+      ],
+      "detectedTop": 139,
+      "offset": -9,
+      "edgeScore": 106.2
+    },
+    {
+      "region": 7,
+      "world": [
+        4128,
+        4160,
+        196
+      ],
+      "detectedTop": 189,
+      "offset": -7,
+      "edgeScore": 108.08
+    },
+    {
+      "region": 8,
+      "world": [
+        4352,
+        4576,
+        116
+      ],
+      "detectedTop": 101,
+      "offset": -15,
+      "edgeScore": 95.01
+    },
+    {
+      "region": 8,
+      "world": [
+        4128,
+        4320,
+        148
+      ],
+      "detectedTop": 133,
+      "offset": -15,
+      "edgeScore": 36.75
+    },
+    {
+      "region": 8,
+      "world": [
+        4576,
+        4672,
+        148
+      ],
+      "detectedTop": 133,
+      "offset": -15,
+      "edgeScore": 122.93
+    },
+    {
+      "region": 8,
+      "world": [
+        4128,
+        4208,
+        196
+      ],
+      "detectedTop": 178,
+      "offset": -18,
+      "edgeScore": 52.46
+    },
+    {
+      "region": 8,
+      "world": [
+        4320,
+        4576,
+        196
+      ],
+      "detectedTop": 182,
+      "offset": -14,
+      "edgeScore": 10.54
+    },
+    {
+      "region": 9,
+      "world": [
+        4544,
+        4576,
+        116
+      ],
+      "detectedTop": 104,
+      "offset": -12,
+      "edgeScore": 69.48
+    },
+    {
+      "region": 9,
+      "world": [
+        4576,
+        4832,
+        148
+      ],
+      "detectedTop": 137,
+      "offset": -11,
+      "edgeScore": 101.81
+    },
+    {
+      "region": 9,
+      "world": [
+        4544,
+        4576,
+        196
+      ],
+      "detectedTop": 185,
+      "offset": -11,
+      "edgeScore": 47.46
+    },
+    {
+      "region": 10,
+      "world": [
+        5296,
+        5344,
+        100
+      ],
+      "detectedTop": 80,
+      "offset": -20,
+      "edgeScore": 35.3
+    },
+    {
+      "region": 10,
+      "world": [
+        5344,
+        5376,
+        116
+      ],
+      "detectedTop": 105,
+      "offset": -11,
+      "edgeScore": 163.18
+    },
+    {
+      "region": 10,
+      "world": [
+        5296,
+        5312,
+        132
+      ],
+      "detectedTop": 109,
+      "offset": -23,
+      "edgeScore": 77.9
+    },
+    {
+      "region": 10,
+      "world": [
+        4736,
+        4832,
+        148
+      ],
+      "detectedTop": 137,
+      "offset": -11,
+      "edgeScore": 119.74
+    }
+  ],
+  "maxDetectedOffset": 23,
+  "acceptedAsGeometryAligned": false,
+  "method": "Luminance edge coarse detector, needs scene validation; generation alone is not terrain acceptance."
+}

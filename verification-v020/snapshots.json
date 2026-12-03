@@ -1,0 +1,70 @@
+[
+  {
+    "name": "missing-actor-1",
+    "file": "verification-v020/source/missing-actor-1-state.json"
+  },
+  {
+    "name": "missing-actor-10",
+    "file": "verification-v020/source/missing-actor-10-state.json"
+  },
+  {
+    "name": "missing-actor-2",
+    "file": "verification-v020/source/missing-actor-2-state.json"
+  },
+  {
+    "name": "missing-actor-3",
+    "file": "verification-v020/source/missing-actor-3-state.json"
+  },
+  {
+    "name": "missing-actor-4",
+    "file": "verification-v020/source/missing-actor-4-state.json"
+  },
+  {
+    "name": "missing-actor-5",
+    "file": "verification-v020/source/missing-actor-5-state.json"
+  },
+  {
+    "name": "missing-actor-6",
+    "file": "verification-v020/source/missing-actor-6-state.json"
+  },
+  {
+    "name": "missing-actor-7",
+    "file": "verification-v020/source/missing-actor-7-state.json"
+  },
+  {
+    "name": "missing-actor-8",
+    "file": "verification-v020/source/missing-actor-8-state.json"
+  },
+  {
+    "name": "missing-actor-9",
+    "file": "verification-v020/source/missing-actor-9-state.json"
+  },
+  {
+    "name": "missing-background-1",
+    "file": "verification-v020/source/missing-background-1-state.json"
+  },
+  {
+    "name": "stage-5-1142",
+    "file": "verification-v020/source/stage-5-1142.json"
+  },
+  {
+    "name": "stage-6-1453",
+    "file": "verification-v020/source/stage-6-1453.json"
+  },
+  {
+    "name": "stage-7-1139",
+    "file": "verification-v020/source/stage-7-1139.json"
+  },
+  {
+    "name": "stage-7-1138",
+    "file": "verification-v020/source/stage-7-1138.json"
+  },
+  {
+    "name": "stage-8-894",
+    "file": "verification-v020/source/stage-8-894.json"
+  },
+  {
+    "name": "falling-enemy",
+    "file": "verification-v020/source/falling-enemy-state.json"
+  }
+]

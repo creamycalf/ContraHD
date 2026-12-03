@@ -1,0 +1,18 @@
+{
+  "mobileEmulation": false,
+  "physicalAndroidTested": false,
+  "fault": "depth-fail",
+  "checks": [
+    {
+      "name": "core ready enables start independently of HD",
+      "passed": true
+    },
+    {
+      "name": "HD resources complete",
+      "passed": false
+    }
+  ],
+  "errors": [],
+  "passed": false,
+  "failure": "Error: HD resources complete\n    at check (E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\tools\\test-v029-recovery.cjs:8:86)\n    at E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\tools\\test-v029-recovery.cjs:37:107"
+}

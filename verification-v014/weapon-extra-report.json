@@ -1,0 +1,435 @@
+{
+  "down": {
+    "kind": "controlled-weapon-render-probes",
+    "syntheticPrecondition": "Both isolated cores receive identical $aa weapon/rapid state before simulation. Not weapon acquisition or clear evidence.",
+    "cases": [
+      {
+        "name": "w0-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w0-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w0-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w1-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w1-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w1-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w2-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w2-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w2-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w3-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w3-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w3-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w4-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w4-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w4-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      }
+    ],
+    "missing": [],
+    "frames": 675,
+    "msPerFrame": 13.654999999205272,
+    "restoreSameRAM": true,
+    "audioSamples": 587836,
+    "webglError": 0,
+    "passed": true
+  },
+  "rapid": {
+    "kind": "controlled-weapon-render-probes",
+    "syntheticPrecondition": "Both isolated cores receive identical $aa weapon/rapid state before simulation. Not weapon acquisition or clear evidence.",
+    "cases": [
+      {
+        "name": "w16-ground-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w16-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w16-jump-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w16-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w16-water-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w16-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w17-ground-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w17-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w17-jump-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w17-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w17-water-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w17-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w18-ground-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w18-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w18-jump-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w18-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w18-water-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w18-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w19-ground-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w19-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w19-jump-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w19-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w19-water-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w19-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w20-ground-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w20-ground-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w20-jump-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w20-jump-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w20-water-4-7",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      },
+      {
+        "name": "w20-water-5",
+        "frames": 45,
+        "ramMismatch": 0,
+        "cpuMismatch": 0,
+        "oamMismatch": 0,
+        "missing": 0,
+        "passed": true
+      }
+    ],
+    "missing": [],
+    "frames": 1350,
+    "msPerFrame": 13.5,
+    "restoreSameRAM": true,
+    "audioSamples": 1714787,
+    "webglError": 0,
+    "passed": true
+  },
+  "passed": true,
+  "frames": 2025
+}

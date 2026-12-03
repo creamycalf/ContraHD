@@ -1,0 +1,21 @@
+{
+  "mode": "read",
+  "origin": "http://127.0.0.1:53888",
+  "initial": {
+    "value": "original",
+    "mode": "original",
+    "labels": [
+      "新版摇滚（架子鼓）",
+      "原版音乐"
+    ]
+  },
+  "checks": {
+    "choicesVisible": true,
+    "freshLaunchChangedOrigin": true,
+    "originalRestored": true,
+    "rockSaved": true,
+    "invalidChoiceRejected": true,
+    "rockRestoredAfterReload": true
+  },
+  "passed": true
+}

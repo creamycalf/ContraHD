@@ -1,0 +1,10 @@
+Use case: style-transfer
+Asset type: exact-pose HD Contra protagonist supplemental atlas.
+Image 1 is the EDIT TARGET: strict 4x4 grid with 13 occupied cells, row-major (rows 1-3 all occupied, row 4 ONLY column 1 occupied). Last 3 cells stay empty. Image 2 is character identity and rendering-style reference ONLY.
+Redraw the 13 original poses from image 1 as clean detailed hand-painted 2D sprites matching image 2: same short dark hair/red headband, muscular bare torso, BLUE combat trousers and black boots. Genuine transparent background alpha 0.
+LOCK every original pose: head, shoulders, elbows, hands, knees, feet and gun-tip positions, silhouette and facing. No invented motions.
+Row 1: four original rifle-horizontal RIGHT-firing standing/running leg phases; barrel horizontal RIGHT with distinct original foot placements.
+Row 2 cells 1-2: aiming straight vertically UP, exact original body and legs. Row 2 cells 3-4: original run aiming diagonally UP-RIGHT, 45 degrees.
+Row 3 cells 1-2: remaining two original UP-RIGHT running phases. Row 3 cells 3-4: original running aimed diagonally DOWN-RIGHT, 45 degrees. Rifle must visibly point DOWN, not horizontal.
+Row 4 column 1: the original additional upright running phase shown; preserve its exact rifle angle and foot stance.
+Follow image 1 for every pose and weapon angle if the wording differs. Keep same occupied cells and centers. Fine natural dark edges without colored halos. No white matte, no shadows or ground, no extra figures, no labels, no grid lines.

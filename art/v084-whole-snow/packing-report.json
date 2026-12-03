@@ -1,0 +1,41 @@
+{
+  "source": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\v082-snow-whole\\whole-redraw-v2-original.png",
+  "sourceSize": [
+    1057,
+    1488
+  ],
+  "atlasSize": [
+    2048,
+    2880
+  ],
+  "singlePainting": true,
+  "nativeRulesChanged": false,
+  "joins": [
+    {
+      "worldBoundary": 896,
+      "cutMin": 0,
+      "cutMax": 75
+    },
+    {
+      "worldBoundary": 1792,
+      "cutMin": 175,
+      "cutMax": 252
+    },
+    {
+      "worldBoundary": 2688,
+      "cutMin": 79,
+      "cutMax": 117
+    },
+    {
+      "worldBoundary": 3584,
+      "cutMin": 214,
+      "cutMax": 254
+    },
+    {
+      "worldBoundary": 4480,
+      "cutMin": 0,
+      "cutMax": 102
+    }
+  ],
+  "nativeMaskSHA256": "a8dfa90ae8323f9ca54a34def38d03d00e9dc77edded835e7bea0f6328ce9ea0"
+}

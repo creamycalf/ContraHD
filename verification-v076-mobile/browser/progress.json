@@ -1,0 +1,13 @@
+{
+  "waiting": "!!window.mobileBoot?.ready",
+  "errors": [],
+  "state": {
+    "front": "loading",
+    "detail": "读取游戏与高清资源…",
+    "boot": {
+      "coreReady": true,
+      "hdReady": false,
+      "hdError": null
+    }
+  }
+}

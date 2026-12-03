@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "kind": "8s frozen native-state environment demonstration + 4s actual native-input replay",
+  "nativeFrames": 2041,
+  "pairedCheckpoints": 35,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "videoFrames": 360,
+  "physicalAndroidTested": false,
+  "fullCampaignClear": false
+}

@@ -1,0 +1,2691 @@
+{
+  "passed": true,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "cases": [
+    {
+      "name": "1-4500",
+      "stage": 1,
+      "corrections": {
+        "coherentPixels": 19824,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "hud": 1,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 1,
+        "enabled": true,
+        "leaves": 6,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "1-4800",
+      "stage": 1,
+      "corrections": {
+        "coherentPixels": 20280,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "hud": 0,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 1,
+        "enabled": true,
+        "leaves": 6,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "1-4872",
+      "stage": 1,
+      "corrections": {
+        "coherentPixels": 19397,
+        "cavityPixels": 64,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "hud": 0,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 1,
+        "enabled": false,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "1-5100",
+      "stage": 1,
+      "corrections": {
+        "coherentPixels": 15322,
+        "cavityPixels": 1664,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "hud": 0,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 1,
+        "enabled": false,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "1-6600",
+      "stage": 2,
+      "corrections": {
+        "coherentPixels": 15322,
+        "cavityPixels": 1664,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true
+      },
+      "weather": {
+        "stage": 1,
+        "enabled": false,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "2-3114",
+      "stage": 2,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 2,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 9,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "2-3473",
+      "stage": 2,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 2,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 10,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "2-4200",
+      "stage": 2,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 2,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 10,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "3-96",
+      "stage": 3,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 2346,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 3,
+        "enabled": true,
+        "leaves": 4,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 2,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0,
+        "dreadArcs": 0,
+        "dreadSpores": 0
+      },
+      "waterClockRestores": true
+    },
+    {
+      "name": "3-1800",
+      "stage": 3,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 21511,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 3,
+        "enabled": true,
+        "leaves": 5,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 4,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0,
+        "dreadArcs": 0,
+        "dreadSpores": 0
+      },
+      "waterClockRestores": true
+    },
+    {
+      "name": "3-5200",
+      "stage": 3,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 26947,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 3,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 8,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0,
+        "dreadArcs": 0,
+        "dreadSpores": 0
+      },
+      "waterClockRestores": true
+    },
+    {
+      "name": "5-96",
+      "stage": 5,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 0,
+        "maxSourceShift": 0,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 16
+      },
+      "weather": {
+        "stage": 5,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 38,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "5-780",
+      "stage": 5,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 1
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 1764,
+        "maxSourceShift": 1,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 16
+      },
+      "weather": {
+        "stage": 5,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 33,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "5-3000",
+      "stage": 5,
+      "corrections": {
+        "coherentPixels": 0,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 7
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 13120,
+        "maxSourceShift": 7,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 16
+      },
+      "weather": {
+        "stage": 5,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 30,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0
+      }
+    },
+    {
+      "name": "8-780",
+      "stage": 8,
+      "corrections": {
+        "coherentPixels": 11880,
+        "cavityPixels": 0,
+        "waterPixels": 0,
+        "jawFrames": [
+          92,
+          91,
+          93
+        ],
+        "coreAliases": 0,
+        "fullWorldWater": true,
+        "environmentUVDisplacement": 0,
+        "staticSnowMaxShift": 0
+      },
+      "ground": {
+        "staticSnowRegistration": true,
+        "rigidPlatformSegments": true,
+        "shiftedPixels": 13120,
+        "maxSourceShift": 7,
+        "actorOffset": 0,
+        "nativeCollisionEdge": true
+      },
+      "transition": {
+        "cinematic": true,
+        "missionMap": true,
+        "stage": 2,
+        "nativeRoutine": 1,
+        "nativeDuration": true,
+        "hud": 4,
+        "snow": 0
+      },
+      "weather": {
+        "stage": 8,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 7,
+        "arc": 0,
+        "dreadArcs": 1,
+        "dreadSpores": 44
+      },
+      "jaw": [
+        {
+          "x": 160,
+          "y": 56,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 56,
+          "r": 101,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 56,
+          "r": 101,
+          "id": 151,
+          "pal": 4,
+          "initial": 151,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 973700837
+        },
+        {
+          "x": 184,
+          "y": 56,
+          "r": 101,
+          "id": 135,
+          "pal": 4,
+          "initial": 135,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3728954952
+        },
+        {
+          "x": 192,
+          "y": 56,
+          "r": 101,
+          "id": 202,
+          "pal": 4,
+          "initial": 202,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 4169073183
+        },
+        {
+          "x": 200,
+          "y": 56,
+          "r": 102,
+          "id": 216,
+          "pal": 4,
+          "initial": 216,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 4291594169
+        },
+        {
+          "x": 208,
+          "y": 56,
+          "r": 102,
+          "id": 183,
+          "pal": 4,
+          "initial": 183,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 446719937
+        },
+        {
+          "x": 216,
+          "y": 56,
+          "r": 102,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 224,
+          "y": 56,
+          "r": 102,
+          "id": 197,
+          "pal": 4,
+          "initial": 197,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 1612807630
+        },
+        {
+          "x": 232,
+          "y": 56,
+          "r": 103,
+          "id": 198,
+          "pal": 4,
+          "initial": 198,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3894507387
+        },
+        {
+          "x": 240,
+          "y": 56,
+          "r": 103,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 248,
+          "y": 56,
+          "r": 103,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 160,
+          "y": 64,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 64,
+          "r": 101,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 64,
+          "r": 101,
+          "id": 186,
+          "pal": 4,
+          "initial": 186,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 618588003
+        },
+        {
+          "x": 184,
+          "y": 64,
+          "r": 101,
+          "id": 187,
+          "pal": 4,
+          "initial": 187,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 4077869681
+        },
+        {
+          "x": 192,
+          "y": 64,
+          "r": 101,
+          "id": 187,
+          "pal": 4,
+          "initial": 187,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 4077869681
+        },
+        {
+          "x": 200,
+          "y": 64,
+          "r": 102,
+          "id": 183,
+          "pal": 4,
+          "initial": 183,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 446719937
+        },
+        {
+          "x": 208,
+          "y": 64,
+          "r": 102,
+          "id": 184,
+          "pal": 4,
+          "initial": 184,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 1671541551
+        },
+        {
+          "x": 216,
+          "y": 64,
+          "r": 102,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 224,
+          "y": 64,
+          "r": 102,
+          "id": 198,
+          "pal": 4,
+          "initial": 198,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3894507387
+        },
+        {
+          "x": 232,
+          "y": 64,
+          "r": 103,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 240,
+          "y": 64,
+          "r": 103,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 248,
+          "y": 64,
+          "r": 103,
+          "id": 231,
+          "pal": 4,
+          "initial": 231,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3241827452
+        },
+        {
+          "x": 160,
+          "y": 72,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 72,
+          "r": 101,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 72,
+          "r": 101,
+          "id": 208,
+          "pal": 4,
+          "initial": 208,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 358966883
+        },
+        {
+          "x": 184,
+          "y": 72,
+          "r": 101,
+          "id": 209,
+          "pal": 4,
+          "initial": 209,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3277737882
+        },
+        {
+          "x": 192,
+          "y": 72,
+          "r": 101,
+          "id": 209,
+          "pal": 4,
+          "initial": 209,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3277737882
+        },
+        {
+          "x": 200,
+          "y": 72,
+          "r": 102,
+          "id": 211,
+          "pal": 4,
+          "initial": 211,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3883356271
+        },
+        {
+          "x": 208,
+          "y": 72,
+          "r": 102,
+          "id": 196,
+          "pal": 4,
+          "initial": 196,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2131048622
+        },
+        {
+          "x": 216,
+          "y": 72,
+          "r": 102,
+          "id": 198,
+          "pal": 4,
+          "initial": 198,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3894507387
+        },
+        {
+          "x": 224,
+          "y": 72,
+          "r": 102,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 232,
+          "y": 72,
+          "r": 103,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 240,
+          "y": 72,
+          "r": 103,
+          "id": 231,
+          "pal": 4,
+          "initial": 231,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 3241827452
+        },
+        {
+          "x": 248,
+          "y": 72,
+          "r": 103,
+          "id": 210,
+          "pal": 4,
+          "initial": 210,
+          "meta": [
+            255,
+            255,
+            5,
+            1
+          ],
+          "hash": 2641611
+        },
+        {
+          "x": 160,
+          "y": 80,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 80,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 80,
+          "r": 90,
+          "id": 224,
+          "pal": 4,
+          "initial": 224,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 3700160192
+        },
+        {
+          "x": 184,
+          "y": 80,
+          "r": 90,
+          "id": 225,
+          "pal": 4,
+          "initial": 225,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2183448853
+        },
+        {
+          "x": 192,
+          "y": 80,
+          "r": 90,
+          "id": 225,
+          "pal": 4,
+          "initial": 225,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2183448853
+        },
+        {
+          "x": 200,
+          "y": 80,
+          "r": 89,
+          "id": 227,
+          "pal": 4,
+          "initial": 227,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 4053949264
+        },
+        {
+          "x": 208,
+          "y": 80,
+          "r": 89,
+          "id": 212,
+          "pal": 4,
+          "initial": 212,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 1513670230
+        },
+        {
+          "x": 216,
+          "y": 80,
+          "r": 89,
+          "id": 213,
+          "pal": 4,
+          "initial": 213,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 621947554
+        },
+        {
+          "x": 224,
+          "y": 80,
+          "r": 89,
+          "id": 196,
+          "pal": 4,
+          "initial": 196,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 2131048622
+        },
+        {
+          "x": 232,
+          "y": 80,
+          "r": 105,
+          "id": 231,
+          "pal": 4,
+          "initial": 231,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 3241827452
+        },
+        {
+          "x": 240,
+          "y": 80,
+          "r": 105,
+          "id": 192,
+          "pal": 4,
+          "initial": 192,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 65069576
+        },
+        {
+          "x": 248,
+          "y": 80,
+          "r": 105,
+          "id": 226,
+          "pal": 4,
+          "initial": 226,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2776976229
+        },
+        {
+          "x": 160,
+          "y": 88,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 88,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 88,
+          "r": 90,
+          "id": 96,
+          "pal": 4,
+          "initial": 96,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 845624931
+        },
+        {
+          "x": 184,
+          "y": 88,
+          "r": 90,
+          "id": 64,
+          "pal": 4,
+          "initial": 64,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 447792309
+        },
+        {
+          "x": 192,
+          "y": 88,
+          "r": 90,
+          "id": 64,
+          "pal": 4,
+          "initial": 64,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 447792309
+        },
+        {
+          "x": 200,
+          "y": 88,
+          "r": 89,
+          "id": 223,
+          "pal": 4,
+          "initial": 170,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 2308367558
+        },
+        {
+          "x": 208,
+          "y": 88,
+          "r": 89,
+          "id": 0,
+          "pal": 4,
+          "initial": 228,
+          "meta": [
+            255,
+            0,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 216,
+          "y": 88,
+          "r": 89,
+          "id": 98,
+          "pal": 4,
+          "initial": 229,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 3210887241
+        },
+        {
+          "x": 224,
+          "y": 88,
+          "r": 89,
+          "id": 205,
+          "pal": 4,
+          "initial": 205,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 4055401273
+        },
+        {
+          "x": 232,
+          "y": 88,
+          "r": 105,
+          "id": 192,
+          "pal": 4,
+          "initial": 192,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 65069576
+        },
+        {
+          "x": 240,
+          "y": 88,
+          "r": 105,
+          "id": 195,
+          "pal": 4,
+          "initial": 195,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 1715236128
+        },
+        {
+          "x": 248,
+          "y": 88,
+          "r": 105,
+          "id": 154,
+          "pal": 4,
+          "initial": 154,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 3755895493
+        },
+        {
+          "x": 160,
+          "y": 96,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 96,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 96,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 184,
+          "y": 96,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 138,
+          "meta": [
+            255,
+            0,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 192,
+          "y": 96,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 139,
+          "meta": [
+            255,
+            0,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 200,
+          "y": 96,
+          "r": 89,
+          "id": 0,
+          "pal": 4,
+          "initial": 179,
+          "meta": [
+            255,
+            0,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 208,
+          "y": 96,
+          "r": 89,
+          "id": 221,
+          "pal": 4,
+          "initial": 180,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 3090372190
+        },
+        {
+          "x": 216,
+          "y": 96,
+          "r": 89,
+          "id": 222,
+          "pal": 4,
+          "initial": 181,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 3832138988
+        },
+        {
+          "x": 224,
+          "y": 96,
+          "r": 89,
+          "id": 182,
+          "pal": 4,
+          "initial": 182,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 1824046650
+        },
+        {
+          "x": 232,
+          "y": 96,
+          "r": 105,
+          "id": 220,
+          "pal": 4,
+          "initial": 220,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 814465548
+        },
+        {
+          "x": 240,
+          "y": 96,
+          "r": 105,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 248,
+          "y": 96,
+          "r": 105,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 160,
+          "y": 104,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 104,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 104,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 184,
+          "y": 104,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 193,
+          "meta": [
+            255,
+            0,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 192,
+          "y": 104,
+          "r": 90,
+          "id": 0,
+          "pal": 4,
+          "initial": 194,
+          "meta": [
+            255,
+            0,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 200,
+          "y": 104,
+          "r": 89,
+          "id": 236,
+          "pal": 4,
+          "initial": 195,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 156452302
+        },
+        {
+          "x": 208,
+          "y": 104,
+          "r": 89,
+          "id": 237,
+          "pal": 4,
+          "initial": 219,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 3690610542
+        },
+        {
+          "x": 216,
+          "y": 104,
+          "r": 89,
+          "id": 238,
+          "pal": 4,
+          "initial": 220,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 3755895493
+        },
+        {
+          "x": 224,
+          "y": 104,
+          "r": 89,
+          "id": 210,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 2641611
+        },
+        {
+          "x": 232,
+          "y": 104,
+          "r": 105,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 240,
+          "y": 104,
+          "r": 105,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 248,
+          "y": 104,
+          "r": 105,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            5,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 160,
+          "y": 112,
+          "r": 65,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 112,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 112,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 184,
+          "y": 112,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 192,
+          "y": 112,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 200,
+          "y": 112,
+          "r": 76,
+          "id": 92,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 282129439
+        },
+        {
+          "x": 208,
+          "y": 112,
+          "r": 76,
+          "id": 108,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 1560775578
+        },
+        {
+          "x": 216,
+          "y": 112,
+          "r": 76,
+          "id": 77,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 97189499
+        },
+        {
+          "x": 224,
+          "y": 112,
+          "r": 76,
+          "id": 166,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 582585714
+        },
+        {
+          "x": 232,
+          "y": 112,
+          "r": 43,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 240,
+          "y": 112,
+          "r": 43,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 248,
+          "y": 112,
+          "r": 43,
+          "id": 0,
+          "pal": 12,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            3
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 160,
+          "y": 120,
+          "r": 65,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 168,
+          "y": 120,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 176,
+          "y": 120,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 184,
+          "y": 120,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 192,
+          "y": 120,
+          "r": 61,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 200,
+          "y": 120,
+          "r": 76,
+          "id": 188,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 1347602891
+        },
+        {
+          "x": 208,
+          "y": 120,
+          "r": 76,
+          "id": 189,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 3474061029
+        },
+        {
+          "x": 216,
+          "y": 120,
+          "r": 76,
+          "id": 190,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 3986552884
+        },
+        {
+          "x": 224,
+          "y": 120,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 232,
+          "y": 120,
+          "r": 43,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 240,
+          "y": 120,
+          "r": 43,
+          "id": 0,
+          "pal": 0,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            0
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 248,
+          "y": 120,
+          "r": 43,
+          "id": 172,
+          "pal": 12,
+          "initial": 172,
+          "meta": [
+            255,
+            0,
+            0,
+            3
+          ],
+          "hash": 2277108037
+        },
+        {
+          "x": 160,
+          "y": 128,
+          "r": 65,
+          "id": 65,
+          "pal": 0,
+          "initial": 65,
+          "meta": [
+            255,
+            0,
+            3,
+            0
+          ],
+          "hash": 3755895493
+        },
+        {
+          "x": 168,
+          "y": 128,
+          "r": 61,
+          "id": 241,
+          "pal": 0,
+          "initial": 241,
+          "meta": [
+            255,
+            0,
+            3,
+            0
+          ],
+          "hash": 2802606456
+        },
+        {
+          "x": 176,
+          "y": 128,
+          "r": 61,
+          "id": 67,
+          "pal": 0,
+          "initial": 67,
+          "meta": [
+            255,
+            0,
+            3,
+            0
+          ],
+          "hash": 3755895493
+        },
+        {
+          "x": 184,
+          "y": 128,
+          "r": 61,
+          "id": 252,
+          "pal": 0,
+          "initial": 252,
+          "meta": [
+            255,
+            0,
+            3,
+            0
+          ],
+          "hash": 3356099848
+        },
+        {
+          "x": 192,
+          "y": 128,
+          "r": 61,
+          "id": 134,
+          "pal": 0,
+          "initial": 134,
+          "meta": [
+            255,
+            0,
+            3,
+            0
+          ],
+          "hash": 834481866
+        },
+        {
+          "x": 200,
+          "y": 128,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 208,
+          "y": 128,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 216,
+          "y": 128,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            255,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 224,
+          "y": 128,
+          "r": 76,
+          "id": 0,
+          "pal": 4,
+          "initial": 0,
+          "meta": [
+            255,
+            63,
+            0,
+            1
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 232,
+          "y": 128,
+          "r": 43,
+          "id": 0,
+          "pal": 12,
+          "initial": 0,
+          "meta": [
+            255,
+            0,
+            0,
+            3
+          ],
+          "hash": 2922867592
+        },
+        {
+          "x": 240,
+          "y": 128,
+          "r": 43,
+          "id": 172,
+          "pal": 12,
+          "initial": 172,
+          "meta": [
+            255,
+            0,
+            0,
+            3
+          ],
+          "hash": 2277108037
+        },
+        {
+          "x": 248,
+          "y": 128,
+          "r": 43,
+          "id": 174,
+          "pal": 12,
+          "initial": 174,
+          "meta": [
+            255,
+            0,
+            0,
+            3
+          ],
+          "hash": 2978649898
+        }
+      ]
+    },
+    {
+      "name": "dread-6",
+      "weather": {
+        "stage": 6,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 10,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0,
+        "dreadArcs": 1,
+        "dreadSpores": 0
+      }
+    },
+    {
+      "name": "dread-7",
+      "weather": {
+        "stage": 7,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 6,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 0,
+        "arc": 0,
+        "dreadArcs": 1,
+        "dreadSpores": 0
+      }
+    },
+    {
+      "name": "dread-8",
+      "weather": {
+        "stage": 8,
+        "enabled": true,
+        "leaves": 0,
+        "snow": 0,
+        "dust": 0,
+        "embers": 0,
+        "mist": 0,
+        "meteors": 0,
+        "lightning": 0,
+        "spores": 8,
+        "arc": 0,
+        "dreadArcs": 1,
+        "dreadSpores": 44
+      }
+    }
+  ],
+  "barrierFixture": true,
+  "fixtureNotGameplay": true,
+  "fullCampaignClear": false,
+  "physicalAndroidTested": false,
+  "barrierPaintReadonly": true,
+  "layouts": [
+    {
+      "name": "layout-stage-2-boss",
+      "stage": 2,
+      "config": 8,
+      "boss": true,
+      "source": {
+        "stage": 2,
+        "boss": true,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 2,
+        "liveTiles": 145,
+        "restoredTiles": 79
+      }
+    },
+    {
+      "name": "layout-stage-3-page-8",
+      "stage": 3,
+      "config": 14,
+      "boss": false,
+      "source": {
+        "stage": 3,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 960,
+        "sourceSamples": 960,
+        "views": []
+      },
+      "layers": {
+        "stage": 3,
+        "liveTiles": 239,
+        "restoredTiles": 193
+      }
+    },
+    {
+      "name": "layout-stage-4-boss",
+      "stage": 4,
+      "config": 9,
+      "boss": true,
+      "source": {
+        "stage": 4,
+        "boss": true,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 61440,
+        "dynamicPixels": 0,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 4,
+        "liveTiles": 0,
+        "restoredTiles": 64
+      }
+    },
+    {
+      "name": "layout-stage-5-page-0",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 0,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      }
+    },
+    {
+      "name": "layout-stage-5-page-3",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 768,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      }
+    },
+    {
+      "name": "layout-stage-5-page-5",
+      "stage": 5,
+      "config": 4,
+      "boss": false,
+      "source": {
+        "stage": 5,
+        "boss": false,
+        "origin": {
+          "x": 1280,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 5,
+        "liveTiles": 0,
+        "restoredTiles": 0
+      }
+    },
+    {
+      "name": "layout-stage-8-page-2",
+      "stage": 8,
+      "config": 7,
+      "boss": false,
+      "source": {
+        "stage": 8,
+        "boss": false,
+        "origin": {
+          "x": 512,
+          "y": 0
+        },
+        "masterPixels": 57344,
+        "dynamicPixels": 4096,
+        "dirtyBlocks": 0,
+        "sourceMatches": 896,
+        "sourceSamples": 896,
+        "views": []
+      },
+      "layers": {
+        "stage": 8,
+        "liveTiles": 159,
+        "restoredTiles": 177
+      }
+    }
+  ],
+  "erasers": [
+    {
+      "name": "layout-stage-2-boss",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-3-page-8",
+      "pixels": 12672,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-4-boss",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-0",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-3",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-5-page-5",
+      "pixels": 0,
+      "stale": 0
+    },
+    {
+      "name": "layout-stage-8-page-2",
+      "pixels": 7040,
+      "stale": 0
+    }
+  ],
+  "coreVariants": [
+    {
+      "palette": 0,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 4,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 8,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    },
+    {
+      "palette": 12,
+      "sourcePaletteIndexPermutation": true,
+      "hdPixels": 256,
+      "expectedPixels": 256
+    }
+  ],
+  "guardianEntrance": {
+    "fixture": true,
+    "arcs": 3,
+    "sourceReadonly": true
+  },
+  "fullErasure": {
+    "fixture": true,
+    "pixels": 14080,
+    "stale": 0,
+    "stats": {
+      "deadCells": 15,
+      "cleanedPixels": 7872,
+      "releasedNeckPixels": 1024,
+      "sourceStateOnly": true
+    },
+    "survivors": {}
+  },
+  "layoutCoreReadonly": true
+}

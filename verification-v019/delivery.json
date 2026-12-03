@@ -1,0 +1,18 @@
+{
+  "version": "v019",
+  "native_frames": 1865,
+  "paint_samples": 476,
+  "paired_passed": true,
+  "scene_redraws": 6,
+  "packaged_files_identical": 282,
+  "packaged_startup": true,
+  "zip_crc_ok": true,
+  "full_stage_seven_accepted": false,
+  "full_campaign_clear": false,
+  "build": {
+    "exe": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v019\\ContraHD.exe",
+    "zip": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v019.zip",
+    "zip_bytes": 350348108,
+    "sha256": "848fe0ed0eb9ac6af4d88b552564e97a3b7ab9b51b1eebd6be0d8391959b1130"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "build": "v061",
+  "archive": {
+    "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\ContraHD-PC-v061.zip",
+    "bytes": 570191094,
+    "sha256": "35f6dc34fe05a14bb93e7403528b3f65da708843c04d0668e9d791c7c408d839",
+    "crcPassed": true
+  },
+  "comparison": {
+    "passed": true,
+    "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\video-scenes-v061\\第五六八关-修改前后对比-v061.mp4",
+    "seconds": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "nativeControllerFrames": 1800,
+    "nativeMismatch": 0,
+    "muteComparison": true,
+    "fullDecode": true,
+    "fullEightStageClear": false,
+    "sha256": "e209a532a696528b5f360424507bde87b52415b41a30d9abd7d76b44eded60fa"
+  },
+  "formalGameProfilePreserved": true,
+  "foliageSwayCancelled": true
+}

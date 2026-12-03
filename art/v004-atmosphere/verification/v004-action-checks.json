@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "appearances": 2,
+  "action_screenshots": 14,
+  "checks": [
+    {
+      "action": "idle",
+      "same_player_position": true
+    },
+    {
+      "action": "run",
+      "same_player_position": true
+    },
+    {
+      "action": "fire",
+      "same_player_position": true
+    },
+    {
+      "action": "aim-up",
+      "same_player_position": true
+    },
+    {
+      "action": "prone",
+      "same_player_position": true
+    },
+    {
+      "action": "jump",
+      "same_player_position": true
+    },
+    {
+      "action": "land",
+      "same_player_position": true
+    }
+  ]
+}

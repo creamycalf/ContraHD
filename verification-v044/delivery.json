@@ -1,0 +1,86 @@
+{
+  "version": "v044",
+  "passed": true,
+  "checkedAt": "2026-11-26T13:56:34.614881",
+  "newRasterArt": true,
+  "artDimensions": [
+    1086,
+    1448
+  ],
+  "artSHA256": "a525512531d542749bf9ac74bcab06701e45a4f1c85ac74a4ef14e787e2f6b29",
+  "oldArtFilesUnchanged": 246,
+  "oldProgramFilesUnchanged": 57,
+  "sourceUVDisplacement": 0,
+  "nativeFrames": 24263,
+  "pairedCheckpoints": 268,
+  "entryEveryFrameComparisonFrames": 768,
+  "inspectPreparationFrames": 5282,
+  "nativeMismatch": 0,
+  "paintMutations": 0,
+  "glErrors": 0,
+  "protectedPixels": 0,
+  "offRestoredPixels": 0,
+  "androidBuilt": false,
+  "physicalAndroidTested": false,
+  "fullCampaignClear": false,
+  "userArtAccepted": false,
+  "visualReviewPending": false,
+  "knownIssues": [
+    "Alien mouth/eye-column state-art joins still need work; native mask and original artwork do not align perfectly in all poses.",
+    "Original scanline actor slicing retained.",
+    "Map source paintings, especially vegetation, remain soft; this is not a completed next-generation 3D art replacement."
+  ],
+  "reports": {
+    "features": {
+      "passed": true,
+      "time": "2026-11-26T13:48:49.843634"
+    },
+    "targets": {
+      "passed": true,
+      "time": "2026-11-26T13:53:02.160496"
+    },
+    "inspect": {
+      "passed": true,
+      "time": "2026-11-26T13:49:16.695656"
+    },
+    "ui": {
+      "passed": true,
+      "time": "2026-11-26T13:50:44.959774"
+    },
+    "package-ui": {
+      "passed": true,
+      "time": "2026-11-26T13:52:28.629506"
+    },
+    "fallback": {
+      "passed": true,
+      "time": "2026-11-26T13:54:38.470640"
+    }
+  },
+  "executable": {
+    "passed": true,
+    "nativeStagesChecked": 8,
+    "isolatedProfile": true,
+    "saveLoadChecked": true,
+    "legacyHarnessVersionLabel": "0.10.0",
+    "actualBuild": "0.44.0",
+    "time": "2026-11-26T13:55:48.602844",
+    "note": "Existing harness reports its legacy 0.10.0 label; actual index and package version verified separately. This is the real packaged executable, not only its resource page."
+  },
+  "visualReview": {
+    "reviewer": "Codex visual inspection, not user art acceptance",
+    "time": "2026-11-26T13:57:40.541969",
+    "scope": [
+      "all eight entry captures at full size",
+      "eight-stage same-state comparison sheet",
+      "stage 1 boss destruction",
+      "stage 7 claws and corrected floor state",
+      "stage 8 corrected ground caps and inward mouth feather"
+    ],
+    "observations": [
+      "Observed hangar floor and alien ground rectangular patches removed.",
+      "Rock grain is clearer and the golden cast reduced; metal detail moderated.",
+      "Alien mouth and eye-column joins remain imperfect; vegetation is still soft."
+    ],
+    "userAccepted": false
+  }
+}

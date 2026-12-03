@@ -1,0 +1,186 @@
+/* User-authorized campaign rules. Combat, maps, AI and native animation stay
+ * intact. New rule writes are confined to lives, fixed-life bonus suppression
+ * in challenge mode, and new-attempt initialization. */
+const campaign059={profile:{format:'contra-hd-campaign-v059',romSHA1:'376836361f404c815d404e1d5903d5d11f4eff0e',cleared:[],run:null,settings:{}},snapshot:null,active:false,ready:false,failed:false,selection:{stage:0,character:'blue',mode:'campaign',replay:false},stats:{deaths:0,bonusLives:0,suppressedBonuses:0,writes:0},pending:Promise.resolve()};
+window.campaign059=campaign059;
+(()=>{
+ const c=campaign059,romHash=c.profile.romSHA1;
+ const hide=id=>{$(id).hidden=true},show=id=>{$(id).hidden=false};
+ function validate(d){
+  if(!d||d.format!=='contra-hd-campaign-v059'||d.romSHA1!==romHash||!Array.isArray(d.cleared)||d.cleared.some(n=>!Number.isInteger(n)||n<0||n>7))throw Error('存档内容无效');
+  const r=d.run;if(r&&(!['campaign','challenge'].includes(r.mode)||!['blue','red'].includes(r.character)||!Number.isInteger(r.stage)||r.stage<0||r.stage>7||!Number.isInteger(r.remaining)||r.remaining<0||r.remaining>255))throw Error('存档模式无效');
+  if(d.snapshot&&(!d.snapshot.state?.cpu?.mem||d.snapshot.state.cpu.mem.length<2048||d.snapshot.state.cpu.mem[0x30]>8||!Number.isFinite(d.snapshot.frame)))throw Error('存档点无效');
+  return d;
+ }
+ c.validate=validate;
+ c.capture=()=>{
+  if(!c.active||!started||booting||!nes||c.profile.run?.restartRequired||c.profile.run?.completed)return;
+  c.snapshot={state:structuredClone(nes.toJSON()),camera:{...camera},frame,practice:false};
+ };
+ c.persist=function(capture=false){
+  if(capture)c.capture();
+  c.pending=c.pending.catch(()=>{}).then(async()=>{
+   const text=JSON.stringify({...c.profile,snapshot:c.snapshot,updatedAt:new Date().toISOString()});
+   if(window.desktop?.campaignWrite)await desktop.campaignWrite(text);else localStorage.setItem('contra-hd-campaign-v059',text);
+   c.stats.writes++;c.saveError=null;c.sync();return true;
+  }).catch(error=>{c.saveError=String(error.message||error);$('campaign-status').textContent='自动存档失败：'+c.saveError;return false;});
+  return c.pending;
+ };
+ c.flushBeforeClose=()=>{if(c.ready)return c.persist(true);return c.pending;};
+ c.sync=()=>{
+  const r=c.profile.run,has=!!(r&&!r.completed),core=!!window.gameBootState.coreReady;
+  $('new-game').textContent='开始游戏';$('new-game').disabled=!core||!c.ready;
+  $('resume').hidden=false;$('resume').disabled=!core||!c.ready||!has;
+  $('resume').textContent='继续游戏';$('practice').textContent='选择关卡';$('practice').disabled=!core||!c.ready;
+  const names={campaign:'闯关模式',challenge:'挑战模式'};
+  $('campaign-status').textContent=c.saveError?'自动存档失败：'+c.saveError:has?`${names[r.mode]} · ${r.character==='red'?'红色主角':'蓝色主角'} · 第 ${(r.restartRequired&&r.mode==='challenge'?0:r.stage)+1} 关${r.restartRequired?' · 重新出发':` · 剩余 ${r.remaining} 条命`}`:c.profile.cleared.length?`已通关 ${c.profile.cleared.length} / 8 关`:'新的征程，从第一关出发';
+  document.querySelectorAll('#stage-grid .mission').forEach((b,i)=>{const unlocked=c.profile.cleared.includes(i);b.disabled=!core||!unlocked;b.classList.toggle('locked',!unlocked);b.setAttribute('aria-label',`第${i+1}关 ${missions[i][0]} ${unlocked?'已通关，可重玩':'尚未通关'}`);b.querySelector('.stage-lock').textContent=unlocked?'已通关 · 可重玩':'未解锁';});
+  $('stage-unlock-summary').textContent=c.profile.cleared.length?`已解锁 ${c.profile.cleared.length} / 8 关，可重玩已经通关的关卡。`:'通关后，相应关卡会在这里解锁。';
+ };
+ function screenState(name){document.body.dataset.front=name;}
+ c.home=function(){
+  paused=true;releaseKeys();audio.clear();music048.stop();started=false;c.active=false;c.failed=false;
+  for(const id of ['character-menu','stage-menu','settings-menu','failure-menu'])hide(id);show('menu');screenState('title');c.sync();music048.update();
+ };
+ c.select=function(stage=0,replay=false){
+  c.selection={stage,replay,character:c.profile.run?.character||'blue',mode:'campaign'};
+  hide('menu');hide('stage-menu');show('character-menu');screenState('character');
+  $('selection-heading').textContent=replay?`重玩第 ${stage+1} 关 · ${missions[stage][0]}`:'选择你的战士';
+  $('mode-challenge').disabled=replay;$('mode-campaign').checked=true;$('mode-challenge').checked=false;
+  c.chooseCharacter(c.selection.character);c.drawPortraits();
+ };
+ c.chooseCharacter=character=>{c.selection.character=character;for(const b of document.querySelectorAll('[data-character]'))b.setAttribute('aria-pressed',String(b.dataset.character===character));};
+ c.drawPortraits=()=>{
+  const sprite=actors.playerCampaign?.find(s=>s.sw>0&&s.sh>0);if(!sprite)return;
+  for(const character of ['blue','red']){const canvas=$('portrait-'+character),cx=canvas.getContext('2d');cx.clearRect(0,0,canvas.width,canvas.height);let art=sprite;if(character==='red')art=c.tint(sprite);const scale=Math.min(150/art.sw,230/art.sh);cx.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,(canvas.width-art.sw*scale)/2,250-art.sh*scale,art.sw*scale,art.sh*scale);}
+ };
+ const tints=new WeakMap();
+ c.tint=function(art){
+  let cache=tints.get(art.image);if(!cache){cache=new Map();tints.set(art.image,cache);}const key=[art.sx,art.sy,art.sw,art.sh].join('/');if(cache.has(key))return cache.get(key);
+  const canvas=document.createElement('canvas');canvas.width=art.sw;canvas.height=art.sh;const cx=canvas.getContext('2d',{willReadFrequently:true});cx.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,0,0,canvas.width,canvas.height);
+  const im=cx.getImageData(0,0,canvas.width,canvas.height),a=im.data;
+  for(let i=0;i<a.length;i+=4){const r=a[i],g=a[i+1],b=a[i+2];if(a[i+3]&&b>r*1.18&&b>g*1.08){a[i]=b;a[i+1]=g*.60;a[i+2]=r*.65;}}
+  cx.putImageData(im,0,0);const result={image:canvas,sx:0,sy:0,sw:canvas.width,sh:canvas.height};cache.set(key,result);return result;
+ };
+ const palette=actors.paletteArt.bind(actors),drawPlayer=actors.player.bind(actors);
+ actors.paletteArt=function(s,ppu){const art=palette(s,ppu);return c.drawingPlayer&&c.profile.run?.character==='red'?c.tint(art):art;};
+ actors.player=function(...args){c.drawingPlayer=true;try{return drawPlayer(...args);}finally{c.drawingPlayer=false;}};
+ // Native fallback pixels are recolored only at nontransparent P1 OAM pixels
+ // whose actual raster color matches that sprite. No palette/RAM edits.
+ const nativeOnFrame=onFrame;
+ onFrame=function(buffer){nativeOnFrame(buffer);if(skipPresentation048||c.profile.run?.character!=='red'||!nes)return;
+  const p=ContraJP.getPlayer(nes.ppu);if(!p||showHD&&hdAvailable()&&actors.resolve(nes,p))return;
+  const ppu=nes.ppu;
+  for(const part of p.parts){const count=ppu.f_spriteSize?2:1,base=ppu.f_spriteSize?((part.tile&1)*256+(part.tile&254)):part.tile+(ppu.f_spPatternTable?256:0),flip=part.attr&64,flipY=part.attr&128;
+   for(let yy=0;yy<8*count;yy++)for(let xx=0;xx<8;xx++){const x=part.x+xx,y=part.y+yy;if(x<0||x>=256||y<0||y>=240)continue;const sy=flipY?8*count-1-yy:yy,sx=flip?7-xx:xx,index=ppu.ptTile[base+(sy>>3)]?.pix[(sy&7)*8+sx];if(!index)continue;const color=ppu.sprPalette[(part.attr&3)*4+index],r=color&255,g=color>>8&255,b=color>>16&255;if(b>r*1.18&&b>g*1.08&&buffer[y*256+x]===color)words[y*256+x]=0xff000000|b|(Math.round(g*.6)<<8)|(Math.round(r*.65)<<16);}
+  }rx.putImageData(pixels,0,0);
+ };
+ c.start=async function(stage=0,mode='campaign',character='blue',remaining=3,keepRun=false){
+  if(booting)return;
+  c.failed=false;hide('failure-menu');hide('character-menu');hide('settings-menu');hide('stage-menu');
+  if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,restartRequired:false,completed:false};
+  else Object.assign(c.profile.run,{stage,remaining,restartRequired:false,completed:false});
+  c.active=true;c.snapshot=null;c.lastNativeStage=stage;c.lastSaveFrame=0;c.pendingCheckpoint=true;
+  screenState('game');await begin(stage,false);await c.persist(true);c.sync();
+ };
+ grantPlaytestLives=function(){const r=c.profile.run;nes.cpu.mem[0x32]=Math.max(0,(r?.remaining||3)-1);};
+ const originalCreate=createCore;
+ createCore=function(...args){const result=originalCreate(...args),core=nes,nativeWrite=core.cpu.write.bind(core.cpu),nativeFrame=core.frame.bind(core);
+  core.cpu.write=function(address,value){
+   const old=this.mem[address],r=c.profile.run,active=c.active&&!booting&&started&&r&&!r.restartRequired&&!r.completed;
+   if(active&&address===0x32&&r.mode==='challenge'&&value>old){value=old;c.stats.suppressedBonuses++;}
+   const output=nativeWrite(address,value);
+   if(active&&address===0x32&&value!==old){if(value<old){c.stats.deaths++;c.criticalSave=true;}else{c.stats.bonusLives+=value-old;c.criticalSave=true;}r.remaining=this.mem[0x32]+1;}
+   if(active&&address===0x38&&!old&&value){r.remaining=0;r.restartRequired=true;c.snapshot=null;c.stats.deaths++;c.criticalSave=true;}
+   return output;
+  };
+  core.frame=function(){const output=nativeFrame();c.afterFrame(core);return output;};return result;
+ };
+ c.afterFrame=function(core){
+  if(!c.active||booting||!started||core!==nes)return;const r=c.profile.run,m=core.cpu.mem;if(!r)return;
+  const stage=m[0x30];
+  if(!r.restartRequired&&!r.completed&&stage<8&&stage!==c.lastNativeStage){
+   if(stage===c.lastNativeStage+1){c.profile.cleared=[...new Set([...c.profile.cleared,c.lastNativeStage])].sort();c.criticalSave=true;}
+   r.stage=stage;c.lastNativeStage=stage;c.pendingCheckpoint=true;
+  }
+  if(!r.completed&&m[0x18]===6&&stage===8){c.profile.cleared=[...new Set([...c.profile.cleared,7])].sort();r.completed=true;c.criticalSave=true;c.snapshot=null;}
+  if(r.completed&&m[0x18]!==6){paused=true;queueMicrotask(()=>{c.home();toast('八关通关！已解锁的关卡可随时重玩。');});}
+  if(r.restartRequired&&!c.failed&&Array.from(m.slice(0x106,0x10a)).includes(110)){
+   paused=true;c.failed=true;queueMicrotask(()=>c.showFailure());
+  }
+  const safe=m[0x18]===5&&m[0x2c]===4&&m[0x90]===1&&!m[0x38]&&!m[0xc6]&&!m[0xa4]&&!m[0xa0]&&!m[0xba];
+  if(c.criticalSave||safe&&(c.pendingCheckpoint||frame-c.lastSaveFrame>=720)){
+   c.criticalSave=false;c.pendingCheckpoint=false;c.lastSaveFrame=frame;
+   if(!c.saveScheduled){c.saveScheduled=true;queueMicrotask(()=>{c.saveScheduled=false;c.persist(true);});}
+  }
+ };
+ c.showFailure=()=>{
+  releaseKeys();audio.clear();screenState('failure');show('failure-menu');const r=c.profile.run,target=r.mode==='challenge'?0:r.stage;
+  $('failure-title').textContent=r.mode==='challenge'?'挑战结束':'整装，再出发';
+  $('failure-detail').textContent=r.mode==='challenge'?'三条命已用完，这次挑战将从第一关重新开始。':`本轮生命已用完，可从第 ${target+1} 关起点重新开始，不限续关次数。`;
+  $('retry-run').textContent=`从第 ${target+1} 关重新开始`;c.persist(false);music048.update();
+ };
+ const musicUpdate=music048.update.bind(music048);
+ music048.update=function(){if(c.failed&&started){const was=paused;paused=false;try{return musicUpdate();}finally{paused=was;}}return musicUpdate();};
+ c.resume=async()=>{
+  await c.pending;const r=c.profile.run;if(!r||r.completed)return;
+  if(r.restartRequired||!c.snapshot)return c.start(r.mode==='challenge'&&r.restartRequired?0:r.stage,r.mode,r.character,r.restartRequired?3:r.remaining,true);
+  const snapshot=c.snapshot;await pcReady;await audio.init();music048.stop();booting=true;paused=true;compatibleSession=!renderAssetsReady;actors.reset();
+  try{createCore();ContraJP.restoreState(nes,structuredClone(snapshot.state));camera={...snapshot.camera};frame=snapshot.frame;clock=frame/60;practice=false;level=nes.cpu.mem[0x30];lastLevel=level;lastX=nes.cpu.mem[0xfd];lastY=nes.cpu.mem[0xfc];started=true;c.active=true;c.failed=false;c.lastNativeStage=r.stage;booting=false;releaseKeys();audio.clear();screenState('game');hide('failure-menu');hide('character-menu');menu(false);tick();toast('已继续上次存档点');}
+  catch(error){booting=false;c.home();throw error;}
+ };
+ save=()=>c.persist(true);
+ load=()=>c.resume();
+ const nativeMenu=menu;
+ menu=function(open){const result=nativeMenu(open);if(open){hide('character-menu');hide('settings-menu');hide('failure-menu');screenState('title');c.sync();if(c.active)c.persist(true);}else screenState('game');return result;};
+ const nativeRefresh=refreshBootUI;
+ refreshBootUI=function(){nativeRefresh();if(c.ready)c.sync();};
+ $('new-game').onclick=()=>c.select();$('resume').onclick=()=>handle(c.resume());
+ $('practice').onclick=()=>{paused=true;hide('menu');show('stage-menu');screenState('stages');c.sync();};
+ $('stage-back').onclick=()=>{hide('stage-menu');show('menu');screenState('title');c.sync();};
+ $('selection-back').onclick=()=>{hide('character-menu');show('menu');screenState('title');c.sync();};
+ for(const b of document.querySelectorAll('[data-character]'))b.onclick=()=>c.chooseCharacter(b.dataset.character);
+ $('launch-run').onclick=()=>{const s=c.selection,mode=$('mode-challenge').checked?'challenge':'campaign';handle(c.start(s.replay?s.stage:0,mode,s.character));};
+ $('retry-run').onclick=()=>{const r=c.profile.run;handle(c.start(r.mode==='challenge'?0:r.stage,r.mode,r.character,3,true));};
+ $('failure-home').onclick=()=>{c.persist(false);c.home();};
+ document.querySelectorAll('#stage-grid .mission').forEach((b,i)=>{const tag=document.createElement('small');tag.className='stage-lock';b.querySelector('.caption').append(tag);b.onclick=()=>{if(c.profile.cleared.includes(i))c.select(i,true);};});
+ $('open-settings').onclick=()=>{hide('menu');show('settings-menu');screenState('settings');};
+ $('settings-back').onclick=()=>{hide('settings-menu');show('menu');screenState('title');c.persist(false);c.sync();};
+ const settingsKeys=['hd','materials','depth-preview','surface-detail','far-scenery','campaign-weather','effects'];
+ function readSettings(){const s={volume:Number($('volume').value)};for(const key of settingsKeys)s[key]=$(key).checked;c.profile.settings=s;}
+ for(const key of settingsKeys){$(key).addEventListener('change',()=>{readSettings();c.persist(false);});}
+ $('volume').addEventListener('change',()=>{readSettings();c.persist(false);});
+ $('settings-fullscreen').onclick=()=>handle(fullscreen());
+ window.campaignReady059=(async()=>{
+  try{
+   let stored=window.desktop?.campaignRead?await desktop.campaignRead():{text:localStorage.getItem('contra-hd-campaign-v059')};
+   if(stored?.text){const d=validate(JSON.parse(stored.text));c.profile={...d,settings:d.settings||{}};delete c.profile.snapshot;c.snapshot=d.snapshot||null;if(stored.backup)c.restoredBackup=true;}
+   else{
+    const text=window.desktop?await desktop.load():localStorage.getItem('contra-hd-save');
+    if(text)try{const old=JSON.parse(text);if(old.format==='contra-hd-pc-v005'&&old.romSHA1===romHash&&old.state?.cpu?.mem?.[0x30]<8){const stage=old.state.cpu.mem[0x30];old.state.cpu.mem[0x32]=2;old.state.cpu.mem[0x38]=0;c.profile.run={id:'legacy-'+Date.now(),mode:'campaign',character:'blue',stage,remaining:3,restartRequired:false,completed:false};c.snapshot={state:old.state,camera:old.camera,frame:old.frame};c.importedLegacy=true;}}catch{}
+   }
+  }catch(error){c.saveError=error.message;}
+  const s=c.profile.settings;
+  for(const key of settingsKeys)if(typeof s[key]==='boolean'&&$(key).checked!==s[key]){$(key).checked=s[key];$(key).dispatchEvent(new Event('change'));}
+  if(Number.isFinite(s.volume)){$('volume').value=Math.max(0,Math.min(100,s.volume));audio.setVolume(Number($('volume').value)/100);}
+  readSettings();
+  c.ready=true;c.sync();boot059.phase('profile');return true;
+ })();
+ window.pcReady.then(()=>{boot059.phase('core');c.sync();}).catch(()=>{boot059.failed=true;$('boot-detail').textContent='游戏程序未能加载，请重新打开或重新加载。';$('boot-reload').hidden=false;});
+ $('boot-compatible').onclick=()=>{if(gameBootState.coreReady){boot059.finish();screenState('title');c.sync();}};
+ $('boot-reload').onclick=()=>location.reload();
+ Promise.all([window.hdReady,window.campaignReady059]).then(([hd])=>{if(hd){boot059.finish();screenState('title');c.drawPortraits();c.sync();}else{boot059.failed=true;$('boot-compatible').hidden=!gameBootState.coreReady;$('boot-reload').hidden=false;}});
+ // The native HUD count still follows native reserves and this wrapper changes
+ // only the pre-game placeholder from the retired 99-life development mode.
+ const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent='3';else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.59 · ${c.profile.run.mode==='challenge'?'挑战模式':'闯关模式'} · ${c.profile.run.character==='red'?'红色主角':'蓝色主角'}`;return result;};
+ window.runVerification=async()=>{
+  verifying=true;await pcReady;await hdReady;await campaignReady059;
+  const checks={boot:boot059.percent===100,settings:!!$('music-arrangement')&&!!$('volume')};
+  await c.start(0,'campaign','red');paused=true;checks.initialLives=nes.cpu.mem[0x32]===2;
+  nes.cpu.write(0x32,3);checks.normalBonus=nes.cpu.mem[0x32]===3;
+  await c.start(0,'challenge','red');paused=true;nes.cpu.write(0x32,3);checks.challengeFixed=nes.cpu.mem[0x32]===2;
+  const x=nes.cpu.mem[0x334];await c.persist(true);nes.cpu.mem[0x334]=x+12;await c.resume();paused=true;checks.resume=nes.cpu.mem[0x334]===x&&c.profile.run.mode==='challenge';
+  await c.persist(true);c.home();
+  return {version:'0.59.0',checks,passed:Object.values(checks).every(Boolean),fixture:true,fullCampaignClear:false};
+ };
+})();

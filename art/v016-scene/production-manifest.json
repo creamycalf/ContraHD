@@ -1,0 +1,11 @@
+{
+  "mode": "built-in image_gen",
+  "asset": "grass-rock.png",
+  "source": "C:\\Users\\Administrator\\.codex\\generated_images\\01a1fc9e-b06d-7331-b559-518bb41b46d2\\exec-4a3b0ab4-9f00-4e45-8429-e0cd86e7f706.png",
+  "dimensions": [
+    2172,
+    724
+  ],
+  "sha256": "9348e63ec3a8dd5561e0e1826c766e796ae706cbfc2c2ce612d4fd54fb586d8e",
+  "byte_identical": true
+}

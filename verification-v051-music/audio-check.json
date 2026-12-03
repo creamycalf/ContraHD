@@ -1,0 +1,42 @@
+{
+  "audio": [
+    {
+      "file": "第一关-重型吉他摇滚试听-v051.wav",
+      "duration": 36.0,
+      "channels": 2,
+      "peak": 0.79937744140625,
+      "rms": 0.1451118141412735,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.002589841140434146
+    },
+    {
+      "file": "第一关-重型吉他摇滚试听-v051.mp3",
+      "duration": 36.0,
+      "channels": 2,
+      "peak": 0.8506871461868286,
+      "rms": 0.1451144516468048,
+      "clipped": 0,
+      "nonfinite": 0,
+      "last10msRMS": 0.0025826715864241123
+    }
+  ],
+  "nativeMelodyGates": [
+    {
+      "channel": 0,
+      "missingFrames": 0,
+      "extraFrames": 0
+    },
+    {
+      "channel": 1,
+      "missingFrames": 0,
+      "extraFrames": 0
+    }
+  ],
+  "referenceRecordingUsed": false,
+  "referenceAudioHeard": false,
+  "fullGameLoopTested": false,
+  "gameModified": false,
+  "oldReleaseRetained": true,
+  "passed": true
+}

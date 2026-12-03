@@ -1,0 +1,7 @@
+{
+  "version": "v041",
+  "tool": "built-in image_gen",
+  "stage": 5,
+  "prompt": "Use case: stylized-concept. Asset type: BACKGROUND-ONLY panorama for the SNOW FIELD stage of a modern realistic 2.5D side-scrolling action game. Input image is only the existing game's icy blue night palette and painted material style reference; do not reproduce its six atlas rows, ledges, ice cliffs or strips. Make ONE continuous 2:1 wide image, approximately 1536x768, a remote snowbound alpine valley at night: dark navy starry sky in upper 35%, two distant chains of serrated icy blue mountains with subtle moonlit ridgelines across the middle, a low faraway line of snow-dusted conifer forest at lower edge, thin mist low between far ridges. Strong believable atmospheric depth, mountains and forest subordinate to the game's bright foreground snow. Refined realistic painted game environment with cool steel blue shadows and restrained pale blue rim light. No aurora, no giant moon, no sun, no foreground ground or platforms, no close trees, no ice walls, no buildings, no machinery, no characters, no interface, no text, no separated panels or tiles. All forms are far away and the lower edge is dark distant pines, not a nearby slope or standable ledge. Left and right edges have a similar skyline height and values and join naturally for horizontal repetition. Match the supplied map's night palette so this can be seamlessly revealed through its existing empty sky without looking like a differently styled pasted illustration.",
+  "userArtAccepted": false
+}

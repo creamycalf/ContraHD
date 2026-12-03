@@ -1,0 +1,1045 @@
+{
+  "nativeInputsOnly": true,
+  "contacts": [
+    {
+      "seed": "verification-v034/before/route-324-state.json",
+      "mode": "right-up-fire",
+      "frame": 114,
+      "trace": [
+        {
+          "frame": 107,
+          "player": [
+            230,
+            105
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 14,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "player": [
+            230,
+            105
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 13,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "player": [
+            230,
+            105
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 35,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 12,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "player": [
+            230,
+            105
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 33,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 11,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 111,
+          "player": [
+            230,
+            105
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 31,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 10,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 112,
+          "player": [
+            230,
+            105
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 29,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 9,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 113,
+          "player": [
+            230,
+            105
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 27,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 8,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 114,
+          "player": [
+            230,
+            105
+          ],
+          "state": 2,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 24,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 7,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "verification-v034/before/route-328-state.json",
+      "mode": "right",
+      "frame": 110,
+      "trace": [
+        {
+          "frame": 103,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 14,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 13,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 35,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 12,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 33,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 11,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 31,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 10,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 29,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 9,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 27,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 8,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "player": [
+            230,
+            109
+          ],
+          "state": 2,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 24,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 7,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "verification-v034/before/route-328-state.json",
+      "mode": "right-up-fire",
+      "frame": 110,
+      "trace": [
+        {
+          "frame": 103,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 14,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 13,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 35,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 12,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 33,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 11,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 107,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 31,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 10,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 108,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 29,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 9,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 109,
+          "player": [
+            230,
+            109
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 27,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 8,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 110,
+          "player": [
+            230,
+            109
+          ],
+          "state": 2,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 24,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 7,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "verification-v034/before/route-332-state.json",
+      "mode": "right",
+      "frame": 106,
+      "trace": [
+        {
+          "frame": 99,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 14,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 13,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 35,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 12,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 33,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 11,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 31,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 10,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 29,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 9,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 27,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 8,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "player": [
+            230,
+            103
+          ],
+          "state": 2,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 24,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 7,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "verification-v034/before/route-332-state.json",
+      "mode": "right-up-fire",
+      "frame": 106,
+      "trace": [
+        {
+          "frame": 99,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 14,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 100,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 13,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 101,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 35,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 12,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 102,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 33,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 11,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 103,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 31,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 10,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 104,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 29,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 9,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 105,
+          "player": [
+            230,
+            103
+          ],
+          "state": 1,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 27,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 8,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        },
+        {
+          "frame": 106,
+          "player": [
+            230,
+            103
+          ],
+          "state": 2,
+          "barrier": 0,
+          "near": [
+            {
+              "slot": 8,
+              "type": 19,
+              "dx": 22,
+              "dy": 24,
+              "collision": 14,
+              "hp": 5
+            },
+            {
+              "slot": 15,
+              "type": 5,
+              "dx": 7,
+              "dy": 0,
+              "collision": 2,
+              "hp": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hits": [],
+  "cases": 32,
+  "kills": [],
+  "waitingStates": [],
+  "passed": true
+}

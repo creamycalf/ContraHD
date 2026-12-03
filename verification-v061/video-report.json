@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "file": "E:\\workspace\\codexworkspace\\jinyongqunxiazhan\\ports\\contra-hd-jp\\dist\\video-scenes-v061\\第五六八关-修改前后对比-v061.mp4",
+  "seconds": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "nativeControllerFrames": 1800,
+  "nativeMismatch": 0,
+  "muteComparison": true,
+  "fullDecode": true,
+  "fullEightStageClear": false,
+  "sha256": "e209a532a696528b5f360424507bde87b52415b41a30d9abd7d76b44eded60fa"
+}

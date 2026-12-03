@@ -1,0 +1,112 @@
+{
+  "file": "第二至八关-原版与修订版对照-v056.mp3",
+  "duration": 118.5,
+  "fullCompilation": {
+    "file": "第二至八关-修订版完整串听-v056.mp3",
+    "duration": 291.81666666666666,
+    "sha256": "701cf5b858b4e845ad4f19e61a6b0e590d9d004e0a7618e234f512117e25b15b"
+  },
+  "timeline": [
+    {
+      "stage": 2,
+      "name": "基地一",
+      "version": "原版",
+      "start": 0.0,
+      "duration": 8
+    },
+    {
+      "stage": 2,
+      "name": "基地一",
+      "version": "修订版",
+      "start": 8.5,
+      "duration": 8
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "version": "原版",
+      "start": 17.0,
+      "duration": 8
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "version": "修订版",
+      "start": 25.5,
+      "duration": 8
+    },
+    {
+      "stage": 4,
+      "name": "基地二",
+      "version": "原版",
+      "start": 34.0,
+      "duration": 8
+    },
+    {
+      "stage": 4,
+      "name": "基地二",
+      "version": "修订版",
+      "start": 42.5,
+      "duration": 8
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "version": "原版",
+      "start": 51.0,
+      "duration": 8
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "version": "修订版",
+      "start": 59.5,
+      "duration": 8
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "version": "原版",
+      "start": 68.0,
+      "duration": 8
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "version": "修订版",
+      "start": 76.5,
+      "duration": 8
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "version": "原版",
+      "start": 85.0,
+      "duration": 8
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "version": "修订版",
+      "start": 93.5,
+      "duration": 8
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "version": "原版",
+      "start": 102.0,
+      "duration": 8
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "version": "修订版",
+      "start": 110.5,
+      "duration": 8
+    }
+  ],
+  "stage1Unchanged": true,
+  "source": "Original ROM APU from fresh native boot, isolated BGM fixture; each stage original then corrected same phrase; not YouTube audio",
+  "sha256": "ed0ffe76416b01f52e570354ace6e4f47dfb16aeacfc404b94e3766b874f213b"
+}

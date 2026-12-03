@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "generated": "snow-lip-original.png",
+  "reference": "../v066-states/snow-material-original.png",
+  "prompt": "prompt.txt",
+  "mapping": "tools/build-snow-hd-v079.py",
+  "geometrySource": "../v068-repair",
+  "geometryModified": false,
+  "format": "lossless WebP",
+  "existingProductsModified": false
+}

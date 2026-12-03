@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "file": "pc-app/game.js",
+      "sha256": "d20ffd4da72d832ef81538b3ea2ee60abe12a03e0314133b5ef75c4e55fe7a93",
+      "unchanged": true
+    },
+    {
+      "file": "pc-app/index.html",
+      "sha256": "482f6c4e8f3422596b91f6d00e07c9e6b4438cd8f0886bab16e3b8d38dd29482",
+      "unchanged": true
+    },
+    {
+      "file": "pc-app/native-actors.js",
+      "sha256": "82a07f8cb5cabe7bed653337f35b8ae38b78aa0b9f470e494eea4ddbcbf99c50",
+      "unchanged": true
+    },
+    {
+      "file": "pc-app/campaign-actors-v011.js",
+      "sha256": "5825422760d6e7b18c108ff544e8dc2679e1f75d133126d50e37f1f01a8e0269",
+      "unchanged": true
+    },
+    {
+      "file": "pc-app/campaign-actors-v018.js",
+      "sha256": "c3a9d0d8edffc34de2d395de9176a222a747edac651500212a4b16ef8f54532a",
+      "unchanged": true
+    },
+    {
+      "file": "pc-app/campaign-actors-v020.js",
+      "sha256": "8035153cec85fcba77c916fe87295e80c19ad39b39364ed5f55ac348c63c9427",
+      "unchanged": true
+    },
+    {
+      "file": "pc-app/world.js",
+      "sha256": "a14877c6e1a25286f7e7d48cbc5c09a3d8cc95df2ff0f6acc6b85090484a8d54",
+      "unchanged": true
+    },
+    {
+      "file": "pc-app/practice-ready-v031.js",
+      "sha256": "eb297e2109f928d52f44c6e9de5a82f902f2e413ad9ca2e13848134fada5b13d",
+      "unchanged": true
+    },
+    {
+      "file": "playtest/jp-core.js",
+      "sha256": "403ed22b90670a30169224b4a8740f672feb730989f2df9e33588a6104133bac",
+      "unchanged": true
+    },
+    {
+      "file": "playtest/vendor/jsnes.js",
+      "sha256": "46b499d199758c81a5b96c93f218d62f22d09e248affe9075e8b066c0082fb53",
+      "unchanged": true
+    },
+    {
+      "file": "art/v033-campaign/stage-1-clean.png",
+      "sha256": "fe4d1fd65497e67ad831404a26e983f8735377e1929575bca55b78d1ec1a7aed",
+      "unchanged": true
+    }
+  ]
+}

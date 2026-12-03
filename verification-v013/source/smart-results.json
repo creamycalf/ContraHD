@@ -1,0 +1,92 @@
+[
+  {
+    "ahead": -8,
+    "max": 2839,
+    "stage": 0,
+    "lives": 0,
+    "gameOver": 1,
+    "marks": [
+      {
+        "name": "smart--8-0",
+        "f": 0,
+        "p": 2748,
+        "screen": 10,
+        "x": 128,
+        "y": 132,
+        "lives": 1
+      }
+    ]
+  },
+  {
+    "ahead": -4,
+    "max": 2839,
+    "stage": 0,
+    "lives": 0,
+    "gameOver": 1,
+    "marks": [
+      {
+        "name": "smart--4-0",
+        "f": 0,
+        "p": 2748,
+        "screen": 10,
+        "x": 128,
+        "y": 132,
+        "lives": 1
+      }
+    ]
+  },
+  {
+    "ahead": 0,
+    "max": 2839,
+    "stage": 0,
+    "lives": 0,
+    "gameOver": 1,
+    "marks": [
+      {
+        "name": "smart-0-0",
+        "f": 0,
+        "p": 2748,
+        "screen": 10,
+        "x": 128,
+        "y": 132,
+        "lives": 1
+      }
+    ]
+  },
+  {
+    "ahead": 4,
+    "max": 2858,
+    "stage": 0,
+    "lives": 0,
+    "gameOver": 1,
+    "marks": [
+      {
+        "name": "smart-4-0",
+        "f": 0,
+        "p": 2748,
+        "screen": 10,
+        "x": 128,
+        "y": 132,
+        "lives": 1
+      }
+    ]
+  },
+  {
+    "ahead": 8,
+    "max": 2854,
+    "stage": 0,
+    "lives": 0,
+    "gameOver": 1,
+    "marks": [
+      {
+        "name": "smart-8-0",
+        "f": 0,
+        "p": 2748,
+        "screen": 10,
+        "x": 128,
+        "y": 132,
+        "lives": 1
+      }
+    ]
+  }
+]

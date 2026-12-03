@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "brief": "Contra HD commando with red headband and silver rifle; teal jungle and orange explosion; no text; square adaptive safe composition",
+  "outputs": [
+    "icon-1024.png",
+    "contrahd.ico"
+  ],
+  "prompt": "Create one production-ready square 1024x1024 app icon for a Contra 1 HD remake, for Android and Windows. Stylized premium hand-painted 1990s arcade action illustration: close-up muscular commando with red headband, short dark hair, determined face, holding a futuristic silver rifle diagonally across chest. Jungle teal shadows behind and a warm orange explosion glow, striking readable silhouette, polished HD game key art. Keep face, headband and rifle inside central 65% safe zone for Android adaptive masking. Edge-to-edge opaque square artwork, no pre-rounded corners, no outer margin. No text, letters, logos, watermark or additional characters. Save actual image output."
+}
