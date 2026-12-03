@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "entry": "pc-app/preview-v093.html",
+  "rootRedirect": true,
+  "staticAssets": true,
+  "head": true,
+  "privatePathsBlocked": true,
+  "readOnly": true,
+  "localHostOnly": true
+}

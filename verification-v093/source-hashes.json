@@ -1,0 +1,16 @@
+{
+  "pc-app/live-enemies-v093.js": "e09cbab5371086dd4ab8ed57c1551629c0ab0a0a18e70bf10b854597d8baef37",
+  "pc-app/live-world-v093.js": "795e7334dd26bd22d928ff0baf89478566048a2257eeec9a26df1bf9680b3207",
+  "pc-app/preview-v093.html": "e0c4ac6f47cb3a089c30e133b61e7701fdd698792e501c145e5838ddd03e757a",
+  "pc-app/live-projectiles-v092.js": "42589cdc5737442ef4807ea3bd273c943808624b1d84ab5f4d4912e8945b8f2d",
+  "pc-app/live-world-v092.js": "4fedce0dfa6298b1756748cce4c30a077b026076f9eebce3cce3255490dfe6e6",
+  "pc-app/native-enemy-v090.js": "f87da021961dd5f7f7d9ab57418e162f2ab3d8365147e1215e206466db664e2f",
+  "playtest/jp-core.js": "403ed22b90670a30169224b4a8740f672feb730989f2df9e33588a6104133bac",
+  "playtest/vendor/jsnes.js": "46b499d199758c81a5b96c93f218d62f22d09e248affe9075e8b066c0082fb53",
+  "tools/check-live-enemies-v093.cjs": "03694ef3b9f7a6b34121d8fcfda5833916594e0e4c1e3b8a23e95ffefaa98849",
+  "tools/check-enemy-world-v093.cjs": "1d4a4775dcb3aec4753f228e97eb7bc66df5312d5a497f2cb92a1f16c72098fb",
+  "tools/check-live-runtime-v093.cjs": "3de655388e4d77a96a9022a532ae20f3add9df342efb3c85fce182f0e72ae9af",
+  "tools/check-dev-server-v091.cjs": "5f2d3994bce2469cabafe5d36f86eba2e8a4ffc60daad78d94b8d59de1a68463",
+  "tools/serve-dev.cjs": "01a1d33490a9ac2a3ea90350a59f024f94d90a27847bd25e17b951b9811f3172",
+  "package.json": "50b10697ba9183aa8583b8982f00d4eeaaf5f4f2929955eab1397728498f096f"
+}

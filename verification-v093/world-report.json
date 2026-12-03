@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "cases": 180,
+  "pairedNativeCombatSteps": 2160,
+  "subtypes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pendingRestore": true,
+  "invalidRestoreAtomic": true,
+  "solidWorldCollision": {
+    "query": {
+      "x": 404,
+      "y": 120
+    },
+    "retired": true
+  },
+  "targets": [
+    "source",
+    "Chrome61/Safari15"
+  ],
+  "apkBuilt": false,
+  "deviceTested": false
+}

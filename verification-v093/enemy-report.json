@@ -1,0 +1,67 @@
+{
+  "scope": "Live enemy projectile execution; native-width route parity, not full widened enemy AI or campaign acceptance.",
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "calls": 2540,
+      "differences": []
+    },
+    {
+      "stage": 2,
+      "frames": 4695,
+      "calls": 1465,
+      "differences": []
+    },
+    {
+      "stage": 3,
+      "frames": 5489,
+      "calls": 5690,
+      "differences": []
+    },
+    {
+      "stage": 4,
+      "frames": 6120,
+      "calls": 729,
+      "differences": []
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "calls": 148,
+      "differences": []
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "calls": 173,
+      "differences": []
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "calls": 599,
+      "differences": []
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "calls": 0,
+      "differences": []
+    }
+  ],
+  "deliveryReady": false,
+  "world": {
+    "cross255": true,
+    "nativeSlotReserved": true,
+    "farPlayerNotAliased": true,
+    "nativePlayerDamage": true,
+    "wideShotNativeEnemyDamage": true,
+    "fiveWeaponNativeKillAndScoreParity": true,
+    "pendingCollisionRestore": true,
+    "cameraReentry": true,
+    "restoreContinues": true,
+    "wideRetirement": true
+  },
+  "passed": true
+}

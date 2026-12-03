@@ -1,0 +1,27 @@
+{
+  "scope": "Actual v093 development entry, 4560 archived native inputs; extended drawing uses a separately identified injected enemy-bullet fixture. Not full campaign acceptance.",
+  "route": {
+    "frames": 4560,
+    "sampled": 152,
+    "hitFrame": 226,
+    "nativeStage": 1,
+    "nativeRoutine": 6,
+    "stats": {
+      "calls": 860,
+      "virtual": 860,
+      "queries": 0,
+      "retired": 8,
+      "projectedHits": 4,
+      "worldHits": 0
+    }
+  },
+  "fixture": {
+    "drawn": 1,
+    "missing": [],
+    "active": true,
+    "restored": true,
+    "readOnly": true,
+    "gl": 0
+  },
+  "passed": true
+}
