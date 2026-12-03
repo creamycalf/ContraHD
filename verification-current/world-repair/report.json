@@ -1,0 +1,587 @@
+{
+  "status": "候选",
+  "date": "2026-12-03",
+  "defaultEntry": "pc-app/preview.html",
+  "candidateEntry": "pc-app/preview-v096.html",
+  "installedInDefault": false,
+  "tileGeometry": {
+    "cases": 135,
+    "failures": []
+  },
+  "nativeRoutes": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "differences": [],
+      "tiles": {
+        "native": 102,
+        "world": 0,
+        "tiles": 1632,
+        "collisions": 56,
+        "budgetWaits": 0
+      }
+    },
+    {
+      "stage": 2,
+      "frames": 4695,
+      "differences": [],
+      "tiles": {
+        "native": 0,
+        "world": 0,
+        "tiles": 0,
+        "collisions": 0,
+        "budgetWaits": 0
+      }
+    },
+    {
+      "stage": 3,
+      "frames": 5489,
+      "differences": [],
+      "tiles": {
+        "native": 0,
+        "world": 0,
+        "tiles": 0,
+        "collisions": 0,
+        "budgetWaits": 0
+      }
+    },
+    {
+      "stage": 4,
+      "frames": 6120,
+      "differences": [],
+      "tiles": {
+        "native": 0,
+        "world": 0,
+        "tiles": 0,
+        "collisions": 0,
+        "budgetWaits": 0
+      }
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "differences": [],
+      "tiles": {
+        "native": 361,
+        "world": 0,
+        "tiles": 5776,
+        "collisions": 0,
+        "budgetWaits": 0
+      }
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "differences": [],
+      "tiles": {
+        "native": 869,
+        "world": 0,
+        "tiles": 3752,
+        "collisions": 0,
+        "budgetWaits": 0
+      }
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "differences": [],
+      "tiles": {
+        "native": 724,
+        "world": 0,
+        "tiles": 5200,
+        "collisions": 196,
+        "budgetWaits": 0
+      }
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "differences": [],
+      "tiles": {
+        "native": 279,
+        "world": 0,
+        "tiles": 4288,
+        "collisions": 24,
+        "budgetWaits": 0
+      }
+    }
+  ],
+  "nativeRoutesPassed": true,
+  "interruptedResume": {
+    "scope": "Resume live CPU at interrupted actor, aiming, collision, generator and graphics instructions. Archived seeds only.",
+    "cases": [
+      {
+        "name": "spawn",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      },
+      {
+        "name": "generation",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      },
+      {
+        "name": "actor",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      },
+      {
+        "name": "collision",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      },
+      {
+        "name": "aim",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      },
+      {
+        "name": "shot",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      },
+      {
+        "name": "graphics",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      },
+      {
+        "name": "enemy",
+        "steps": 500,
+        "comparedWith": "Unrestored live CPU continuation"
+      }
+    ],
+    "rejections": [
+      "wideActors094",
+      "wideActors094",
+      "wideSpawn094",
+      "wideTiles095",
+      "wideTiles095",
+      "wideDisplay096"
+    ],
+    "passed": true
+  },
+  "mobileTransform": {
+    "fileCount": 14,
+    "passed": true
+  },
+  "browserChecks": [
+    {
+      "stage": 1,
+      "scope": "Actual world-runtime candidate with real ROM generation and archived controller inputs. No enemy/HP/position injection.",
+      "route": {
+        "frames": 1200,
+        "nativeStage": 1,
+        "nativeRoutine": 4,
+        "sampled": 60,
+        "readOnly": true,
+        "missing": [],
+        "ms": 8576.600000023842,
+        "spawn": {
+          "calls": 1200,
+          "early": 11,
+          "created": 11,
+          "blocked": 437,
+          "generationCalls": 1200,
+          "generated": 2
+        },
+        "actors": {
+          "calls": 3850,
+          "virtual": 1868,
+          "children": 3,
+          "aims": 6,
+          "distances": 622,
+          "worldCombatHits": 1
+        },
+        "hits": [
+          {
+            "stage": 1,
+            "enemyX": 641,
+            "enemyY": 196,
+            "shotX": 631,
+            "shotY": 214,
+            "shotOutside": false,
+            "enemyOutside": true,
+            "hpBefore": 1,
+            "hpAfter": 0
+          }
+        ],
+        "tiles": {
+          "native": 10,
+          "world": 4,
+          "tiles": 224,
+          "collisions": 28,
+          "budgetWaits": 0
+        },
+        "displayUploads": 1200,
+        "gl": 0
+      },
+      "resume": {
+        "sameNativeAndWorld": true
+      },
+      "combatCoverage": {
+        "naturalWorldHits": 1
+      },
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "scope": "Actual world-runtime candidate with real ROM generation and archived controller inputs. No enemy/HP/position injection.",
+      "route": {
+        "frames": 2000,
+        "nativeStage": 7,
+        "nativeRoutine": 4,
+        "sampled": 100,
+        "readOnly": true,
+        "missing": [],
+        "ms": 16113.299999952316,
+        "spawn": {
+          "calls": 1999,
+          "early": 21,
+          "created": 21,
+          "blocked": 1818,
+          "generationCalls": 1999,
+          "generated": 1
+        },
+        "actors": {
+          "calls": 18450,
+          "virtual": 11109,
+          "children": 4,
+          "aims": 0,
+          "distances": 982,
+          "worldCombatHits": 9
+        },
+        "hits": [
+          {
+            "stage": 7,
+            "enemyX": 625,
+            "enemyY": 200,
+            "shotX": 614,
+            "shotY": 193,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 3,
+            "hpAfter": 2
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1003,
+            "shotY": 95,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 16,
+            "hpAfter": 15
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1002,
+            "shotY": 95,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 15,
+            "hpAfter": 14
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1003,
+            "shotY": 95,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 14,
+            "hpAfter": 13
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1002,
+            "shotY": 95,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 13,
+            "hpAfter": 12
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1003,
+            "shotY": 66,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 12,
+            "hpAfter": 11
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1002,
+            "shotY": 79,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 11,
+            "hpAfter": 10
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1003,
+            "shotY": 95,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 10,
+            "hpAfter": 9
+          },
+          {
+            "stage": 7,
+            "enemyX": 1012,
+            "enemyY": 144,
+            "shotX": 1001,
+            "shotY": 95,
+            "shotOutside": true,
+            "enemyOutside": true,
+            "hpBefore": 9,
+            "hpAfter": 8
+          }
+        ],
+        "tiles": {
+          "native": 283,
+          "world": 389,
+          "tiles": 4172,
+          "collisions": 32,
+          "budgetWaits": 0
+        },
+        "displayUploads": 2565,
+        "gl": 0
+      },
+      "resume": {
+        "sameNativeAndWorld": true
+      },
+      "combatCoverage": {
+        "naturalWorldHits": 9
+      },
+      "passed": true
+    }
+  ],
+  "firstFireDiagnostic": {
+    "scope": "Actual archived controller replay: first native child bullet per real rotating/red turret. No injected positions, HP or weapons.",
+    "native": {
+      "shots": [
+        {
+          "key": "4:1264:160",
+          "frame": 1162,
+          "camera": 1066,
+          "playerX": 1194,
+          "distance": 70,
+          "slot": 15,
+          "type": 4,
+          "x": 1264,
+          "y": 160,
+          "children": 1
+        },
+        {
+          "key": "4:1648:128",
+          "frame": 1547,
+          "camera": 1450,
+          "playerX": 1578,
+          "distance": 70,
+          "slot": 13,
+          "type": 4,
+          "x": 1648,
+          "y": 128,
+          "children": 1
+        },
+        {
+          "key": "4:1840:128",
+          "frame": 1739,
+          "camera": 1642,
+          "playerX": 1770,
+          "distance": 70,
+          "slot": 14,
+          "type": 4,
+          "x": 1840,
+          "y": 128,
+          "children": 1
+        },
+        {
+          "key": "7:2063:160",
+          "frame": 1977,
+          "camera": 1879,
+          "playerX": 2007,
+          "distance": 56,
+          "slot": 15,
+          "type": 7,
+          "x": 2063,
+          "y": 160,
+          "children": 1
+        },
+        {
+          "key": "4:2992:192",
+          "frame": 2903,
+          "camera": 2793,
+          "playerX": 2921,
+          "distance": 71,
+          "slot": 14,
+          "type": 4,
+          "x": 2992,
+          "y": 192,
+          "children": 1
+        },
+        {
+          "key": "4:3120:192",
+          "frame": 3033,
+          "camera": 2922,
+          "playerX": 3050,
+          "distance": 70,
+          "slot": 13,
+          "type": 4,
+          "x": 3120,
+          "y": 192,
+          "children": 1
+        }
+      ],
+      "final": {
+        "stage": 2,
+        "routine": 0,
+        "lives": 3
+      }
+    },
+    "wide": {
+      "shots": [
+        {
+          "key": "4:1264:160",
+          "frame": 1358,
+          "camera": 1065,
+          "playerX": 1193,
+          "distance": 71,
+          "slot": 15,
+          "type": 4,
+          "x": 1264,
+          "y": 160,
+          "children": 1
+        },
+        {
+          "key": "4:1648:128",
+          "frame": 1783,
+          "camera": 1448,
+          "playerX": 1576,
+          "distance": 72,
+          "slot": 4,
+          "type": 4,
+          "x": 1648,
+          "y": 128,
+          "children": 1
+        },
+        {
+          "key": "4:1840:128",
+          "frame": 2191,
+          "camera": 1630,
+          "playerX": 1757,
+          "distance": 83,
+          "slot": 14,
+          "type": 4,
+          "x": 1840,
+          "y": 128,
+          "children": 1
+        },
+        {
+          "key": "7:2063:160",
+          "frame": 2462,
+          "camera": 1878,
+          "playerX": 2006,
+          "distance": 57,
+          "slot": 13,
+          "type": 7,
+          "x": 2063,
+          "y": 160,
+          "children": 1
+        },
+        {
+          "key": "7:2191:64",
+          "frame": 2592,
+          "camera": 2006,
+          "playerX": 2134,
+          "distance": 57,
+          "slot": 15,
+          "type": 7,
+          "x": 2191,
+          "y": 64,
+          "children": 1
+        }
+      ],
+      "final": {
+        "stage": 1,
+        "routine": 6,
+        "lives": 0
+      }
+    },
+    "comparisons": [
+      {
+        "key": "4:1264:160",
+        "nativeDistance": 70,
+        "wideDistance": 71,
+        "matched": true,
+        "earlierDistance": 1
+      },
+      {
+        "key": "4:1648:128",
+        "nativeDistance": 70,
+        "wideDistance": 72,
+        "matched": true,
+        "earlierDistance": 2
+      },
+      {
+        "key": "4:1840:128",
+        "nativeDistance": 70,
+        "wideDistance": 83,
+        "matched": true,
+        "earlierDistance": 13
+      },
+      {
+        "key": "7:2063:160",
+        "nativeDistance": 56,
+        "wideDistance": 57,
+        "matched": true,
+        "earlierDistance": 1
+      },
+      {
+        "key": "7:2191:64",
+        "wideDistance": 57,
+        "matched": false,
+        "earlierDistance": null
+      }
+    ],
+    "coverageComplete": false,
+    "observedDistancesPass": false
+  },
+  "checkpointHashes": {
+    "playtest/jp-core.js": "ad6874aedfb99935790c713bc4602d4152b15ff2db1c6c6984684d19c7db8db2",
+    "pc-app/preview-v096.html": "1bdd08a1d945ffad4270989959d409adc7545e2f46487fa36465f00842871e81",
+    "pc-app/world-actors-v094.js": "0bd4bf94181984660390ff5b689e2ac21d989f0512b59e1f5459e0242fdaca34",
+    "pc-app/world-spawn-v094.js": "c629ba83f7c0bc951a71b8c8e0a54704502e413bc6a8a555c293f0f7fbfb1e44",
+    "pc-app/world-tiles-v095.js": "2767e1aa0e478efe4e723e7a3cabcbbbf42a093cd4e4a819ea52d85905c166a4",
+    "pc-app/world-background-v095.js": "31d118e81dd69d8175463a4c066ebbfbe3ae9d3090984d1a345433135a672369",
+    "pc-app/native-tiles-v095.js": "f0c1b7420704dd72874aec96da9df532c22c02c4b8023a2e3d02406531fdbffa",
+    "pc-app/world-renderer-v088.js": "8bf49cd482b4c26a47cd6415799a62328f5e494c54aff0fdc9bdadf37c824702",
+    "pc-app/world-runtime-v094.js": "785730b56e7e2f5f1d48373ea58b16c926d8e052fc2c83a8266ff44af740fc87",
+    "pc-app/world-runtime-v095.js": "1c14e6c542e24598491cda71a9ca56b242dfacb9414a0e5ab48bdb97342d0a9a",
+    "pc-app/world-display-v096.js": "f55a46f09d51062a199ed9068ee8f541aff90da026d3c496fa4946035970dce5",
+    "pc-app/world-runtime-v096.js": "1f1c24414e53cb54126f6d7d37515bf4d54bbeaf1ff907ed170b71f5585f6242"
+  },
+  "remaining": [
+    "新宽屏连续实战未通过",
+    "首发距离尚需同路径验证",
+    "第五关车辆/Boss",
+    "完整Boss/单双人",
+    "跨聊天宽屏规则待用户选择",
+    "无新包或真机验证"
+  ]
+}

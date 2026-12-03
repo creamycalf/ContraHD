@@ -7,18 +7,19 @@
   constructor(core,context){
    this.core=core;this.context=context;this.slots=new Map();this.pending=null;this.stage=null;this.hitEvents=[];this.stats={calls:0,virtual:0,children:0,aims:0,distances:0,worldCombatHits:0};
    const c=core.cpu,emulate=c.emulate.bind(c),write=c.write.bind(c),self=this;
-   c.emulate=function(){if(self.before())return 6;return emulate();};
+   c.emulate=function(){if(self.before())return 6;const t=self.pending;try{return emulate();}finally{if(t?.comparison){this.REG_ACC=t.comparison.value;delete t.comparison;}}};
    c.write=function(address,value){
     const t=self.pending;if(t?.virtual&&address===0x578+t.p.slot&&value<this.mem[address]){const shot=core.liveProjectiles092?.slots.get(this.REG_X),enemyX=t.ox+this.mem[0x33e+t.p.slot],enemyOutside=enemyX<t.origin.x||enemyX>=t.origin.x+256;if(shot&&(shot.detached||enemyOutside)){self.stats.worldCombatHits++;if(self.hitEvents.length<32)self.hitEvents.push({stage:this.mem[0x30]+1,enemyX,enemyY:this.mem[0x324+t.p.slot],shotX:shot.x,shotY:shot.y,shotOutside:shot.detached,enemyOutside,hpBefore:this.mem[address],hpAfter:value});}}
     if(address>=0x4b8&&address<0x4c8){const slot=address-0x4b8;if(self.pending&&slot!==self.pending.p.slot&&value===1)self.pending.children.add(slot);if(!value&&slot!==self.pending?.p.slot)self.slots.delete(slot);}
     const result=write(address,value);
+    if(t?.virtual&&this.mem[0x30]===6&&this.mem[0x528+t.p.slot]===19&&address>=0x33e&&address<0x34e&&address!==0x33e+t.p.slot&&value===248){t.childOrigins??={};t.childOrigins[address-0x33e]=Math.floor(t.view.x+t.view.width)-256;}
     if(t?.virtual&&address===0x33e+t.p.slot){const type=this.mem[0x528+t.p.slot],routine=this.mem[0x4b8+t.p.slot];if(value===10&&type===5&&routine===2&&(this.mem[0x568+t.p.slot]&1)||value===16&&type===3&&routine===1)self.rebase(t,t.view.x);}
     return result;
    };
    const oldContext=core.liveEnemies093?.context;if(oldContext)core.liveEnemies093.context=()=>self.pending?.virtual?null:oldContext();
    const json=core.toJSON.bind(core);core.toJSON=()=>({...json(),wideActors094:this.snapshot()});
   }
-  supported(type,routine=1){return type===0||type===5||type===6||type===2&&routine>=6||!!this.core.worldTiles095&&([2,3,4,7,8,10,11,12,14,15].includes(type)||this.core.cpu.mem[0x30]===0&&[16,17,18].includes(type));}
+  supported(type,routine=1){const stage=this.core.cpu.mem[0x30];return type===0||type===5||type===6||type===2&&routine>=6||!!this.core.worldTiles095&&([2,3,4,7,8,10,11,12,14,15].includes(type)||stage===0&&type>=16&&type<=18||stage===4&&[16,17,19,21,22].includes(type)||stage===5&&type>=16&&type<=20||stage===6&&type>=16&&type<=24||stage===7&&type>=16&&type<=22);}
   adopt(slot,x,y){
    const m=this.core.cpu.mem,type=m[0x528+slot];if(!m[0x4b8+slot])return;if(this.stage!==m[0x30]){this.reset();this.stage=m[0x30];}
    const p={slot,type,x,y,originX:this.context().origin.x,sprite:m[0x30a+slot],attr:m[0x358+slot],detached:false};
@@ -39,7 +40,7 @@
     p.x=t.ox+m[0x33e+p.slot];p.y=m[0x324+p.slot];m[0x68]=t.scroll;
     for(const a of t.players){m[0x334+a.slot]=(a.x+m[0x334+a.slot]-a.projected)&255;if(a.masked)m[0x90+a.slot]=a.state;}
     this.core.liveEnemies093.restoreBullets(t.bullets);
-    for(const slot of t.children){this.adopt(slot,t.ox+m[0x33e+slot],m[0x324+slot]);this.stats.children++;}
+    for(const slot of t.children){this.adopt(slot,(t.childOrigins?.[slot]??t.ox)+m[0x33e+slot],m[0x324+slot]);this.stats.children++;}
    }else{p.x=t.origin.x+t.startX+signed(m[0x33e+p.slot],t.startX);p.y=m[0x324+p.slot];}
    if(!m[0x4b8+p.slot]){this.slots.delete(p.slot);return;}
    p.type=m[0x528+p.slot];p.sprite=m[0x30a+p.slot];p.attr=m[0x358+p.slot];p.originX=t.origin.x;
@@ -52,10 +53,15 @@
    if(t?.collision&&c.REG_PC===t.collision.returnPC){for(const p of t.players)if(p.masked)m[0x90+p.slot]=p.state;t.collision=null;}
    if(t&&pc===0xe586){this.finish();return;}
    if(t?.virtual){
-    if(pc===0x84ab&&m[pc]===0x85&&m[pc+1]===8&&m[pc+2]===0x84){const trigger=c.REG_ACC; m[8]=trigger;m[9]=c.REG_Y;const world=t.ox+m[0x33e+t.p.slot],threshold=trigger<=128?t.view.x+trigger:t.view.x+t.view.width-(256-trigger);c.REG_ACC=m[0x33e+t.p.slot];c.F_CARRY=world<threshold?1:0;c.F_ZERO=(c.REG_ACC-trigger)&255;c.F_SIGN=c.F_ZERO>>7;return this.ret(c);}
-    if(pc===0xdfb8||pc===0xdfee||pc===0xdfbb&&t.lastQuery){
-     const q=pc===0xdfbb?t.lastQuery:{wx:t.ox+(pc===0xdfee?m[0x13]:c.REG_ACC),wy:c.REG_Y};let code=t.terrain(q.wx,q.wy)??0,carry=code===1?1:0;t.lastQuery=q;
-     if(pc!==0xdfee){carry=code===1&&t.terrain(q.wx,q.wy+16)===3?1:0;if(carry)code=3;}
+    // Several generators compare X directly with a screen-edge constant,
+    // instead of calling the shared trigger helper. Recentring must retain
+    // that distance from the real viewport edge, rather than always treating
+    // the actor as if it were at X=128.
+    if(!c.irqRequested&&!c.nmiPending&&m[pc]===0xc9&&(m[pc-3]===0xbd&&c.REG_X===t.p.slot||m[pc-3]===0xb9&&c.REG_Y===t.p.slot)&&m[pc-2]===0x3e&&m[pc-1]===3){const v=m[pc+1],threshold=v===128?t.view.x+t.view.width/2:v<128?t.view.x+v:t.view.x+t.view.width-(256-v),delta=t.ox+c.REG_ACC-threshold;t.comparison={value:c.REG_ACC};c.REG_ACC=v+Math.sign(delta)*Math.min(Math.ceil(Math.abs(delta)),127,delta<0?v:255-v);}
+    if(pc===0x84ab&&m[pc]===0x85&&m[pc+1]===8&&m[pc+2]===0x84){const trigger=c.REG_ACC; m[8]=trigger;m[9]=c.REG_Y;const world=t.ox+m[0x33e+t.p.slot],fixedGun=[4,7].includes(m[0x528+t.p.slot])&&m[0x4b8+t.p.slot]===2,threshold=fixedGun?t.origin.x+trigger:trigger<=128?t.view.x+trigger:t.view.x+t.view.width-(256-trigger);c.REG_ACC=m[0x33e+t.p.slot];c.F_CARRY=world<threshold?1:0;c.F_ZERO=(c.REG_ACC-trigger)&255;c.F_SIGN=c.F_ZERO>>7;return this.ret(c);}
+    if(pc===0xdfb8||pc===0xdfee||pc===0xdff4||pc===0xdfbb&&t.lastQuery){
+     const q=pc===0xdfbb?t.lastQuery:{wx:t.ox+(pc===0xdfee?m[0x13]:c.REG_ACC)+(pc===0xdff4?(m[0x10]===255?-256:m[0x10]===1?256:0):0),wy:c.REG_Y};let code=t.terrain(q.wx,q.wy)??0,carry=code===1?1:0;t.lastQuery=q;
+     if(pc!==0xdfee&&pc!==0xdff4){carry=code===1&&t.terrain(q.wx,q.wy+16)===3?1:0;if(carry)code=3;}
      c.REG_ACC=code===3?128:code;c.F_SIGN=c.REG_ACC>>7;c.F_ZERO=c.REG_ACC;c.F_CARRY=carry;return this.ret(c);
     }
     if(pc===0xe10a){t.collision={returnPC:m[0x100|((c.REG_SP+1)&255)]+(m[0x100|((c.REG_SP+2)&255)]<<8)};for(const p of t.players)if(p.masked)m[0x90+p.slot]=0;}
@@ -84,7 +90,7 @@
    }
    this.pending=call;this.stats.calls++;
   }
-  snapshot(){let pending=null;if(this.pending){const {p,terrain,children,...rest}=this.pending;pending={...rest,slot:p.slot,children:[...children]};}return {format:'contra-world-actors-v094',stage:this.stage,slots:[...this.slots.values()].map(p=>({...p})),pending};}
+  snapshot(){let pending=null;if(this.pending){const {p,terrain,children,...rest}=this.pending;pending=JSON.parse(JSON.stringify({...rest,slot:p.slot,children:[...children]}));}return {format:'contra-world-actors-v094',stage:this.stage,slots:[...this.slots.values()].map(p=>({...p})),pending};}
   restore(s){
    if(!s){this.reset();return;}
    const integer=(v,max,min=0)=>Number.isInteger(v)&&v>=min&&v<=max,byte=v=>integer(v,255),finite=v=>Number.isFinite(v)&&Math.abs(v)<1e7,slot=v=>integer(v,15),returnPC=v=>integer(v,65535);
@@ -92,7 +98,7 @@
    const slots=new Map();for(const p of s.slots){if(!slot(p.slot)||slots.has(p.slot)||![p.x,p.y,p.originX].every(finite)||![p.type,p.sprite,p.attr].every(byte)||typeof p.detached!=='boolean')throw Error('Invalid world actor');slots.set(p.slot,{...p});}
    let pending=null;if(s.pending){const t=s.pending,virtual=t.virtual;
     if(!slots.has(t.slot)||typeof virtual!=='boolean'||![t.origin?.x,t.origin?.y,t.view?.x,t.view?.y,t.view?.width,t.view?.height].every(finite)||t.view.width<=0||t.view.height<=0||!byte(t.startX)||!byte(t.scroll)||virtual&&!finite(t.ox)||!Array.isArray(t.children)||t.children.length>15||t.children.some(v=>!slot(v)||v===t.slot)||new Set(t.children).size!==t.children.length||!Array.isArray(t.players)||t.players.length!==(virtual?2:0)||new Set(t.players.map(p=>p.slot)).size!==t.players.length||t.players.some(p=>!integer(p.slot,1)||![p.x,p.projected,p.state].every(byte)||!finite(p.worldX)||typeof p.masked!=='boolean')||!Array.isArray(t.bullets)||t.bullets.length!==(virtual?16:0)||new Set(t.bullets.map(p=>p.slot)).size!==t.bullets.length||t.bullets.some(p=>!slot(p.slot)||!byte(p.x)||!byte(p.sprite)))throw Error('Invalid pending world actor');
-    if(t.aim&&(!returnPC(t.aim.returnPC)||!byte(t.aim.x)||!byte(t.aim.y))||t.collision&&!returnPC(t.collision.returnPC)||t.aimPlayer!==undefined&&t.aimPlayer!==null&&!integer(t.aimPlayer,1)||t.lastQuery&&![t.lastQuery.wx,t.lastQuery.wy].every(finite))throw Error('Invalid pending world actor helper');
+    if(t.aim&&(!returnPC(t.aim.returnPC)||!byte(t.aim.x)||!byte(t.aim.y))||t.collision&&!returnPC(t.collision.returnPC)||t.aimPlayer!==undefined&&t.aimPlayer!==null&&!integer(t.aimPlayer,1)||t.lastQuery&&![t.lastQuery.wx,t.lastQuery.wy].every(finite)||t.childOrigins&&(typeof t.childOrigins!=='object'||Array.isArray(t.childOrigins)||Object.keys(t.childOrigins).some(k=>!/^\d+$/.test(k)||!t.children.includes(+k)||!finite(t.childOrigins[k]))))throw Error('Invalid pending world actor helper');
     const saved=JSON.parse(JSON.stringify(t));pending={...saved,p:slots.get(t.slot),children:new Set(saved.children),terrain:(x,y)=>this.context().terrain(x,y)};
    }this.slots=slots;this.stage=s.stage;this.pending=pending;
   }

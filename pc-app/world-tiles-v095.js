@@ -8,7 +8,7 @@
    if(!model.terrainBase095){model.terrainBase095=model.terrain.bind(model);model.terrain=function(stage,x,y,view=0){const initial=this.terrainBase095(stage,x,y,view);return initial===null?null:this.tileOwner095?.collisionAt(stage,x,y)??initial;};}model.tileOwner095=this;
    const c=core.cpu,emulate=c.emulate.bind(c),write=c.write.bind(c),ppuWrite=core.ppu.writeMem.bind(core.ppu),self=this;
    c.emulate=function(){if(self.before())return 6;return emulate();};
-   c.write=function(address,value){if(address===0x4014&&value===2)self.flush();if(address>=0x680&&address<0x700)value=self.collisionByte(address,value);return write(address,value);};
+   c.write=function(address,value){if(address===0x4014&&value===2)self.flush();if(address>=0x680&&address<0x700){value=self.collisionByte(address,value);self.observeCollisionByte(address,value);}return write(address,value);};
    core.ppu.writeMem=function(address,value){if(!self.applying)value=self.ppuValue(address,value);return ppuWrite(address,value);};
    const json=core.toJSON.bind(core);core.toJSON=()=>({...json(),wideTiles095:self.snapshot()});
   }
@@ -69,6 +69,7 @@
    for(let qy=0;qy<2;qy++)for(let qx=0;qx<2;qx++){if(y+qy*16>=240)continue;const key=this.key(stage,x/16+qx,this.worldY(y+qy*16)/16),pal=this.palettes.get(key),shift=(qy*2+qx)*2;if(pal!==undefined)value=(value&~(3<<shift))|(pal<<shift);}return value;
   }
   collisionByte(address,value){const env=this.context(),m=this.core.cpu.mem;if(!env||env.view.kind!=='horizontal')return value;const at=address-0x680,physical=(at>>6)*256+(at&3)*64,py=((at&63)>>2)*16;if(py>=240)return value;const y=this.worldY(py)/16;for(let q=0;q<4;q++){const x=this.worldX(physical+q*16,env.origin.x+128),code=this.collisions.get(this.key(m[0x30],x/16,y)),shift=6-q*2;if(code!==undefined)value=(value&~(3<<shift))|(code<<shift);}return value;}
+  observeCollisionByte(address,value){const env=this.context(),m=this.core.cpu.mem;if(!env||env.view.kind!=='horizontal')return;const at=address-0x680,physical=(at>>6)*256+(at&3)*64,py=((at&63)>>2)*16;if(py>=240)return;const y=this.worldY(py);for(let q=0;q<4;q++){const x=this.worldX(physical+q*16,env.origin.x+128);if(this.model.terrain(m[0x30],x,y)!==null)this.collisions.set(this.key(m[0x30],x/16,y/16),(value>>(6-q*2))&3);}}
   snapshot(){return {format:'contra-world-tiles-v095',tiles:[...this.tiles],palettes:[...this.palettes],collisions:[...this.collisions],queue:this.queue.map(p=>({...p})),nativeCall:this.nativeCall?{...this.nativeCall}:null,frame:this.frame,used:this.used};}
   restore(s){
    if(!s){this.tiles.clear();this.palettes.clear();this.collisions.clear();this.queue=[];this.nativeCall=null;this.frame=-1;this.used=0;return;}

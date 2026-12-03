@@ -1,0 +1,191 @@
+{
+  "scope": "Actual archived controller replay: first native child bullet per real rotating/red turret. No injected positions, HP or weapons.",
+  "native": {
+    "shots": [
+      {
+        "key": "4:1264:160",
+        "frame": 1162,
+        "camera": 1066,
+        "playerX": 1194,
+        "distance": 70,
+        "slot": 15,
+        "type": 4,
+        "x": 1264,
+        "y": 160,
+        "children": 1
+      },
+      {
+        "key": "4:1648:128",
+        "frame": 1547,
+        "camera": 1450,
+        "playerX": 1578,
+        "distance": 70,
+        "slot": 13,
+        "type": 4,
+        "x": 1648,
+        "y": 128,
+        "children": 1
+      },
+      {
+        "key": "4:1840:128",
+        "frame": 1739,
+        "camera": 1642,
+        "playerX": 1770,
+        "distance": 70,
+        "slot": 14,
+        "type": 4,
+        "x": 1840,
+        "y": 128,
+        "children": 1
+      },
+      {
+        "key": "7:2063:160",
+        "frame": 1977,
+        "camera": 1879,
+        "playerX": 2007,
+        "distance": 56,
+        "slot": 15,
+        "type": 7,
+        "x": 2063,
+        "y": 160,
+        "children": 1
+      },
+      {
+        "key": "4:2992:192",
+        "frame": 2903,
+        "camera": 2793,
+        "playerX": 2921,
+        "distance": 71,
+        "slot": 14,
+        "type": 4,
+        "x": 2992,
+        "y": 192,
+        "children": 1
+      },
+      {
+        "key": "4:3120:192",
+        "frame": 3033,
+        "camera": 2922,
+        "playerX": 3050,
+        "distance": 70,
+        "slot": 13,
+        "type": 4,
+        "x": 3120,
+        "y": 192,
+        "children": 1
+      }
+    ],
+    "final": {
+      "stage": 2,
+      "routine": 0,
+      "lives": 3
+    }
+  },
+  "wide": {
+    "shots": [
+      {
+        "key": "4:1264:160",
+        "frame": 1358,
+        "camera": 1065,
+        "playerX": 1193,
+        "distance": 71,
+        "slot": 15,
+        "type": 4,
+        "x": 1264,
+        "y": 160,
+        "children": 1
+      },
+      {
+        "key": "4:1648:128",
+        "frame": 1783,
+        "camera": 1448,
+        "playerX": 1576,
+        "distance": 72,
+        "slot": 4,
+        "type": 4,
+        "x": 1648,
+        "y": 128,
+        "children": 1
+      },
+      {
+        "key": "4:1840:128",
+        "frame": 2191,
+        "camera": 1630,
+        "playerX": 1757,
+        "distance": 83,
+        "slot": 14,
+        "type": 4,
+        "x": 1840,
+        "y": 128,
+        "children": 1
+      },
+      {
+        "key": "7:2063:160",
+        "frame": 2462,
+        "camera": 1878,
+        "playerX": 2006,
+        "distance": 57,
+        "slot": 13,
+        "type": 7,
+        "x": 2063,
+        "y": 160,
+        "children": 1
+      },
+      {
+        "key": "7:2191:64",
+        "frame": 2592,
+        "camera": 2006,
+        "playerX": 2134,
+        "distance": 57,
+        "slot": 15,
+        "type": 7,
+        "x": 2191,
+        "y": 64,
+        "children": 1
+      }
+    ],
+    "final": {
+      "stage": 1,
+      "routine": 6,
+      "lives": 0
+    }
+  },
+  "comparisons": [
+    {
+      "key": "4:1264:160",
+      "nativeDistance": 70,
+      "wideDistance": 71,
+      "matched": true,
+      "earlierDistance": 1
+    },
+    {
+      "key": "4:1648:128",
+      "nativeDistance": 70,
+      "wideDistance": 72,
+      "matched": true,
+      "earlierDistance": 2
+    },
+    {
+      "key": "4:1840:128",
+      "nativeDistance": 70,
+      "wideDistance": 83,
+      "matched": true,
+      "earlierDistance": 13
+    },
+    {
+      "key": "7:2063:160",
+      "nativeDistance": 56,
+      "wideDistance": 57,
+      "matched": true,
+      "earlierDistance": 1
+    },
+    {
+      "key": "7:2191:64",
+      "wideDistance": 57,
+      "matched": false,
+      "earlierDistance": null
+    }
+  ],
+  "coverageComplete": false,
+  "observedDistancesPass": false
+}
