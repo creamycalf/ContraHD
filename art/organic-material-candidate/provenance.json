@@ -1,0 +1,8 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four alternative organic alien wall MATERIAL textures in an equal 2x2 square grid, no gutters no labels no scene. Realistic high definition 2.5D classic Contra alien-lair biome: dark reddish brown chitin mixed with leathery sinew, subtle purplish ridges and wet specular highlights, fine biological pores, no organs, no gore, no blood, no eyes, no mouths, no characters or recognizable objects. Flat orthographic front-facing material only, no perspective, no silhouette. Four subtly different designs of organic shell surface with large readable plates and fine native detail. Dark, restrained palette so the player is clear. Uniform upper-left light. Every quadrant repeatable seamlessly x and y. Max native resolution target2048 square. These will be sampled as 64-unit materials and clipped to exact ROM ground masks.",
+  "method": "Native 627x627 crops with 24-pixel periodic edge blending. No upscaling; 64-unit repeat clipped by ROM terrain masks. Visual review pending."
+}

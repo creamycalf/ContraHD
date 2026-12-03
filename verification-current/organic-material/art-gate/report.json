@@ -1,0 +1,170 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "organic-0",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\organic-material-candidate\\organic-0.png",
+      "sha256": "c0dde1219cc058ef32001b1329106f432e6df5e1a7d8340c94634309dd57675e",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            627,
+            627
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "organic-1",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\organic-material-candidate\\organic-1.png",
+      "sha256": "229de8ab3eb34dc7652fb07eb0c806432475e0a4c9e7340a033b401cf3711fbf",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            627,
+            627
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "organic-2",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\organic-material-candidate\\organic-2.png",
+      "sha256": "7b26f6a30610040933d28f4a3be195b18a32943ea1235aa905c9b3f5d18417b5",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            627,
+            627
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "organic-3",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\organic-material-candidate\\organic-3.png",
+      "sha256": "4a35685cadee96bfcf8d4dd2ad91faaf23d46b72205457980212c725c0c0334a",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            627,
+            627
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

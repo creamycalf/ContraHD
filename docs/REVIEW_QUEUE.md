@@ -37,3 +37,10 @@
 - 第6关：../verification-current/metal-material-stage-6/review.jpg
 - 第7关：../verification-current/metal-material-stage-7/review.jpg
 密度9.796875、平铺检查通过。第6关5953帧、第7关6611帧原比例过关；遮罩外差异0。宽屏截图仍受既有角色叠层/裁切缺口影响，不能视为宽屏回归通过。
+
+## 第7卡 异形地形材质
+状态：候选。2026-12-04。设置“异形地形材质（候选）”默认关闭，四候选原稿与提示词在art/organic-material-candidate/provenance.json。
+- 四候选：../verification-current/organic-material/art-gate/comparison.png
+- 实机截图：../verification-current/organic-material-stage-8/review.jpg
+- 报告：../verification-current/organic-material-stage-8/browser-report.json
+密度9.796875、平铺通过；第8关6306帧原比例过关，77814个改变像素均在ROM地形遮罩内，外部差异0。用户美术认可未开始，背景和宽屏叠层问题仍保留。
