@@ -1,0 +1,59 @@
+{
+  "status": "候选",
+  "source": "art/v018-worlds/campaign.json and source-topology.json (decoded native JP ROM)",
+  "sourceSHA256": "6779f97280ce2a2810b954c6b43dfcdc6756002d520471324ba64ed10f3fe150",
+  "regions": [
+    {
+      "kind": "pillbox",
+      "config": 6,
+      "sourceSupertile": 100,
+      "nativeBox": [
+        1536,
+        80,
+        1568,
+        112
+      ],
+      "sourceBoxes": [
+        {
+          "row": 1,
+          "box": [
+            785.2941176470588,
+            392.6666666666667,
+            824.5588235294117,
+            431.93333333333334
+          ]
+        }
+      ],
+      "backgroundInstruction": "Only wall/base behind object; keep installed independent appearance until native-state assets are ready",
+      "states": "Native intact/open/destroyed tile states; no new timers",
+      "installed": false
+    },
+    {
+      "kind": "armored-door",
+      "config": 6,
+      "sourceSupertile": 103,
+      "nativeBox": [
+        3776,
+        144,
+        3808,
+        240
+      ],
+      "sourceBoxes": [
+        {
+          "row": 3,
+          "box": [
+            1177.9411764705883,
+            1060.2,
+            1217.2058823529412,
+            1178
+          ]
+        }
+      ],
+      "backgroundInstruction": "Only wall/base behind object; keep installed independent appearance until native-state assets are ready",
+      "states": "Native intact/open/destroyed tile states; no new timers",
+      "installed": false
+    }
+  ],
+  "scope": "Exact initial source tile footprints and door continuation. Does not claim complete enemy inventory or runtime state verification. Claws/spikes/carts/mortar remain separate existing native-driven layers; never bake them into new scenery.",
+  "coverageComplete": false
+}
