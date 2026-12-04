@@ -1,0 +1,178 @@
+{
+  "status": "候选",
+  "stage": 4,
+  "method": "B-base-views-background-and-independent-native-state-layer",
+  "source": "art/v033-campaign/stage-4-clean.png",
+  "sourceSHA256": "8fd1051172a8644d3ff58e324d56c95f224c5f4dfb37941d3d2338884844e13a",
+  "sourceSize": [
+    1585,
+    992
+  ],
+  "packing": {
+    "kind": "views",
+    "columns": 3,
+    "rows": 2,
+    "cell_width": 256,
+    "cell_height": 240
+  },
+  "samplingYOffset": 8,
+  "targetDensity": 4.5,
+  "backgroundDensity": 2,
+  "nativeObjectAuthority": "Decoded ROM config/view tile and palette differences against view5; native view selected by existing renderer, including per-column transitions",
+  "policy": "Generate background-only frames; no fixed gun/core/gate/wall damage painted into background. Keep extracted original object appearance as a separate native-view-driven layer until new object assets are ready. No runtime install yet.",
+  "segments": [
+    {
+      "id": "view0",
+      "nativeView": 0,
+      "box": [
+        0,
+        0,
+        528,
+        496
+      ],
+      "source": "art/structure-redraw/stage-4/screens/view0-source.png",
+      "nativeObjectBounds": [
+        112,
+        88,
+        144,
+        128
+      ],
+      "nativeObjectTiles": 20,
+      "mask": "view0-native-object-mask.png",
+      "preservedObjects": "view0-original-objects.png",
+      "preservedObjectDensity": 2.0638020833333335,
+      "originalObjectsAreNewDetail": false,
+      "backgroundOnly": true,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "view1",
+      "nativeView": 1,
+      "box": [
+        528,
+        0,
+        1057,
+        496
+      ],
+      "source": "art/structure-redraw/stage-4/screens/view1-source.png",
+      "nativeObjectBounds": [
+        32,
+        48,
+        224,
+        200
+      ],
+      "nativeObjectTiles": 278,
+      "mask": "view1-native-object-mask.png",
+      "preservedObjects": "view1-original-objects.png",
+      "preservedObjectDensity": 2.0638020833333335,
+      "originalObjectsAreNewDetail": false,
+      "backgroundOnly": true,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "view2",
+      "nativeView": 2,
+      "box": [
+        1057,
+        0,
+        1585,
+        496
+      ],
+      "source": "art/structure-redraw/stage-4/screens/view2-source.png",
+      "nativeObjectBounds": [
+        40,
+        56,
+        216,
+        184
+      ],
+      "nativeObjectTiles": 234,
+      "mask": "view2-native-object-mask.png",
+      "preservedObjects": "view2-original-objects.png",
+      "preservedObjectDensity": 2.0638020833333335,
+      "originalObjectsAreNewDetail": false,
+      "backgroundOnly": true,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "view3",
+      "nativeView": 3,
+      "box": [
+        0,
+        496,
+        528,
+        992
+      ],
+      "source": "art/structure-redraw/stage-4/screens/view3-source.png",
+      "nativeObjectBounds": [
+        40,
+        56,
+        216,
+        184
+      ],
+      "nativeObjectTiles": 280,
+      "mask": "view3-native-object-mask.png",
+      "preservedObjects": "view3-original-objects.png",
+      "preservedObjectDensity": 2.0638020833333335,
+      "originalObjectsAreNewDetail": false,
+      "backgroundOnly": true,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "view4",
+      "nativeView": 4,
+      "box": [
+        528,
+        496,
+        1057,
+        992
+      ],
+      "source": "art/structure-redraw/stage-4/screens/view4-source.png",
+      "nativeObjectBounds": [
+        96,
+        88,
+        160,
+        128
+      ],
+      "nativeObjectTiles": 28,
+      "mask": "view4-native-object-mask.png",
+      "preservedObjects": "view4-original-objects.png",
+      "preservedObjectDensity": 2.0638020833333335,
+      "originalObjectsAreNewDetail": false,
+      "backgroundOnly": true,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "view5",
+      "nativeView": 5,
+      "box": [
+        1057,
+        496,
+        1585,
+        992
+      ],
+      "source": "art/structure-redraw/stage-4/screens/view5-source.png",
+      "nativeObjectBounds": null,
+      "nativeObjectTiles": 0,
+      "mask": "view5-native-object-mask.png",
+      "preservedObjects": "view5-original-objects.png",
+      "preservedObjectDensity": 2.0638020833333335,
+      "originalObjectsAreNewDetail": false,
+      "backgroundOnly": true,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    }
+  ],
+  "defaultOff": true,
+  "wholeStageComplete": false
+}
