@@ -1,0 +1,2940 @@
+{
+  "includeEnemies": true,
+  "scope": "Observed player crop sources in eight isolated native controller routes. This is crop usage, not campaign or widescreen acceptance.",
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/6",
+          "frames": 538,
+          "firstFrame": 3
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/7",
+          "frames": 536,
+          "firstFrame": 9
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/0",
+          "frames": 348,
+          "firstFrame": 35
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/2",
+          "frames": 574,
+          "firstFrame": 43
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/3",
+          "frames": 292,
+          "firstFrame": 51
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/4",
+          "frames": 404,
+          "firstFrame": 59
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/5",
+          "frames": 229,
+          "firstFrame": 75
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/1",
+          "frames": 373,
+          "firstFrame": 127
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/14",
+          "frames": 152,
+          "firstFrame": 131
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/16",
+          "frames": 132,
+          "firstFrame": 139
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": "stage1-player/48",
+          "frames": 12,
+          "firstFrame": 153
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/24",
+          "frames": 15,
+          "firstFrame": 214
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/20",
+          "frames": 2,
+          "firstFrame": 625
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/23",
+          "frames": 19,
+          "firstFrame": 1558
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": "stage1-player/19",
+          "frames": 2,
+          "firstFrame": 2736
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": "stage1-player/11",
+          "frames": 3,
+          "firstFrame": 3180
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/6",
+          "code": 59,
+          "frames": 143,
+          "firstFrame": 101
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/7",
+          "code": 60,
+          "frames": 220,
+          "firstFrame": 108
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/8",
+          "code": 61,
+          "frames": 112,
+          "firstFrame": 116
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/10",
+          "code": 63,
+          "frames": 107,
+          "firstFrame": 124
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/0",
+          "code": 30,
+          "frames": 1881,
+          "firstFrame": 127
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/1",
+          "code": 39,
+          "frames": 153,
+          "firstFrame": 136
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 268,
+          "firstFrame": 137
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/11",
+          "code": 56,
+          "frames": 160,
+          "firstFrame": 154
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/14",
+          "code": 67,
+          "frames": 154,
+          "firstFrame": 164
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/12",
+          "code": 57,
+          "frames": 160,
+          "firstFrame": 164
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/13",
+          "code": 58,
+          "frames": 176,
+          "firstFrame": 174
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/3",
+          "code": 41,
+          "frames": 120,
+          "firstFrame": 201
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/13",
+          "code": 52,
+          "frames": 74,
+          "firstFrame": 243
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/10",
+          "code": 55,
+          "frames": 1185,
+          "firstFrame": 243
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/8",
+          "code": 53,
+          "frames": 530,
+          "firstFrame": 253
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/9",
+          "code": 54,
+          "frames": 596,
+          "firstFrame": 263
+        },
+        {
+          "source": "v011-campaign/weapons-effects-fixed-1.png",
+          "index": "weapons-effects-1/5",
+          "code": 77,
+          "frames": 1032,
+          "firstFrame": 324
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/9",
+          "code": 62,
+          "frames": 79,
+          "firstFrame": 385
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 1715,
+          "firstFrame": 465
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/12",
+          "code": 51,
+          "frames": 93,
+          "firstFrame": 653
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/2",
+          "code": 40,
+          "frames": 47,
+          "firstFrame": 1131
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/15",
+          "code": 68,
+          "frames": 224,
+          "firstFrame": 1204
+        },
+        {
+          "source": "v011-campaign/campaign-details.png",
+          "index": "campaign-details/0",
+          "code": 69,
+          "frames": 24,
+          "firstFrame": 1252
+        },
+        {
+          "source": "v011-campaign/campaign-details.png",
+          "index": "campaign-details/1",
+          "code": 70,
+          "frames": 24,
+          "firstFrame": 1260
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 1058,
+          "firstFrame": 1470
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 1190,
+          "firstFrame": 1486
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/10",
+          "code": 49,
+          "frames": 53,
+          "firstFrame": 1517
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/4",
+          "code": 34,
+          "frames": 787,
+          "firstFrame": 1580
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/8",
+          "code": 47,
+          "frames": 101,
+          "firstFrame": 2215
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/11",
+          "code": 50,
+          "frames": 108,
+          "firstFrame": 2569
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/4",
+          "code": 44,
+          "frames": 56,
+          "firstFrame": 3258
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/5",
+          "code": 45,
+          "frames": 72,
+          "firstFrame": 3274
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "frames": 4695,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 105,
+          "firstFrame": 708
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 100,
+          "firstFrame": 714
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 117,
+          "firstFrame": 718
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 123,
+          "firstFrame": 724
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/0",
+          "frames": 1338,
+          "firstFrame": 740
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/8",
+          "frames": 439,
+          "firstFrame": 1058
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/7",
+          "frames": 235,
+          "firstFrame": 1069
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/1",
+          "frames": 73,
+          "firstFrame": 1277
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/2",
+          "frames": 72,
+          "firstFrame": 1300
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/3",
+          "frames": 68,
+          "firstFrame": 1308
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/4",
+          "frames": 17,
+          "firstFrame": 1454
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 6,
+          "firstFrame": 3131
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 2,
+          "firstFrame": 3139
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 1,
+          "firstFrame": 3170
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 3,
+          "firstFrame": 3172
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 4,
+          "firstFrame": 3173
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 5,
+          "firstFrame": 3180
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 1,
+          "firstFrame": 3181
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 8,
+          "firstFrame": 3246
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 40,
+          "firstFrame": 3254
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 19,
+          "firstFrame": 3262
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 16,
+          "firstFrame": 3500
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 16,
+          "firstFrame": 3524
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 15,
+          "firstFrame": 3540
+        },
+        {
+          "source": "v011-campaign/mechanism-supplement-clean.png",
+          "index": "mechanism-supplement/0",
+          "frames": 194,
+          "firstFrame": 3595
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/4",
+          "code": 151,
+          "frames": 214,
+          "firstFrame": 836
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/5",
+          "code": 152,
+          "frames": 116,
+          "firstFrame": 856
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/0",
+          "code": 30,
+          "frames": 963,
+          "firstFrame": 864
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/0",
+          "code": 147,
+          "frames": 246,
+          "firstFrame": 869
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 942,
+          "firstFrame": 890
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 4517,
+          "firstFrame": 891
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 3693,
+          "firstFrame": 903
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 1543,
+          "firstFrame": 911
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/3",
+          "code": 150,
+          "frames": 514,
+          "firstFrame": 911
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/1",
+          "code": 157,
+          "frames": 200,
+          "firstFrame": 930
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/1",
+          "code": 148,
+          "frames": 239,
+          "firstFrame": 934
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/2",
+          "code": 149,
+          "frames": 224,
+          "firstFrame": 938
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/2",
+          "code": 158,
+          "frames": 200,
+          "firstFrame": 940
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/3",
+          "code": 159,
+          "frames": 220,
+          "firstFrame": 950
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "base-combat-0/8",
+          "code": 53,
+          "frames": 390,
+          "firstFrame": 1003
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "base-combat-0/9",
+          "code": 54,
+          "frames": 460,
+          "firstFrame": 1013
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "base-combat-0/10",
+          "code": 55,
+          "frames": 776,
+          "firstFrame": 1023
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/6",
+          "code": 153,
+          "frames": 140,
+          "firstFrame": 2314
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/7",
+          "code": 154,
+          "frames": 224,
+          "firstFrame": 2334
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/8",
+          "code": 155,
+          "frames": 224,
+          "firstFrame": 2366
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/9",
+          "code": 156,
+          "frames": 196,
+          "firstFrame": 2398
+        },
+        {
+          "source": "v011-campaign/base1-boss-0.png",
+          "index": "base1-boss-0/3",
+          "code": 96,
+          "frames": 4,
+          "firstFrame": 3303
+        },
+        {
+          "source": "v011-campaign/base1-boss-0.png",
+          "index": "base1-boss-0/0",
+          "code": 93,
+          "frames": 7,
+          "firstFrame": 3306
+        },
+        {
+          "source": "v011-campaign/base1-boss-0.png",
+          "index": "base1-boss-0/1",
+          "code": 94,
+          "frames": 4,
+          "firstFrame": 3314
+        },
+        {
+          "source": "v011-campaign/base1-boss-0.png",
+          "index": "base1-boss-0/4",
+          "code": 97,
+          "frames": 9,
+          "firstFrame": 3318
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "frames": 5489,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 559,
+          "firstFrame": 706
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 537,
+          "firstFrame": 712
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 589,
+          "firstFrame": 716
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 615,
+          "firstFrame": 722
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 136,
+          "firstFrame": 744
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 59,
+          "firstFrame": 750
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 75,
+          "firstFrame": 752
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 67,
+          "firstFrame": 760
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 70,
+          "firstFrame": 800
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 58,
+          "firstFrame": 808
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 170,
+          "firstFrame": 859
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 179,
+          "firstFrame": 862
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 60,
+          "firstFrame": 2160
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 4,
+          "frames": 285,
+          "firstFrame": 2276
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 5,
+          "frames": 296,
+          "firstFrame": 2281
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 1,
+          "firstFrame": 4490
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 8617,
+          "firstFrame": 744
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 6584,
+          "firstFrame": 760
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 2440,
+          "firstFrame": 776
+        },
+        {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "index": "waterfall-hazards-0/2",
+          "code": 74,
+          "frames": 710,
+          "firstFrame": 989
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/6",
+          "code": 59,
+          "frames": 190,
+          "firstFrame": 1016
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/1",
+          "code": 39,
+          "frames": 137,
+          "firstFrame": 1022
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 271,
+          "firstFrame": 1023
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/2",
+          "code": 40,
+          "frames": 384,
+          "firstFrame": 1029
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/7",
+          "code": 60,
+          "frames": 336,
+          "firstFrame": 1033
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/11",
+          "code": 56,
+          "frames": 197,
+          "firstFrame": 1040
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/11",
+          "code": 64,
+          "frames": 195,
+          "firstFrame": 1042
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/12",
+          "code": 57,
+          "frames": 194,
+          "firstFrame": 1050
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/0",
+          "code": 30,
+          "frames": 4476,
+          "firstFrame": 1054
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/13",
+          "code": 58,
+          "frames": 217,
+          "firstFrame": 1060
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/0",
+          "code": 67,
+          "frames": 254,
+          "firstFrame": 1200
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/1",
+          "code": 41,
+          "frames": 17,
+          "firstFrame": 1230
+        },
+        {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "index": "waterfall-hazards-0/3",
+          "code": 75,
+          "frames": 721,
+          "firstFrame": 1244
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/8",
+          "code": 61,
+          "frames": 138,
+          "firstFrame": 1309
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/10",
+          "code": 63,
+          "frames": 127,
+          "firstFrame": 1317
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/9",
+          "code": 62,
+          "frames": 75,
+          "firstFrame": 1333
+        },
+        {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "index": "waterfall-hazards-0/4",
+          "code": 76,
+          "frames": 181,
+          "firstFrame": 1386
+        },
+        {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "index": "waterfall-hazards-0/1",
+          "code": 73,
+          "frames": 736,
+          "firstFrame": 1435
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/10",
+          "code": 55,
+          "frames": 581,
+          "firstFrame": 1485
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/8",
+          "code": 53,
+          "frames": 249,
+          "firstFrame": 1495
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/9",
+          "code": 54,
+          "frames": 290,
+          "firstFrame": 1505
+        },
+        {
+          "source": "v011-campaign/weapons-effects-fixed-1.png",
+          "index": "weapons-effects-1/5",
+          "code": 77,
+          "frames": 333,
+          "firstFrame": 1529
+        },
+        {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "index": "waterfall-hazards-0/0",
+          "code": 72,
+          "frames": 908,
+          "firstFrame": 1568
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/12",
+          "code": 51,
+          "frames": 118,
+          "firstFrame": 1664
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/6",
+          "code": 123,
+          "frames": 566,
+          "firstFrame": 3496
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/5",
+          "code": 122,
+          "frames": 1972,
+          "firstFrame": 3511
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/4",
+          "code": 121,
+          "frames": 1072,
+          "firstFrame": 3596
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "frames": 6120,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 177,
+          "firstFrame": 698
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 172,
+          "firstFrame": 702
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 210,
+          "firstFrame": 708
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 223,
+          "firstFrame": 712
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/0",
+          "frames": 1701,
+          "firstFrame": 728
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/8",
+          "frames": 703,
+          "firstFrame": 911
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/7",
+          "frames": 376,
+          "firstFrame": 922
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/1",
+          "frames": 149,
+          "firstFrame": 1150
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/2",
+          "frames": 137,
+          "firstFrame": 1158
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/3",
+          "frames": 124,
+          "firstFrame": 1166
+        },
+        {
+          "source": "v018-worlds/base-player.png",
+          "index": "base-player/4",
+          "frames": 78,
+          "firstFrame": 1168
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 26,
+          "firstFrame": 2533
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 12,
+          "firstFrame": 4504
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 1,
+          "firstFrame": 4509
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 6,
+          "firstFrame": 4513
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 9,
+          "firstFrame": 4515
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 11,
+          "firstFrame": 4521
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 11,
+          "firstFrame": 4531
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 2,
+          "firstFrame": 4542
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 4,
+          "firstFrame": 4547
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 38,
+          "firstFrame": 4878
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 16,
+          "firstFrame": 4886
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 16,
+          "firstFrame": 4894
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 16,
+          "firstFrame": 4910
+        },
+        {
+          "source": "v011-campaign/mechanism-supplement-clean.png",
+          "index": "mechanism-supplement/0",
+          "frames": 194,
+          "firstFrame": 4980
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 1150,
+          "firstFrame": 721
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 8075,
+          "firstFrame": 722
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 6054,
+          "firstFrame": 734
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 2418,
+          "firstFrame": 743
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/1",
+          "code": 148,
+          "frames": 187,
+          "firstFrame": 826
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/2",
+          "code": 149,
+          "frames": 166,
+          "firstFrame": 830
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/0",
+          "code": 147,
+          "frames": 174,
+          "firstFrame": 834
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/6",
+          "code": 153,
+          "frames": 260,
+          "firstFrame": 850
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "base-combat-0/8",
+          "code": 53,
+          "frames": 610,
+          "firstFrame": 856
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "base-combat-0/9",
+          "code": 54,
+          "frames": 711,
+          "firstFrame": 866
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/3",
+          "code": 150,
+          "frames": 366,
+          "firstFrame": 867
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/7",
+          "code": 154,
+          "frames": 350,
+          "firstFrame": 870
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "base-combat-0/10",
+          "code": 55,
+          "frames": 1161,
+          "firstFrame": 876
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/1",
+          "code": 157,
+          "frames": 170,
+          "firstFrame": 885
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/2",
+          "code": 158,
+          "frames": 170,
+          "firstFrame": 895
+        },
+        {
+          "source": "v033-campaign/combat-1.png",
+          "index": "combat-1/3",
+          "code": 159,
+          "frames": 187,
+          "firstFrame": 905
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/4",
+          "code": 151,
+          "frames": 200,
+          "firstFrame": 1174
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/5",
+          "code": 152,
+          "frames": 82,
+          "firstFrame": 1194
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/0",
+          "code": 30,
+          "frames": 444,
+          "firstFrame": 1202
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/8",
+          "code": 155,
+          "frames": 288,
+          "firstFrame": 2674
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/9",
+          "code": 156,
+          "frames": 415,
+          "firstFrame": 2706
+        },
+        {
+          "source": "v011-campaign/base-hall-1.png",
+          "index": "base-hall-1/6",
+          "code": 169,
+          "frames": 44,
+          "firstFrame": 3714
+        },
+        {
+          "source": "v011-campaign/base-hall-1.png",
+          "index": "base-hall-1/3",
+          "code": 166,
+          "frames": 32,
+          "firstFrame": 3722
+        },
+        {
+          "source": "v011-campaign/base-hall-1.png",
+          "index": "base-hall-1/5",
+          "code": 168,
+          "frames": 16,
+          "firstFrame": 3738
+        },
+        {
+          "source": "v011-campaign/base-hall-1.png",
+          "index": "base-hall-1/2",
+          "code": 165,
+          "frames": 20,
+          "firstFrame": 3752
+        },
+        {
+          "source": "v011-campaign/base-hall-1.png",
+          "index": "base-hall-1/1",
+          "code": 164,
+          "frames": 16,
+          "firstFrame": 3770
+        },
+        {
+          "source": "v011-campaign/base-hall-1.png",
+          "index": "base-hall-1/4",
+          "code": 167,
+          "frames": 12,
+          "firstFrame": 3778
+        },
+        {
+          "source": "v011-campaign/base-hall-1.png",
+          "index": "base-hall-1/0",
+          "code": 163,
+          "frames": 20,
+          "firstFrame": 3784
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/15",
+          "code": 162,
+          "frames": 24,
+          "firstFrame": 3786
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/13",
+          "code": 160,
+          "frames": 16,
+          "firstFrame": 3802
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/11",
+          "code": 56,
+          "frames": 20,
+          "firstFrame": 3804
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/12",
+          "code": 57,
+          "frames": 20,
+          "firstFrame": 3814
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/13",
+          "code": 58,
+          "frames": 22,
+          "firstFrame": 3824
+        },
+        {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "index": "base-hall-0/14",
+          "code": 161,
+          "frames": 16,
+          "firstFrame": 4210
+        },
+        {
+          "source": "v011-campaign/base2-boss-0.png",
+          "index": "base2-boss-0/1",
+          "code": 105,
+          "frames": 23,
+          "firstFrame": 4658
+        },
+        {
+          "source": "v011-campaign/base2-boss-0.png",
+          "index": "base2-boss-0/0",
+          "code": 104,
+          "frames": 13,
+          "firstFrame": 4665
+        },
+        {
+          "source": "v011-campaign/base2-boss-0.png",
+          "index": "base2-boss-0/2",
+          "code": 106,
+          "frames": 8,
+          "firstFrame": 4666
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 500,
+          "firstFrame": 725
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 478,
+          "firstFrame": 729
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 501,
+          "firstFrame": 735
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 534,
+          "firstFrame": 739
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 317,
+          "firstFrame": 761
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 379,
+          "firstFrame": 763
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 608,
+          "firstFrame": 771
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 347,
+          "firstFrame": 779
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 342,
+          "firstFrame": 787
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 261,
+          "firstFrame": 803
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 45,
+          "firstFrame": 835
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 14,
+          "frames": 107,
+          "firstFrame": 839
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 87,
+          "firstFrame": 841
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 60,
+          "firstFrame": 843
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 102,
+          "firstFrame": 845
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 141,
+          "firstFrame": 874
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 98,
+          "firstFrame": 884
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 15,
+          "frames": 87,
+          "firstFrame": 1278
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 2,
+          "frames": 90,
+          "firstFrame": 1286
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 204,
+          "firstFrame": 1300
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 191,
+          "firstFrame": 1302
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 185,
+          "firstFrame": 1310
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 123,
+          "firstFrame": 1491
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 77,
+          "firstFrame": 1678
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 3,
+          "frames": 35,
+          "firstFrame": 1683
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 63,
+          "firstFrame": 2855
+        },
+        {
+          "source": "v010-complete/player-special-fixed-0.png",
+          "index": 10,
+          "frames": 8,
+          "firstFrame": 2973
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 49,
+          "firstFrame": 3045
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 42,
+          "firstFrame": 3419
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 4,
+          "frames": 27,
+          "firstFrame": 6147
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 5,
+          "frames": 112,
+          "firstFrame": 6149
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 5472,
+          "firstFrame": 835
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 4339,
+          "firstFrame": 851
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 2066,
+          "firstFrame": 867
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/0",
+          "code": 116,
+          "frames": 951,
+          "firstFrame": 878
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/1",
+          "code": 117,
+          "frames": 904,
+          "firstFrame": 885
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/2",
+          "code": 118,
+          "frames": 748,
+          "firstFrame": 893
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/8",
+          "code": 189,
+          "frames": 412,
+          "firstFrame": 900
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/3",
+          "code": 119,
+          "frames": 764,
+          "firstFrame": 901
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 767,
+          "firstFrame": 902
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/10",
+          "code": 55,
+          "frames": 989,
+          "firstFrame": 920
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/8",
+          "code": 53,
+          "frames": 471,
+          "firstFrame": 930
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/9",
+          "code": 54,
+          "frames": 473,
+          "firstFrame": 940
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/11",
+          "code": 56,
+          "frames": 337,
+          "firstFrame": 1001
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/12",
+          "code": 57,
+          "frames": 279,
+          "firstFrame": 1011
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/13",
+          "code": 58,
+          "frames": 289,
+          "firstFrame": 1021
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/6",
+          "code": 59,
+          "frames": 143,
+          "firstFrame": 1131
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/7",
+          "code": 60,
+          "frames": 235,
+          "firstFrame": 1138
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/11",
+          "code": 64,
+          "frames": 6,
+          "firstFrame": 1147
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/9",
+          "code": 190,
+          "frames": 37,
+          "firstFrame": 1450
+        },
+        {
+          "source": "v011-campaign/weapons-effects-fixed-1.png",
+          "index": "weapons-effects-1/5",
+          "code": 77,
+          "frames": 1183,
+          "firstFrame": 1678
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/12",
+          "code": 51,
+          "frames": 237,
+          "firstFrame": 1954
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/8",
+          "code": 61,
+          "frames": 123,
+          "firstFrame": 2127
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/10",
+          "code": 63,
+          "frames": 109,
+          "firstFrame": 2135
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/9",
+          "code": 62,
+          "frames": 81,
+          "firstFrame": 2151
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/10",
+          "code": 49,
+          "frames": 205,
+          "firstFrame": 2269
+        },
+        {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "index": "waterfall-hazards-0/3",
+          "code": 75,
+          "frames": 374,
+          "firstFrame": 2422
+        },
+        {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "index": "waterfall-hazards-0/4",
+          "code": 76,
+          "frames": 96,
+          "firstFrame": 2550
+        },
+        {
+          "source": "v011-campaign/weapons-effects-fixed-1.png",
+          "index": "weapons-effects-1/6",
+          "code": 78,
+          "frames": 180,
+          "firstFrame": 2655
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/8",
+          "code": 47,
+          "frames": 81,
+          "firstFrame": 2733
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/0",
+          "code": 67,
+          "frames": 47,
+          "firstFrame": 2780
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/1",
+          "code": 41,
+          "frames": 17,
+          "firstFrame": 2827
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/2",
+          "code": 7,
+          "frames": 144,
+          "firstFrame": 3299
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/1",
+          "code": 39,
+          "frames": 68,
+          "firstFrame": 4926
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/2",
+          "code": 40,
+          "frames": 18,
+          "firstFrame": 5020
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/11",
+          "code": 50,
+          "frames": 189,
+          "firstFrame": 5220
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/4",
+          "code": 34,
+          "frames": 323,
+          "firstFrame": 6204
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/4",
+          "code": 124,
+          "frames": 429,
+          "firstFrame": 6220
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/5",
+          "code": 125,
+          "frames": 406,
+          "firstFrame": 6255
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/6",
+          "code": 126,
+          "frames": 384,
+          "firstFrame": 6259
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 210,
+          "firstFrame": 548
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 217,
+          "firstFrame": 552
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 221,
+          "firstFrame": 558
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 238,
+          "firstFrame": 562
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 342,
+          "firstFrame": 596
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 596,
+          "firstFrame": 604
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 313,
+          "firstFrame": 612
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 486,
+          "firstFrame": 620
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 264,
+          "firstFrame": 636
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 386,
+          "firstFrame": 772
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 91,
+          "firstFrame": 878
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 95,
+          "firstFrame": 880
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 85,
+          "firstFrame": 882
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 238,
+          "firstFrame": 1072
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 89,
+          "firstFrame": 1076
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 10,
+          "firstFrame": 1082
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 3,
+          "frames": 6,
+          "firstFrame": 1090
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 4,
+          "firstFrame": 1097
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 13,
+          "firstFrame": 1221
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 9,
+          "firstFrame": 1230
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 8,
+          "firstFrame": 1353
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 140,
+          "firstFrame": 1826
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 15,
+          "frames": 2,
+          "firstFrame": 4192
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 1,
+          "firstFrame": 4229
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 4,
+          "firstFrame": 4436
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 8,
+          "firstFrame": 4440
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/6",
+          "code": 59,
+          "frames": 162,
+          "firstFrame": 693
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/2",
+          "code": 40,
+          "frames": 132,
+          "firstFrame": 696
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 3647,
+          "firstFrame": 733
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/1",
+          "code": 39,
+          "frames": 51,
+          "firstFrame": 743
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 903,
+          "firstFrame": 744
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 1763,
+          "firstFrame": 749
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/11",
+          "code": 56,
+          "frames": 60,
+          "firstFrame": 761
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 571,
+          "firstFrame": 766
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/12",
+          "code": 57,
+          "frames": 60,
+          "firstFrame": 771
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/13",
+          "code": 58,
+          "frames": 66,
+          "firstFrame": 781
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/0",
+          "code": 67,
+          "frames": 147,
+          "firstFrame": 860
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/1",
+          "code": 41,
+          "frames": 51,
+          "firstFrame": 898
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/8",
+          "code": 189,
+          "frames": 1267,
+          "firstFrame": 1019
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/9",
+          "code": 190,
+          "frames": 116,
+          "firstFrame": 1036
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/7",
+          "code": 60,
+          "frames": 320,
+          "firstFrame": 1118
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/8",
+          "code": 61,
+          "frames": 160,
+          "firstFrame": 1126
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/10",
+          "code": 63,
+          "frames": 153,
+          "firstFrame": 1134
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/10",
+          "code": 55,
+          "frames": 231,
+          "firstFrame": 1149
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/8",
+          "code": 53,
+          "frames": 110,
+          "firstFrame": 1159
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/9",
+          "code": 54,
+          "frames": 110,
+          "firstFrame": 1169
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/9",
+          "code": 62,
+          "frames": 120,
+          "firstFrame": 1240
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/12",
+          "code": 193,
+          "frames": 646,
+          "firstFrame": 1484
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/13",
+          "code": 194,
+          "frames": 300,
+          "firstFrame": 1492
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/10",
+          "code": 191,
+          "frames": 1630,
+          "firstFrame": 1856
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/11",
+          "code": 192,
+          "frames": 818,
+          "firstFrame": 1864
+        },
+        {
+          "source": "v020-audit/falling-enemy.png",
+          "index": "v020/falling-enemy",
+          "code": 38,
+          "frames": 65,
+          "firstFrame": 2982
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/0",
+          "code": 30,
+          "frames": 167,
+          "firstFrame": 2991
+        },
+        {
+          "source": "v011-campaign/energy-boss-0.png",
+          "index": "energy-boss-0/0",
+          "code": 183,
+          "frames": 75,
+          "firstFrame": 4244
+        },
+        {
+          "source": "v011-campaign/energy-boss-0.png",
+          "index": "energy-boss-0/2",
+          "code": 186,
+          "frames": 177,
+          "firstFrame": 4294
+        },
+        {
+          "source": "v011-campaign/energy-boss-0.png",
+          "index": "energy-boss-0/1",
+          "code": 185,
+          "frames": 12,
+          "firstFrame": 4486
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 523,
+          "firstFrame": 572
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 495,
+          "firstFrame": 576
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 533,
+          "firstFrame": 582
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 577,
+          "firstFrame": 586
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 603,
+          "firstFrame": 608
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 82,
+          "firstFrame": 610
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 194,
+          "firstFrame": 618
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 112,
+          "firstFrame": 626
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 141,
+          "firstFrame": 634
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 56,
+          "firstFrame": 650
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 346,
+          "firstFrame": 922
+        },
+        {
+          "source": "v010-complete/player-special-fixed-0.png",
+          "index": 10,
+          "frames": 33,
+          "firstFrame": 1196
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 205,
+          "firstFrame": 1209
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 21,
+          "firstFrame": 1238
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 263,
+          "firstFrame": 1239
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 282,
+          "firstFrame": 1241
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 111,
+          "firstFrame": 1242
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 15,
+          "firstFrame": 1244
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 19,
+          "firstFrame": 1249
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 33,
+          "firstFrame": 1353
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 50,
+          "firstFrame": 1354
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 2,
+          "firstFrame": 1381
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 7,
+          "frames": 1,
+          "firstFrame": 1388
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 24,
+          "firstFrame": 3703
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 3,
+          "frames": 10,
+          "firstFrame": 3795
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 2,
+          "frames": 6,
+          "firstFrame": 3797
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 14,
+          "frames": 4,
+          "firstFrame": 3803
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 15,
+          "frames": 2,
+          "firstFrame": 3817
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 5,
+          "frames": 2,
+          "firstFrame": 5133
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 8717,
+          "firstFrame": 778
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 6024,
+          "firstFrame": 794
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 2606,
+          "firstFrame": 810
+        },
+        {
+          "source": "v011-campaign/weapons-effects-fixed-1.png",
+          "index": "weapons-effects-1/5",
+          "code": 77,
+          "frames": 1394,
+          "firstFrame": 910
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 2112,
+          "firstFrame": 1023
+        },
+        {
+          "source": "v011-campaign/campaign-details.png",
+          "index": "campaign-details/6",
+          "code": 42,
+          "frames": 444,
+          "firstFrame": 1062
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/6",
+          "code": 59,
+          "frames": 351,
+          "firstFrame": 1070
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/7",
+          "code": 60,
+          "frames": 554,
+          "firstFrame": 1077
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/8",
+          "code": 61,
+          "frames": 280,
+          "firstFrame": 1085
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/10",
+          "code": 63,
+          "frames": 241,
+          "firstFrame": 1093
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/9",
+          "code": 62,
+          "frames": 195,
+          "firstFrame": 1109
+        },
+        {
+          "source": "v011-campaign/campaign-details.png",
+          "index": "campaign-details/7",
+          "code": 43,
+          "frames": 104,
+          "firstFrame": 1170
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/8",
+          "code": 189,
+          "frames": 542,
+          "firstFrame": 1197
+        },
+        {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "index": "cold-heat-hazards/9",
+          "code": 190,
+          "frames": 70,
+          "firstFrame": 1198
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/10",
+          "code": 55,
+          "frames": 956,
+          "firstFrame": 1204
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/8",
+          "code": 53,
+          "frames": 476,
+          "firstFrame": 1214
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/9",
+          "code": 54,
+          "frames": 456,
+          "firstFrame": 1224
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/1",
+          "code": 39,
+          "frames": 260,
+          "firstFrame": 1361
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/11",
+          "code": 56,
+          "frames": 202,
+          "firstFrame": 1379
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/12",
+          "code": 57,
+          "frames": 201,
+          "firstFrame": 1389
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/13",
+          "code": 58,
+          "frames": 221,
+          "firstFrame": 1399
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/12",
+          "code": 51,
+          "frames": 95,
+          "firstFrame": 1762
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/11",
+          "code": 64,
+          "frames": 14,
+          "firstFrame": 2976
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/0",
+          "code": 30,
+          "frames": 861,
+          "firstFrame": 2985
+        },
+        {
+          "source": "v020-audit/missing-actors.png",
+          "index": "v020/0",
+          "code": 67,
+          "frames": 68,
+          "firstFrame": 3021
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "v035/hangar-rifle-down",
+          "code": 65,
+          "frames": 250,
+          "firstFrame": 3089
+        },
+        {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "index": "soldiers-0/2",
+          "code": 40,
+          "frames": 150,
+          "firstFrame": 3120
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/8",
+          "code": 47,
+          "frames": 121,
+          "firstFrame": 3434
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "completed": true,
+      "poses": [
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 8,
+          "frames": 307,
+          "firstFrame": 596
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 9,
+          "frames": 300,
+          "firstFrame": 600
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 10,
+          "frames": 319,
+          "firstFrame": 606
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 7,
+          "frames": 319,
+          "firstFrame": 610
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 1,
+          "frames": 866,
+          "firstFrame": 684
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 0,
+          "frames": 270,
+          "firstFrame": 686
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 2,
+          "frames": 446,
+          "firstFrame": 694
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 3,
+          "frames": 222,
+          "firstFrame": 702
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 4,
+          "frames": 261,
+          "firstFrame": 710
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 5,
+          "frames": 185,
+          "firstFrame": 725
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 0,
+          "frames": 64,
+          "firstFrame": 837
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 1,
+          "frames": 71,
+          "firstFrame": 838
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 2,
+          "frames": 33,
+          "firstFrame": 842
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 8,
+          "frames": 41,
+          "firstFrame": 846
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 3,
+          "frames": 46,
+          "firstFrame": 850
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 1,
+          "frames": 2,
+          "firstFrame": 931
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 7,
+          "frames": 9,
+          "firstFrame": 1004
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 9,
+          "frames": 4,
+          "firstFrame": 1009
+        },
+        {
+          "source": "v010-complete/player-final-0.png",
+          "index": 0,
+          "frames": 1,
+          "firstFrame": 1036
+        },
+        {
+          "source": "v010-complete/player-water-0.png",
+          "index": 6,
+          "frames": 10,
+          "firstFrame": 1119
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 8,
+          "frames": 4,
+          "firstFrame": 1129
+        },
+        {
+          "source": "v010-complete/player-ground-0.png",
+          "index": 6,
+          "frames": 9,
+          "firstFrame": 1132
+        },
+        {
+          "source": "v009-faithful/player-source-poses-v009.png",
+          "index": 12,
+          "frames": 64,
+          "firstFrame": 2338
+        }
+      ],
+      "enemies": [
+        {
+          "source": "v011-campaign/weapons-effects-fixed-1.png",
+          "index": "weapons-effects-1/5",
+          "code": 77,
+          "frames": 816,
+          "firstFrame": 741
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/1",
+          "code": 31,
+          "frames": 2263,
+          "firstFrame": 771
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/2",
+          "code": 32,
+          "frames": 1397,
+          "firstFrame": 787
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/14",
+          "code": 71,
+          "frames": 659,
+          "firstFrame": 797
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/10",
+          "code": 55,
+          "frames": 717,
+          "firstFrame": 797
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/13",
+          "code": 52,
+          "frames": 19,
+          "firstFrame": 798
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/3",
+          "code": 33,
+          "frames": 622,
+          "firstFrame": 803
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/8",
+          "code": 53,
+          "frames": 357,
+          "firstFrame": 807
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/9",
+          "code": 54,
+          "frames": 348,
+          "firstFrame": 817
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/0",
+          "code": 172,
+          "frames": 76,
+          "firstFrame": 918
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/1",
+          "code": 173,
+          "frames": 66,
+          "firstFrame": 924
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/11",
+          "code": 56,
+          "frames": 202,
+          "firstFrame": 937
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/12",
+          "code": 57,
+          "frames": 197,
+          "firstFrame": 947
+        },
+        {
+          "source": "v032-combat/combat-0.png",
+          "index": "combat-0/13",
+          "code": 58,
+          "frames": 221,
+          "firstFrame": 957
+        },
+        {
+          "source": "v011-campaign/weapons-effects-0.png",
+          "index": "weapons-effects-0/9",
+          "code": 48,
+          "frames": 56,
+          "firstFrame": 1039
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/2",
+          "code": 174,
+          "frames": 3,
+          "firstFrame": 1151
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/4",
+          "code": 176,
+          "frames": 1763,
+          "firstFrame": 1593
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/5",
+          "code": 177,
+          "frames": 2499,
+          "firstFrame": 1613
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/6",
+          "code": 178,
+          "frames": 1238,
+          "firstFrame": 1621
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/7",
+          "code": 179,
+          "frames": 158,
+          "firstFrame": 3191
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/8",
+          "code": 180,
+          "frames": 150,
+          "firstFrame": 3205
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/9",
+          "code": 181,
+          "frames": 88,
+          "firstFrame": 3213
+        },
+        {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "index": "alien-creatures-0/10",
+          "code": 182,
+          "frames": 130,
+          "firstFrame": 3677
+        }
+      ]
+    }
+  ],
+  "passed": true
+}
