@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four faithful high-definition refinements of the attached REAR VIEW running animation frame, equal2x2 grid on genuine transparent alpha. Same exact frame in all candidates: muscular shirtless male from behind, red headband, black diagonal rifle strap, blue combat pants, black boots, rifle held upright at right shoulder aimed into depth. Reference-specific narrow stride: knees and shins close together, right leg forward, other boot behind and lower, torso rotated slightly as shown but face never visible. Preserve silhouette, leg overlap, shoulder/elbow positions, gun tip, boot anchors and proportion. Do NOT spread legs or substitute an alternate running frame. Entire weapon and boots visible with broad empty transparent margins in each quadrant. Realistic polished2.5D style matching character identity/colors. Neutral light, crisp alpha edges without halo, glow, smoke or gray fringe. No ground, shadow plane, labels, borders or extra objects. Four subtle shading/material candidates, new native detail, target2048square maximum native resolution.",
+  "reference": "base-3-reference.png",
+  "source": "v018-worlds/base-player.png",
+  "index": "base-player/3",
+  "method": "Native16x43 target and exact CHR/OAM key unchanged, crop/pad without scaling, default off."
+}

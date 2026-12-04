@@ -76,3 +76,5 @@
 基地base-player/1：四候选 ../verification-current/base-density/base-1/art-gate/comparison.png；密度15.1，真实第2/4关73/149帧，默认关闭。逐关报告base-1/stage-2/report.json与stage-4/report.json。
 
 基地base-player/2：四候选 ../verification-current/base-density/base-2/art-gate/comparison.png；新增姿态实机base-2/stage-2/review.jpg与stage-4/review.jpg。密度14.439，真实72/137帧，默认关闭。
+
+基地base-player/3：四候选 ../verification-current/base-density/base-3/art-gate/comparison.png；新增姿态实机base-3/stage-2/review.jpg及stage-4/review.jpg；密度13.75、真实68/124帧，默认关闭。

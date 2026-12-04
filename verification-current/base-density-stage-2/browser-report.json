@@ -3,34 +3,35 @@
   "requiredPool": "base-player",
   "sources": {
     "pc-app/actor-density.js": "40f3cd0da8844dec6f122864ba46e3bd462a2b69fe780f054c050a8395397cdd",
-    "art/actor-density-candidate/player-manifest.json": "794212a5e12119da29fffd3d637f3db95edb5a4cea7a036ff5e728bb0bff3a0d"
+    "art/actor-density-candidate/player-manifest.json": "a6d5a45ed0ed827a4d1d8d82569a34cb856a15e330ac283a06b21f3aafcf7be6"
   },
   "scope": "Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.",
   "defaultOff": true,
   "route": {
     "pose": {
-      "key": "[1,4013304312,[{\"tile\":56,\"attr\":64,\"x\":12,\"y\":21},{\"tile\":58,\"attr\":64,\"x\":4,\"y\":21},{\"tile\":66,\"attr\":64,\"x\":0,\"y\":37},{\"tile\":124,\"attr\":64,\"x\":9,\"y\":-8},{\"tile\":140,\"attr\":64,\"x\":10,\"y\":8},{\"tile\":142,\"attr\":64,\"x\":2,\"y\":8}]]",
-      "index": "base-player/2",
+      "key": "[1,580588907,[{\"tile\":60,\"attr\":64,\"x\":11,\"y\":24},{\"tile\":62,\"attr\":64,\"x\":3,\"y\":24},{\"tile\":66,\"attr\":64,\"x\":4,\"y\":40},{\"tile\":124,\"attr\":64,\"x\":7,\"y\":-8},{\"tile\":140,\"attr\":64,\"x\":8,\"y\":8},{\"tile\":142,\"attr\":64,\"x\":0,\"y\":8}]]",
+      "index": "base-player/3",
       "native": {
-        "x": 162,
-        "y": 145,
-        "w": 20,
-        "h": 40
+        "x": 156,
+        "y": 143,
+        "w": 16,
+        "h": 43
       }
     },
     "byIndex": {
       "9": 2,
       "base-player/0": 1338,
       "base-player/1": 73,
-      "base-player/2": 72
+      "base-player/2": 72,
+      "base-player/3": 68
     },
     "frames": 4695,
-    "seen": 1485,
+    "seen": 1553,
     "readOnly": true,
     "completed": true,
     "audit": {
       "enabled": true,
-      "poses": 8,
+      "poses": 9,
       "items": [
         {
           "pool": "main-player",
@@ -71,6 +72,11 @@
           "pool": "base-player",
           "index": "base-player/2",
           "density": 14.439024390243903
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/3",
+          "density": 13.75
         }
       ]
     },
