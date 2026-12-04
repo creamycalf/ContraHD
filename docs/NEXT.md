@@ -10,11 +10,12 @@
 第1关优先池23/17同姿态复用通过，实际路线19帧/普通输入159帧，默认关闭。
 敌人soldiers-0/8已接候选，密度15.625，第1/5关真实112/123帧次并过关。
 基地胶囊base-hall-0/9已接，密度17.55、真实196/415帧次，RAM摘要原生一致。
-当前下一项：base-hall-0/2（enemy-2-reference.png），第2/4关真实224/166帧次。
+基地绿兵base-hall-0/2已接，密度19.8/真实224/166帧次，RAM摘要原生一致。
+当前下一项：soldiers-0/15（enemy-3-reference.png），第1关224帧次，仅头盔脸部片段。
 敌人使用审计已过八关原比例路线，计划enemy-plan.json；加载未使用不当实际显示。
 base8已接，真实439/703帧；base7真实235/376帧，均过关。
 base5/6八关路线未采到保留待测；index31两轮用完未采到，已移出运行清单并记BLOCKERS。
-312加载裁片中58不足，16个已有候选；完整清单art/actor-density-candidate/all-plan.json。
+312加载裁片中58不足，17个已有候选；完整清单art/actor-density-candidate/all-plan.json。
 运行清单art/actor-density-candidate/player-manifest.json；plan/reference是旧稿计划，不是已安装。
 实际使用审计verification-current/pose-usage/report.json；逐项证据player-density、base-density。
 11主场景变体仍尺寸不足，基地/背景/剩余角色继续替换；远景最弱方向和设备硬件待审。

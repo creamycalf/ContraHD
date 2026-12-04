@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four faithful high-definition sprite refinements of the attached exact green-uniform soldier animation frame,2x2 equal grid, genuine transparent alpha. Same pose in each: muscular male soldier in short-sleeve olive green uniform, red beret/headband with small red cloth tail, white/light-gray combat boots, side profile facing RIGHT in running stride. RIGHT/front knee raised, rear leg bent with boot behind, torso forward. Forearms bent in front holding the same small red grenade-like object at waist/chest height; preserve reference object, hands, uniform seams, silhouette, head profile, leg/boot anchors and proportions exactly. No rifle or added equipment. Entire character and boots visible with generous alpha margins inside each cell. Realistic polished2.5D game style consistent with reference colors, native fine detail, four subtle finish variants. Neutral light and crisp alpha edges, no glow, colored rim, gray haze, background, ground, shadow plane, text or borders. Target2048square maximum native resolution.",
+  "reference": "enemy-2-reference.png",
+  "source": "v011-campaign/base-hall-clean-0.png",
+  "index": "base-hall-0/2",
+  "method": "Exact green-uniform running frame reference. Native15x24 target/part hashes/palette/clock preserved. Crop/pad without scaling, default off."
+}

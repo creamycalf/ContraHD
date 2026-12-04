@@ -95,3 +95,5 @@
 密度15.625，原16×32/原生部件/调色板/时钟保持；两关真实112/123敌人帧次并过关。图像外观与锚点视觉认可未开始。
 
 基地胶囊base-hall-0/9：四候选 ../verification-current/enemy-density/enemy-1/art-gate/comparison.png；实机enemy-1/stage-2/review.jpg与stage-4/review.jpg。密度17.545、真实196/415帧次，两关逐帧2KB RAM摘要与原生一致；默认关闭。
+
+基地绿兵base-hall-0/2：四候选 ../verification-current/enemy-density/enemy-2/art-gate/comparison.png；实机enemy-2/stage-2/review.jpg与stage-4/review.jpg。密度19.8、真实224/166帧次，两关RAM摘要原生一致，默认关闭。
