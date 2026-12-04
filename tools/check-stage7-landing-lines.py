@@ -8,7 +8,7 @@ import json,argparse
 import numpy as np
 from PIL import Image,ImageFilter,ImageDraw
 R=Path(__file__).resolve().parents[1];A=R/'art/structure-redraw/stage-7';Q=R/'verification-current/structure-redraw/stage-7/platform-round1'
-parser=argparse.ArgumentParser();parser.add_argument('--tile',default='platform');parser.add_argument('--output');args=parser.parse_args();tile=args.tile
+parser=argparse.ArgumentParser();parser.add_argument('--tile',default='platform');parser.add_argument('--output');parser.add_argument('--variant',default='aligned');args=parser.parse_args();tile=args.tile
 if args.output:Q=R/args.output
 Q.mkdir(parents=True,exist_ok=True)
 plan=json.loads((A/f'{tile}-plan.json').read_text());rom=json.loads((A/'rom-landing-lines.json').read_text());sx=1335/1088;density=1178/960;box=plan['box'];guides=[]
@@ -28,7 +28,7 @@ def measure(im):
  return rows
 base=measure(Image.open(A/f'{tile}-source.png'));reports=[];sheet=Image.new('RGB',(256*5,284),'#101821');d=ImageDraw.Draw(sheet)
 for i in range(-1,4):
- im=Image.open(A/(f'{tile}-source.png' if i<0 else f'{tile}-round1-{i}-aligned.png')).convert('RGB').resize((256,256),Image.Resampling.LANCZOS);rows=base if i<0 else measure(im);visual=im.copy();draw=ImageDraw.Draw(visual)
+ im=Image.open(A/(f'{tile}-source.png' if i<0 else f'{tile}-round1-{i}-{args.variant}.png')).convert('RGB').resize((256,256),Image.Resampling.LANCZOS);rows=base if i<0 else measure(im);visual=im.copy();draw=ImageDraw.Draw(visual)
  for line in rows:
   draw.line((line['x0'],line['y'],line['x1'],line['y']),fill=(40,255,120),width=1)
   if line['fit']:draw.line((line['x0'],line['fit']['y'],line['x1'],line['fit']['y']),fill=(255,70,210),width=1)

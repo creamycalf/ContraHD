@@ -1,0 +1,46 @@
+{
+  "status": "候选",
+  "method": "B",
+  "sourceSHA256": "acd43b70cf1a0abd9d4284d07478eebdc2d350da17f6d32e7fb39d25d7111a3b",
+  "atlas": "art/structure-redraw/stage-7/stage-7-structural-test.webp",
+  "atlasSHA256": "976185405bdab967357e3f95282e7336842d59cbeb9c48e5f11fcdb69b442b78",
+  "dimensions": [
+    6539,
+    5770
+  ],
+  "blocks": [
+    {
+      "tile": "platform",
+      "box": [
+        320,
+        24,
+        576,
+        280
+      ],
+      "densityNewDetailCore": 6.010490866268382,
+      "majorRecall": 0.9053244451944984,
+      "majorPrecision": 0.9248660030627871,
+      "maximumFittedLandingDeviation": 0.624787775891352,
+      "samePlatformInventory": true
+    },
+    {
+      "tile": "platform-right",
+      "box": [
+        512,
+        24,
+        768,
+        280
+      ],
+      "densityNewDetailCore": 6.010490866268382,
+      "majorRecall": 0.9068939201221063,
+      "majorPrecision": 0.9020527340293754,
+      "maximumFittedLandingDeviation": 0.624787775891352,
+      "samePlatformInventory": true
+    }
+  ],
+  "featherSourcePixels": 32,
+  "wholeStageComplete": false,
+  "wholeStageGrading": "未开始",
+  "defaultOff": true,
+  "unchangedRegions": "Source resampled for common atlas coordinates only; no added-detail claim"
+}

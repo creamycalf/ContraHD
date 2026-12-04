@@ -117,3 +117,5 @@ B：第2/4关基地、第3关瀑布、第5关雪原、第6关能源、第7关机
 - 原稿与完整提示词：art/structure-redraw/stage-7/provenance.json；内置image_gen编辑生成。
 选择B0：结构线双向重合0.905/0.925，ROM拟合落脚最大偏差0.625原生像素，局部两平台+底部地面保持。原始纹理峰诊断不作落脚验收。仅首块内部密度6.01；整关重绘、整关调色和真机审看未完成。
 固定入口原比例6611帧过关、逐帧RAM摘要原生一致；开关恢复/只读/暂停/GPU通过。手机图是844×475保原比例截图，未宣称宽屏通过。不等审看，继续第7关相邻块。
+
+第7关B两块羽化候选：[手机同帧940对比](../verification-current/structure-redraw/stage-7/platform-pair/mobile-comparison.jpg)。第二块B1经过≤1源像素自动带校正；实际拼接WebP双向结构均≥0.918、ROM拟合最大0.353。仍默认关闭，整关未完成。四候选/带校正见platform-right-round1，完整提示词art/structure-redraw/stage-7/platform-right-provenance.json。

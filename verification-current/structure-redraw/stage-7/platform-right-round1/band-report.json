@@ -1,0 +1,38 @@
+{
+  "status": "\u5019\u9009",
+  "method": "Smooth separable source-coordinate bands, displacement <=2 source pixels; independent ROM landing recheck required",
+  "candidates": [
+    {
+      "candidate": 0,
+      "radiusSourcePixels": 2,
+      "maximumSourceDisplacement": 2.0000000000000004,
+      "sourceRecall": 0.9256338505893327,
+      "candidatePrecision": 0.8592690590375393,
+      "majorPassed": false
+    },
+    {
+      "candidate": 1,
+      "radiusSourcePixels": 1,
+      "maximumSourceDisplacement": 1.0000000000000002,
+      "sourceRecall": 0.9068939201221063,
+      "candidatePrecision": 0.9020527340293754,
+      "majorPassed": true
+    },
+    {
+      "candidate": 2,
+      "radiusSourcePixels": 2,
+      "maximumSourceDisplacement": 2.0000000000000004,
+      "sourceRecall": 0.901127787670652,
+      "candidatePrecision": 0.8867727628489434,
+      "majorPassed": false
+    },
+    {
+      "candidate": 3,
+      "radiusSourcePixels": 2,
+      "maximumSourceDisplacement": 2.0000000000000004,
+      "sourceRecall": 0.876706520817434,
+      "candidatePrecision": 0.8334555528395665,
+      "majorPassed": false
+    }
+  ]
+}

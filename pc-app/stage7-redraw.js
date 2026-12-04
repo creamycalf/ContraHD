@@ -3,7 +3,7 @@
  const proto=SceneRenderer086.prototype,draw=proto.draw;
  proto.loadStage7Redraw=async function(){
   if(this.stage7Redraw?.image)return this.stage7Redraw;
-  const image=await this.load('../art/structure-redraw/stage-7/stage-7-platform-test.webp');
+  const image=await this.load('../art/structure-redraw/stage-7/stage-7-structural-test.webp');
   if(Math.max(image.width,image.height)>this.gl.getParameter(this.gl.MAX_TEXTURE_SIZE))throw Error('设备纹理上限不足，保留v075画面');
   return this.stage7Redraw={image,original:this.worldStages[6].image,partial:true};
  };

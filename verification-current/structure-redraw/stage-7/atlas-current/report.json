@@ -1,0 +1,21 @@
+{
+  "status": "候选",
+  "scope": "Actual WebP atlas after feather/compression, changed crop geometry only; entire-stage review pending",
+  "blocks": [
+    {
+      "tile": "platform",
+      "sourceRecall": 0.9236351362754198,
+      "candidatePrecision": 0.9404957171496264,
+      "maximumFittedLandingDeviation": 0.3531409168081525,
+      "passed": true
+    },
+    {
+      "tile": "platform-right",
+      "sourceRecall": 0.9256338505893327,
+      "candidatePrecision": 0.9188314528120354,
+      "maximumFittedLandingDeviation": 0.3531409168081525,
+      "passed": true
+    }
+  ],
+  "passed": true
+}
