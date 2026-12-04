@@ -109,9 +109,11 @@ A：第1关丛林、第8关异形——已有整幅精绘体积，保构图超�
 B：第2/4关基地、第3关瀑布、第5关雪原、第6关能源、第7关机库——仍有明显规则图块/重复结构，保结构重绘升级。此为当前美术判断，用户后续纠正优先。
 按第7关B→第6关B直接开工，不等用户回复。旧第7关A试块未安装且已否定。
 
-## 第7关B类保结构重绘·首轮近景平台试块
-状态：候选。四个原生1254×1254输出，源图块256×256，密度约6.01；没有安装或覆盖原图。
-- 对比：../verification-current/structure-redraw/stage-7/platform-round1/comparison.png（原图＋B0～B3；foot标签是未校准的纹理梯度诊断，不是合格落脚结果）
-- 原稿/完整提示词：art/structure-redraw/stage-7/provenance.json
-B0主要长结构线双向重合率0.905/0.925（阈值0.90），其余部分未达标。ROM碰撞顶线与原生OAM脚底相差5～6像素，原图最强纹理梯度本身也不等于落脚线；需按2.5D顶面脚底锚点校准后再测，未把梯度数值冒充落脚验收。
-继续自动局部带校正/复核平台清单。保持v075原图，不等待审看。
+## 第7关B类保结构重绘·首块手机同帧对照
+状态：候选。2026-12-04。固定入口“机库保结构重绘试块（候选）”默认关闭。
+- 手机16:9同帧840：[v075 / B局部重绘](../verification-current/structure-redraw/stage-7/platform-round1/mobile-comparison.jpg)
+- 四候选：../verification-current/structure-redraw/stage-7/platform-round1/comparison.png
+- ROM绿色/拟合紫色结构线：../verification-current/structure-redraw/stage-7/platform-round1/landing-line-overlay.png
+- 原稿与完整提示词：art/structure-redraw/stage-7/provenance.json；内置image_gen编辑生成。
+选择B0：结构线双向重合0.905/0.925，ROM拟合落脚最大偏差0.625原生像素，局部两平台+底部地面保持。原始纹理峰诊断不作落脚验收。仅首块内部密度6.01；整关重绘、整关调色和真机审看未完成。
+固定入口原比例6611帧过关、逐帧RAM摘要原生一致；开关恢复/只读/暂停/GPU通过。手机图是844×475保原比例截图，未宣称宽屏通过。不等审看，继续第7关相邻块。

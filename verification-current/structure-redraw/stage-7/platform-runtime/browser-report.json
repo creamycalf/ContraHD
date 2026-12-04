@@ -1,0 +1,25 @@
+{
+  "scope": "Fixed-entry default-off/toggle/read-only and real complete stage7 input route; partial B painting only. Isolated profile, no RAM patches.",
+  "defaultOff": true,
+  "result": {
+    "stage": 7,
+    "frame": 840,
+    "origin": {
+      "x": 188,
+      "y": 0
+    },
+    "enabled": true,
+    "readOnly": true,
+    "gl": 0,
+    "pauseFrozen": true,
+    "restored": true
+  },
+  "route": {
+    "frames": 6611,
+    "completed": true,
+    "gl": 0,
+    "ramHash": 225048000
+  },
+  "nativeRAMHash": 225048000,
+  "passed": true
+}

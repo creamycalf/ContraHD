@@ -1,0 +1,36 @@
+{
+  "status": "候选",
+  "method": "B",
+  "source": "art\\v033-campaign\\stage-7-clean.png",
+  "candidate": "art/structure-redraw/stage-7/stage-7-platform-test.webp",
+  "dimensions": [
+    6539,
+    5770
+  ],
+  "changedSourceBox": [
+    320,
+    24,
+    576,
+    280
+  ],
+  "featherSourcePixels": 32,
+  "newDetailSourceCore": [
+    352,
+    56,
+    544,
+    248
+  ],
+  "densityCore": 6.010490866268382,
+  "unchangedRegions": "Original pixels resampled for common atlas coordinates; no added detail or full-scene density claim.",
+  "majorStructureRecall": 0.9053244451944984,
+  "majorStructurePrecision": 0.9248660030627871,
+  "maximumFittedROMLandingDeviation": 0.624787775891352,
+  "platformInventory": {
+    "status": "候选",
+    "sameTwoRaisedPlatformsAndBottomFloor": true,
+    "newPlatformLikeStructures": false,
+    "scope": "Visual review of this crop only, whole-stage review remains required"
+  },
+  "wholeStageComplete": false,
+  "defaultOff": true
+}
