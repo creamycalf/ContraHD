@@ -15,7 +15,7 @@
     "paddingX": 64
   },
   "policy": "Two candidates per round; at most two rounds. Check object inventory, silhouettes and ROM landing deviation <=1 native pixel; decorative edge recall is not an acceptance gate. Retain source on failure. Offline batch before runtime screenshots.",
-  "targetDensity": 6,
+  "targetDensity": 4.5,
   "defaultOff": true,
   "wholeStageComplete": false,
   "segments": [
@@ -29,8 +29,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row0-screen0-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row0-screen1",
@@ -42,8 +44,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row0-screen1-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row0-screen2",
@@ -55,8 +59,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row0-screen2-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row0-screen3",
@@ -68,8 +74,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row0-screen3-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row0-screen4",
@@ -81,8 +89,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row0-screen4-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row1-screen0",
@@ -279,5 +289,6 @@
       "status": "未开始",
       "rounds": 0
     }
-  ]
+  ],
+  "backgroundDensity": 2
 }

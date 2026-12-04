@@ -1,0 +1,15 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "prompts": [
+    "Use case: style-transfer. Edit the reference stage7 hangar full-screen segment into next-generation hand-painted 2.5D realism. Preserve ALL existing objects, their count, kind, exact normalized position, silhouette and size. Keep every landing top, suspended platform outline, wall boundary, support, floor pipe, ceiling pipe, railing, ladder, dark opening and panel. Original gold/orange trim, silver steel, dark green walls and dark empty spaces remain. Upgrade ONLY rendering: dimensional cast metal, subtle machining, worn edges, volumetric thickness, restrained golden bounce light, deep shadows and polished painterly game art. Do not add/remove/redesign objects; no new walkable-looking edges. Exact orthographic side view and crop, no perspective shift. No characters, text, UI, border. Actual output as high resolution as supported, request 2048x1696; preserve geometry ahead of detail.",
+    "Use case: style-transfer. Edit the reference stage7 hangar full-screen segment into next-generation hand-painted 2.5D realism. Preserve ALL existing objects, their count, kind, exact normalized position, silhouette and size. Keep every landing top, suspended platform outline, wall boundary, support, floor pipe, ceiling pipe, railing, ladder, dark opening and panel. Original gold/orange trim, silver steel, dark green walls and dark empty spaces remain. Upgrade ONLY rendering: dimensional cast metal, subtle machining, worn edges, volumetric thickness, restrained golden bounce light, deep shadows and polished painterly game art. Do not add/remove/redesign objects; no new walkable-looking edges. Exact orthographic side view and crop, no perspective shift. No characters, text, UI, border. Actual output as high resolution as supported, request 2048x1696; preserve geometry ahead of detail. Variant B: keep exact count and spacing of all small hanging fixtures and wall modules as well as all large shapes. No additional lights or vents. Aim for actual 1376x1143 or larger with newly painted detail; foreground target 4.5 pixels per native pixel. Color and composition are fixed; only richer material, thickness, wear and lighting are requested."
+  ],
+  "generatedSources": [
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-bf0f14ad-f2cd-4f2d-840a-adb21ac6dd2b.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-5d129d89-4705-485f-9eb3-d58fdccf77ec.png"
+  ],
+  "targetDensity": 4.5,
+  "installed": false
+}

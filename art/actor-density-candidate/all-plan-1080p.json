@@ -1,0 +1,106 @@
+[
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 183,
+    "config": 16,
+    "index": "energy-boss-0/0",
+    "native": [
+      52,
+      62
+    ],
+    "crop": [
+      49,
+      28,
+      222,
+      262
+    ],
+    "image": {
+      "source": "runtime-generated",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 4.225806451612903,
+    "passed": false
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 185,
+    "config": 16,
+    "index": "energy-boss-0/1",
+    "native": [
+      52,
+      61
+    ],
+    "crop": [
+      362.5,
+      28,
+      222,
+      263
+    ],
+    "image": {
+      "source": "runtime-generated",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 4.269230769230769,
+    "passed": false
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 186,
+    "config": 16,
+    "index": "energy-boss-0/2",
+    "native": [
+      63,
+      58
+    ],
+    "crop": [
+      656,
+      39,
+      258,
+      246
+    ],
+    "image": {
+      "source": "runtime-generated",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 4.095238095238095,
+    "passed": false
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 195,
+    "config": 16,
+    "index": "energy-boss-0/5",
+    "native": [
+      60,
+      60
+    ],
+    "crop": [
+      343.5,
+      343.5,
+      263,
+      260
+    ],
+    "image": {
+      "source": "runtime-generated",
+      "pixels": [
+        1254,
+        1254
+      ]
+    },
+    "density": 4.333333333333333,
+    "passed": false
+  }
+]

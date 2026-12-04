@@ -1,0 +1,15 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "prompts": [
+    "Use case: style-transfer. Edit the referenced existing stage7 hangar screen to next-generation 2.5D painted realism. REQUIRED actual output resolution 2048x1696 or higher. It is a strict orthographic scene edit, no compositional redesign. Keep EVERY object and exact normalized coordinates: gold platform at middle-right from source x120,y136 to right edge,y160, hanging silver fixtures under it, orange ceiling supports at x4 and x240, silver ceiling pipes, green rectangular wall modules, raised silver ground block on lower-left x0..116 top y194, floor pipes on lower-right top y256 and thin orange rail at y244. Preserve original numbers, shapes, sizes, color scheme, boundaries and negative spaces, all landing heights and widths. Repaint material and light only: sculpted steel casting, restrained micro scratches and bolts, believable thickness, neutral silver highlights, warm amber trim and deep green wall panels; detailed cinematic game concept art comparable to high quality hand-painted 2.5D platforms. Keep source platform silhouette exactly. No added beams, platforms, doors, vents, props, characters, text, border or UI. Do not simplify, repeat or replace objects.",
+    "Use case: style-transfer. Edit the reference stage7 hangar full-screen segment into next-generation hand-painted 2.5D realism. Preserve ALL existing objects, their count, kind, exact normalized position, silhouette and size. Keep every landing top, suspended platform outline, wall boundary, support, floor pipe, ceiling pipe, railing, ladder, dark opening and panel. Original gold/orange trim, silver steel, dark green walls and dark empty spaces remain. Upgrade ONLY rendering: dimensional cast metal, subtle machining, worn edges, volumetric thickness, restrained golden bounce light, deep shadows and polished painterly game art. Do not add/remove/redesign objects; no new walkable-looking edges. Exact orthographic side view and crop, no perspective shift. No characters, text, UI, border. Actual output as high resolution as supported, request 2048x1696; preserve geometry ahead of detail. Variant B: keep exact count and spacing of all small hanging fixtures and wall modules as well as all large shapes. No additional lights or vents. Aim for actual 1376x1143 or larger with newly painted detail; foreground target 4.5 pixels per native pixel. Color and composition are fixed; only richer material, thickness, wear and lighting are requested."
+  ],
+  "generatedSources": [
+    "C:/Users/lxx/.codex/generated_images/01a2405f-265e-78b0-a527-e143d673c5c4/exec-2c5ea225-69f3-445a-b3a0-08c3f5b4a1b0.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-2a3f301b-b53f-4cad-b5f1-e7309587075e.png"
+  ],
+  "targetDensity": 4.5,
+  "installed": false
+}

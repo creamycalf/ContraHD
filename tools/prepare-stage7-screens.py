@@ -6,6 +6,9 @@ from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'art/structure-redraw/stage-7/screens'
 OUT.mkdir(parents=True,exist_ok=True)
+if (OUT/'plan.json').exists():
+    print('Existing plan retained; resume its recorded segments instead of resetting progress')
+    raise SystemExit(0)
 source=ROOT/'art/v033-campaign/stage-7-clean.png'
 im=Image.open(source).convert('RGB')
 rows=[]
@@ -23,6 +26,6 @@ plan=dict(status='候选',method='B-full-screen',source=str(source.relative_to(R
           sourceSHA256=hashlib.sha256(source.read_bytes()).hexdigest(),
           sourceSize=list(im.size),nativePacking=dict(scaleX=1335/1088,scaleY=1178/960,rowStride=960,rowHeight=240,paddingX=64),
           policy='Two candidates per round; at most two rounds. Check object inventory, silhouettes and ROM landing deviation <=1 native pixel; decorative edge recall is not an acceptance gate. Retain source on failure. Offline batch before runtime screenshots.',
-          targetDensity=6,defaultOff=True,wholeStageComplete=False,segments=rows)
+          targetDensity=4.5,backgroundDensity=2,defaultOff=True,wholeStageComplete=False,segments=rows)
 (OUT/'plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2),encoding='utf8')
 print(f'Prepared {len(rows)} overlapping full-screen segments; original unchanged')

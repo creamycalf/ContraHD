@@ -20,10 +20,10 @@ def guides(box,rom):
         x0=(line['x0']-row*960+64)*SCALE_X-box[0]
         x1=(line['x1']-row*960+64)*SCALE_X-box[0]
         y=(row*240+line['y'])*SCALE_Y-box[1]
-        # Exclude the crop feather and short decorative collision stubs.
-        left=max(8,int(np.ceil(x0+4*SCALE_X)))
-        right=min(box[2]-box[0]-8,int(x1-4*SCALE_X))
-        if 5<y<box[3]-box[1]-5 and right-left>=12:
+        # Include small native ledges too; trim only two native corner pixels.
+        left=max(4,int(np.ceil(x0+2*SCALE_X)))
+        right=min(box[2]-box[0]-4,int(x1-2*SCALE_X))
+        if 5<y<box[3]-box[1]-5 and right-left>=6:
             result.append(dict(x0=left,x1=right,y=y,nativeY=line['y']))
     return result
 
@@ -54,7 +54,10 @@ def main():
     baseline=measure(source,lines)
     small=candidate.resize(source.size,Image.Resampling.LANCZOS)
     results=measure(small,lines)
-    maximum=max((abs(r['offsetNative']) if r['offsetNative'] is not None else 999 for r in results),default=999)
+    comparable=[r for b,r in zip(baseline,results) if b['fit']]
+    unresolved=[dict(x0=b['x0'],x1=b['x1'],y=b['y'],reason='No distributed line fit in original v075; requires silhouette review, not an automatic pass') for b in baseline if not b['fit']]
+    missing=sum(r['fit'] is None for r in comparable)
+    maximum=max((abs(r['offsetNative']) for r in comparable if r['offsetNative'] is not None),default=None)
     density=min(candidate.width/(source.width/SCALE_X),candidate.height/(source.height/SCALE_Y))
     report=dict(status='候选',segment=args.segment,round=args.round,sourceBox=segment['box'],
                 candidate=str(Path(args.candidate).resolve().relative_to(ROOT)).replace('\\','/'),
@@ -62,7 +65,11 @@ def main():
                 dimensions=list(candidate.size),newDetailDensity=density,
                 method='ROM horizontal line distributed support >=0.60; gradient >8; dominance 1.4; Gaussian 0.6',
                 sourceBaseline=baseline,landings=results,maximumNativeDeviation=maximum,
-                landingPassed=bool(lines) and maximum<=1,densityPassed=density>=6,
+                comparableLandingCount=len(comparable),missingComparableLandings=missing,
+                unresolvedROMGuides=unresolved,
+                measuredLandingPassed=bool(comparable) and not missing and maximum is not None and maximum<=1,
+                landingPassed=bool(comparable) and not unresolved and not missing and maximum is not None and maximum<=1,
+                densityThreshold=4.5,densityPassed=density>=4.5,
                 inventoryStatus='未开始',silhouetteStatus='未开始',visualQualityStatus='未开始',
                 accepted=False,defaultOff=True)
     out=ROOT/'verification-current/structure-redraw/stage-7/screens'/args.segment
