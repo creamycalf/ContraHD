@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four high-definition refinements of the attached exact horizontal sci-fi capsule game sprite in a2x2 equal grid on genuine transparent alpha. Same exact object, orientation and silhouette in all four: a short horizontal red glowing cylindrical capsule, polished silver-metal collars near both ends, dark rounded end caps with small indicator lights, subtle black mechanical details. Preserve reference capsule's width-to-height ratio, side-view orthographic front-facing orientation, edge contour, collar positions, glowing red chamber and end-cap anchors precisely. No perspective rotation, no extra tubes, wings, weapons or cables; not an environment. Each full object fully inside its quadrant with generous empty margins. Realistic polished2.5D game prop with fine native metal surface detail, crisp antialiased edge directly to alpha0, no external light aura or ground shadow. Four subtle finish variations. No text, labels, border, background or checkerboard. Maximum native resolution target2048square.",
+  "reference": "enemy-1-reference.png",
+  "source": "v011-campaign/base-hall-clean-0.png",
+  "index": "base-hall-0/9",
+  "method": "Same native24x11 target, exact part hashes and clock preserved. Crop/pad only, default off."
+}

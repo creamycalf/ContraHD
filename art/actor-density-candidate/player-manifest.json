@@ -356,5 +356,40 @@
     "baselinePassed": false,
     "candidateDensity": 15.625,
     "status": "候选"
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/base-hall-clean-0.png",
+    "code": 156,
+    "config": 1,
+    "index": "base-hall-0/9",
+    "native": [
+      24,
+      11
+    ],
+    "crop": [
+      4,
+      4,
+      533,
+      193
+    ],
+    "image": "../art/actor-density-candidate/enemy-1-2.png",
+    "observed": [
+      {
+        "stage": 2,
+        "frames": 196,
+        "firstFrame": 2398
+      },
+      {
+        "stage": 4,
+        "frames": 415,
+        "firstFrame": 2706
+      }
+    ],
+    "totalFrames": 611,
+    "baselineDensity": 5.818181818181818,
+    "baselinePassed": false,
+    "candidateDensity": 17.545454545454547,
+    "status": "候选"
   }
 ]
