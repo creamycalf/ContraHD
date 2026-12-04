@@ -1,0 +1,158 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "base-7-0",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-7-0.png",
+      "sha256": "d4ef3838bf5592c869a27a7a0e9fe824a0efe02c15d3d70d3dba8c99b40c5d5a",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 13.947368421052632,
+          "minimum": 6,
+          "alphaCrop": [
+            4,
+            4,
+            269,
+            598
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "needs-evidence",
+          "reason": "measured foot/muzzle/anchor landmarks missing"
+        }
+      }
+    },
+    {
+      "id": "base-7-1",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-7-1.png",
+      "sha256": "cf5a316e9fe73de52dead6a765ca54cdcd3b3a5d9ec1d517bdf62c9c83b43593",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 13.947368421052632,
+          "minimum": 6,
+          "alphaCrop": [
+            4,
+            4,
+            269,
+            598
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "needs-evidence",
+          "reason": "measured foot/muzzle/anchor landmarks missing"
+        }
+      }
+    },
+    {
+      "id": "base-7-2",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-7-2.png",
+      "sha256": "4009779221e0796bf27cabf4705de6d0f995e01266e8bbbd935cef68c4cb6926",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 14.052631578947368,
+          "minimum": 6,
+          "alphaCrop": [
+            4,
+            4,
+            271,
+            598
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "needs-evidence",
+          "reason": "measured foot/muzzle/anchor landmarks missing"
+        }
+      }
+    },
+    {
+      "id": "base-7-3",
+      "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-7-3.png",
+      "sha256": "60bdc5239e623d326e8141b663cd9e8de33c4053e3369e90beea0ee15c0a8fd4",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 14,
+          "minimum": 6,
+          "alphaCrop": [
+            4,
+            4,
+            270,
+            598
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "needs-evidence",
+          "reason": "measured foot/muzzle/anchor landmarks missing"
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

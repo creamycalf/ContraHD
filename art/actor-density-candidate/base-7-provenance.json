@@ -1,0 +1,16 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four exact-pose high-definition refinements of the attached rear-view game sprite,2x2 equal grid on genuinely transparent alpha. Same animation stride in all four: shirtless muscular man running AWAY from viewer into screen, red headband, dark diagonal strap, blue combat trousers, black boots. RIGHT arm holds rifle nearly upright at right shoulder; LEFT arm swung low back, fist visible at left hip. LEFT boot lifted back with sole visible toward viewer, RIGHT leg extended downward underneath body. Match reference limb arrangement, narrow stride, torso angle, shoulder width, muzzle and both feet anchors precisely. Rear view only, no face and no alternate stride. Entire gun and boots visible with wide transparent margins in each cell. Polished realistic2.5D sprite style consistent with protagonist, fine native detail; four subtle finish variants. Crisp alpha edge, no halo, fringe, gray haze, ground/background/shadow plane, text or borders. Target2048square maximum native resolution.",
+  "reference": "base-7-reference.png",
+  "source": "v018-worlds/base-player.png",
+  "index": "base-player/7",
+  "selected": 0,
+  "rejected": [
+    2,
+    3
+  ],
+  "method": "Reject bottom row colored rim effects. Selected upper-left crop, native19x40 target/parts preserved, default off."
+}

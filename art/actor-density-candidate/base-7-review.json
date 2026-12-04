@@ -1,0 +1,44 @@
+[
+  {
+    "candidate": 0,
+    "status": "候选",
+    "pixels": [
+      265,
+      594
+    ],
+    "density": 13.947368421052632,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 1,
+    "status": "候选",
+    "pixels": [
+      265,
+      594
+    ],
+    "density": 13.947368421052632,
+    "boundaryTouched": false
+  },
+  {
+    "candidate": 2,
+    "status": "否定",
+    "pixels": [
+      267,
+      594
+    ],
+    "density": 14.052631578947368,
+    "boundaryTouched": false,
+    "reason": "Visual review: colored rim lighting/halo outside reference style"
+  },
+  {
+    "candidate": 3,
+    "status": "否定",
+    "pixels": [
+      266,
+      594
+    ],
+    "density": 14.0,
+    "boundaryTouched": false,
+    "reason": "Visual review: colored rim lighting/halo outside reference style"
+  }
+]
