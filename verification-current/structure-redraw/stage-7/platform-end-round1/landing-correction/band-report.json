@@ -1,0 +1,46 @@
+{
+  "status": "\u5019\u9009",
+  "method": "Only ROM-fitted painted landing bands, radius16native; subsequent independent line recheck mandatory",
+  "candidates": [
+    {
+      "candidate": 0,
+      "corrections": [
+        {
+          "nativeY": 112,
+          "sourceShift": 1.5666666666666629,
+          "radiusNative": 16
+        }
+      ],
+      "sourceRecall": 0.9506403664578854,
+      "candidatePrecision": 0.8846909992307035,
+      "majorPassed": false
+    },
+    {
+      "candidate": 1,
+      "corrections": [],
+      "sourceRecall": 0.7897541366738338,
+      "candidatePrecision": 0.715389289124208,
+      "majorPassed": false
+    },
+    {
+      "candidate": 2,
+      "corrections": [],
+      "sourceRecall": 0.7789099747592783,
+      "candidatePrecision": 0.7361072839165977,
+      "majorPassed": false
+    },
+    {
+      "candidate": 3,
+      "corrections": [
+        {
+          "nativeY": 112,
+          "sourceShift": 1.5666666666666629,
+          "radiusNative": 16
+        }
+      ],
+      "sourceRecall": 0.9489576516780406,
+      "candidatePrecision": 0.9049235993208828,
+      "majorPassed": true
+    }
+  ]
+}

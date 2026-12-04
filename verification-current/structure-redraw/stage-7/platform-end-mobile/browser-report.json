@@ -1,0 +1,16 @@
+{
+  "scope": "Same real stage7 frame1310 on v075 renderer; only clean painting image swapped for partial B test. Mobile844x475 native-aspect16:9 images, no RAM patches.",
+  "result": {
+    "stage": 7,
+    "frame": 1310,
+    "origin": {
+      "x": 590,
+      "y": 0
+    },
+    "readOnly": true,
+    "gl": 0,
+    "pauseFrozen": true,
+    "restored": true
+  },
+  "passed": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "候选",
+  "method": "B",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "prompts": [
+    "EDIT image1 as the EXACT structural blueprint for stage7 side-view hangar. Produce a native1254x1254 square next-generation2.5D painted environment crop. Image2 is ONLY the adjacent selected material/lighting reference. Preserve source image1's every platform top and bottom silhouette, ALL gap widths, suspended platform near upper-left, lower-right ledge/floor pipe, orange support and ceiling strips at exactly the same normalized coordinates. Keep all long horizontal/vertical structural panel boundary lines of image1. No new vent frames, new panel seams, stairs, ledges or platform-shaped background objects. Fully redraw rendering with dimensional steel castings, realistic neutral cool metal, dark green hangar recesses, existing warm amber trims, fine machining and bolts below structural scale, contact shadows and deep sculpted2.5D volume. Geometry remains image1, material finish matches image2. Exact orthographic sideview and silhouettes; no perspective shift. No pixel outlines or flat gray/black rectangle overlays. No characters/UI/text/borders. Output covers exact crop, no extra scenery. A: fine brushed steel.",
+    "EDIT image1 as the EXACT structural blueprint for stage7 side-view hangar. Produce a native1254x1254 square next-generation2.5D painted environment crop. Image2 is ONLY the adjacent selected material/lighting reference. Preserve source image1's every platform top and bottom silhouette, ALL gap widths, suspended platform near upper-left, lower-right ledge/floor pipe, orange support and ceiling strips at exactly the same normalized coordinates. Keep all long horizontal/vertical structural panel boundary lines of image1. No new vent frames, new panel seams, stairs, ledges or platform-shaped background objects. Fully redraw rendering with dimensional steel castings, realistic neutral cool metal, dark green hangar recesses, existing warm amber trims, fine machining and bolts below structural scale, contact shadows and deep sculpted2.5D volume. Geometry remains image1, material finish matches image2. Exact orthographic sideview and silhouettes; no perspective shift. No pixel outlines or flat gray/black rectangle overlays. No characters/UI/text/borders. Output covers exact crop, no extra scenery. B: softly reflected neutral gunmetal.",
+    "EDIT image1 as the EXACT structural blueprint for stage7 side-view hangar. Produce a native1254x1254 square next-generation2.5D painted environment crop. Image2 is ONLY the adjacent selected material/lighting reference. Preserve source image1's every platform top and bottom silhouette, ALL gap widths, suspended platform near upper-left, lower-right ledge/floor pipe, orange support and ceiling strips at exactly the same normalized coordinates. Keep all long horizontal/vertical structural panel boundary lines of image1. No new vent frames, new panel seams, stairs, ledges or platform-shaped background objects. Fully redraw rendering with dimensional steel castings, realistic neutral cool metal, dark green hangar recesses, existing warm amber trims, fine machining and bolts below structural scale, contact shadows and deep sculpted2.5D volume. Geometry remains image1, material finish matches image2. Exact orthographic sideview and silhouettes; no perspective shift. No pixel outlines or flat gray/black rectangle overlays. No characters/UI/text/borders. Output covers exact crop, no extra scenery. C: cast alloy and restrained wear.",
+    "EDIT image1 as the EXACT structural blueprint for stage7 side-view hangar. Produce a native1254x1254 square next-generation2.5D painted environment crop. Image2 is ONLY the adjacent selected material/lighting reference. Preserve source image1's every platform top and bottom silhouette, ALL gap widths, suspended platform near upper-left, lower-right ledge/floor pipe, orange support and ceiling strips at exactly the same normalized coordinates. Keep all long horizontal/vertical structural panel boundary lines of image1. No new vent frames, new panel seams, stairs, ledges or platform-shaped background objects. Fully redraw rendering with dimensional steel castings, realistic neutral cool metal, dark green hangar recesses, existing warm amber trims, fine machining and bolts below structural scale, contact shadows and deep sculpted2.5D volume. Geometry remains image1, material finish matches image2. Exact orthographic sideview and silhouettes; no perspective shift. No pixel outlines or flat gray/black rectangle overlays. No characters/UI/text/borders. Output covers exact crop, no extra scenery. D: cool machined steel with warm trim."
+  ],
+  "generatedSources": [
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a23c1f-f9d4-71a0-8d76-a75eece850e7\\exec-e195070f-a120-4b14-b772-039a2b8500eb.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a23c1f-f9d4-71a0-8d76-a75eece850e7\\exec-043f5139-4d1d-4dd1-b6a2-d17f6ce788b3.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a23c1f-f9d4-71a0-8d76-a75eece850e7\\exec-4206f66c-7409-471e-a162-9cf0efc20b65.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a23c1f-f9d4-71a0-8d76-a75eece850e7\\exec-c43c0ebe-f183-4383-a847-798e04c77da6.png"
+  ],
+  "sourceBox": [
+    896,
+    24,
+    1152,
+    280
+  ],
+  "structure": "platform-end-source.png",
+  "styleOnly": "platform-right-round1-1-bands.png",
+  "installed": false
+}

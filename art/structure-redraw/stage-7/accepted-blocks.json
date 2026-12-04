@@ -6,7 +6,30 @@
   "atlas": "art/structure-redraw/stage-7/stage-7-structural-test.webp",
   "featherSourcePixels": 32,
   "blocks": [
-    {"tile": "platform", "candidate": 0, "variant": "aligned", "edgeReport": "verification-current/structure-redraw/stage-7/platform-round1/report.json", "edgeKey": "majorEdges", "landingReport": "verification-current/structure-redraw/stage-7/platform-round1/landing-line-report.json", "samePlatformInventory": true},
-    {"tile": "platform-right", "candidate": 1, "variant": "bands", "edgeReport": "verification-current/structure-redraw/stage-7/platform-right-round1/band-report.json", "landingReport": "verification-current/structure-redraw/stage-7/platform-right-round1/bands/landing-line-report.json", "samePlatformInventory": true}
+    {
+      "tile": "platform",
+      "candidate": 0,
+      "variant": "aligned",
+      "edgeReport": "verification-current/structure-redraw/stage-7/platform-round1/report.json",
+      "edgeKey": "majorEdges",
+      "landingReport": "verification-current/structure-redraw/stage-7/platform-round1/landing-line-report.json",
+      "samePlatformInventory": true
+    },
+    {
+      "tile": "platform-right",
+      "candidate": 1,
+      "variant": "bands",
+      "edgeReport": "verification-current/structure-redraw/stage-7/platform-right-round1/band-report.json",
+      "landingReport": "verification-current/structure-redraw/stage-7/platform-right-round1/bands/landing-line-report.json",
+      "samePlatformInventory": true
+    },
+    {
+      "tile": "platform-end",
+      "candidate": 3,
+      "variant": "landing-bands",
+      "edgeReport": "verification-current/structure-redraw/stage-7/platform-end-round1/landing-correction/band-report.json",
+      "landingReport": "verification-current/structure-redraw/stage-7/platform-end-round1/landing-correction/landing-line-report.json",
+      "samePlatformInventory": true
+    }
   ]
 }

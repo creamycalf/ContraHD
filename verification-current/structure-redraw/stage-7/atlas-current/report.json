@@ -4,16 +4,23 @@
   "blocks": [
     {
       "tile": "platform",
-      "sourceRecall": 0.9236351362754198,
-      "candidatePrecision": 0.9404957171496264,
+      "sourceRecall": 0.9226225634967513,
+      "candidatePrecision": 0.941518872214643,
       "maximumFittedLandingDeviation": 0.3531409168081525,
       "passed": true
     },
     {
       "tile": "platform-right",
-      "sourceRecall": 0.9256338505893327,
-      "candidatePrecision": 0.9188314528120354,
+      "sourceRecall": 0.9257186466547952,
+      "candidatePrecision": 0.9176911674949865,
       "maximumFittedLandingDeviation": 0.3531409168081525,
+      "passed": true
+    },
+    {
+      "tile": "platform-end",
+      "sourceRecall": 0.9621389174534917,
+      "candidatePrecision": 0.9171460382260159,
+      "maximumFittedLandingDeviation": 0.624787775891352,
       "passed": true
     }
   ],

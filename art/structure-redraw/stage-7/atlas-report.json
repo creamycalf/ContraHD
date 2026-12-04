@@ -3,7 +3,7 @@
   "method": "B",
   "sourceSHA256": "acd43b70cf1a0abd9d4284d07478eebdc2d350da17f6d32e7fb39d25d7111a3b",
   "atlas": "art/structure-redraw/stage-7/stage-7-structural-test.webp",
-  "atlasSHA256": "976185405bdab967357e3f95282e7336842d59cbeb9c48e5f11fcdb69b442b78",
+  "atlasSHA256": "5c487a96f4015878f967d65adceedf0a39ba977e20464c09d033d191a0b8bb1c",
   "dimensions": [
     6539,
     5770
@@ -34,6 +34,20 @@
       "densityNewDetailCore": 6.010490866268382,
       "majorRecall": 0.9068939201221063,
       "majorPrecision": 0.9020527340293754,
+      "maximumFittedLandingDeviation": 0.624787775891352,
+      "samePlatformInventory": true
+    },
+    {
+      "tile": "platform-end",
+      "box": [
+        896,
+        24,
+        1152,
+        280
+      ],
+      "densityNewDetailCore": 6.010490866268382,
+      "majorRecall": 0.9489576516780406,
+      "majorPrecision": 0.9049235993208828,
       "maximumFittedLandingDeviation": 0.624787775891352,
       "samePlatformInventory": true
     }
