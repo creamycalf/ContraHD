@@ -70,7 +70,7 @@
 | 9 斜上跑步 | 5.971→16.794 | 49 |
 | 14 斜下跑步 | 5.914→16.143 | 107 |
 五姿态联合8143帧原比例过关、绘制只读、恢复原图/GPU通过。第1关优先playerCampaign不一定使用这些fallback裁片。
-尺寸失败58个中14个已有候选，44个待替换；index31两轮图稿保留但真实姿态未采到、未接运行清单；base-player/0已接候选，base-player/1已接候选，base-player/2已接候选，base-player/3已接候选，base-player/4已接候选，下一项base-player/7。CARD-07-ACTORS、player-density/*含逐项证据。
+尺寸失败58个中15个已有候选，43个待替换；index31两轮图稿保留但真实姿态未采到、未接运行清单；base-player/0已接候选，base-player/1已接候选，base-player/2已接候选，base-player/3已接候选，base-player/4已接候选，下一项base-player/7。CARD-07-ACTORS、player-density/*含逐项证据。
 
 ## 分辨率/动态实测
 默认11个主场景变体全部低于6：第1关1.306，第2/4关2.064（Boss房5.059），第3关1.510，第5关2，第6关1.306，第7关1.227，第8关1.431。
@@ -106,3 +106,5 @@
 第1关优先池复用：stage1-player/23与main14、stage1-player/17与main4的形状键/同图集格/目标尺寸完全一致；复用同候选，第1关路线23实际19帧并过关，普通UP+FIRE输入17实际159帧。其他未采到复用项不接入。优先数组恢复与原生只读检查通过，默认关闭。
 
 敌人使用审计：八条独立原比例路线过关，统计实体2～25的实际匹配裁片（不是宽屏/连续战役验收）。最高低密度项soldiers-0/8跨五关813敌人帧次；敌人替换计划art/actor-density-candidate/enemy-plan.json，证据enemy-pose-usage/report.json。
+
+敌人士兵soldiers-0/8：原5.8125→候选15.625，原16×32部件/目标框保持。第1/5关112/123敌人帧次实际出现，两原比例路线过关、只读/回退/GPU通过。开关改名“高清角色姿态（候选）”，默认关闭，下一项base-hall-0/9。

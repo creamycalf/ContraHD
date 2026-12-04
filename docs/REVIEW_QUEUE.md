@@ -86,3 +86,10 @@
 基地base-player/8：四候选 ../verification-current/base-density/base-8/art-gate/comparison.png；实机base-8/stage-2/review.jpg与stage-4/review.jpg。密度14，真实439/703帧，默认关闭。
 
 第1关优先主角池23/17：分别复用main14/main4，key/同图集格/目标尺寸一致证据art/actor-density-candidate/priority-reuse.json。路线23实际19帧并过关，普通输入17实际159帧。截图 ../verification-current/base-density-stage-1/player-route.png 与player-up.png，默认关闭。
+
+## 红色士兵soldiers-0/8
+状态：候选。2026-12-04。当前统一开关名“高清角色姿态（候选）”，默认关闭。
+- 四候选：../verification-current/enemy-density/enemy-0/art-gate/comparison.png
+- 第1关：../verification-current/enemy-density-stage-1/review.jpg
+- 第5关：../verification-current/enemy-density-stage-5/review.jpg
+密度15.625，原16×32/原生部件/调色板/时钟保持；两关真实112/123敌人帧次并过关。图像外观与锚点视觉认可未开始。

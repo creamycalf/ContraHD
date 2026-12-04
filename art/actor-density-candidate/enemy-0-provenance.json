@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four high-definition sprite refinement candidates from the attached exact classic game enemy animation pose,2x2 equal grid on genuine transparent alpha. Same exact pose in each: muscular male enemy soldier facing RIGHT in profile, red helmet, sleeveless red vest, black-gray trousers and white/light-gray combat boots. Torso leaning forward, both forearms bent with fists close near chest, knees bent, one boot forward and the other tucked back as reference. No firearm in hands. Preserve exact silhouette, helmet profile, leg spacing, foot anchors, arm positions and color identity. Entire character with both boots fully inside each quadrant and broad empty alpha margins. Realistic polished2.5D game art, fine native cloth/leather/skin detail; four subtle shading/material finishes. Crisp alpha into empty background, no halos, colored rim light, gray haze, ground/shadow plane, text, borders, extra limbs or objects. Maximum native resolution target2048square.",
+  "reference": "enemy-0-reference.png",
+  "source": "v011-campaign/soldiers-fixed-0.png",
+  "index": "soldiers-0/8",
+  "method": "Exact enemy reference, same16x32 target/parts/palette/recoil/clock, crop/pad no scaling. Default off."
+}

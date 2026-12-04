@@ -2,7 +2,7 @@
 from pathlib import Path
 import argparse,json
 from PIL import Image
-p=argparse.ArgumentParser();p.add_argument('index',type=int);p.add_argument('--selected',type=int,default=2);p.add_argument('--pool',choices=['player','base'],default='player');s=p.parse_args();kind=s.pool
+p=argparse.ArgumentParser();p.add_argument('index',type=int);p.add_argument('--selected',type=int,default=2);p.add_argument('--pool',choices=['player','base','enemy'],default='player');s=p.parse_args();kind=s.pool
 A=Path(__file__).resolve().parents[1]/'art/actor-density-candidate';row=json.loads((A/f'{kind}-plan.json').read_text())[s.index]
 im=Image.open(A/f'{kind}-{s.index}-candidates.png').convert('RGBA');w,h=im.width//2,im.height//2;spec=[];rows=[]
 for i in range(4):
