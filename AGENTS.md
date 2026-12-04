@@ -1,6 +1,11 @@
 # 魂斗罗 HD 开发约定
 更新：2026-12-03
 
+## ★ 当前计划（2026-12-04，优先于下文所有冲突条目）
+- 当前计划文件：F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/CODEX_两天任务_魂1_2026-12-04.md。旧的全天任务文件已作废。
+- **用户只说“继续”时**：读本文件、STATUS.md、docs/NEXT.md和上面的两天任务文件；用git status检查改到一半的文件，能完成的提交，不能完成的回退；然后从NEXT.md的位置接着连续做，不用询问，不因上下文长度停下。
+- 用户两天不在。必须停下来问的情况只有：改变玩法、删除或覆盖正式素材/玩家存档/旧包、推送远端、打正式包。
+
 ## 接手与现状
 先读本文件、STATUS.md、docs/NEXT.md；docs/archive默认不读，仅按问题查历史。
 当前计划：F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/CODEX_全天任务_魂1_2026-12-03.md。
