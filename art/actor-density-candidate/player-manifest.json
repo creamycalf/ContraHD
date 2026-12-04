@@ -240,5 +240,27 @@
     "baselinePassed": false,
     "candidateDensity": 13.947368421052632,
     "status": "候选"
+  },
+  {
+    "pool": "base-player",
+    "source": "v018-worlds/base-player.png",
+    "code": 88,
+    "config": 1,
+    "index": "base-player/8",
+    "native": [
+      19,
+      39
+    ],
+    "crop": [
+      4,
+      4,
+      266,
+      598
+    ],
+    "image": "../art/actor-density-candidate/base-8-2.png",
+    "baselineDensity": 5.473684210526316,
+    "baselinePassed": false,
+    "candidateDensity": 14.0,
+    "status": "候选"
   }
 ]

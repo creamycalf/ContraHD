@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Make FOUR high-resolution exact-pose refinement candidates of this attached rear-view running game sprite,2x2 equal grid on genuine transparent alpha. Same precise frame in each: muscular shirtless male viewed strictly from behind, red headband, black diagonal shoulder strap, blue combat pants and black boots, running away into screen. Rifle in RIGHT hand at right shoulder with barrel above; LEFT arm low behind body/fist at left. This stride has RIGHT boot lifted behind with sole visible near right calf, LEFT leg stretched downward and back below body. Match reference leg arrangement, torso width, shoulder/elbow positions, rifle tip, foot anchors and silhouette exactly. No face, no altered stride or stance. Full gun and boots well within each cell with generous transparent margins. Neutral diffuse light, realistic polished2.5D style matching protagonist color identity, fine native textures; four subtle finish variants. Strictly no colored rim lighting, halos, glow, gray haze, ground, shadow plane, background, labels or borders. Max native resolution target2048square.",
+  "reference": "base-8-reference.png",
+  "source": "v018-worlds/base-player.png",
+  "index": "base-player/8",
+  "method": "Native rear-running frame, same19x39 target and source part keys. Crop/pad without scaling, default off."
+}

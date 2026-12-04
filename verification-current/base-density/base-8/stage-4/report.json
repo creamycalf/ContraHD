@@ -1,0 +1,115 @@
+{
+  "stage": 4,
+  "requiredPool": "base-player",
+  "sources": {
+    "pc-app/actor-density.js": "40f3cd0da8844dec6f122864ba46e3bd462a2b69fe780f054c050a8395397cdd",
+    "art/actor-density-candidate/player-manifest.json": "b6a672049639040d3517047b7f89dcdad51faf727bc5e62b62ce6e17ce6da6c2"
+  },
+  "scope": "Fixed entry isolated native input route and ordinary UP+FIRE input probe. Exact native pose key retained; no gameplay RAM patches.",
+  "defaultOff": true,
+  "route": {
+    "pose": {
+      "key": "[1,2383636340,[{\"tile\":144,\"attr\":64,\"x\":2,\"y\":15},{\"tile\":146,\"attr\":64,\"x\":2,\"y\":31},{\"tile\":154,\"attr\":0,\"x\":-4,\"y\":-1},{\"tile\":156,\"attr\":0,\"x\":4,\"y\":-1},{\"tile\":158,\"attr\":0,\"x\":12,\"y\":0},{\"tile\":190,\"attr\":64,\"x\":10,\"y\":15}]]",
+      "index": "base-player/8",
+      "native": {
+        "x": 115,
+        "y": 155,
+        "w": 19,
+        "h": 39
+      }
+    },
+    "byIndex": {
+      "9": 1,
+      "base-player/0": 1701,
+      "base-player/8": 703,
+      "base-player/7": 376,
+      "base-player/1": 149,
+      "base-player/2": 137,
+      "base-player/3": 124,
+      "base-player/4": 78
+    },
+    "frames": 6120,
+    "seen": 3269,
+    "readOnly": true,
+    "completed": true,
+    "audit": {
+      "enabled": true,
+      "poses": 12,
+      "items": [
+        {
+          "pool": "main-player",
+          "index": 4,
+          "density": 12.844444444444445
+        },
+        {
+          "pool": "main-player",
+          "index": 5,
+          "density": 12.818181818181818
+        },
+        {
+          "pool": "main-player",
+          "index": 8,
+          "density": 16.285714285714285
+        },
+        {
+          "pool": "main-player",
+          "index": 9,
+          "density": 16.794117647058822
+        },
+        {
+          "pool": "main-player",
+          "index": 14,
+          "density": 16.142857142857142
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/0",
+          "density": 12.844444444444445
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/1",
+          "density": 15.1
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/2",
+          "density": 14.439024390243903
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/3",
+          "density": 13.75
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/4",
+          "density": 17.75
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/7",
+          "density": 13.947368421052632
+        },
+        {
+          "pool": "base-player",
+          "index": "base-player/8",
+          "density": 14
+        }
+      ]
+    },
+    "gl": 0
+  },
+  "probe": {
+    "proof": null,
+    "pose": null,
+    "byIndex": {}
+  },
+  "toggle": {
+    "nativeReadOnly": true,
+    "original": true,
+    "candidate": true,
+    "restored": true
+  },
+  "passed": true
+}
