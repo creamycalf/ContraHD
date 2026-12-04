@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four high-definition refinements of the attached EXACT REAR RUNNING animation sprite,2x2 grid on genuine transparent alpha. Same specific stride in all four: shirtless muscular male from behind, red headband, black diagonal shoulder strap, blue combat pants and black boots, rifle at right shoulder pointed forward into depth with barrel above right shoulder. Reference has LEFT boot lifted and sole facing viewer on left, RIGHT leg extending diagonally down/right. Match this leg arrangement precisely, rear view only, no face. Preserve torso angle, elbows, gun muzzle, body silhouette and both boot anchors. Entire rifle and boots contained inside every cell with wide transparent margins. Crisp neutral diffuse shading, realistic polished2.5D style consistent with existing protagonist. No halo, fringe, glow, background, ground, cast shadow, text, borders or extra props. Four subtle material finish variants, native fine detail, target2048square maximum native resolution.",
+  "reference": "base-2-reference.png",
+  "source": "v018-worlds/base-player.png",
+  "index": "base-player/2",
+  "method": "Exact rear running stride, native20x41 frame and OAM keys retained, original pixels crop/pad only; default off."
+}

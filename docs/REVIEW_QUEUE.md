@@ -74,3 +74,5 @@
 密度12.844；实际出现1338/1701帧，两原比例路线过关。外观/脚底与枪口锚点仍待用户审看。
 
 基地base-player/1：四候选 ../verification-current/base-density/base-1/art-gate/comparison.png；密度15.1，真实第2/4关73/149帧，默认关闭。逐关报告base-1/stage-2/report.json与stage-4/report.json。
+
+基地base-player/2：四候选 ../verification-current/base-density/base-2/art-gate/comparison.png；新增姿态实机base-2/stage-2/review.jpg与stage-4/review.jpg。密度14.439，真实72/137帧，默认关闭。
