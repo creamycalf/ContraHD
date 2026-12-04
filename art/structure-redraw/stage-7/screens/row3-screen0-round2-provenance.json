@@ -1,0 +1,14 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 2,
+  "prompts": [
+    "Use case style-transfer. Image1 is the immutable structural CONTENT blueprint; image2 is only metallic painting style. Redraw image1 into detailed next-generation 2.5D without redesign. Especially copy the EXACT pipe routing in the upper-right of image1: every horizontal gold pipe, vertical run, U bend, valve junction, branch, spacing, thickness and placement is fixed. Do not simplify, merge or add a single tube or connector. Copy exact orange supports, green wall panel grid, individual red indicators, silver ceiling pipes and hanging fixtures, gold railing, floor planks and base. Only improve material rendering, wear, surface detail, volume, controlled gold highlights and shading. No object changes; all silhouettes and landing heights exact. Full bleed orthographic scene, no text or added objects. At least1376x1143. Variant 0",
+    "Use case style-transfer. Image1 is the immutable structural CONTENT blueprint; image2 is only metallic painting style. Redraw image1 into detailed next-generation 2.5D without redesign. Especially copy the EXACT pipe routing in the upper-right of image1: every horizontal gold pipe, vertical run, U bend, valve junction, branch, spacing, thickness and placement is fixed. Do not simplify, merge or add a single tube or connector. Copy exact orange supports, green wall panel grid, individual red indicators, silver ceiling pipes and hanging fixtures, gold railing, floor planks and base. Only improve material rendering, wear, surface detail, volume, controlled gold highlights and shading. No object changes; all silhouettes and landing heights exact. Full bleed orthographic scene, no text or added objects. At least1376x1143. Variant 1"
+  ],
+  "generatedSources": [
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-c9c8dd2f-522b-48f6-8c35-5149dab78d2b.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-8356b703-7d6e-4ec1-b5de-776fdb383ff8.png"
+  ],
+  "installed": false
+}

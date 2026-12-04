@@ -1,0 +1,14 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 2,
+  "prompts": [
+    "Use case precise-object-edit. Edit only the connected narrow green control buttons and RED/ORANGE vertical armored-door panel directly below them near 60% image width, spanning normalized x55.4%..67.2%, y43.5%..87.2%. REMOVE that green button/door stripe assembly completely from this BACKGROUND painting; fill its area with the continuous dark green wall/base which would lie BEHIND the independently drawn game object. No buttons, green LEDs, red stripes, cables or door leaf may remain in that narrow rectangle. Preserve the orange floor's top height and silhouette, silver floor pipe/base, the flanking static silver support plates, tall pipe bundle above, and the large silver static wall at far right. Everything outside this narrow object region must stay exactly unchanged. This asset is background only; intact/destroyed armored-door object will be drawn separately by native state. Full original crop size1376x1143 or larger. Variant 0",
+    "Use case precise-object-edit. Edit only the connected narrow green control buttons and RED/ORANGE vertical armored-door panel directly below them near 60% image width, spanning normalized x55.4%..67.2%, y43.5%..87.2%. REMOVE that green button/door stripe assembly completely from this BACKGROUND painting; fill its area with the continuous dark green wall/base which would lie BEHIND the independently drawn game object. No buttons, green LEDs, red stripes, cables or door leaf may remain in that narrow rectangle. Preserve the orange floor's top height and silhouette, silver floor pipe/base, the flanking static silver support plates, tall pipe bundle above, and the large silver static wall at far right. Everything outside this narrow object region must stay exactly unchanged. This asset is background only; intact/destroyed armored-door object will be drawn separately by native state. Full original crop size1376x1143 or larger. Variant 1"
+  ],
+  "generatedSources": [
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-c5096435-ec5b-4cae-a039-7142e008fc1c.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-7d2c0f70-472c-4565-b319-a68215b7d6a4.png"
+  ],
+  "installed": false
+}

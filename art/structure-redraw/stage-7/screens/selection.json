@@ -1,0 +1,104 @@
+[
+  {
+    "segment": "row0-screen0",
+    "file": "art/structure-redraw/stage-7/screens/row0-screen0-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row0-screen1",
+    "file": "art/structure-redraw/stage-7/screens/row0-screen1-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row0-screen2",
+    "file": "art/structure-redraw/stage-7/screens/row0-screen2-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row0-screen3",
+    "file": "art/structure-redraw/stage-7/screens/row0-screen3-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row0-screen4",
+    "file": "art/structure-redraw/stage-7/screens/row0-screen4-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row1-screen0",
+    "file": "art/structure-redraw/stage-7/screens/row1-screen0-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row1-screen1",
+    "file": "art/structure-redraw/stage-7/screens/row1-screen1-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row1-screen2",
+    "file": "art/structure-redraw/stage-7/screens/row1-screen2-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row1-screen3",
+    "file": "art/structure-redraw/stage-7/screens/row1-screen3-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row1-screen4",
+    "file": "art/structure-redraw/stage-7/screens/row1-screen4-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row2-screen0",
+    "file": "art/structure-redraw/stage-7/screens/row2-screen0-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row2-screen1",
+    "file": "art/structure-redraw/stage-7/screens/row2-screen1-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row2-screen2",
+    "file": "art/structure-redraw/stage-7/screens/row2-screen2-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row2-screen3",
+    "file": "art/structure-redraw/stage-7/screens/row2-screen3-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row2-screen4",
+    "file": "art/structure-redraw/stage-7/screens/row2-screen4-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row3-screen0",
+    "file": "art/structure-redraw/stage-7/screens/row3-screen0-round1-1.png",
+    "reason": "Retain original upper pipe routing after two non-faithful redraw rounds of the same connected pipe assembly; new foreground/floor retained below a 32-source-pixel smooth blend. Retained background is not claimed as new detail.",
+    "retainSourceAboveSourceY": 132
+  },
+  {
+    "segment": "row3-screen1",
+    "file": "art/structure-redraw/stage-7/screens/row3-screen1-round1-1.png",
+    "reason": "Retain original upper pipe routing after two non-faithful redraw rounds of the same connected pipe assembly; new foreground/floor retained below a 32-source-pixel smooth blend. Retained background is not claimed as new detail.",
+    "retainSourceAboveSourceY": 132
+  },
+  {
+    "segment": "row3-screen2",
+    "file": "art/structure-redraw/stage-7/screens/row3-screen2-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row3-screen3",
+    "file": "art/structure-redraw/stage-7/screens/row3-screen3-round1-1.png",
+    "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+  },
+  {
+    "segment": "row3-screen4",
+    "file": "art/structure-redraw/stage-7/screens/row3-screen4-round2-0.png",
+    "reason": "Second-round background removes independent door control assembly; native-state layering still pending"
+  }
+]

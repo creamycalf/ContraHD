@@ -9,11 +9,11 @@
   "generatedSources": [
     {
       "candidate": 0,
-      "error": "connection failed; check saved files before retry"
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-149f5396-23eb-4c14-ba5c-9f21107adb09.png"
     },
     {
       "candidate": 1,
-      "error": "connection failed; check saved files before retry"
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-0b52a5b3-88a9-4e80-83cf-2b2d8259a998.png"
     }
   ],
   "targetDensity": 4.5,

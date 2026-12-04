@@ -37,6 +37,14 @@ for segment in plan['segments']:
     x=round((row*960+box[0]/(1335/1088))*DENSITY)
     right=round((row*960+box[2]/(1335/1088))*DENSITY)
     patch=np.asarray(image.resize((right-x,height),Image.Resampling.LANCZOS),dtype=np.float32)
+    retained_band=item.get('retainSourceAboveSourceY')
+    if retained_band is not None:
+        old=Image.open(ROOT/segment['source']).convert('RGB').resize((right-x,height),Image.Resampling.LANCZOS)
+        start=retained_band/(box[3]-box[1])*height
+        fade=32/(box[3]-box[1])*height
+        mix=np.clip((np.arange(height,dtype=np.float32)-start)/fade,0,1)
+        mix=mix*mix*(3-2*mix)
+        patch=patch*mix[:,None,None]+np.asarray(old,dtype=np.float32)*(1-mix[:,None,None])
     # A nonzero outer weight prevents rectangular holes or exposed old artwork.
     axis=np.arange(right-x,dtype=np.float32)
     w=np.minimum(axis+1,right-x-axis)/(32*DENSITY)
@@ -45,7 +53,9 @@ for segment in plan['segments']:
     weight[:,x:right]+=w[None,:]
     evidence.append(dict(segment=segment['id'],file=str(file.relative_to(ROOT)).replace('\\','/'),
                          sha256=hashlib.sha256(file.read_bytes()).hexdigest(),
-                         retainedSource=bool(item.get('retainSource')),inputDensity=density,reason=item.get('reason','')))
+                         retainedSource=bool(item.get('retainSource')),retainedSourceAboveSourceY=retained_band,
+                         inputDensity=density,retainedBandDensity=segment.get('nativeSourceDensity',1335/1088) if retained_band is not None else None,
+                         reason=item.get('reason','')))
 assert weight.min()>0,'Uncovered world-space pixels; refuse a rectangular hole'
 world=np.clip(acc/weight[:,:,None],0,255).astype(np.uint8)
 atlas=Image.new('RGB',(4896,4320))
@@ -58,7 +68,7 @@ out.parent.mkdir(parents=True,exist_ok=True)
 atlas.save(out,quality=95)
 report=dict(status='候选',atlas=str(out.relative_to(ROOT)).replace('\\','/'),dimensions=list(atlas.size),
             detailDensity=DENSITY,segments=evidence,worldCoverageMinimumWeight=float(weight.min()),
-            blend='Normalized feather in native world space, including all packing-row wraps; no original image underneath generated regions',
+            blend='Normalized feather in native world space, including packing-row wraps. Explicit retained background bands are declared per segment; no hidden original-image layer elsewhere.',
             defaultOff=True,installed=False,seamCheckStatus='未开始',gradingStatus='未开始',
             screenshotStatus='未开始',fixedObjectStateStatus='未开始',wholeStageComplete=False,
             atlasSHA256=hashlib.sha256(out.read_bytes()).hexdigest())

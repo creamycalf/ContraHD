@@ -1,0 +1,221 @@
+{
+  "status": "候选",
+  "atlas": "art/structure-redraw/stage-7/screens/stage-7-draft.webp",
+  "dimensions": [
+    4896,
+    4320
+  ],
+  "detailDensity": 4.5,
+  "segments": [
+    {
+      "segment": "row0-screen0",
+      "file": "art/structure-redraw/stage-7/screens/row0-screen0-round1-1.png",
+      "sha256": "9e517b8fe1a618b89f1264079d804c1eabb00cd577ddeecb3b4b3f4a9c720a7f",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row0-screen1",
+      "file": "art/structure-redraw/stage-7/screens/row0-screen1-round1-1.png",
+      "sha256": "ac202a141a1854ef4896d0e2e47303658772645461a7e6eaacae330e35896404",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row0-screen2",
+      "file": "art/structure-redraw/stage-7/screens/row0-screen2-round1-1.png",
+      "sha256": "33df05849c2001b475cb3481e230dbaaca03448ebc3899ec069eedad539aa81a",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row0-screen3",
+      "file": "art/structure-redraw/stage-7/screens/row0-screen3-round1-1.png",
+      "sha256": "9e1f806befddc7035a8c4f865297bfbd1ff9a0b99087fca6db1c485c0d9a13a5",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row0-screen4",
+      "file": "art/structure-redraw/stage-7/screens/row0-screen4-round1-1.png",
+      "sha256": "8d6c1438331fe4881e8409696d2805f555e93198aaa3c2bb220e839846c37cd5",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row1-screen0",
+      "file": "art/structure-redraw/stage-7/screens/row1-screen0-round1-1.png",
+      "sha256": "e9c806b12f94e45766ec7f09a6a653a45edd776cff0edb8528e84a4bf99ca2ff",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row1-screen1",
+      "file": "art/structure-redraw/stage-7/screens/row1-screen1-round1-1.png",
+      "sha256": "9b961afe0cc856e3039642e1f93784479073e8869eade42419729170c3ad5266",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row1-screen2",
+      "file": "art/structure-redraw/stage-7/screens/row1-screen2-round1-1.png",
+      "sha256": "d3f20c39ae7d28f9cd5f5128d5f17c0eee1f6493c8b82b394c3c2e3cb7b63884",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row1-screen3",
+      "file": "art/structure-redraw/stage-7/screens/row1-screen3-round1-1.png",
+      "sha256": "aacf1ee7019e43c212c987747f69be857fffbc718985e4c8fba70b92237f23c7",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row1-screen4",
+      "file": "art/structure-redraw/stage-7/screens/row1-screen4-round1-1.png",
+      "sha256": "9a77a57e9405fd2f5dd40b65f699a03499c9476e65309dd3f7b02622c57ebf0a",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row2-screen0",
+      "file": "art/structure-redraw/stage-7/screens/row2-screen0-round1-1.png",
+      "sha256": "b0d2d7ac08f3ac2cae1c0aa20b3b29a5c1ca036daa3d95776bd2049d32a8b8a1",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row2-screen1",
+      "file": "art/structure-redraw/stage-7/screens/row2-screen1-round1-1.png",
+      "sha256": "6759b98a7373d0d1309f03937e34c9bb1cc6b1f8c1954fdc214ea3a4c1f3cf57",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row2-screen2",
+      "file": "art/structure-redraw/stage-7/screens/row2-screen2-round1-1.png",
+      "sha256": "852b2432fb8f75f204f738baf8701ce5d5b0ea801dd031f90cfbb18fb71c6800",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.754427966101694,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row2-screen3",
+      "file": "art/structure-redraw/stage-7/screens/row2-screen3-round1-1.png",
+      "sha256": "521625900d15947701a354c9e7f6aeb534abef8f9076245d16c19a04b4b8dd4e",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row2-screen4",
+      "file": "art/structure-redraw/stage-7/screens/row2-screen4-round1-1.png",
+      "sha256": "d7f5b3f6fb37e0fee5ee090a632dc0d6c68560f3b8754bfccf6490b566f02aa5",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.762509346959123,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row3-screen0",
+      "file": "art/structure-redraw/stage-7/screens/row3-screen0-round1-1.png",
+      "sha256": "27b2e711dbced299e715ccedf21b16b1a071ade1f6d273db684785e4928bf009",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": 132,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": 1.2270220588235294,
+      "reason": "Retain original upper pipe routing after two non-faithful redraw rounds of the same connected pipe assembly; new foreground/floor retained below a 32-source-pixel smooth blend. Retained background is not claimed as new detail."
+    },
+    {
+      "segment": "row3-screen1",
+      "file": "art/structure-redraw/stage-7/screens/row3-screen1-round1-1.png",
+      "sha256": "f8ddecb0910cafae887cd80e37c6abd640b4930bbcc2626b628fd26728b19026",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": 132,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": 1.2270220588235294,
+      "reason": "Retain original upper pipe routing after two non-faithful redraw rounds of the same connected pipe assembly; new foreground/floor retained below a 32-source-pixel smooth blend. Retained background is not claimed as new detail."
+    },
+    {
+      "segment": "row3-screen2",
+      "file": "art/structure-redraw/stage-7/screens/row3-screen2-round1-1.png",
+      "sha256": "59b3e8c78d06d89180280723bfc66f4a44dbbcdddd4f811baae65817a2d610cc",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row3-screen3",
+      "file": "art/structure-redraw/stage-7/screens/row3-screen3-round1-1.png",
+      "sha256": "b2d8483fcbb5dc87cb82ee067641de6a153f55495563809666d1a3334e2e3b37",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Offline draft selection; complete silhouette/seam/runtime review pending"
+    },
+    {
+      "segment": "row3-screen4",
+      "file": "art/structure-redraw/stage-7/screens/row3-screen4-round2-0.png",
+      "sha256": "3a0ff5468d403cab241e688c061f43a543414925862d0824ce0c17e910e0d786",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.769441674975075,
+      "retainedBandDensity": null,
+      "reason": "Second-round background removes independent door control assembly; native-state layering still pending"
+    }
+  ],
+  "worldCoverageMinimumWeight": 0.0001440061314497143,
+  "blend": "Normalized feather in native world space, including packing-row wraps. Explicit retained background bands are declared per segment; no hidden original-image layer elsewhere.",
+  "defaultOff": true,
+  "installed": false,
+  "seamCheckStatus": "未开始",
+  "gradingStatus": "未开始",
+  "screenshotStatus": "未开始",
+  "fixedObjectStateStatus": "未开始",
+  "wholeStageComplete": false,
+  "atlasSHA256": "0236c45a964587bc06032d495bc2f5f3a22172caa2828f3f77eb9437026b3d66"
+}
