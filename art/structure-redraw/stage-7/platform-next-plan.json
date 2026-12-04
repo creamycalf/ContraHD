@@ -1,0 +1,23 @@
+{
+  "status": "候选",
+  "method": "B",
+  "source": "art\\v033-campaign\\stage-7-clean.png",
+  "sourceSHA256": "acd43b70cf1a0abd9d4284d07478eebdc2d350da17f6d32e7fb39d25d7111a3b",
+  "box": [
+    704,
+    24,
+    960,
+    280
+  ],
+  "nativeSourceDensity": 1.2270220588235294,
+  "expectedOutput": [
+    1254,
+    1254
+  ],
+  "expectedNativeDensity": 6.010490866268382,
+  "rounds": 0,
+  "geometryAuthority": "ROM collision edges; existing registration must be accounted for",
+  "installed": false,
+  "id": "platform-next",
+  "overlapWithPreviousSourcePixels": 64
+}

@@ -119,3 +119,5 @@ B：第2/4关基地、第3关瀑布、第5关雪原、第6关能源、第7关机
 固定入口原比例6611帧过关、逐帧RAM摘要原生一致；开关恢复/只读/暂停/GPU通过。手机图是844×475保原比例截图，未宣称宽屏通过。不等审看，继续第7关相邻块。
 
 第7关B两块羽化候选：[手机同帧940对比](../verification-current/structure-redraw/stage-7/platform-pair/mobile-comparison.jpg)。第二块B1经过≤1源像素自动带校正；实际拼接WebP双向结构均≥0.918、ROM拟合最大0.353。仍默认关闭，整关未完成。四候选/带校正见platform-right-round1，完整提示词art/structure-redraw/stage-7/platform-right-provenance.json。
+
+第7关B第三块：否定。两轮四候选和自动校正仍未达双向0.90，未接图集、原图保留。对比见platform-next-round1/comparison.jpg及platform-next-round2/comparison.jpg；继续右侧区块。

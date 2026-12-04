@@ -1,0 +1,80 @@
+{
+  "status": "否定",
+  "tile": "platform-next",
+  "sourceBox": [
+    704,
+    24,
+    960,
+    280
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "candidates": [
+        {
+          "candidate": 0,
+          "sourceRecall": 0.9216867469879518,
+          "candidatePrecision": 0.8511738957421409,
+          "maximumFittedLandingDeviation": 0.624787775891352,
+          "passed": false
+        },
+        {
+          "candidate": 1,
+          "sourceRecall": 0.9270021261516654,
+          "candidatePrecision": 0.811005936146318,
+          "maximumFittedLandingDeviation": 1.0050933786077991,
+          "passed": false
+        },
+        {
+          "candidate": 2,
+          "sourceRecall": 0.9039688164422396,
+          "candidatePrecision": 0.8420883791803673,
+          "maximumFittedLandingDeviation": 0.624787775891352,
+          "passed": false
+        },
+        {
+          "candidate": 3,
+          "sourceRecall": 0.8811126860382708,
+          "candidatePrecision": 0.821501014198783,
+          "maximumFittedLandingDeviation": 0.624787775891352,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "candidates": [
+        {
+          "candidate": 0,
+          "sourceRecall": 0.9175230333097094,
+          "candidatePrecision": 0.8418640776699029,
+          "maximumFittedLandingDeviation": 0.624787775891352,
+          "passed": false
+        },
+        {
+          "candidate": 1,
+          "sourceRecall": 0.9225726435152374,
+          "candidatePrecision": 0.8799665411961523,
+          "maximumFittedLandingDeviation": 0.624787775891352,
+          "passed": false
+        },
+        {
+          "candidate": 2,
+          "sourceRecall": 0.9068922749822821,
+          "candidatePrecision": 0.8942877046325323,
+          "maximumFittedLandingDeviation": 0.7877758913412579,
+          "passed": false
+        },
+        {
+          "candidate": 3,
+          "sourceRecall": 0.75,
+          "candidatePrecision": 0.8538181818181818,
+          "maximumFittedLandingDeviation": 999,
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "reason": "Both redraw rounds remain below0.90 reverse main-line overlap after global/local-band alignment. Not selected. Keep original source; no third round.",
+  "installed": false
+}

@@ -19,7 +19,7 @@ def covered(a,b,tol):
    ya,yb=max(0,dy),min(h,h+dy);xa,xb=max(0,dx),min(w,w+dx);result[ya:yb,xa:xb]|=b[ya-dy:yb-dy,xa-dx:xb-dx]
  return float((a&result).sum()/max(1,a.sum()))
 def main():
- p=argparse.ArgumentParser();p.add_argument('directory');p.add_argument('--output',required=True);p.add_argument('--tile',default='platform');s=p.parse_args();a=Path(s.directory);out=Path(s.output);out.mkdir(parents=True,exist_ok=True)
+ p=argparse.ArgumentParser();p.add_argument('directory');p.add_argument('--output',required=True);p.add_argument('--tile',default='platform');p.add_argument('--round',type=int,default=1);s=p.parse_args();a=Path(s.directory);out=Path(s.output);out.mkdir(parents=True,exist_ok=True)
  plan=json.loads((a/f'{s.tile}-plan.json').read_text());lines=json.loads((a/'rom-landing-lines.json').read_text())['lines'];src=Image.open(a/f'{s.tile}-source.png').convert('RGB');sx=1335/1088;sy=1178/960;box=plan['box'];guides=[]
  for row in range(4):
   for line in lines:
@@ -37,7 +37,7 @@ def main():
   return rows
  ref=major(src);reports=[];sheet=Image.new('RGB',(src.width*5,src.height+28),'#101821');sheet.paste(src,(0,28));d=ImageDraw.Draw(sheet);d.text((6,6),'v075 source',fill='white')
  for i in range(4):
-  candidate=Image.open(a/f'{s.tile}-round1-{i}.png').convert('RGB');small=candidate.resize(src.size,Image.Resampling.LANCZOS);best=None
+  candidate=Image.open(a/f'{s.tile}-round{s.round}-{i}.png').convert('RGB');small=candidate.resize(src.size,Image.Resampling.LANCZOS);best=None
   for scale in [.99,1,1.01]:
    for y in range(-3,4):
     for x in range(-3,4):
@@ -48,7 +48,7 @@ def main():
   # Apply the measured global transform to original generated pixels, not a
   # downsampled image. Original raw candidates always remain available.
   n=candidate.width;rx=n/src.width;ry=candidate.height/src.height
-  aligned=candidate.transform(candidate.size,Image.Transform.AFFINE,(1/scale,0,n/2-(n/2+x*rx)/scale,0,1/scale,candidate.height/2-(candidate.height/2+y*ry)/scale),Image.Resampling.BICUBIC);aligned.save(a/f'{s.tile}-round1-{i}-aligned.png')
+  aligned=candidate.transform(candidate.size,Image.Transform.AFFINE,(1/scale,0,n/2-(n/2+x*rx)/scale,0,1/scale,candidate.height/2-(candidate.height/2+y*ry)/scale),Image.Resampling.BICUBIC);aligned.save(a/f'{s.tile}-round{s.round}-{i}-aligned.png')
   report=dict(candidate=i,status='候选',density=plan['nativeSourceDensity']*min(rx,ry),alignment=dict(scale=scale,sourceShift=[x,y]),majorEdges=dict(sourceRecall=forward,candidatePrecision=reverse,required=.90,sourcePixels=int(ref.sum())),rawGradientDiagnostic=dict(romLandings=foot,maximumFootOffset=maximum,missingLandingSamples=missing),footStatus='未开始',platformInventoryStatus='未开始',platformInventoryReason='Explicit platform-like silhouette review is still required; long-line overlap alone is insufficient',majorStructurePassed=forward>=.90 and reverse>=.90,structurePassed=False)
   if not report['majorStructurePassed']:report['status']='否定'
   reports.append(report);sheet.paste(at,((i+1)*src.width,28));d.text(((i+1)*src.width+6,6),f'B{i} edge {forward:.2f}/{reverse:.2f} raw gradient {maximum:.2f}',fill='white')

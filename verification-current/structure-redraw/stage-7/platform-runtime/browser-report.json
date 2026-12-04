@@ -1,4 +1,9 @@
 {
+  "sources": {
+    "pc-app/stage7-redraw.js": "0a793810d439a269089855e2ceea2698c8d158583352ff25dd84a18143bf3991",
+    "art/structure-redraw/stage-7/accepted-blocks.json": "b994ec3aed5cb57146f66d5b868ef17fb98db5d8a233f43c46c56045be5cc6f5",
+    "art/structure-redraw/stage-7/stage-7-structural-test.webp": "976185405bdab967357e3f95282e7336842d59cbeb9c48e5f11fcdb69b442b78"
+  },
   "scope": "Fixed-entry default-off/toggle/read-only and real complete stage7 input route; partial B painting only. Isolated profile, no RAM patches.",
   "defaultOff": true,
   "result": {

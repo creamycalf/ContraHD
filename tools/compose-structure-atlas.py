@@ -7,7 +7,7 @@ R=Path(__file__).resolve().parents[1];A=R/'art/structure-redraw/stage-7';manifes
 for item in manifest['blocks']:
  tile=item['tile'];index=item['candidate'];plan=json.loads((A/f'{tile}-plan.json').read_text());edge=json.loads((R/item['edgeReport']).read_text())['candidates'][index];land=json.loads((R/item['landingReport']).read_text())['candidates'][index];edge=edge[item['edgeKey']] if item.get('edgeKey') else edge
  assert edge['sourceRecall']>=.9 and edge['candidatePrecision']>=.9 and land['passed'] and item['samePlatformInventory']
- patch=Image.open(A/f'{tile}-round1-{index}-{item["variant"]}.png').convert('RGB');scale=patch.width/256
+ patch=Image.open(A/f'{tile}-round{item.get("round",1)}-{index}-{item["variant"]}.png').convert('RGB');scale=patch.width/256
  if out is None:out=source.resize((round(source.width*scale),round(source.height*scale)),Image.Resampling.LANCZOS)
  assert abs(patch.height/256-scale)<.001
  yy,xx=np.indices((patch.height,patch.width));dist=np.minimum.reduce([xx,yy,patch.width-1-xx,patch.height-1-yy]);alpha=np.clip(dist/(manifest['featherSourcePixels']*scale),0,1);alpha=alpha*alpha*(3-2*alpha);out.paste(patch,(round(plan['box'][0]*scale),round(plan['box'][1]*scale)),Image.fromarray((alpha*255).astype('uint8')))

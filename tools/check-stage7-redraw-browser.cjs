@@ -1,6 +1,6 @@
 const {app,BrowserWindow}=require('electron'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{createDevServer}=require('./serve-dev.cjs');
 const root=path.resolve(__dirname,'..'),out=path.join(root,'verification-current/structure-redraw/stage-7/platform-runtime');fs.mkdirSync(out,{recursive:true});app.setPath('userData',path.join(out,'isolated-profile'));let win,server;
-app.whenReady().then(async()=>{const report={scope:'Fixed-entry default-off/toggle/read-only and real complete stage7 input route; partial B painting only. Isolated profile, no RAM patches.'};try{
+app.whenReady().then(async()=>{const report={sources:Object.fromEntries(['pc-app/stage7-redraw.js','art/structure-redraw/stage-7/accepted-blocks.json','art/structure-redraw/stage-7/stage-7-structural-test.webp'].map(p=>[p,require('node:crypto').createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex')])),scope:'Fixed-entry default-off/toggle/read-only and real complete stage7 input route; partial B painting only. Isolated profile, no RAM patches.'};try{
  server=createDevServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));win=new BrowserWindow({show:false,width:844,height:475,webPreferences:{sandbox:true,offscreen:true,backgroundThrottling:false}});const js=s=>win.webContents.executeJavaScript(s);
  await win.loadURL(`http://127.0.0.1:${server.address().port}/pc-app/`);
  for(let i=0;!await js('window.campaign059?.ready&&renderAssetsReady');i++){if(i>600)throw Error('Boot timeout');await new Promise(r=>setTimeout(r,100));}

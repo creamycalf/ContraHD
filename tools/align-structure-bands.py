@@ -4,7 +4,7 @@ import argparse,json,importlib.util
 import numpy as np
 from PIL import Image,ImageFilter
 spec=importlib.util.spec_from_file_location('structure',Path(__file__).with_name('check-structure-redraw.py'));module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
-p=argparse.ArgumentParser();p.add_argument('directory');p.add_argument('--tile',required=True);p.add_argument('--output',required=True);args=p.parse_args();a=Path(args.directory);q=Path(args.output)
+p=argparse.ArgumentParser();p.add_argument('directory');p.add_argument('--tile',required=True);p.add_argument('--output',required=True);p.add_argument('--round',type=int,default=1);args=p.parse_args();a=Path(args.directory);q=Path(args.output)
 ref=module.major(Image.open(a/f'{args.tile}-source.png').convert('RGB'));density=1178/960
 def field(ref,candidate,axis,radius):
  ref=np.swapaxes(ref,axis,0);candidate=np.swapaxes(candidate,axis,0);shifts=[]
@@ -23,7 +23,7 @@ def field(ref,candidate,axis,radius):
  return values
 reports=[]
 for i in range(4):
- im=Image.open(a/f'{args.tile}-round1-{i}-aligned.png').convert('RGB');small=im.resize((256,256),Image.Resampling.LANCZOS);best=None
+ im=Image.open(a/f'{args.tile}-round{args.round}-{i}-aligned.png').convert('RGB');small=im.resize((256,256),Image.Resampling.LANCZOS);best=None
  for radius in [1,2]:
   e=module.major(small);dy=field(ref,e,0,radius);dx=field(ref,e,1,radius);mesh=[];scale=im.width/256
   for y in range(0,im.height,32):
@@ -33,5 +33,5 @@ for i in range(4):
     mesh.append(((x,y,x1,y1),(*point(x,y),*point(x,y1),*point(x1,y1),*point(x1,y))))
   warped=im.transform(im.size,Image.Transform.MESH,mesh,Image.Resampling.BICUBIC);edge=module.major(warped.resize((256,256),Image.Resampling.LANCZOS));recall=module.covered(ref,edge,density);precision=module.covered(edge,ref,density);score=min(recall,precision)
   if best is None or score>best[0]:best=(score,warped,dict(candidate=i,radiusSourcePixels=radius,maximumSourceDisplacement=float(max(abs(dx).max(),abs(dy).max())),sourceRecall=recall,candidatePrecision=precision,majorPassed=recall>=.9 and precision>=.9))
- best[1].save(a/f'{args.tile}-round1-{i}-bands.png');reports.append(best[2])
+ best[1].save(a/f'{args.tile}-round{args.round}-{i}-bands.png');reports.append(best[2])
 q.mkdir(parents=True,exist_ok=True);(q/'band-report.json').write_text(json.dumps(dict(status='候选',method='Smooth separable source-coordinate bands, displacement <=2 source pixels; independent ROM landing recheck required',candidates=reports),indent=2),encoding='utf8');print(json.dumps(reports))
