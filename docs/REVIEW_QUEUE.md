@@ -84,3 +84,5 @@
 基地base-player/7：四候选 ../verification-current/base-density/base-7/art-gate/comparison.png；下排2张彩色轮廓光否定，当前选上排左图。密度13.947、真实235/376帧，实机base-7/stage-2/review.jpg与stage-4/review.jpg，默认关闭。
 
 基地base-player/8：四候选 ../verification-current/base-density/base-8/art-gate/comparison.png；实机base-8/stage-2/review.jpg与stage-4/review.jpg。密度14，真实439/703帧，默认关闭。
+
+第1关优先主角池23/17：分别复用main14/main4，key/同图集格/目标尺寸一致证据art/actor-density-candidate/priority-reuse.json。路线23实际19帧并过关，普通输入17实际159帧。截图 ../verification-current/base-density-stage-1/player-route.png 与player-up.png，默认关闭。

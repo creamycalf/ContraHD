@@ -1,0 +1,46 @@
+[
+  {
+    "priority": "stage1-player/17",
+    "fallback": 4,
+    "sameKey": true,
+    "key": "[1,3417403966,[{\"tile\":60,\"attr\":0,\"x\":-4,\"y\":26},{\"tile\":62,\"attr\":0,\"x\":4,\"y\":26},{\"tile\":66,\"attr\":0,\"x\":3,\"y\":42},{\"tile\":128,\"attr\":0,\"x\":-2,\"y\":10},{\"tile\":130,\"attr\":0,\"x\":6,\"y\":-6},{\"tile\":132,\"attr\":0,\"x\":6,\"y\":10}]]",
+    "native": [
+      14,
+      45
+    ],
+    "sameAtlasCell": true
+  },
+  {
+    "priority": "stage1-player/18",
+    "fallback": 5,
+    "sameKey": true,
+    "key": "[1,3417403966,[{\"tile\":60,\"attr\":0,\"x\":-4,\"y\":25},{\"tile\":62,\"attr\":0,\"x\":4,\"y\":25},{\"tile\":66,\"attr\":0,\"x\":3,\"y\":41},{\"tile\":128,\"attr\":0,\"x\":-2,\"y\":10},{\"tile\":130,\"attr\":0,\"x\":6,\"y\":-6},{\"tile\":132,\"attr\":0,\"x\":6,\"y\":10}]]",
+    "native": [
+      14,
+      44
+    ],
+    "sameAtlasCell": true
+  },
+  {
+    "priority": "stage1-player/21",
+    "fallback": 8,
+    "sameKey": true,
+    "key": "[1,2385422604,[{\"tile\":60,\"attr\":0,\"x\":-4,\"y\":16},{\"tile\":62,\"attr\":0,\"x\":4,\"y\":16},{\"tile\":66,\"attr\":0,\"x\":3,\"y\":32},{\"tile\":140,\"attr\":0,\"x\":0,\"y\":0},{\"tile\":142,\"attr\":0,\"x\":8,\"y\":0}]]",
+    "native": [
+      16,
+      35
+    ],
+    "sameAtlasCell": true
+  },
+  {
+    "priority": "stage1-player/23",
+    "fallback": 14,
+    "sameKey": true,
+    "key": "[1,2664239182,[{\"tile\":52,\"attr\":0,\"x\":0,\"y\":16},{\"tile\":54,\"attr\":0,\"x\":8,\"y\":16},{\"tile\":64,\"attr\":0,\"x\":0,\"y\":32},{\"tile\":134,\"attr\":0,\"x\":0,\"y\":0},{\"tile\":136,\"attr\":0,\"x\":8,\"y\":0},{\"tile\":138,\"attr\":0,\"x\":13,\"y\":5}]]",
+    "native": [
+      21,
+      35
+    ],
+    "sameAtlasCell": true
+  }
+]

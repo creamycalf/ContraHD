@@ -262,5 +262,49 @@
     "baselinePassed": false,
     "candidateDensity": 14.0,
     "status": "候选"
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-ground-0.png",
+    "code": 22,
+    "index": "stage1-player/17",
+    "native": [
+      14,
+      45
+    ],
+    "crop": [
+      4,
+      4,
+      222,
+      578
+    ],
+    "image": "../art/actor-density-candidate/player-0-2.png",
+    "baselineDensity": 5.688888888888889,
+    "baselinePassed": false,
+    "candidateDensity": 12.844444444444445,
+    "status": "候选",
+    "reusedFrom": 4
+  },
+  {
+    "pool": "stage1-player",
+    "source": "v010-complete/player-ground-0.png",
+    "code": 19,
+    "index": "stage1-player/23",
+    "native": [
+      21,
+      35
+    ],
+    "crop": [
+      4,
+      4,
+      420,
+      565
+    ],
+    "image": "../art/actor-density-candidate/player-4-2.png",
+    "baselineDensity": 5.885714285714286,
+    "baselinePassed": false,
+    "candidateDensity": 16.142857142857142,
+    "status": "候选",
+    "reusedFrom": 14
   }
 ]

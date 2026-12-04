@@ -12,4 +12,4 @@
 | base7/8 | 13.947/14 | 第2/4关235/376；439/703 |
 index31首轮光晕否定、末轮候选13.625；八关与普通输入均未采到，已移出运行清单记BLOCKERS。base5/6未采到，保留待测。优先第1关角色池与fallback不同，不以加载当实际使用。
 清单art/actor-density-candidate/player-manifest.json；原稿/提示词/provenance同目录；使用审计verification-current/pose-usage。逐姿态报告/四候选/截图在player-density/index-*、base-density/base-*，REVIEW_QUEUE列入口。
-12/58已有默认关闭候选；下一项第1关优先池23，与main14同原生形状键可复用候选后实测。美术/锚点人工认可未开始，技术路线通过不代表宽屏/连续战役/真机通过。
+14/58已有默认关闭候选；第1关优先池23/17分别复用main14/4，同key/图集格/目标尺寸；实际路线19帧/普通输入159帧，其他未采到复用项不接。下一项低密度敌人。美术/锚点人工认可未开始，技术路线通过不代表宽屏/连续战役/真机通过。

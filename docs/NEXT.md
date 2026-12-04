@@ -7,10 +7,11 @@
 瀑布1200帧3047水面像素动/停/只读/GPU通过；背景/旧细节图集仍未替换。
 角色main-player index4/5/8/9/14已接，真实路线27/112/185/49/107帧；默认关闭。
 基地base-player0/1/2/3/4/7/8已接，第2/4关真实出现且过关；默认关闭。
-当前：第1关优先池stage1-player/23，与main14原生形状键完全相同，复用同姿态候选后实测。
+第1关优先池23/17同姿态复用通过，实际路线19帧/普通输入159帧，默认关闭。
+当前下一项：低密度敌人裁片，先扩展实际使用审计，按出现频率逐项替换。
 base8已接，真实439/703帧；base7真实235/376帧，均过关。
 base5/6八关路线未采到保留待测；index31两轮用完未采到，已移出运行清单并记BLOCKERS。
-312加载裁片中58不足，12个已有候选；完整清单art/actor-density-candidate/all-plan.json。
+312加载裁片中58不足，14个已有候选；完整清单art/actor-density-candidate/all-plan.json。
 运行清单art/actor-density-candidate/player-manifest.json；plan/reference是旧稿计划，不是已安装。
 实际使用审计verification-current/pose-usage/report.json；逐项证据player-density、base-density。
 11主场景变体仍尺寸不足，基地/背景/剩余角色继续替换；远景最弱方向和设备硬件待审。
