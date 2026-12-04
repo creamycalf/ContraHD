@@ -426,5 +426,35 @@
     "baselinePassed": false,
     "candidateDensity": 19.8,
     "status": "候选"
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/soldiers-fixed-0.png",
+    "code": 68,
+    "config": 0,
+    "index": "soldiers-0/15",
+    "native": [
+      8,
+      7
+    ],
+    "crop": [
+      4,
+      4,
+      424,
+      284
+    ],
+    "image": "../art/actor-density-candidate/enemy-3-2.png",
+    "observed": [
+      {
+        "stage": 1,
+        "frames": 224,
+        "firstFrame": 1204
+      }
+    ],
+    "totalFrames": 224,
+    "baselineDensity": 5.857142857142857,
+    "baselinePassed": false,
+    "candidateDensity": 40.57142857142857,
+    "status": "候选"
   }
 ]

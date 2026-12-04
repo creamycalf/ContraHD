@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four faithful high-definition refinements of the attached tiny GAME SPRITE VISIBILITY FRAGMENT,2x2 equal grid, transparent alpha. This is intentionally only the visible red helmet and upper face of a soldier, not a full character. Same partial view in all four: red combat helmet with small side fittings, dark hair edge, tan brow, eye looking right, ear at left; LOWER FACE AND BODY ARE NOT VISIBLE and end along the reference's exact flat bottom cutoff. Match the reference crop silhouette, eye position, helmet contour and width-to-height ratio precisely. Do NOT add a neck, shoulders, torso, full head, blood, injury or any new visible area. Place each small fragment centered with broad empty transparent margins so its intentional bottom cutoff is inside the cell. Realistic polished2.5D game style matching reference's red helmet, detailed metal and face pixels at native resolution. Four subtle finish variants; crisp alpha edge, no glow, haze, ground, background, text, borders or scene. Max native resolution target2048square.",
+  "reference": "enemy-3-reference.png",
+  "source": "v011-campaign/soldiers-fixed-0.png",
+  "index": "soldiers-0/15",
+  "method": "Intentional original8x7 visible fragment only; do not complete hidden head/body. Exact part hashes and target unchanged. Default off."
+}

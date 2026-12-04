@@ -1,5 +1,7 @@
 # 待查看效果
 状态：候选
+
+★★ 2026-12-04第二次调整：金属、雪地遮罩、瀑布岩石、异形、丛林材质覆盖效果已被用户否定。下方相关图仅保留历史，不再待批准或继续迭代；所有开关默认关闭。后续以v075原图保构图超分与同帧手机对比为准。
 ## 第4步 基地/瀑布侧边装饰
 运行npm run dev，设置勾选“基地与瀑布侧边装饰（候选）”；默认关闭。
 第2/4关金属侧框，第3关青色岩壁线条侧框。24组模式切换检查通过，中央原比例图像不变。
@@ -97,3 +99,5 @@
 基地胶囊base-hall-0/9：四候选 ../verification-current/enemy-density/enemy-1/art-gate/comparison.png；实机enemy-1/stage-2/review.jpg与stage-4/review.jpg。密度17.545、真实196/415帧次，两关逐帧2KB RAM摘要与原生一致；默认关闭。
 
 基地绿兵base-hall-0/2：四候选 ../verification-current/enemy-density/enemy-2/art-gate/comparison.png；实机enemy-2/stage-2/review.jpg与stage-4/review.jpg。密度19.8、真实224/166帧次，两关RAM摘要原生一致，默认关闭。
+
+角色片段soldiers-0/15收尾：../verification-current/enemy-density/enemy-3/art-gate/comparison.png；实机enemy-3/stage-1/review.jpg。原8×7，真实224帧，RAM摘要原生一致；默认关闭。

@@ -3,25 +3,27 @@
   "scope": "Fixed-entry isolated original-aspect controller route, native enemy pose matches only. No forced enemy or player states.",
   "sources": {
     "pc-app/actor-density.js": "0c1574869d17a017939107c5e9e5889024f6ea77abd4c80ad8413f2f9277d404",
-    "art/actor-density-candidate/player-manifest.json": "de74892d4476bd30470223eaa2217985116834ca095ecb14d5a4e2589c119e99"
+    "art/actor-density-candidate/player-manifest.json": "dfd980a438a011f25430a135d57909de96ae4ae33c2b9379fa1f2cb14e288699"
   },
   "defaultOff": true,
   "route": {
+    "ramHash": 1572559432,
     "frames": 4560,
     "completed": true,
     "byIndex": {
-      "soldiers-0/8": 112
+      "soldiers-0/8": 112,
+      "soldiers-0/15": 224
     },
     "pose": {
-      "index": "soldiers-0/8",
-      "slot": 15,
-      "frame": 116,
-      "density": 15.625,
+      "index": "soldiers-0/15",
+      "slot": 8,
+      "frame": 1204,
+      "density": 40.57142857142857,
       "native": {
-        "x": 199,
-        "y": 85,
-        "w": 16,
-        "h": 32
+        "x": 235,
+        "y": 99,
+        "w": 8,
+        "h": 7
       },
       "flip": true,
       "flipY": false
@@ -33,5 +35,6 @@
     "restored": true,
     "readOnly": true
   },
+  "nativeRAMHash": 1572559432,
   "passed": true
 }
