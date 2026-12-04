@@ -1,0 +1,177 @@
+{
+  "status": "候选",
+  "segment": "row0-screen0",
+  "round": 1,
+  "sourceBox": [
+    0,
+    0,
+    354,
+    294
+  ],
+  "candidate": "art/structure-redraw/stage-7/screens/row0-screen0-round1-1.png",
+  "candidateSHA256": "9e517b8fe1a618b89f1264079d804c1eabb00cd577ddeecb3b4b3f4a9c720a7f",
+  "dimensions": [
+    1376,
+    1143
+  ],
+  "newDetailDensity": 4.769441674975075,
+  "method": "ROM horizontal line distributed support >=0.60; gradient >8; dominance 1.4; Gaussian 0.6",
+  "sourceBaseline": [
+    {
+      "x0": 84,
+      "x1": 346,
+      "y": 176.7,
+      "nativeY": 144,
+      "profile": [
+        {
+          "y": 169,
+          "support": 0.25190839694656486
+        },
+        {
+          "y": 170,
+          "support": 0.31679389312977096
+        },
+        {
+          "y": 171,
+          "support": 0.026717557251908396
+        },
+        {
+          "y": 172,
+          "support": 0.3511450381679389
+        },
+        {
+          "y": 173,
+          "support": 0.26717557251908397
+        },
+        {
+          "y": 174,
+          "support": 0.04961832061068702
+        },
+        {
+          "y": 175,
+          "support": 0.6183206106870229
+        },
+        {
+          "y": 176,
+          "support": 0.7786259541984732
+        },
+        {
+          "y": 177,
+          "support": 0.683206106870229
+        },
+        {
+          "y": 178,
+          "support": 0.5801526717557252
+        },
+        {
+          "y": 179,
+          "support": 0.6183206106870229
+        },
+        {
+          "y": 180,
+          "support": 0.6374045801526718
+        },
+        {
+          "y": 181,
+          "support": 0.6335877862595419
+        },
+        {
+          "y": 182,
+          "support": 0.6068702290076335
+        },
+        {
+          "y": 183,
+          "support": 0.5801526717557252
+        }
+      ],
+      "fit": {
+        "y": 177,
+        "support": 0.683206106870229
+      },
+      "offsetNative": 0.24448217317488194
+    }
+  ],
+  "landings": [
+    {
+      "x0": 84,
+      "x1": 346,
+      "y": 176.7,
+      "nativeY": 144,
+      "profile": [
+        {
+          "y": 169,
+          "support": 0.07633587786259542
+        },
+        {
+          "y": 170,
+          "support": 0.3473282442748092
+        },
+        {
+          "y": 171,
+          "support": 0.030534351145038167
+        },
+        {
+          "y": 172,
+          "support": 0.3473282442748092
+        },
+        {
+          "y": 173,
+          "support": 0.15267175572519084
+        },
+        {
+          "y": 174,
+          "support": 0.030534351145038167
+        },
+        {
+          "y": 175,
+          "support": 0.4580152671755725
+        },
+        {
+          "y": 176,
+          "support": 0.7519083969465649
+        },
+        {
+          "y": 177,
+          "support": 0.6641221374045801
+        },
+        {
+          "y": 178,
+          "support": 0.6145038167938931
+        },
+        {
+          "y": 179,
+          "support": 0.6526717557251909
+        },
+        {
+          "y": 180,
+          "support": 0.6984732824427481
+        },
+        {
+          "y": 181,
+          "support": 0.7022900763358778
+        },
+        {
+          "y": 182,
+          "support": 0.6946564885496184
+        },
+        {
+          "y": 183,
+          "support": 0.6526717557251909
+        }
+      ],
+      "fit": {
+        "y": 177,
+        "support": 0.6641221374045801
+      },
+      "offsetNative": 0.24448217317488194
+    }
+  ],
+  "maximumNativeDeviation": 0.24448217317488194,
+  "landingPassed": true,
+  "densityPassed": false,
+  "inventoryStatus": "未开始",
+  "silhouetteStatus": "未开始",
+  "visualQualityStatus": "未开始",
+  "accepted": false,
+  "defaultOff": true
+}

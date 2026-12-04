@@ -1,0 +1,283 @@
+{
+  "status": "候选",
+  "method": "B-full-screen",
+  "source": "art/v033-campaign/stage-7-clean.png",
+  "sourceSHA256": "acd43b70cf1a0abd9d4284d07478eebdc2d350da17f6d32e7fb39d25d7111a3b",
+  "sourceSize": [
+    1335,
+    1178
+  ],
+  "nativePacking": {
+    "scaleX": 1.2270220588235294,
+    "scaleY": 1.2270833333333333,
+    "rowStride": 960,
+    "rowHeight": 240,
+    "paddingX": 64
+  },
+  "policy": "Two candidates per round; at most two rounds. Check object inventory, silhouettes and ROM landing deviation <=1 native pixel; decorative edge recall is not an acceptance gate. Retain source on failure. Offline batch before runtime screenshots.",
+  "targetDensity": 6,
+  "defaultOff": true,
+  "wholeStageComplete": false,
+  "segments": [
+    {
+      "id": "row0-screen0",
+      "box": [
+        0,
+        0,
+        354,
+        294
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row0-screen0-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row0-screen1",
+      "box": [
+        275,
+        0,
+        629,
+        294
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row0-screen1-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row0-screen2",
+      "box": [
+        550,
+        0,
+        904,
+        294
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row0-screen2-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row0-screen3",
+      "box": [
+        825,
+        0,
+        1179,
+        294
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row0-screen3-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row0-screen4",
+      "box": [
+        981,
+        0,
+        1335,
+        294
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row0-screen4-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row1-screen0",
+      "box": [
+        0,
+        294,
+        354,
+        589
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row1-screen0-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row1-screen1",
+      "box": [
+        275,
+        294,
+        629,
+        589
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row1-screen1-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row1-screen2",
+      "box": [
+        550,
+        294,
+        904,
+        589
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row1-screen2-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row1-screen3",
+      "box": [
+        825,
+        294,
+        1179,
+        589
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row1-screen3-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row1-screen4",
+      "box": [
+        981,
+        294,
+        1335,
+        589
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row1-screen4-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row2-screen0",
+      "box": [
+        0,
+        589,
+        354,
+        884
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row2-screen0-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row2-screen1",
+      "box": [
+        275,
+        589,
+        629,
+        884
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row2-screen1-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row2-screen2",
+      "box": [
+        550,
+        589,
+        904,
+        884
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row2-screen2-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row2-screen3",
+      "box": [
+        825,
+        589,
+        1179,
+        884
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row2-screen3-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row2-screen4",
+      "box": [
+        981,
+        589,
+        1335,
+        884
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row2-screen4-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row3-screen0",
+      "box": [
+        0,
+        884,
+        354,
+        1178
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row3-screen0-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row3-screen1",
+      "box": [
+        275,
+        884,
+        629,
+        1178
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row3-screen1-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row3-screen2",
+      "box": [
+        550,
+        884,
+        904,
+        1178
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row3-screen2-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row3-screen3",
+      "box": [
+        825,
+        884,
+        1179,
+        1178
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row3-screen3-source.png",
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "row3-screen4",
+      "box": [
+        981,
+        884,
+        1335,
+        1178
+      ],
+      "nativeSpan": 288.5033707865168,
+      "source": "art/structure-redraw/stage-7/screens/row3-screen4-source.png",
+      "status": "未开始",
+      "rounds": 0
+    }
+  ]
+}

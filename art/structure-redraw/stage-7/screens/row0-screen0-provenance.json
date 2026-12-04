@@ -1,0 +1,20 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "prompts": [
+    "Use case: style-transfer. Edit target: the referenced stage7 hangar environment crop. Render exactly the SAME scene as next-generation hand-painted 2.5D game background at 1792x1488. Preserve every object, silhouette, horizontal landing top, wall boundary, pipe, ladder, railing, support, background panel and opening at the exact normalized coordinates and scale of the source. Preserve orange/gold metal trims, dark green panels, silver steel and black empty left recess. Do not add/delete/replace objects or add platform-like seams or ledges. Retain exact orthographic side view, crop bounds and layout. Improve only the painting: convincing thick cast steel, subtle machining and worn edges, rich indirect amber light, controlled metallic reflections, sculpted volume and crisp fine detail. Avoid pixel outlines, flat gray replacement rectangles, extra scenery, labels and text. All horizontal landing silhouettes must stay exact. One full bleed environment crop, no border.",
+    "Use case: style-transfer. Edit target: the referenced stage7 hangar environment crop. Render exactly the SAME scene as next-generation hand-painted 2.5D game background at 1792x1488. Preserve every object, silhouette, horizontal landing top, wall boundary, pipe, ladder, railing, support, background panel and opening at the exact normalized coordinates and scale of the source. Preserve orange/gold metal trims, dark green panels, silver steel and black empty left recess. Do not add/delete/replace objects or add platform-like seams or ledges. Retain exact orthographic side view, crop bounds and layout. Improve only the painting: convincing thick cast steel, subtle machining and worn edges, rich indirect amber light, controlled metallic reflections, sculpted volume and crisp fine detail. Avoid pixel outlines, flat gray replacement rectangles, extra scenery, labels and text. All horizontal landing silhouettes must stay exact. One full bleed environment crop, no border. Variant B. REQUIRED actual output resolution 2048x1696 pixels or larger, without upscaling existing pixels. Keep exact source geometry; orange platform top at source y=177 and its lower edge at y=196; silver floor top y=197, two base bands y=214 and y=249; right orange supports at x=238 and x=274. Preserve the source empty area and all full bleed boundaries. Do not move or widen railings and support silhouettes."
+  ],
+  "generatedSources": [
+    "C:/Users/lxx/.codex/generated_images/01a2405f-265e-78b0-a527-e143d673c5c4/exec-24d56d69-a2c6-4c52-94d5-7524d9053db8.png",
+    "C:/Users/lxx/.codex/generated_images/01a2405f-265e-78b0-a527-e143d673c5c4/exec-d5b982cf-64b1-4130-941f-40bf2578c664.png"
+  ],
+  "round": 1,
+  "installed": false,
+  "actualResolution": [
+    1376,
+    1143
+  ],
+  "newDetailDensity": 4.76944,
+  "reason": "两张落脚线通过，输出尺寸均低于近景密度6。保留未安装，不以插值冒充新增细节。物件/轮廓自评仍待集中复核。"
+}
