@@ -104,8 +104,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row1-screen0-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row1-screen1",
@@ -117,8 +119,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row1-screen1-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row1-screen2",
@@ -130,8 +134,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row1-screen2-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row1-screen3",
@@ -143,8 +149,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row1-screen3-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row1-screen4",
@@ -156,8 +164,10 @@
       ],
       "nativeSpan": 288.5033707865168,
       "source": "art/structure-redraw/stage-7/screens/row1-screen4-source.png",
-      "status": "未开始",
-      "rounds": 0
+      "status": "候选",
+      "rounds": 1,
+      "generatedCandidates": 2,
+      "installed": false
     },
     {
       "id": "row2-screen0",
@@ -290,5 +300,6 @@
       "rounds": 0
     }
   ],
-  "backgroundDensity": 2
+  "backgroundDensity": 2,
+  "fixedObjectAudit": "未开始：所有候选接入前检查固定敌人与可破坏物未烘焙。"
 }
