@@ -1,0 +1,16 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "prompts": [
+    "Use case: style-transfer. Edit this exact full-screen stage7 mechanical hangar crop, only changing how it is PAINTED. Preserve EVERY original item: exact count, size, color family, shape and location of each platform, ceiling pipe, small hanging metal fixture, green wall panel and its red lamps, ladder, orange column, railing, door and floor pipe. Source modules must retain their same grid arrangement. Do not redesign, substitute, add or remove objects. Every platform top and bottom, step, gap and wall outline must follow source normalized coordinates exactly. Exact orthographic side view, full bleed original crop. Make the SAME objects beautifully detailed next-generation 2.5D: cast steel volume, machined surfaces, realistic thickness, subtle wear, rich amber highlights and dark green indirect light, controlled cinematic shading. No flat gray rectangles, no pixel outlines, no added props/characters/platforms, no text/UI/border. Output at least 1376x1143 (foreground target >=4.5 source pixels/native pixel). Keep all silhouettes ahead of embellishment.",
+    "Use case: style-transfer. Edit this exact full-screen stage7 mechanical hangar crop, only changing how it is PAINTED. Preserve EVERY original item: exact count, size, color family, shape and location of each platform, ceiling pipe, small hanging metal fixture, green wall panel and its red lamps, ladder, orange column, railing, door and floor pipe. Source modules must retain their same grid arrangement. Do not redesign, substitute, add or remove objects. Every platform top and bottom, step, gap and wall outline must follow source normalized coordinates exactly. Exact orthographic side view, full bleed original crop. Make the SAME objects beautifully detailed next-generation 2.5D: cast steel volume, machined surfaces, realistic thickness, subtle wear, rich amber highlights and dark green indirect light, controlled cinematic shading. No flat gray rectangles, no pixel outlines, no added props/characters/platforms, no text/UI/border. Output at least 1376x1143 (foreground target >=4.5 source pixels/native pixel). Keep all silhouettes ahead of embellishment. Variant B: more restrained reflections, same exact original contents."
+  ],
+  "generatedSources": [
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-3919c91f-9f18-4a00-99d7-03852b51f766.png",
+    "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-f2215541-d35c-4c4d-b74d-55a2d4bf297d.png"
+  ],
+  "targetDensity": 4.5,
+  "installed": false,
+  "fixedObjectAudit": "未开始：新规则接收前发起，接入前必须确认固定物未烘焙"
+}
