@@ -1,0 +1,154 @@
+[
+  {
+    "id": "base-4-0",
+    "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-4-0.png",
+    "sha256": "cbd4523d9a212f5c833e9a7511536b214ccc76c65cc9f7d7a5fe3b11de1aa50c",
+    "status": "needs-evidence",
+    "checks": {
+      "density": {
+        "status": "pass",
+        "value": 17.75,
+        "minimum": 6,
+        "alphaCrop": [
+          4,
+          4,
+          445,
+          572
+        ]
+      },
+      "alpha": {
+        "status": "pass",
+        "opaqueBorderFraction": 0.0,
+        "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+      },
+      "tiling": {
+        "status": "not-applicable"
+      },
+      "tone": {
+        "status": "needs-evidence",
+        "reason": "stage palette/brightness range has not been approved"
+      },
+      "foot": {
+        "status": "not-applicable"
+      },
+      "anchors": {
+        "status": "needs-evidence",
+        "reason": "measured foot/muzzle/anchor landmarks missing"
+      }
+    }
+  },
+  {
+    "id": "base-4-1",
+    "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-4-1.png",
+    "sha256": "daf8a28bee4f80ad15b85158c7f8f12779ee8097c63158c3519774df261cbbbf",
+    "status": "needs-evidence",
+    "checks": {
+      "density": {
+        "status": "pass",
+        "value": 17.75,
+        "minimum": 6,
+        "alphaCrop": [
+          4,
+          4,
+          446,
+          572
+        ]
+      },
+      "alpha": {
+        "status": "pass",
+        "opaqueBorderFraction": 0.0,
+        "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+      },
+      "tiling": {
+        "status": "not-applicable"
+      },
+      "tone": {
+        "status": "needs-evidence",
+        "reason": "stage palette/brightness range has not been approved"
+      },
+      "foot": {
+        "status": "not-applicable"
+      },
+      "anchors": {
+        "status": "needs-evidence",
+        "reason": "measured foot/muzzle/anchor landmarks missing"
+      }
+    }
+  },
+  {
+    "id": "base-4-2",
+    "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-4-2.png",
+    "sha256": "20f5fedfe50fda1e9e30b3ba5c91bd59c868f7f5889e07b52269d8093b6d059f",
+    "status": "needs-evidence",
+    "checks": {
+      "density": {
+        "status": "pass",
+        "value": 17.75,
+        "minimum": 6,
+        "alphaCrop": [
+          4,
+          4,
+          445,
+          572
+        ]
+      },
+      "alpha": {
+        "status": "pass",
+        "opaqueBorderFraction": 0.0,
+        "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+      },
+      "tiling": {
+        "status": "not-applicable"
+      },
+      "tone": {
+        "status": "needs-evidence",
+        "reason": "stage palette/brightness range has not been approved"
+      },
+      "foot": {
+        "status": "not-applicable"
+      },
+      "anchors": {
+        "status": "needs-evidence",
+        "reason": "measured foot/muzzle/anchor landmarks missing"
+      }
+    }
+  },
+  {
+    "id": "base-4-3",
+    "image": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\art\\actor-density-candidate\\base-4-3.png",
+    "sha256": "bb83799c1123ada26dfb8e575261c980d8d43f4e3fe690ea81609446557797d1",
+    "status": "needs-evidence",
+    "checks": {
+      "density": {
+        "status": "pass",
+        "value": 17.75,
+        "minimum": 6,
+        "alphaCrop": [
+          4,
+          4,
+          446,
+          572
+        ]
+      },
+      "alpha": {
+        "status": "pass",
+        "opaqueBorderFraction": 0.0,
+        "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+      },
+      "tiling": {
+        "status": "not-applicable"
+      },
+      "tone": {
+        "status": "needs-evidence",
+        "reason": "stage palette/brightness range has not been approved"
+      },
+      "foot": {
+        "status": "not-applicable"
+      },
+      "anchors": {
+        "status": "needs-evidence",
+        "reason": "measured foot/muzzle/anchor landmarks missing"
+      }
+    }
+  }
+]

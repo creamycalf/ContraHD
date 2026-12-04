@@ -19,7 +19,8 @@ base-player/0候选已接，密度12.84/第2、4关真实出现1338/1701帧并�
 base-player/1候选已接，密度15.1，第2/4关真实出现73/149帧并过关。
 base-player/2候选已接，密度14.44，第2/4关真实72/137帧并过关。
 base-player/3候选已接，密度13.75，第2/4关真实68/124帧并过关。
-当前下一项：base-player/4（base-4-reference.png）四候选已启动，继续同样检查。
+base-player/4候选已接，密度17.75，第2/4关真实17/78帧并过关。
+当前下一项：base-player/7（base-7-reference.png）四候选已启动；base5/6未采到保留待测。
 新增优先池后312加载裁片中58个尺寸不足，完整清单art/actor-density-candidate/all-plan.json。
 player-plan.json仅为9个旧main-player姿态；背景与基地仍未替换。
 设备分支报告在verification-current/details-audit/device-branches.json；远景最弱方向待审。

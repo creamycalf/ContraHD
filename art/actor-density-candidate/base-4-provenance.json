@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidates": 4,
+  "prompt": "Four faithful refinements of the exact rear-view game animation sprite attached,2x2 grid, genuinely transparent alpha. Same reference-specific low jumping/crouching pose in all four: shirtless muscular male viewed FROM BEHIND, red headband, black diagonal strap, blue combat trousers, black boots. Both legs splayed outward, both boot SOLES visible toward viewer at low left and right, knees bent wide, torso leaning slightly forward. Rifle held at right shoulder and pointing forward into depth, barrel above right shoulder. Preserve exact silhouette, thigh positions, sole angles, body proportions, elbows and rifle muzzle anchor. No face, no standing/running substitution. Entire gun and boots well inside each quadrant with broad empty margins. Realistic polished2.5D style matching protagonist colors, native fine surface detail; four subtle shading/material variants. Crisp edges into alpha0, no halo/glow/fringe, no ground/background/shadow plane, labels or borders. Target2048square maximum native resolution.",
+  "reference": "base-4-reference.png",
+  "source": "v018-worlds/base-player.png",
+  "index": "base-player/4",
+  "method": "Exact source rear spread-leg pose. Native24x32 and source parts/clock retained, crop/pad without scaling. Default off."
+}
