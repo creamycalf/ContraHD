@@ -1,0 +1,278 @@
+{
+  "method": "B",
+  "usesSSIM": false,
+  "sourceFootBaseline": [
+    {
+      "x0": 80.00919117647057,
+      "x1": 252,
+      "y": 113.43333333333334,
+      "nativeY": 112,
+      "measured": 57,
+      "missing": 0,
+      "maximumNativeOffset": 4.5365025466893005,
+      "medianSignedNativeOffset": 0.46179966044142307
+    },
+    {
+      "x0": 4,
+      "x1": 65.28492647058822,
+      "y": 152.7,
+      "nativeY": 144,
+      "measured": 20,
+      "missing": 1,
+      "maximumNativeOffset": 4.31918505942276,
+      "medianSignedNativeOffset": 1.874363327674033
+    },
+    {
+      "x0": 80.00919117647057,
+      "x1": 252,
+      "y": 231.23333333333332,
+      "nativeY": 208,
+      "measured": 57,
+      "missing": 0,
+      "maximumNativeOffset": 4.69949066213923,
+      "medianSignedNativeOffset": 2.2546689303905034
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "status": "候选",
+      "density": 6.010490866268382,
+      "alignment": {
+        "scale": 1,
+        "sourceShift": [
+          0,
+          0
+        ]
+      },
+      "majorEdges": {
+        "sourceRecall": 0.9053244451944984,
+        "candidatePrecision": 0.9248660030627871,
+        "required": 0.9,
+        "sourcePixels": 11851
+      },
+      "maximumFootOffset": 4.69949066213923,
+      "missingLandingSamples": 0,
+      "platformInventoryStatus": "未开始",
+      "platformInventoryReason": "Explicit platform-like silhouette review is still required; long-line overlap alone is insufficient",
+      "structurePassed": false,
+      "rawGradientDiagnostic": [
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 113.43333333333334,
+          "nativeY": 112,
+          "measured": 57,
+          "missing": 0,
+          "maximumNativeOffset": 4.5365025466893005,
+          "medianSignedNativeOffset": 2.9066213921901496
+        },
+        {
+          "x0": 4,
+          "x1": 65.28492647058822,
+          "y": 152.7,
+          "nativeY": 144,
+          "measured": 21,
+          "missing": 0,
+          "maximumNativeOffset": 4.31918505942276,
+          "medianSignedNativeOffset": 1.874363327674033
+        },
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 231.23333333333332,
+          "nativeY": 208,
+          "measured": 57,
+          "missing": 0,
+          "maximumNativeOffset": 4.69949066213923,
+          "medianSignedNativeOffset": -1.0050933786077991
+        }
+      ],
+      "footStatus": "未开始",
+      "installed": false,
+      "reason": "Main-line overlap measured; raw gradient locator is not a qualified foot-edge detector. No install before contact calibration and platform inventory."
+    },
+    {
+      "candidate": 1,
+      "status": "候选",
+      "density": 6.010490866268382,
+      "alignment": {
+        "scale": 0.99,
+        "sourceShift": [
+          -2,
+          0
+        ]
+      },
+      "majorEdges": {
+        "sourceRecall": 0.8411948358788288,
+        "candidatePrecision": 0.9064995451329223,
+        "required": 0.9,
+        "sourcePixels": 11851
+      },
+      "maximumFootOffset": 4.5365025466893005,
+      "missingLandingSamples": 1,
+      "platformInventoryStatus": "未开始",
+      "platformInventoryReason": "Explicit platform-like silhouette review is still required; long-line overlap alone is insufficient",
+      "structurePassed": false,
+      "rawGradientDiagnostic": [
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 113.43333333333334,
+          "nativeY": 112,
+          "measured": 56,
+          "missing": 1,
+          "maximumNativeOffset": 4.5365025466893005,
+          "medianSignedNativeOffset": -1.168081494057728
+        },
+        {
+          "x0": 4,
+          "x1": 65.28492647058822,
+          "y": 152.7,
+          "nativeY": 144,
+          "measured": 21,
+          "missing": 0,
+          "maximumNativeOffset": 4.31918505942276,
+          "medianSignedNativeOffset": 2.6893039049236087
+        },
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 231.23333333333332,
+          "nativeY": 208,
+          "measured": 57,
+          "missing": 0,
+          "maximumNativeOffset": 2.2546689303905034,
+          "medianSignedNativeOffset": 1.4397283531409277
+        }
+      ],
+      "footStatus": "未开始",
+      "installed": false,
+      "reason": "Main-line overlap measured; raw gradient locator is not a qualified foot-edge detector. No install before contact calibration and platform inventory."
+    },
+    {
+      "candidate": 2,
+      "status": "候选",
+      "density": 6.010490866268382,
+      "alignment": {
+        "scale": 1,
+        "sourceShift": [
+          -1,
+          -1
+        ]
+      },
+      "majorEdges": {
+        "sourceRecall": 0.874187832250443,
+        "candidatePrecision": 0.9165738678544915,
+        "required": 0.9,
+        "sourcePixels": 11851
+      },
+      "maximumFootOffset": 4.5365025466893005,
+      "missingLandingSamples": 0,
+      "platformInventoryStatus": "未开始",
+      "platformInventoryReason": "Explicit platform-like silhouette review is still required; long-line overlap alone is insufficient",
+      "structurePassed": false,
+      "rawGradientDiagnostic": [
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 113.43333333333334,
+          "nativeY": 112,
+          "measured": 57,
+          "missing": 0,
+          "maximumNativeOffset": 4.5365025466893005,
+          "medianSignedNativeOffset": 2.9066213921901496
+        },
+        {
+          "x0": 4,
+          "x1": 65.28492647058822,
+          "y": 152.7,
+          "nativeY": 144,
+          "measured": 21,
+          "missing": 0,
+          "maximumNativeOffset": 4.31918505942276,
+          "medianSignedNativeOffset": 2.6893039049236087
+        },
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 231.23333333333332,
+          "nativeY": 208,
+          "measured": 57,
+          "missing": 0,
+          "maximumNativeOffset": 2.2546689303905034,
+          "medianSignedNativeOffset": 2.2546689303905034
+        }
+      ],
+      "footStatus": "未开始",
+      "installed": false,
+      "reason": "Main-line overlap measured; raw gradient locator is not a qualified foot-edge detector. No install before contact calibration and platform inventory."
+    },
+    {
+      "candidate": 3,
+      "status": "候选",
+      "density": 6.010490866268382,
+      "alignment": {
+        "scale": 1,
+        "sourceShift": [
+          0,
+          0
+        ]
+      },
+      "majorEdges": {
+        "sourceRecall": 0.8367226394397097,
+        "candidatePrecision": 0.8722880583409298,
+        "required": 0.9,
+        "sourcePixels": 11851
+      },
+      "maximumFootOffset": 4.5365025466893005,
+      "missingLandingSamples": 0,
+      "platformInventoryStatus": "未开始",
+      "platformInventoryReason": "Explicit platform-like silhouette review is still required; long-line overlap alone is insufficient",
+      "structurePassed": false,
+      "rawGradientDiagnostic": [
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 113.43333333333334,
+          "nativeY": 112,
+          "measured": 57,
+          "missing": 0,
+          "maximumNativeOffset": 4.5365025466893005,
+          "medianSignedNativeOffset": 2.9066213921901496
+        },
+        {
+          "x0": 4,
+          "x1": 65.28492647058822,
+          "y": 152.7,
+          "nativeY": 144,
+          "measured": 21,
+          "missing": 0,
+          "maximumNativeOffset": 4.31918505942276,
+          "medianSignedNativeOffset": 2.6893039049236087
+        },
+        {
+          "x0": 80.00919117647057,
+          "x1": 252,
+          "y": 231.23333333333332,
+          "nativeY": 208,
+          "measured": 57,
+          "missing": 0,
+          "maximumNativeOffset": 1.4397283531409277,
+          "medianSignedNativeOffset": -1.0050933786077991
+        }
+      ],
+      "footStatus": "未开始",
+      "installed": false,
+      "reason": "Main-line overlap measured; raw gradient locator is not a qualified foot-edge detector. No install before contact calibration and platform inventory."
+    }
+  ],
+  "contactCalibration": {
+    "observedOffset": [
+      5,
+      6
+    ],
+    "samples": 16,
+    "reason": "OAM feet extend5-6 native pixels below ROM collision top; strongest local texture gradient cannot directly stand for the visible contact anchor. Source gradient baseline also exceeds threshold. Keep foot status unmeasured until 2.5D walk-plane anchor is independently measured."
+  }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "frame": 721,
+    "x": 202,
+    "feet": 150,
+    "romTop": 144,
+    "offset": 6
+  },
+  {
+    "frame": 751,
+    "x": 233,
+    "feet": 150,
+    "romTop": 144,
+    "offset": 6
+  },
+  {
+    "frame": 841,
+    "x": 320,
+    "feet": 117,
+    "romTop": 112,
+    "offset": 5
+  },
+  {
+    "frame": 871,
+    "x": 351,
+    "feet": 118,
+    "romTop": 112,
+    "offset": 6
+  },
+  {
+    "frame": 901,
+    "x": 379,
+    "feet": 118,
+    "romTop": 112,
+    "offset": 6
+  },
+  {
+    "frame": 931,
+    "x": 402.5,
+    "feet": 118,
+    "romTop": 112,
+    "offset": 6
+  },
+  {
+    "frame": 961,
+    "x": 416,
+    "feet": 117,
+    "romTop": 112,
+    "offset": 5
+  },
+  {
+    "frame": 991,
+    "x": 447,
+    "feet": 118,
+    "romTop": 112,
+    "offset": 6
+  },
+  {
+    "frame": 1081,
+    "x": 535,
+    "feet": 181,
+    "romTop": 176,
+    "offset": 5
+  },
+  {
+    "frame": 1171,
+    "x": 628.5,
+    "feet": 194,
+    "romTop": 208,
+    "offset": -14
+  },
+  {
+    "frame": 1231,
+    "x": 701,
+    "feet": 214,
+    "romTop": 208,
+    "offset": 6
+  },
+  {
+    "frame": 1261,
+    "x": 723.5,
+    "feet": 214,
+    "romTop": 208,
+    "offset": 6
+  },
+  {
+    "frame": 1291,
+    "x": 723.5,
+    "feet": 214,
+    "romTop": 208,
+    "offset": 6
+  },
+  {
+    "frame": 1321,
+    "x": 723.5,
+    "feet": 214,
+    "romTop": 208,
+    "offset": 6
+  },
+  {
+    "frame": 1351,
+    "x": 726,
+    "feet": 214,
+    "romTop": 208,
+    "offset": 6
+  },
+  {
+    "frame": 1381,
+    "x": 730.5,
+    "feet": 214,
+    "romTop": 208,
+    "offset": 6
+  },
+  {
+    "frame": 1411,
+    "x": 757.5,
+    "feet": 214,
+    "romTop": 208,
+    "offset": 6
+  }
+]
