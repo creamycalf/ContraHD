@@ -1,0 +1,144 @@
+{
+  "scope": "Actual v075 ordinary traversal, all frame1200 except stage2 frame960 to avoid transition/black room. Mobile16:9 letterbox preserves native aspect. Provisional art judgment, user corrections take priority.",
+  "stages": [
+    {
+      "stage": 1,
+      "frame": 1200,
+      "origin": {
+        "x": 1102,
+        "y": 0
+      },
+      "source": "http://127.0.0.1:56142/art/v038-unified/stage-1-clean.png",
+      "readOnly": true
+    },
+    {
+      "stage": 2,
+      "frame": 960,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "source": "http://127.0.0.1:51994/art/v033-campaign/stage-2-clean.png",
+      "readOnly": true
+    },
+    {
+      "stage": 3,
+      "frame": 1200,
+      "origin": {
+        "x": 0,
+        "y": 1618
+      },
+      "source": "runtime-composed",
+      "readOnly": true
+    },
+    {
+      "stage": 4,
+      "frame": 1200,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "source": "http://127.0.0.1:56142/art/v033-campaign/stage-4-clean.png",
+      "readOnly": true
+    },
+    {
+      "stage": 5,
+      "frame": 1200,
+      "origin": {
+        "x": 394,
+        "y": 0
+      },
+      "source": "http://127.0.0.1:56142/art/v068-repair/stage-5-native-far.webp",
+      "readOnly": true
+    },
+    {
+      "stage": 6,
+      "frame": 1200,
+      "origin": {
+        "x": 565,
+        "y": 0
+      },
+      "source": "http://127.0.0.1:56142/art/v033-campaign/stage-6-clean.png",
+      "readOnly": true
+    },
+    {
+      "stage": 7,
+      "frame": 1200,
+      "origin": {
+        "x": 540,
+        "y": 0
+      },
+      "source": "http://127.0.0.1:56142/art/v033-campaign/stage-7-clean.png",
+      "readOnly": true
+    },
+    {
+      "stage": 8,
+      "frame": 1200,
+      "origin": {
+        "x": 497,
+        "y": 0
+      },
+      "source": "http://127.0.0.1:56142/art/v033-campaign/stage-8-clean.png",
+      "readOnly": true
+    }
+  ],
+  "passed": true,
+  "classification": [
+    {
+      "stage": 1,
+      "name": "丛林",
+      "method": "A",
+      "status": "候选",
+      "reason": "整幅岩岸、植物与水面已有精绘体积"
+    },
+    {
+      "stage": 2,
+      "name": "基地一",
+      "method": "B",
+      "status": "候选",
+      "reason": "纵深结构清楚，边框与金属仍偏图块增强"
+    },
+    {
+      "stage": 3,
+      "name": "瀑布",
+      "method": "B",
+      "status": "候选",
+      "reason": "重复石块、草沿仍明显，需升级结构体积"
+    },
+    {
+      "stage": 4,
+      "name": "基地二",
+      "method": "B",
+      "status": "候选",
+      "reason": "走廊与边框偏图块，保纵深布局重绘"
+    },
+    {
+      "stage": 5,
+      "name": "雪原",
+      "method": "B",
+      "status": "候选",
+      "reason": "冰岩与重复树列偏规则图块，保落脚重绘"
+    },
+    {
+      "stage": 6,
+      "name": "能源区",
+      "method": "B",
+      "status": "候选",
+      "reason": "规则管道、平台仍为原版图块增强"
+    },
+    {
+      "stage": 7,
+      "name": "机库",
+      "method": "B",
+      "status": "候选",
+      "reason": "规则平台与管件像素感明显；第一优先"
+    },
+    {
+      "stage": 8,
+      "name": "异形巢穴",
+      "method": "A",
+      "status": "候选",
+      "reason": "生物组织、背景及大结构已有精绘体积"
+    }
+  ]
+}

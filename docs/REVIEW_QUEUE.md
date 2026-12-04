@@ -101,3 +101,10 @@
 基地绿兵base-hall-0/2：四候选 ../verification-current/enemy-density/enemy-2/art-gate/comparison.png；实机enemy-2/stage-2/review.jpg与stage-4/review.jpg。密度19.8、真实224/166帧次，两关RAM摘要原生一致，默认关闭。
 
 角色片段soldiers-0/15收尾：../verification-current/enemy-density/enemy-3/art-gate/comparison.png；实机enemy-3/stage-1/review.jpg。原8×7，真实224帧，RAM摘要原生一致；默认关闭。
+
+## ★★★ 第三次调整：八关v075 A/B分类总览（2026-12-04）
+状态：候选。总览：../verification-current/v075-ab-overview/overview.jpg；分类与截图来源：classification.json。
+实际v075入口，八关普通行进画面，手机16:9保原比例；第2关960帧避开黑场，其余1200帧。没有用Boss房替代普通关卡。
+A：第1关丛林、第8关异形——已有整幅精绘体积，保构图超分。
+B：第2/4关基地、第3关瀑布、第5关雪原、第6关能源、第7关机库——仍有明显规则图块/重复结构，保结构重绘升级。此为当前美术判断，用户后续纠正优先。
+按第7关B→第6关B直接开工，不等用户回复。旧第7关A试块未安装且已否定。
