@@ -1,0 +1,10 @@
+{
+  "status": "否定",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "prompt": "COMPOSITION-LOCKED SUPER-RESOLUTION EDIT of the attached512x512 existing game painting tile, output between1024x1024 and1536x1536 (2 to3 times resolution). This is NOT a redesign. Reproduce the input's exact pixel-space layout, every platform top and bottom line, pipe, vertical support, railing, rivet, orange trim, dark green wall panel, the empty dark area at upper left, and the horizontal packed-row boundary around y294 exactly. Preserve EVERY silhouette, edge position, perspective, object count, color, luminance, shadows, highlights and existing illustrated style. No new structures, missing elements, simplification, changed shapes, dramatic relighting, added decorations or generic material rectangles. Only add fine subpixel micro-detail within the already-existing surfaces: tiny coherent machining marks, scratches and paint grain, leaving large-scale structure and edges unchanged. The result will be downsampled to512 and must closely match input (SSIM at least0.90). Keep color and brightness identical. Fill entire output with the same square crop, no border, no text, no extrapolated scenery. Highest native detail within the requested2 to3x output.",
+  "source": "art/v033-campaign/stage-7-clean.png",
+  "tile": "tile-0-0-source.png",
+  "reason": "Consistency failed. Third adjustment additionally classifies stage7 as B: structural style redraw, not composition-only upscale.",
+  "installed": false
+}

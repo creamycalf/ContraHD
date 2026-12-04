@@ -1,0 +1,35 @@
+{
+  "status": "否定",
+  "source": "art/composition-upscale/stage-7/tile-0-0-source.png",
+  "candidate": "art/composition-upscale/stage-7/tile-0-0-round1.png",
+  "sourceSHA256": "6204640f5944538c26cc6f66245c45bc7780e91da2bcd0807d4cb0451a76a643",
+  "candidateSHA256": "3ba24b19c017850b099c8debdecc3b01021be070cce37bf51eb77c19e1f98954",
+  "scale": [
+    2.44921875,
+    2.44921875
+  ],
+  "ssim": 0.8693737697461515,
+  "ssimMinimum": 0.9,
+  "color": {
+    "method": "CIELAB DeltaE76 D65",
+    "mean": 6.203464419732644,
+    "p95": 20.62704534263037,
+    "meanMaximum": 5,
+    "p95Maximum": 12
+  },
+  "edges": {
+    "method": "Bidirectional strong-edge nearest distances, grayscale Gaussian sigma1.2, gradient>=20, ignore four-pixel outside border",
+    "sourcePixelsPerNative": 1.227,
+    "sourceCount": 55110,
+    "candidateCount": 53847,
+    "maximumNativeOffset": 5.933259893464155,
+    "maximumAllowed": 1,
+    "unmatchedBeyond16Pixels": 0
+  },
+  "foot": {
+    "status": "未开始",
+    "reason": "Separate ROM/native landing-line correspondence required before whole-scene acceptance"
+  },
+  "consistencyPassed": false,
+  "action": "Keep original block; never install failed redraw"
+}

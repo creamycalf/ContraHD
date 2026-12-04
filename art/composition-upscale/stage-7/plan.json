@@ -1,0 +1,109 @@
+{
+  "status": "候选",
+  "baseline": "art\\v033-campaign\\stage-7-clean.png",
+  "sourceSHA256": "acd43b70cf1a0abd9d4284d07478eebdc2d350da17f6d32e7fb39d25d7111a3b",
+  "tileSize": 512,
+  "overlap": 64,
+  "sourcePixelsPerNative": 1.227,
+  "tiles": [
+    {
+      "id": "tile-0-0",
+      "box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-448-0",
+      "box": [
+        448,
+        0,
+        960,
+        512
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-823-0",
+      "box": [
+        823,
+        0,
+        1335,
+        512
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-0-448",
+      "box": [
+        0,
+        448,
+        512,
+        960
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-448-448",
+      "box": [
+        448,
+        448,
+        960,
+        960
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-823-448",
+      "box": [
+        823,
+        448,
+        1335,
+        960
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-0-666",
+      "box": [
+        0,
+        666,
+        512,
+        1178
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-448-666",
+      "box": [
+        448,
+        666,
+        960,
+        1178
+      ],
+      "status": "未开始",
+      "rounds": 0
+    },
+    {
+      "id": "tile-823-666",
+      "box": [
+        823,
+        666,
+        1335,
+        1178
+      ],
+      "status": "未开始",
+      "rounds": 0
+    }
+  ]
+}
