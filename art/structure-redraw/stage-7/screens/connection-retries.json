@@ -1,0 +1,21 @@
+{
+  "status": "候选",
+  "reason": "Three connection failures had no saved files; same first-round requests retried successfully",
+  "files": [
+    {
+      "segment": "row2-screen1",
+      "candidate": 0,
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-149f5396-23eb-4c14-ba5c-9f21107adb09.png"
+    },
+    {
+      "segment": "row2-screen1",
+      "candidate": 1,
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-0b52a5b3-88a9-4e80-83cf-2b2d8259a998.png"
+    },
+    {
+      "segment": "row2-screen2",
+      "candidate": 0,
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-edcf2cba-149d-465a-8b7e-0a86b8a42be1.png"
+    }
+  ]
+}

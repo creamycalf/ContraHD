@@ -27,18 +27,29 @@ def guides(box,rom):
             result.append(dict(x0=left,x1=right,y=y,nativeY=line['y']))
     return result
 
-def measure(im,lines):
+def measure(im,lines,modes=None):
+    rgb=np.asarray(im.convert('RGB'),float)
+    gold=(rgb[:,:,0]>80)&(rgb[:,:,1]>40)&(rgb[:,:,0]>rgb[:,:,1]*1.08)&(rgb[:,:,1]>rgb[:,:,2]*1.5)
     gray=np.asarray(im.convert('L').filter(ImageFilter.GaussianBlur(.6)),float)
     dy,dx=np.gradient(gray)
     horizontal=(abs(dy)>8)&(abs(dy)>abs(dx)*1.4)
     rows=[]
-    for line in lines:
+    for index,line in enumerate(lines):
         lo=max(1,int(line['y'])-7)
         hi=min(im.height-1,int(line['y'])+8)
         profile=[dict(y=y,support=float(horizontal[y,line['x0']:line['x1']].mean())) for y in range(lo,hi)]
-        supported=[r for r in profile if r['support']>=.6]
-        fit=min(supported,key=lambda r:(abs(r['y']-line['y']),-r['support'])) if supported else None
-        rows.append(dict(**line,profile=profile,fit=fit,offsetNative=(fit['y']-line['y'])/SCALE_Y if fit else None))
+        gold_profile=[dict(y=y,support=float(gold[y,line['x0']:line['x1']].mean())) for y in range(lo,hi)]
+        gold_supported=[r for r in gold_profile if r['support']>=.6]
+        mode=modes[index] if modes else ('gold-silhouette' if gold_supported else 'horizontal-gradient')
+        if mode=='gold-silhouette':
+            # First broad orange surface in the band, not an arbitrary texture peak
+            # or the closest row inside a thick golden platform.
+            fit=gold_supported[0] if gold_supported else None
+            profile=gold_profile
+        else:
+            supported=[r for r in profile if r['support']>=.6]
+            fit=min(supported,key=lambda r:(abs(r['y']-line['y']),-r['support'])) if supported else None
+        rows.append(dict(**line,method=mode,profile=profile,fit=fit,offsetNative=(fit['y']-line['y'])/SCALE_Y if fit else None))
     return rows
 
 def main():
@@ -53,7 +64,7 @@ def main():
     lines=guides(segment['box'],rom)
     baseline=measure(source,lines)
     small=candidate.resize(source.size,Image.Resampling.LANCZOS)
-    results=measure(small,lines)
+    results=measure(small,lines,[b['method'] for b in baseline])
     comparable=[r for b,r in zip(baseline,results) if b['fit']]
     unresolved=[dict(x0=b['x0'],x1=b['x1'],y=b['y'],reason='No distributed line fit in original v075; requires silhouette review, not an automatic pass') for b in baseline if not b['fit']]
     missing=sum(r['fit'] is None for r in comparable)
@@ -63,7 +74,7 @@ def main():
                 candidate=str(Path(args.candidate).resolve().relative_to(ROOT)).replace('\\','/'),
                 candidateSHA256=hashlib.sha256(Path(args.candidate).read_bytes()).hexdigest(),
                 dimensions=list(candidate.size),newDetailDensity=density,
-                method='ROM horizontal line distributed support >=0.60; gradient >8; dominance 1.4; Gaussian 0.6',
+                method='ROM line: first broad gold silhouette when present in source, otherwise horizontal distributed gradient support >=0.60. Candidate uses the source-selected method; all unresolved source guides remain explicit.',
                 sourceBaseline=baseline,landings=results,maximumNativeDeviation=maximum,
                 comparableLandingCount=len(comparable),missingComparableLandings=missing,
                 unresolvedROMGuides=unresolved,
