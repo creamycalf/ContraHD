@@ -165,9 +165,11 @@
         1030
       ],
       "source": "art/composition-upscale/stage-8/tiles/r2-c0-source.png",
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "否定",
+      "rounds": 1,
+      "installed": false,
+      "ssim": 0.8741521624705115,
+      "report": "verification-current/composition-upscale/stage-8/r2-c0-round1-0/report.json"
     },
     {
       "id": "r2-c1",
@@ -178,9 +180,11 @@
         1030
       ],
       "source": "art/composition-upscale/stage-8/tiles/r2-c1-source.png",
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "否定",
+      "rounds": 1,
+      "installed": false,
+      "ssim": 0.8997921253046185,
+      "report": "verification-current/composition-upscale/stage-8/r2-c1-round1-0/report.json"
     },
     {
       "id": "r2-c2",
@@ -191,9 +195,11 @@
         1030
       ],
       "source": "art/composition-upscale/stage-8/tiles/r2-c2-source.png",
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "否定",
+      "rounds": 1,
+      "installed": false,
+      "ssim": 0.863574949119698,
+      "report": "verification-current/composition-upscale/stage-8/r2-c2-round1-0/report.json"
     },
     {
       "id": "r2-c3",

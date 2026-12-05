@@ -1,0 +1,26 @@
+[
+  {
+    "file": "art\\composition-upscale\\stage-1\\tiles\\r0-c0-round1-0.png",
+    "status": "否定",
+    "ssim": 0.8406383714289941,
+    "passed": false
+  },
+  {
+    "file": "art\\composition-upscale\\stage-1\\tiles\\r0-c0-round1-1.png",
+    "status": "否定",
+    "ssim": 0.8354876307236441,
+    "passed": false
+  },
+  {
+    "file": "art\\composition-upscale\\stage-1\\tiles\\r0-c1-round1-0.png",
+    "status": "否定",
+    "ssim": 0.8238218161117425,
+    "passed": false
+  },
+  {
+    "file": "art\\composition-upscale\\stage-1\\tiles\\r0-c1-round1-1.png",
+    "status": "否定",
+    "ssim": 0.8499922208081753,
+    "passed": false
+  }
+]
