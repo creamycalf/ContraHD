@@ -1,0 +1,12 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidate": 0,
+  "prompt": "Use case style-transfer with a precise layer separation. Repaint this exact stage2 pseudo-3D base room as a high detail 2.5D game BACKGROUND plate. Preserve original perspective, floor/wall/ceiling junctions, floor step heights and lines, silver wall panels, ceiling lamps and pipes, green outer bricks (same arrangement and count), blue floor color and all crop boundaries. Upgrade material, wear, realistic thickness, shading and lighting only, no compositional redesign or extra objects. Native fixed gate/wall state artwork is kept in a SEPARATE independently drawn original object layer; it must NOT be painted into this background. Remove ONLY the small riveted inner red door leaf near image center (source native x112..144,y88..128). Replace it with plain matching red wall/base BEHIND that independent door. Keep the larger red back wall panel and every other structure unchanged. No guns, targets, enemies, projectiles, new doors, text or border. Actual1296x1216 or larger. Variant A.",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-88e5ccce-c067-4bf3-bb0c-e974624a13dd.png",
+  "file": "art/structure-redraw/stage-2/screens/view0-round1-0.png",
+  "role": "background-only; separate native gate state assets retained",
+  "targetDensity": 4.5,
+  "installed": false
+}
