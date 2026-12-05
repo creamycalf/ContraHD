@@ -1,0 +1,47 @@
+[
+  {
+    "segment": "row0-screen3",
+    "file": "art\\structure-redraw\\stage-6\\screens\\row0-screen3-retry1.png",
+    "size": [
+      1372,
+      1146
+    ],
+    "sha256": "ee82e47b4b75c2364bc34a0adc164a5d373ebc5aa9f92c763ce649707caecca9",
+    "density": 4.766422872340425,
+    "status": "候选",
+    "installed": false,
+    "mode": "built-in image_gen edit",
+    "scope": "One requested missing variant; geometry acceptance pending. Existing draft retained.",
+    "prompt": "Preserve blue pipes, green platform positions and contours; detailed 2.5D metal wear/highlights; no new objects."
+  },
+  {
+    "segment": "row2-screen2",
+    "file": "art\\structure-redraw\\stage-6\\screens\\row2-screen2-retry1.png",
+    "size": [
+      1375,
+      1144
+    ],
+    "sha256": "cab8ec7fd1c95c6b23cfde8e2cd9481c185a7437f067ffe0e76ea29869a27e00",
+    "density": 4.774281150159744,
+    "status": "候选",
+    "installed": false,
+    "mode": "built-in image_gen edit",
+    "scope": "One requested missing variant; geometry acceptance pending. Existing draft retained.",
+    "prompt": "Preserve blue pipes, green platform positions and contours; detailed 2.5D metal wear/highlights; no new objects."
+  },
+  {
+    "segment": "row2-screen3",
+    "file": "art\\structure-redraw\\stage-6\\screens\\row2-screen3-retry1.png",
+    "size": [
+      1375,
+      1144
+    ],
+    "sha256": "c46cb969ebd8ff2fc5e5fa9da27ca6bbf3112a130739a7a37ec28758bea068be",
+    "density": 4.774281150159744,
+    "status": "候选",
+    "installed": false,
+    "mode": "built-in image_gen edit",
+    "scope": "One requested missing variant; geometry acceptance pending. Existing draft retained.",
+    "prompt": "Preserve blue pipes, green platform positions and contours; detailed 2.5D metal wear/highlights; no new objects."
+  }
+]
