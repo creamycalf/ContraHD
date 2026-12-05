@@ -1,0 +1,36 @@
+{
+  "status": "否定",
+  "imageSize": [
+    1254,
+    1254
+  ],
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "alpha": true,
+  "items": [
+    {
+      "index": "energy-boss-0/0",
+      "oldDensity": 4.225806451612903,
+      "candidateDensity": 4.225806451612903
+    },
+    {
+      "index": "energy-boss-0/1",
+      "oldDensity": 4.269230769230769,
+      "candidateDensity": 4.269230769230769
+    },
+    {
+      "index": "energy-boss-0/2",
+      "oldDensity": 4.095238095238095,
+      "candidateDensity": 4.095238095238095
+    },
+    {
+      "index": "energy-boss-0/5",
+      "oldDensity": 4.333333333333333,
+      "candidateDensity": 4.333333333333333
+    }
+  ],
+  "installed": false,
+  "reason": "Generated coordinated atlas; no interpolation counted as new detail; original poses retained."
+}

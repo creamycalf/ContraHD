@@ -1,0 +1,55 @@
+{
+  "status": "否定",
+  "installed": false,
+  "size": [
+    1254,
+    1254
+  ],
+  "items": [
+    {
+      "index": "energy-boss-0/0",
+      "alphaBounds": [
+        0,
+        0,
+        627,
+        623
+      ],
+      "density": 10.048387096774194,
+      "touchesCellBorder": true
+    },
+    {
+      "index": "energy-boss-0/1",
+      "alphaBounds": [
+        1,
+        0,
+        587,
+        627
+      ],
+      "density": 10.278688524590164,
+      "touchesCellBorder": true
+    },
+    {
+      "index": "energy-boss-0/2",
+      "alphaBounds": [
+        15,
+        16,
+        627,
+        627
+      ],
+      "density": 9.714285714285714,
+      "touchesCellBorder": true
+    },
+    {
+      "index": "energy-boss-0/5",
+      "alphaBounds": [
+        1,
+        0,
+        613,
+        627
+      ],
+      "density": 10.2,
+      "touchesCellBorder": true
+    }
+  ],
+  "reason": "First two helmets touch/cross top atlas boundary; preserve complete original poses, no clipped replacement. Two batch attempts exhausted."
+}
