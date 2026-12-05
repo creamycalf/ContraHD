@@ -1,0 +1,136 @@
+{
+  "status": "候选",
+  "atlas": "stage-3-draft.webp",
+  "dimensions": [
+    3456,
+    4032
+  ],
+  "targetDensity": 4.5,
+  "segments": [
+    {
+      "segment": "col0-screen0",
+      "round": 0,
+      "candidate": null,
+      "file": "art/structure-redraw/stage-3/screens/col0-screen0-source.png",
+      "inputDensity": 1.5104166666666667,
+      "retainedOriginal": true,
+      "sha256": "6c37d3fbbc372bbe2a72c2f469754bbae2056466bf27913847220926177f6700"
+    },
+    {
+      "segment": "col0-screen1",
+      "round": 0,
+      "candidate": null,
+      "file": "art/structure-redraw/stage-3/screens/col0-screen1-source.png",
+      "inputDensity": 1.5104166666666667,
+      "retainedOriginal": true,
+      "sha256": "0711cd6ef7696bce677aeb68498b332ba68005847782dd02cce551a1b1452bb3"
+    },
+    {
+      "segment": "col0-screen2",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col0-screen2-round1-1.png",
+      "inputDensity": 4.7536764705882355,
+      "retainedOriginal": false,
+      "sha256": "2a4a58d90f31a02b76ad65ec3317f6007aa9b102e7fe2fc6a2fe73e470ff743e"
+    },
+    {
+      "segment": "col0-screen3",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col0-screen3-round1-1.png",
+      "inputDensity": 4.7536764705882355,
+      "retainedOriginal": false,
+      "sha256": "ca075b38cdc5583ad88c8f7447fbafcb0a1296f03bd3c0eebb3c06b25d2973df"
+    },
+    {
+      "segment": "col1-screen0",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col1-screen0-round1-1.png",
+      "inputDensity": 4.75,
+      "retainedOriginal": false,
+      "sha256": "d0c46540ebc26ee13ece9aab97e65ff1df21add8fe5fcb2b71eccf3f8d62ec23"
+    },
+    {
+      "segment": "col1-screen1",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col1-screen1-round1-1.png",
+      "inputDensity": 4.75,
+      "retainedOriginal": false,
+      "sha256": "c6935ab6f7dd3eb6492b3a291927df3c39f82a5674120c3ebadd1dba589db75e"
+    },
+    {
+      "segment": "col1-screen2",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col1-screen2-round1-1.png",
+      "inputDensity": 4.75,
+      "retainedOriginal": false,
+      "sha256": "7793457db9b3b7f7ce0a7c450ec35f543a0b746623a62efbe2311bc6360ad3a2"
+    },
+    {
+      "segment": "col1-screen3",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col1-screen3-round1-1.png",
+      "inputDensity": 4.75,
+      "retainedOriginal": false,
+      "sha256": "29749c388a76f0463de140b6da65ac87e328405a46fa68cebfc07be911dbb741"
+    },
+    {
+      "segment": "col2-screen0",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col2-screen0-round1-1.png",
+      "inputDensity": 4.7536764705882355,
+      "retainedOriginal": false,
+      "sha256": "09c5ac6f48e6e9f70d498d7161a7b636a36996c9122f0c25d81f3f9c72034b80"
+    },
+    {
+      "segment": "col2-screen1",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col2-screen1-round1-1.png",
+      "inputDensity": 4.7536764705882355,
+      "retainedOriginal": false,
+      "sha256": "fb6fdd6c07ff18ae67d74f0a9714bf985f27153279fffabc6fbc4948e1a2d239"
+    },
+    {
+      "segment": "col2-screen2",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col2-screen2-round1-1.png",
+      "inputDensity": 4.7536764705882355,
+      "retainedOriginal": false,
+      "sha256": "2b56480566fa87f123fc010c8ab5b85a1e2b3cc2c68020dbc607841ca3ff4d56"
+    },
+    {
+      "segment": "col2-screen3",
+      "round": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-3/screens/col2-screen3-round1-1.png",
+      "inputDensity": 5.4326923076923075,
+      "retainedOriginal": false,
+      "sha256": "a9d80856b43ee5c92a19b8c9e5351aee4739a18bbca0f0511828075a608a9169"
+    }
+  ],
+  "retainedOriginalSegments": [
+    "col0-screen0",
+    "col0-screen1"
+  ],
+  "visibleUncoveredPixels": 0,
+  "unusedEndPadding": "Original last-column bottom64-native padding retained; outside the visible world, no new-detail claim",
+  "colourGradingStatus": "未开始",
+  "completeStructureStatus": "未开始",
+  "seamsStatus": "未开始",
+  "waterFlowStatus": "未开始",
+  "sixFrameStatus": "未开始",
+  "charactersStatus": "未开始",
+  "fixedObjectStatesStatus": "未开始",
+  "installed": false,
+  "defaultOff": true,
+  "wholeStageComplete": false,
+  "atlasSHA256": "39f07b934170dd3b8b8cf7d0db527a86626debbc2477c3b1217bfc6b8bf023ba"
+}

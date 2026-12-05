@@ -1,0 +1,11 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidate": 1,
+  "prompt": "Use case style-transfer. Repaint the exact stage3 waterfall/cavern game environment crop into next-generation hand-painted 2.5D realism. Keep EVERY existing rock's main arrangement, cave opening silhouette, vines/leaves, mossy platform and ledge, their count, size, position and color family exactly as source. Rock face stays the same structure, rendered with real mineral texture, sculpted volume, tiny cracks, natural moisture and dimensional moss. Preserve each grass landing TOP and underside outline at the exact normalized coordinates. Do not create, widen, remove, merge or replace platforms or add walkable-looking stone ledges. No extra cave openings, new rocks, new vegetation objects, characters, gun/turret/sensor, Boss or UI. Background only; fixed enemies/destructibles remain separate existing native-driven assets. Any source water channels keep exact outline and location; do not invent channels. Add only fine material, subtle wear and physically plausible depth/shading within existing silhouettes. No rectangular texture overlays and no pixel outlines. Full original portrait crop, output1216x1296 or larger, detail density at least4.5. Variant B: slightly softer natural reflected light.",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-d543edd4-9483-4bef-9368-4be27612f6d4.png",
+  "file": "art/structure-redraw/stage-3/screens/col0-screen0-round1-1.png",
+  "targetDensity": 4.5,
+  "installed": false
+}

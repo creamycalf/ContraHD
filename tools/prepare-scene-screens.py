@@ -3,16 +3,17 @@ from pathlib import Path
 import argparse,json,hashlib,math
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('--stage',type=int,required=True);args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--stage',type=int,required=True);p.add_argument('--source');p.add_argument('--span',type=int,default=288);p.add_argument('--step',type=int,default=224);args=p.parse_args()
 campaign=json.loads((ROOT/'art/v018-worlds/campaign.json').read_text(encoding='utf8'))
 stage=next(s for s in campaign['stages'] if s['stage']==args.stage)
 layers=json.loads((ROOT/'art/v033-campaign/layers.json').read_text(encoding='utf8'))
-source=ROOT/'art'/layers['stages'][str(args.stage)]['cleanArt']
+source=ROOT/args.source if args.source else ROOT/'art'/layers['stages'][str(args.stage)]['cleanArt']
+assert source.resolve().is_relative_to((ROOT/'art').resolve()),'Source must be local project artwork'
 out=ROOT/f'art/structure-redraw/stage-{args.stage}/screens';out.mkdir(parents=True,exist_ok=True)
 if (out/'plan.json').exists():raise SystemExit('Existing plan retained; resume instead of resetting')
 pack=stage['packing'];assert pack['kind']=='rows','This preparation tool handles horizontal packed scenes only'
 image=Image.open(source).convert('RGB');sx=image.width/pack['width'];sy=image.height/(pack['rows']*240)
-span=288;step=224;count=math.ceil((pack['width']-span)/step)+1;segments=[]
+span=args.span;step=args.step;assert 0<step<=span<=pack['width'];count=math.ceil((pack['width']-span)/step)+1;segments=[]
 for row in range(pack['rows']):
     for col in range(count):
         left=min(col*step,pack['width']-span)

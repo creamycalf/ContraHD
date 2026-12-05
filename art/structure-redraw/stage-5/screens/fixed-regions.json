@@ -1,0 +1,83 @@
+{
+  "status": "候选",
+  "source": "Native decoded source topology, exact closed pillbox tile pattern",
+  "regions": [
+    {
+      "kind": "pillbox",
+      "config": 4,
+      "supertile": 81,
+      "nativeBox": [
+        608,
+        144,
+        640,
+        176
+      ],
+      "sourceBoxes": [
+        {
+          "row": 0,
+          "box": [
+            1344.0,
+            288.0,
+            1408.0,
+            352.0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "pillbox",
+      "config": 4,
+      "supertile": 81,
+      "nativeBox": [
+        1600,
+        112,
+        1632,
+        144
+      ],
+      "sourceBoxes": [
+        {
+          "row": 1,
+          "box": [
+            1536.0,
+            704.0,
+            1600.0,
+            768.0
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "pillbox",
+      "config": 4,
+      "supertile": 81,
+      "nativeBox": [
+        4416,
+        144,
+        4448,
+        176
+      ],
+      "sourceBoxes": [
+        {
+          "row": 4,
+          "box": [
+            1792.0,
+            2208.0,
+            1856.0,
+            2272.0
+          ]
+        },
+        {
+          "row": 5,
+          "box": [
+            0.0,
+            2688.0,
+            64.0,
+            2752.0
+          ]
+        }
+      ]
+    }
+  ],
+  "coverageComplete": false,
+  "policy": "Pillbox footprints: underlying wall/base only. Keep all native-driven enemy, flame, projectile and Boss artwork independent. Static non-destructible pipework/housings retain exact positions and contents. No game-state change."
+}
