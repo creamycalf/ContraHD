@@ -1,15 +1,17 @@
 # 美术审看总览
-所有新候选默认关闭。画稿对比不等同于手机实机截图。
+更新：2026-12-05
 
-| 关卡 | 状态 | 对比与待办 |
-|---|---|---|
-| 1 丛林 A | 未开始 | 待保构图超分 |
-| 2 基地 B | 未开始 | 待整屏重绘 |
-| 3 瀑布 B | 未开始 | 待重绘与水流动态 |
-| 4 基地 B | 未开始 | 待整屏重绘 |
-| 5 雪原 B | 未开始 | 待整屏重绘 |
-| 6 能源 B | 未开始 | 当前下一项 |
-| 7 机库 B | 候选 | [首排画稿](../verification-current/structure-redraw/stage-7/screens/row0-contact-sheet.jpg) · [第二排](../verification-current/structure-redraw/stage-7/screens/row1-contact-sheet.jpg) · [第三排](../verification-current/structure-redraw/stage-7/screens/row2-contact-sheet.jpg) · [末排首轮](../verification-current/structure-redraw/stage-7/screens/row3-contact-sheet.jpg)。上部管线保留原图；拼接、6帧人物与固定物状态待查，尚未接入 |
-| 8 异形 A | 未开始 | 待保构图超分 |
+新美术默认关闭。以下为手机16:9画布上的离线画稿对比，保留画稿比例；不是手机实际游戏截图。人物、固定物状态及Boss三状态截图待统一接入补齐。
 
-人物与场景光照协调性：尚无新草稿实机截图，待补；不以画稿代替人物检查。
+| 关卡 | 状态 | 整关画稿 | v075 / 新版 | 待办 |
+|---|---|---|---|---|
+| 7 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-7-overview.jpg) | [对比1](../verification-current/review-summary/stage-7-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-7-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-7-compare-3.jpg) | 上部管线部分保留原图；平台遮挡人物原因待统一接入查清 |
+| 6 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-6-overview.jpg) | [对比1](../verification-current/review-summary/stage-6-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-6-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-6-compare-3.jpg) | 缺3变体；跨行轮廓偏1.5原生像素待处理 |
+| 3 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-3-overview.jpg) | [对比1](../verification-current/review-summary/stage-3-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-3-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-3-compare-3.jpg) | Boss背衬暗洞保留；水流动态待统一接入 |
+| 2 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-2-overview.jpg) | [对比1](../verification-current/review-summary/stage-2-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-2-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-2-compare-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
+| 4 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-4-overview.jpg) | [对比1](../verification-current/review-summary/stage-4-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-4-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-4-compare-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
+| 5 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-5-overview.jpg) | [对比1](../verification-current/review-summary/stage-5-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-5-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-5-compare-3.jpg) | 24段48图；冰桥条带统一调色时增加自然变化 |
+| 8 | 未开始：A类超分 | 待生成 | 待检查 | 先第8关，再第1关；每关2小时 |
+| 1 | 候选：前两块原始输出已保留 | 待检查 | 待检查 | 堡垒三状态不能共同对齐就保留Boss区域 |
+
+踩坑清单：已核对任务约束；上述画稿尚未完成逐图与运行验收，不能视为踩坑检查通过。沿用原渲染、Boss状态和爆炸修整；不烘焙动态部件。
