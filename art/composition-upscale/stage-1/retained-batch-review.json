@@ -22,5 +22,42 @@
     "status": "否定",
     "ssim": 0.8499922208081753,
     "passed": false
+  },
+  {
+    "status": "否定",
+    "source": "art/composition-upscale/stage-1/tiles/r0-c0-source.png",
+    "candidate": "art/composition-upscale/stage-1/tiles/r0-c0-round2-0.png",
+    "sourceSHA256": "a7000ee703027a9589d8d732c4828cdc3bed5fc6bdc170644450d5ebeabecaed",
+    "candidateSHA256": "68f00d1eff70da5f9fab23974680628e201f7b15c2fe2af087e6badc123e6505",
+    "scale": [
+      3.5625,
+      3.5625
+    ],
+    "ssim": 0.883477751993659,
+    "ssimMinimum": 0.9,
+    "color": {
+      "method": "CIELAB DeltaE76 D65",
+      "mean": 5.331872587089121,
+      "p95": 16.10683650242463,
+      "meanMaximum": 5,
+      "p95Maximum": 12
+    },
+    "edges": {
+      "method": "Bidirectional strong-edge nearest distances, grayscale Gaussian sigma1.2, gradient>=20, ignore four-pixel outside border",
+      "sourcePixelsPerNative": 1.30625,
+      "sourceCount": 10947,
+      "candidateCount": 10216,
+      "maximumNativeOffset": null,
+      "maximumAllowed": 1,
+      "unmatchedBeyond16Pixels": 1
+    },
+    "foot": {
+      "status": "未开始",
+      "reason": "Separate ROM/native landing-line correspondence required before whole-scene acceptance"
+    },
+    "nativeDetailDensity": 4.653515625,
+    "nativeDetailDensityMinimum": 4.5,
+    "consistencyPassed": false,
+    "action": "Keep original block; never install failed redraw"
   }
 ]
