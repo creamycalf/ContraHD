@@ -1,0 +1,13 @@
+{
+  "status": "候选",
+  "phase": "generation-requested",
+  "mode": "built-in image_gen edit",
+  "method": "A",
+  "round": 1,
+  "candidate": 0,
+  "prompt": "Use case: precise composition-preserving super-resolution EDIT. This existing stage1 jungle painting is already the approved style. Do NOT redraw its composition or change style. Preserve every exact object, leaf/branch outline, grass landing edge, cliff contour, existing water-wave pattern, cloud, star, mountain, color, brightness and lighting direction at identical normalized coordinates. Keep cropped objects cropped; do not complete or add a moon or vegetation. Make only newly resolved tiny bark/stone/leaf/surface detail and natural fine texture within existing silhouettes; retain original broad brushwork, all low-frequency color/light and every edge. No new/different platforms, trees, rocks, stars, waves, highlights or props. Downsampling the result to352x352 must reproduce the input with SSIM>=0.90 and edge deviation<=1 native pixel. Actual native1254x1254 square or higher (source352²), no framing/camera change, no border/text/characters/enemies. Variant A: conservative microdetail only.",
+  "source": "art/composition-upscale/stage-1/tiles/r0-c0-source.png",
+  "targetDensity": 4.5,
+  "sourcePixelsPerNative": 1.30625,
+  "installed": false
+}

@@ -41,9 +41,11 @@
       "source": "art/structure-redraw/stage-5/screens/row0-screen0-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row0-screen1",
@@ -56,9 +58,11 @@
       "source": "art/structure-redraw/stage-5/screens/row0-screen1-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row0-screen2",
@@ -71,9 +75,11 @@
       "source": "art/structure-redraw/stage-5/screens/row0-screen2-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row0-screen3",
@@ -86,9 +92,11 @@
       "source": "art/structure-redraw/stage-5/screens/row0-screen3-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row1-screen0",
@@ -101,9 +109,11 @@
       "source": "art/structure-redraw/stage-5/screens/row1-screen0-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row1-screen1",
@@ -116,9 +126,11 @@
       "source": "art/structure-redraw/stage-5/screens/row1-screen1-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row1-screen2",
@@ -131,9 +143,11 @@
       "source": "art/structure-redraw/stage-5/screens/row1-screen2-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row1-screen3",
@@ -146,9 +160,11 @@
       "source": "art/structure-redraw/stage-5/screens/row1-screen3-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row2-screen0",
@@ -161,9 +177,11 @@
       "source": "art/structure-redraw/stage-5/screens/row2-screen0-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row2-screen1",
@@ -176,9 +194,11 @@
       "source": "art/structure-redraw/stage-5/screens/row2-screen1-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row2-screen2",
@@ -191,9 +211,11 @@
       "source": "art/structure-redraw/stage-5/screens/row2-screen2-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row2-screen3",
@@ -206,9 +228,11 @@
       "source": "art/structure-redraw/stage-5/screens/row2-screen3-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row3-screen0",
@@ -221,9 +245,11 @@
       "source": "art/structure-redraw/stage-5/screens/row3-screen0-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row3-screen1",
@@ -236,9 +262,11 @@
       "source": "art/structure-redraw/stage-5/screens/row3-screen1-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row3-screen2",
@@ -251,9 +279,11 @@
       "source": "art/structure-redraw/stage-5/screens/row3-screen2-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row3-screen3",
@@ -266,9 +296,11 @@
       "source": "art/structure-redraw/stage-5/screens/row3-screen3-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row4-screen0",
@@ -281,9 +313,11 @@
       "source": "art/structure-redraw/stage-5/screens/row4-screen0-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row4-screen1",
@@ -296,9 +330,11 @@
       "source": "art/structure-redraw/stage-5/screens/row4-screen1-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row4-screen2",
@@ -311,9 +347,11 @@
       "source": "art/structure-redraw/stage-5/screens/row4-screen2-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row4-screen3",
@@ -326,9 +364,11 @@
       "source": "art/structure-redraw/stage-5/screens/row4-screen3-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row5-screen0",
@@ -341,9 +381,11 @@
       "source": "art/structure-redraw/stage-5/screens/row5-screen0-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row5-screen1",
@@ -356,9 +398,11 @@
       "source": "art/structure-redraw/stage-5/screens/row5-screen1-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row5-screen2",
@@ -371,9 +415,11 @@
       "source": "art/structure-redraw/stage-5/screens/row5-screen2-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     },
     {
       "id": "row5-screen3",
@@ -386,9 +432,11 @@
       "source": "art/structure-redraw/stage-5/screens/row5-screen3-source.png",
       "nativeSpan": 280,
       "nativeSourceDensity": 2.0,
-      "status": "未开始",
-      "rounds": 0,
-      "installed": false
+      "status": "候选",
+      "rounds": 1,
+      "installed": false,
+      "generatedCandidates": 2,
+      "generationComplete": true
     }
   ]
 }
