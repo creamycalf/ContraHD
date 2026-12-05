@@ -1,0 +1,116 @@
+{
+  "status": "候选",
+  "stage": 4,
+  "background": "stage-4-background.webp",
+  "objects": "stage-4-original-objects.png",
+  "offlinePreview": "stage-4-offline-preview.webp",
+  "offlinePreviewMustNotBeUsedAsBackground": true,
+  "nativeViewSelection": "Existing ROM view/per-column transition; both independent layers must use the same source view and +8 native sampling offset",
+  "dimensions": [
+    3456,
+    2160
+  ],
+  "views": [
+    {
+      "view": 0,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-4/screens/view0-round1-1.png",
+      "sha256": "1dfea34630f00f58177831bd4b76b187d2272572e1ba2ad8ce05fad26dc107dc",
+      "inputDensity": 5.05859375,
+      "backgroundTargetDensity": 4.5,
+      "originalObjectDetailDensity": 2.0638020833333335,
+      "objectsAreOriginal": true,
+      "objectMaskNativeBounds": [
+        112,
+        88,
+        144,
+        128
+      ]
+    },
+    {
+      "view": 1,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-4/screens/view1-round1-1.png",
+      "sha256": "608981cc15a5183afb9e7339bb73de6d66b1ed67e27442d8555decb635c01a25",
+      "inputDensity": 5.058333333333334,
+      "backgroundTargetDensity": 4.5,
+      "originalObjectDetailDensity": 2.0638020833333335,
+      "objectsAreOriginal": true,
+      "objectMaskNativeBounds": [
+        32,
+        48,
+        224,
+        200
+      ]
+    },
+    {
+      "view": 2,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-4/screens/view2-round1-1.png",
+      "sha256": "38bff49ef5c0a0dd528ba2d83f591874af1a53d6561beb18c4f34819e437d6c3",
+      "inputDensity": 5.05859375,
+      "backgroundTargetDensity": 4.5,
+      "originalObjectDetailDensity": 2.0638020833333335,
+      "objectsAreOriginal": true,
+      "objectMaskNativeBounds": [
+        40,
+        56,
+        216,
+        184
+      ]
+    },
+    {
+      "view": 3,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-4/screens/view3-round1-1.png",
+      "sha256": "bbed605f343ef8296c1ed32809573e9d58795362777e1b95e7581620808f24b9",
+      "inputDensity": 5.05859375,
+      "backgroundTargetDensity": 4.5,
+      "originalObjectDetailDensity": 2.0638020833333335,
+      "objectsAreOriginal": true,
+      "objectMaskNativeBounds": [
+        40,
+        56,
+        216,
+        184
+      ]
+    },
+    {
+      "view": 4,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-4/screens/view4-round1-1.png",
+      "sha256": "7866afae0063f7b375e3e85fa8869ac71294946780a02786688361a43ef5286a",
+      "inputDensity": 5.058333333333334,
+      "backgroundTargetDensity": 4.5,
+      "originalObjectDetailDensity": 2.0638020833333335,
+      "objectsAreOriginal": true,
+      "objectMaskNativeBounds": [
+        96,
+        88,
+        160,
+        128
+      ]
+    },
+    {
+      "view": 5,
+      "candidate": 1,
+      "file": "art/structure-redraw/stage-4/screens/view5-round1-1.png",
+      "sha256": "036bc814cc5f209eb2ac5e8b8164f843a00266ce18afe49a5bc423998b08bf77",
+      "inputDensity": 5.05859375,
+      "backgroundTargetDensity": 4.5,
+      "originalObjectDetailDensity": 2.0638020833333335,
+      "objectsAreOriginal": true,
+      "objectMaskNativeBounds": null
+    }
+  ],
+  "objectArtworkKeptOriginal": true,
+  "newObjectDetailClaim": false,
+  "layerIntegrationStatus": "未开始",
+  "completeStructureStatus": "未开始",
+  "sixFrameReviewStatus": "未开始",
+  "charactersStatus": "未开始",
+  "fixedObjectStatesStatus": "未开始",
+  "installed": false,
+  "defaultOff": true,
+  "wholeStageComplete": false
+}

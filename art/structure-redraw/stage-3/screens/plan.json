@@ -1,0 +1,311 @@
+{
+  "status": "候选",
+  "stage": 3,
+  "method": "B-vertical-full-screen",
+  "source": "art/v033-campaign/stage-3-clean.png",
+  "sourceSHA256": "b812f16f3b5fdf7a3bf1e4ed477f25f57bc792bff04392327d7144dcc0ac0d49",
+  "sourceSize": [
+    1160,
+    1355
+  ],
+  "packing": {
+    "kind": "columns",
+    "columns": 3,
+    "core": 768,
+    "overlap": 64,
+    "width": 256,
+    "height": 896,
+    "world_starts": [
+      0,
+      768,
+      1536
+    ]
+  },
+  "worldDimensions": [
+    256,
+    2304
+  ],
+  "targetDensity": 4.5,
+  "backgroundDensity": 2,
+  "unusedBottomPaddingPolicy": "Last column ends at native world height; unused 64-native-pixel end padding is not generated or claimed as added detail",
+  "fixedRegions": [
+    {
+      "kind": "pillbox",
+      "config": 2,
+      "supertile": 71,
+      "nativeBox": [
+        128,
+        1728,
+        160,
+        1760
+      ]
+    },
+    {
+      "kind": "pillbox",
+      "config": 2,
+      "supertile": 71,
+      "nativeBox": [
+        128,
+        1856,
+        160,
+        1888
+      ]
+    },
+    {
+      "kind": "pillbox",
+      "config": 2,
+      "supertile": 71,
+      "nativeBox": [
+        160,
+        864,
+        192,
+        896
+      ]
+    },
+    {
+      "kind": "pillbox",
+      "config": 2,
+      "supertile": 71,
+      "nativeBox": [
+        0,
+        688,
+        32,
+        720
+      ]
+    }
+  ],
+  "fixedCoverageComplete": false,
+  "waterPolicy": "Paint source water channels only; actual water flow/UV/mist remains an independently timed presentation layer. No new channels or standing platforms.",
+  "segments": [
+    {
+      "id": "col0-screen0",
+      "column": 0,
+      "box": [
+        0,
+        0,
+        387,
+        411
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col0-screen0-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col0-screen1",
+      "column": 0,
+      "box": [
+        0,
+        315,
+        387,
+        726
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col0-screen1-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col0-screen2",
+      "column": 0,
+      "box": [
+        0,
+        629,
+        387,
+        1040
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col0-screen2-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col0-screen3",
+      "column": 0,
+      "box": [
+        0,
+        944,
+        387,
+        1355
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col0-screen3-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col1-screen0",
+      "column": 1,
+      "box": [
+        387,
+        0,
+        773,
+        411
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col1-screen0-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col1-screen1",
+      "column": 1,
+      "box": [
+        387,
+        315,
+        773,
+        726
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col1-screen1-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col1-screen2",
+      "column": 1,
+      "box": [
+        387,
+        629,
+        773,
+        1040
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col1-screen2-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col1-screen3",
+      "column": 1,
+      "box": [
+        387,
+        944,
+        773,
+        1355
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col1-screen3-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col2-screen0",
+      "column": 2,
+      "box": [
+        773,
+        0,
+        1160,
+        411
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col2-screen0-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col2-screen1",
+      "column": 2,
+      "box": [
+        773,
+        315,
+        1160,
+        726
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col2-screen1-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col2-screen2",
+      "column": 2,
+      "box": [
+        773,
+        629,
+        1160,
+        1040
+      ],
+      "nativeSize": [
+        256,
+        272
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col2-screen2-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "col2-screen3",
+      "column": 2,
+      "box": [
+        773,
+        944,
+        1160,
+        1258
+      ],
+      "nativeSize": [
+        256,
+        208
+      ],
+      "source": "art/structure-redraw/stage-3/screens/col2-screen3-source.png",
+      "nativeSourceDensity": 1.5104166666666667,
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    }
+  ],
+  "defaultOff": true,
+  "wholeStageComplete": false
+}
