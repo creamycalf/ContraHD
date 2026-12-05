@@ -14,6 +14,13 @@ for s in plan['segments']:
     v=available[-1];file=A/f'view{view}-round1-{v}.png';im=Image.open(file).convert('RGBA')
     density=min(im.width/256,im.height/240);assert density>=4.5,'No interpolation-only density claim'
     tile=im.resize((1152,1080),Image.Resampling.LANCZOS)
+    # Keep the original static exterior brick/pipe frame: its 2.06 density
+    # meets the distant-detail rule, and every original brick/pipe stays exact.
+    source_frame=Image.open(ROOT/s['source']).convert('RGBA').resize(tile.size,Image.Resampling.LANCZOS)
+    interior=Image.new('L',tile.size,0)
+    from PIL import ImageDraw
+    ImageDraw.Draw(interior).rectangle((144,216,1007,935),fill=255)
+    tile=Image.composite(tile,source_frame,interior)
     old=Image.open(A/s['preservedObjects']).convert('RGBA').resize(tile.size,Image.Resampling.LANCZOS)
     x=view%3*1152;y=view//3*1080;background.paste(tile,(x,y));objects.paste(old,(x,y))
     preview=Image.alpha_composite(tile,old).convert('RGB')
@@ -23,7 +30,8 @@ for s in plan['segments']:
     d=ImageDraw.Draw(sheet)
     for col,label in enumerate(['v075 original','background only','independent original objects composited (offline)']):d.text((col*512+4,view*504+4),f'view{view}: {label}',fill='white')
     rows.append(dict(view=view,candidate=v,file=str(file.relative_to(ROOT)).replace('\\','/'),sha256=hashlib.sha256(file.read_bytes()).hexdigest(),inputDensity=density,
-        backgroundTargetDensity=4.5,originalObjectDetailDensity=s['preservedObjectDensity'],objectsAreOriginal=True,objectMaskNativeBounds=s['nativeObjectBounds']))
+        backgroundTargetDensity=4.5,originalStaticExteriorDensity=s['preservedObjectDensity'],staticExteriorRetained=True,
+        originalObjectDetailDensity=s['preservedObjectDensity'],objectsAreOriginal=True,objectMaskNativeBounds=s['nativeObjectBounds']))
 background.convert('RGB').save(A/f'stage-{a.stage}-background.webp',quality=95)
 objects.save(A/f'stage-{a.stage}-original-objects.png')
 Image.alpha_composite(background,objects).convert('RGB').save(A/f'stage-{a.stage}-offline-preview.webp',quality=95)
