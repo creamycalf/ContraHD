@@ -1,0 +1,12 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidate": 1,
+  "prompt": "Use case style-transfer and layer separation. Edit the exact stage2 pseudo-3D base-room crop as a next-generation 2.5D painted BACKGROUND ONLY. Keep the original camera, perspective, floor plane, step heights, silver side wall panels, overhead lamps/pipes and green outer bricks EXACTLY in place, same count, arrangement and blue/green/silver color palette. Add fine metal/enamel detail, realistic subtle wear, volume, contact shadows and controlled reflections, without redesign or extra fixtures. Retain the plain red rear wall; do not invent a door, portal or control panel. Preserve every other object and silhouette, no guns/enemies/targets/text/borders. Actual1296x1216 or larger, foreground target4.5. Variant B: softer reflections.",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-f8061179-212c-4e02-80cd-c6e5da2ea4ae.png",
+  "file": "art/structure-redraw/stage-2/screens/view5-round1-1.png",
+  "backgroundOnly": true,
+  "targetDensity": 4.5,
+  "installed": false
+}
