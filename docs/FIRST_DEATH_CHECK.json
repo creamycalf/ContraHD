@@ -1,0 +1,128 @@
+{
+  "stage": 1,
+  "scope": "Archived controller input only; no player/enemy HP, pose, weapon or position injection. First-hit probe limited to600 frames; native control uses complete4560-frame route.",
+  "wideFirstHit": {
+    "frame": 464,
+    "pc": 54420,
+    "slot": 0,
+    "entityType": 0,
+    "pendingEnemy": 14,
+    "player": [
+      121,
+      100
+    ],
+    "entity": [
+      0,
+      0
+    ],
+    "enemyProjection": {
+      "ox": 390,
+      "p": {
+        "slot": 14,
+        "type": 1,
+        "x": 518,
+        "y": 114,
+        "originX": 280,
+        "sprite": 30,
+        "attr": 1,
+        "detached": false
+      },
+      "players": [
+        {
+          "slot": 0,
+          "x": 128,
+          "projected": 121,
+          "masked": false,
+          "state": 1
+        },
+        {
+          "slot": 1,
+          "x": 0,
+          "projected": 249,
+          "masked": true,
+          "state": 0
+        }
+      ]
+    }
+  },
+  "projectileCreation": [
+    {
+      "frame": 361,
+      "slot": 14,
+      "parent": 6,
+      "parentX": 641,
+      "origin": {
+        "x": 280,
+        "y": 0
+      }
+    }
+  ],
+  "lifeLosses": [
+    {
+      "frame": 563,
+      "before": 2,
+      "after": 1,
+      "origin": {
+        "x": 383,
+        "y": 0
+      },
+      "player": {
+        "x": 0,
+        "y": 0,
+        "state": 0
+      },
+      "actors": [
+        {
+          "type": 0,
+          "x": 537,
+          "y": 106,
+          "detached": false
+        },
+        {
+          "type": 6,
+          "x": 647,
+          "y": 165,
+          "detached": true
+        },
+        {
+          "type": 5,
+          "x": 638,
+          "y": 144,
+          "detached": false
+        },
+        {
+          "type": 18,
+          "x": 784,
+          "y": 128,
+          "detached": true
+        }
+      ],
+      "enemyBullets": [
+        {
+          "x": 436,
+          "y": 66,
+          "detached": false
+        },
+        {
+          "x": 461,
+          "y": 81,
+          "detached": false
+        }
+      ]
+    }
+  ],
+  "nativeControl": {
+    "frames": 4560,
+    "completed": true,
+    "lifeLosses": [],
+    "final": {
+      "level": 2,
+      "routine": 0,
+      "mode": 5,
+      "page": 0,
+      "scroll": 0,
+      "lives": 3
+    }
+  },
+  "conclusion": "Player worldX511 and projectile around518 intersect normally. Bullet created by type6 soldier at worldX641, frame361, while cameraX280. Earlier wide-field activation changes this archived input outcome. This is not proof that all remaining wide behavior is correct; do not disable hits or delay authorized activation to force replay success."
+}
