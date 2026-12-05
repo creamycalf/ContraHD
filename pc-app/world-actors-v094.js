@@ -88,7 +88,12 @@
    const local=p.x-env.origin.x,virtual=p.detached||local<32||local>224;
    const call={...env,p,virtual,startX:m[0x33e+slot],scroll:m[0x68],players:[],bullets:[],children:new Set(),aim:null,collision:null};
    if(virtual){
-    call.ox=p.x+env.origin.x-(p.originX??env.origin.x)-128;m[0x33e+slot]=128;m[0x30a+slot]=p.sprite;
+    // Keep the native coordinate frame while it can represent the actor.
+    // Recentring an in-window actor changes persistent ROM X fields as well
+    // as edge decisions, even though its world position has not changed.
+    const actorX=p.x+env.origin.x-(p.originX??env.origin.x),nativeX=actorX-env.origin.x;
+    call.ox=nativeX>=0&&nativeX<=255?env.origin.x:actorX-128;
+    m[0x33e+slot]=Math.round(actorX-call.ox)&255;m[0x30a+slot]=p.sprite;
     for(let i=0;i<2;i++){const x=m[0x334+i],worldX=env.origin.x+x,local=worldX-call.ox,masked=local<0||local>255,projected=Math.max(0,Math.min(255,Math.round(local)));call.players.push({slot:i,x,worldX,projected,masked,state:m[0x90+i]});m[0x334+i]=projected;}
     call.bullets=this.core.liveEnemies093.projectBullets(call.ox);this.stats.virtual++;
    }

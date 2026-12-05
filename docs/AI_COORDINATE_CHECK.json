@@ -1,0 +1,203 @@
+{
+  "native": {
+    "cases": 352,
+    "failures": []
+  },
+  "wide": {
+    "cases": 352,
+    "failures": [
+      {
+        "stage": 1,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "319",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "34d",
+            "actual": 0,
+            "expected": 16
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "type": 16,
+        "routine": 1,
+        "x": 240,
+        "steps": 58,
+        "error": null,
+        "differences": [
+          {
+            "address": "4c7",
+            "actual": 2,
+            "expected": 1
+          },
+          {
+            "address": "547",
+            "actual": 1,
+            "expected": 0
+          }
+        ]
+      },
+      {
+        "stage": 5,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "319",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "34d",
+            "actual": 0,
+            "expected": 16
+          }
+        ]
+      },
+      {
+        "stage": 7,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "310",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "344",
+            "actual": 0,
+            "expected": 16
+          }
+        ]
+      },
+      {
+        "stage": 7,
+        "type": 19,
+        "routine": 2,
+        "x": 240,
+        "steps": 175,
+        "error": null,
+        "differences": [
+          {
+            "address": "310",
+            "actual": 0,
+            "expected": 42
+          },
+          {
+            "address": "344",
+            "actual": 8,
+            "expected": 248
+          }
+        ]
+      },
+      {
+        "stage": 8,
+        "type": 3,
+        "routine": 1,
+        "x": 240,
+        "steps": 171,
+        "error": null,
+        "differences": [
+          {
+            "address": "319",
+            "actual": 0,
+            "expected": 1
+          },
+          {
+            "address": "34d",
+            "actual": 0,
+            "expected": 16
+          }
+        ]
+      }
+    ]
+  },
+  "routes": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "final": {
+        "level": 1,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "completed": false,
+      "passed": false
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "final": {
+        "level": 5,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "completed": false,
+      "passed": false
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "final": {
+        "level": 6,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "completed": false,
+      "passed": false
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "final": {
+        "level": 7,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "completed": false,
+      "passed": false
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "final": {
+        "level": 8,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "completed": false,
+      "passed": false
+    }
+  ]
+}
