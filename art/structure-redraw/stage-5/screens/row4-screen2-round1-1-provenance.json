@@ -1,0 +1,17 @@
+{
+  "status": "候选",
+  "phase": "generated-and-saved",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidate": 1,
+  "prompt": "Use case style-transfer. Repaint this exact v075 stage5 snowy night side-view game landscape as detailed next-generation hand-painted2.5D. CONTENT/layout fixed: retain every snow-covered ledge, rock cliff, step, gap, foreground ground band, existing tree and tree group, distant mountain, building and water area at the SAME normalized coordinates, sizes, count and cool blue/white/gray palette. Preserve snow landing tops and rock/ice undersides precisely; no new walkable shapes, no flat replacement strips. Render believable layered snow, sculpted rock beneath, fine cold cracks, controlled moonlit blue reflections, snow weight and existing vegetation detail. Keep existing tree silhouettes and positions; no adding/removing trees, no floating trees, no extra icicles or props. Change only material, volume, subtle wear, shading and light, without redesign. BACKGROUND ONLY: no fixed gun/turret/sensor, truck, UFO/Boss, destructible door, soldier, bullet or pickup baked in; draw underlying wall/rock/base at native object footprints. Keep existing blue-white ground bands as the same underlying layered ground geometry, improve volumetric snow/ice rendering rather than adding pipes or platforms. Exact original crop and orthographic camera, no UI/text/border. Target actual1344x1152 or larger, keep source560:480 aspect, foreground>=4.5 pixels/native unit. Variant B: slightly softer moonlight.",
+  "source": "art/structure-redraw/stage-5/screens/row4-screen2-source.png",
+  "nativeSize": [
+    280,
+    240
+  ],
+  "targetDensity": 4.5,
+  "installed": false,
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-0b62b6fe-eeba-4e12-b3f6-afc137749e27.png",
+  "file": "art/structure-redraw/stage-5/screens/row4-screen2-round1-1.png"
+}
