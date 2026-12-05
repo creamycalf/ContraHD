@@ -1,0 +1,157 @@
+{
+  "status": "否定",
+  "installed": false,
+  "defaultOff": true,
+  "wholeStageComplete": false,
+  "reason": "Three foreground tiles failed round1; conservative round2 on r2-c1 still failed. Stop repeated method failures, preserve all originals.",
+  "checks": [
+    {
+      "status": "否定",
+      "source": "art/composition-upscale/stage-8/tiles/r2-c0-source.png",
+      "candidate": "art/composition-upscale/stage-8/tiles/r2-c0-round1-0.png",
+      "sourceSHA256": "6dfb4078085086dea4e5504bd97bdf6c94b062d26e2ca552997ba8f22463ca85",
+      "candidateSHA256": "3ee969dbfcf792d2a32ee3bafde3276041f0d6038bbd0bd1492950d44f3a92e7",
+      "scale": [
+        3.265625,
+        3.265625
+      ],
+      "ssim": 0.8741521624705115,
+      "ssimMinimum": 0.9,
+      "color": {
+        "method": "CIELAB DeltaE76 D65",
+        "mean": 5.884357381239293,
+        "p95": 14.414976317794544,
+        "meanMaximum": 5,
+        "p95Maximum": 12
+      },
+      "edges": {
+        "method": "Bidirectional strong-edge nearest distances, grayscale Gaussian sigma1.2, gradient>=20, ignore four-pixel outside border",
+        "sourcePixelsPerNative": 1.43055555555556,
+        "sourceCount": 10436,
+        "candidateCount": 6862,
+        "maximumNativeOffset": null,
+        "maximumAllowed": 1,
+        "unmatchedBeyond16Pixels": 5
+      },
+      "foot": {
+        "status": "未开始",
+        "reason": "Separate ROM/native landing-line correspondence required before whole-scene acceptance"
+      },
+      "nativeDetailDensity": 4.671657986111126,
+      "nativeDetailDensityMinimum": 4.5,
+      "consistencyPassed": false,
+      "action": "Keep original block; never install failed redraw"
+    },
+    {
+      "status": "否定",
+      "source": "art/composition-upscale/stage-8/tiles/r2-c1-source.png",
+      "candidate": "art/composition-upscale/stage-8/tiles/r2-c1-round1-0.png",
+      "sourceSHA256": "977f3033af8d222d1f92266097fca41ea7e77d387699fb694a45c7f73d9894ad",
+      "candidateSHA256": "7fb8616bb78c2ef1bd7fa88bec1e68eec416bf84a79248e7ac803a12fa1a3276",
+      "scale": [
+        3.265625,
+        3.265625
+      ],
+      "ssim": 0.8997921253046185,
+      "ssimMinimum": 0.9,
+      "color": {
+        "method": "CIELAB DeltaE76 D65",
+        "mean": 5.677127999539767,
+        "p95": 14.498968118567188,
+        "meanMaximum": 5,
+        "p95Maximum": 12
+      },
+      "edges": {
+        "method": "Bidirectional strong-edge nearest distances, grayscale Gaussian sigma1.2, gradient>=20, ignore four-pixel outside border",
+        "sourcePixelsPerNative": 1.43055555555556,
+        "sourceCount": 11085,
+        "candidateCount": 8899,
+        "maximumNativeOffset": 7.128726310265618,
+        "maximumAllowed": 1,
+        "unmatchedBeyond16Pixels": 0
+      },
+      "foot": {
+        "status": "未开始",
+        "reason": "Separate ROM/native landing-line correspondence required before whole-scene acceptance"
+      },
+      "nativeDetailDensity": 4.671657986111126,
+      "nativeDetailDensityMinimum": 4.5,
+      "consistencyPassed": false,
+      "action": "Keep original block; never install failed redraw"
+    },
+    {
+      "status": "否定",
+      "source": "art/composition-upscale/stage-8/tiles/r2-c1-source.png",
+      "candidate": "art/composition-upscale/stage-8/tiles/r2-c1-round2-0.png",
+      "sourceSHA256": "977f3033af8d222d1f92266097fca41ea7e77d387699fb694a45c7f73d9894ad",
+      "candidateSHA256": "b2fa716f8cd40a3529cb07ec0e910e62410d07f4f72aff363e60c712b0da193e",
+      "scale": [
+        3.265625,
+        3.265625
+      ],
+      "ssim": 0.8983861114003688,
+      "ssimMinimum": 0.9,
+      "color": {
+        "method": "CIELAB DeltaE76 D65",
+        "mean": 6.003910515372234,
+        "p95": 15.520119525381352,
+        "meanMaximum": 5,
+        "p95Maximum": 12
+      },
+      "edges": {
+        "method": "Bidirectional strong-edge nearest distances, grayscale Gaussian sigma1.2, gradient>=20, ignore four-pixel outside border",
+        "sourcePixelsPerNative": 1.43055555555556,
+        "sourceCount": 11085,
+        "candidateCount": 11187,
+        "maximumNativeOffset": 12.889460212137589,
+        "maximumAllowed": 1,
+        "unmatchedBeyond16Pixels": 0
+      },
+      "foot": {
+        "status": "未开始",
+        "reason": "Separate ROM/native landing-line correspondence required before whole-scene acceptance"
+      },
+      "nativeDetailDensity": 4.671657986111126,
+      "nativeDetailDensityMinimum": 4.5,
+      "consistencyPassed": false,
+      "action": "Keep original block; never install failed redraw"
+    },
+    {
+      "status": "否定",
+      "source": "art/composition-upscale/stage-8/tiles/r2-c2-source.png",
+      "candidate": "art/composition-upscale/stage-8/tiles/r2-c2-round1-0.png",
+      "sourceSHA256": "8afc6d2bb7f2d0e75fd9681b3bc05038f21f62eee322326734079849001a7d14",
+      "candidateSHA256": "919a287f037062c4a48a2f7d318cfcf20c6b218a731eecfdbd01ced1d70421ab",
+      "scale": [
+        3.265625,
+        3.265625
+      ],
+      "ssim": 0.863574949119698,
+      "ssimMinimum": 0.9,
+      "color": {
+        "method": "CIELAB DeltaE76 D65",
+        "mean": 6.610099933201648,
+        "p95": 15.352230384405138,
+        "meanMaximum": 5,
+        "p95Maximum": 12
+      },
+      "edges": {
+        "method": "Bidirectional strong-edge nearest distances, grayscale Gaussian sigma1.2, gradient>=20, ignore four-pixel outside border",
+        "sourcePixelsPerNative": 1.43055555555556,
+        "sourceCount": 11695,
+        "candidateCount": 10385,
+        "maximumNativeOffset": null,
+        "maximumAllowed": 1,
+        "unmatchedBeyond16Pixels": 1
+      },
+      "foot": {
+        "status": "未开始",
+        "reason": "Separate ROM/native landing-line correspondence required before whole-scene acceptance"
+      },
+      "nativeDetailDensity": 4.671657986111126,
+      "nativeDetailDensityMinimum": 4.5,
+      "consistencyPassed": false,
+      "action": "Keep original block; never install failed redraw"
+    }
+  ]
+}

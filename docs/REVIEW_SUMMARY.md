@@ -11,7 +11,7 @@
 | 2 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-2-overview.jpg) | [对比1](../verification-current/review-summary/stage-2-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-2-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-2-compare-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
 | 4 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-4-overview.jpg) | [对比1](../verification-current/review-summary/stage-4-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-4-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-4-compare-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
 | 5 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-5-overview.jpg) | [对比1](../verification-current/review-summary/stage-5-compare-1.jpg) · [对比2](../verification-current/review-summary/stage-5-compare-2.jpg) · [对比3](../verification-current/review-summary/stage-5-compare-3.jpg) | 24段48图；冰桥条带统一调色时增加自然变化 |
-| 8 | 未开始：A类超分 | 待生成 | 待检查 | 先第8关，再第1关；每关2小时 |
+| 8 | 否定：近景3块首轮和1块第二轮未通过，原图保留 | 待生成 | 待检查 | SSIM最高0.8998；轮廓与色差超限，见BLOCKERS |
 | 1 | 候选：前两块原始输出已保留 | 待检查 | 待检查 | 堡垒三状态不能共同对齐就保留Boss区域 |
 
 踩坑清单：已核对任务约束；上述画稿尚未完成逐图与运行验收，不能视为踩坑检查通过。沿用原渲染、Boss状态和爆炸修整；不烘焙动态部件。
