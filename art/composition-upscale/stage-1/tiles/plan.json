@@ -1,0 +1,240 @@
+{
+  "status": "候选",
+  "method": "A-composition-preserving-detail",
+  "stage": 1,
+  "source": "art/v038-unified/stage-1-clean.png",
+  "sourceSHA256": "7c390433bc4e84a2963c97f5b4f0f1129e1e199294b4a432077b6ca23279339b",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "reference": [
+    960,
+    960
+  ],
+  "sourcePixelsPerNative": 1.30625,
+  "tileSize": 352,
+  "targetNativeDensity": 4.5,
+  "expectedGeneratedSquare": 1254,
+  "expectedNativeDensity": 4.653515625,
+  "scalePolicy": "Tile size derived from latest 1080p/4.5 requirement; requested bitmap scale can exceed old approximate2-3x when low-density source needs it. No interpolation counted as new detail.",
+  "requirements": {
+    "ssimMinimum": 0.9,
+    "maximumEdgeDeviationNative": 1,
+    "colorMeanDeltaE76": 5,
+    "colorP95DeltaE76": 12
+  },
+  "rejectionPolicy": "At most two rounds; never blend a failed edit into passing SSIM; retain original on failure",
+  "segments": [
+    {
+      "id": "r0-c0",
+      "box": [
+        0,
+        0,
+        352,
+        352
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r0-c0-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r0-c1",
+      "box": [
+        301,
+        0,
+        653,
+        352
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r0-c1-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r0-c2",
+      "box": [
+        601,
+        0,
+        953,
+        352
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r0-c2-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r0-c3",
+      "box": [
+        902,
+        0,
+        1254,
+        352
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r0-c3-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r1-c0",
+      "box": [
+        0,
+        301,
+        352,
+        653
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r1-c0-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r1-c1",
+      "box": [
+        301,
+        301,
+        653,
+        653
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r1-c1-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r1-c2",
+      "box": [
+        601,
+        301,
+        953,
+        653
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r1-c2-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r1-c3",
+      "box": [
+        902,
+        301,
+        1254,
+        653
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r1-c3-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r2-c0",
+      "box": [
+        0,
+        601,
+        352,
+        953
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r2-c0-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r2-c1",
+      "box": [
+        301,
+        601,
+        653,
+        953
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r2-c1-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r2-c2",
+      "box": [
+        601,
+        601,
+        953,
+        953
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r2-c2-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r2-c3",
+      "box": [
+        902,
+        601,
+        1254,
+        953
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r2-c3-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r3-c0",
+      "box": [
+        0,
+        902,
+        352,
+        1254
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r3-c0-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r3-c1",
+      "box": [
+        301,
+        902,
+        653,
+        1254
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r3-c1-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r3-c2",
+      "box": [
+        601,
+        902,
+        953,
+        1254
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r3-c2-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    },
+    {
+      "id": "r3-c3",
+      "box": [
+        902,
+        902,
+        1254,
+        1254
+      ],
+      "source": "art/composition-upscale/stage-1/tiles/r3-c3-source.png",
+      "status": "未开始",
+      "rounds": 0,
+      "installed": false
+    }
+  ],
+  "defaultOff": true,
+  "wholeStageComplete": false
+}
