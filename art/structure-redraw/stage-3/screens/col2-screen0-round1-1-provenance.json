@@ -1,0 +1,15 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "round": 1,
+  "candidate": 1,
+  "prompt": "Use case style-transfer. Repaint this exact stage3 vertical waterfall/cavern crop as next-generation hand-painted 2.5D scenery. Keep all major rock arrangements and outlines, all green moss landing ledges and their undersides, exact gaps, waterfall CHANNELS, caves and existing vines/leaves at identical normalized coordinates, sizes, counts and gray/ochre/green/blue color families. Only improve rock mineral detail, volume, wet surface reflections, moss texture and carefully controlled light/shadow. No new stones that resemble a ledge, no added/removed/merged platforms, no new channels, no extra vegetation objects, no invented openings. Water follows only the original outlined channels; actual moving flow/UV/mist is a separate frozen-on-pause presentation layer. Background only; never bake fixed guns/sensors/turrets, destructibles, enemies, Bosses or projectiles. Preserve underlying rock/base at native object footprints, and preserve all nearby moss landing tops. Native independent sensor footprint in source crop x194..242, y387..411: underlying rock face only, no sensor/gun and no change to adjacent platform contours. Exact full source crop and original camera. No text/UI/border/flat material rectangles/pixel outlines. Detail target>=4.5 pixels per native pixel, request1216x1296 or larger; retain this crop's original aspect ratio. Variant B: softer reflected light.",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-265e-78b0-a527-e143d673c5c4\\exec-09cd364e-73a5-4674-8e10-bb4f68095b2e.png",
+  "file": "art/structure-redraw/stage-3/screens/col2-screen0-round1-1.png",
+  "nativeSize": [
+    256,
+    272
+  ],
+  "targetDensity": 4.5,
+  "installed": false
+}
