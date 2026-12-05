@@ -1,0 +1,116 @@
+[
+  {
+    "stage": 7,
+    "captured": true,
+    "frames": [
+      770,
+      1050,
+      1550,
+      3000,
+      4200,
+      4600
+    ],
+    "entry": "pc-app/preview-v075.html",
+    "viewport": [
+      844,
+      475
+    ],
+    "defaultOff": true,
+    "installed": false
+  },
+  {
+    "stage": 6,
+    "captured": true,
+    "frames": [
+      714,
+      1488,
+      2381,
+      3274,
+      4167,
+      5060
+    ],
+    "entry": "pc-app/preview-v075.html",
+    "viewport": [
+      844,
+      475
+    ],
+    "defaultOff": true,
+    "installed": false
+  },
+  {
+    "stage": 3,
+    "captured": true,
+    "frames": [
+      658,
+      1372,
+      2195,
+      3018,
+      3842,
+      4665
+    ],
+    "entry": "pc-app/preview-v075.html",
+    "viewport": [
+      844,
+      475
+    ],
+    "defaultOff": true,
+    "installed": false
+  },
+  {
+    "stage": 2,
+    "captured": true,
+    "frames": [
+      563,
+      1173,
+      1878,
+      2582,
+      3286,
+      3990
+    ],
+    "entry": "pc-app/preview-v075.html",
+    "viewport": [
+      844,
+      475
+    ],
+    "defaultOff": true,
+    "installed": false
+  },
+  {
+    "stage": 4,
+    "captured": true,
+    "frames": [
+      734,
+      1530,
+      2448,
+      3366,
+      4284,
+      5202
+    ],
+    "entry": "pc-app/preview-v075.html",
+    "viewport": [
+      844,
+      475
+    ],
+    "defaultOff": true,
+    "installed": false
+  },
+  {
+    "stage": 5,
+    "captured": true,
+    "frames": [
+      977,
+      2035,
+      3257,
+      4478,
+      5700,
+      6921
+    ],
+    "entry": "pc-app/preview-v075.html",
+    "viewport": [
+      844,
+      475
+    ],
+    "defaultOff": true,
+    "installed": false
+  }
+]
