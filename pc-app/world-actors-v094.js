@@ -31,6 +31,7 @@
   }
   reset(){this.slots.clear();this.pending=null;this.stage=null;this.firstFire.clear();this.fireAttempt=null;}
   firstFirePermission(c,pc){
+   if(typeof document!=='undefined'&&!root.CONTRA_FIRST_FIRE_CANDIDATE)return false;
    if(this.fireAttempt&&c.REG_PC===this.fireAttempt.returnPC)this.fireAttempt=null;
    // Original common projectile permission entry. Denial follows the ROM's
    // existing unsuccessful-generation return, without changing AI timers.

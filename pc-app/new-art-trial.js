@@ -1,0 +1,81 @@
+/* New scene images use the existing state shader and actor ordering.
+ * Large paintings upload only cached, visible atlas strips; no extra sampler.
+ */
+(()=>{
+ const proto=SceneRenderer088.prototype,decorate=proto.decorateWholeFragment;
+ proto.decorateWholeFragment=function(source){
+  source=decorate.call(this,source);
+  source=source.replaceAll('texture2D(painting,at)','trialPainting(at)').replaceAll('texture2D(painting,primaryAt)','trialPainting(primaryAt)');
+  source=source.replace('uniform vec2 origin','uniform float trialPaged;uniform vec4 trialSource0,trialSource1,trialSource2,trialDest0,trialDest1,trialDest2;vec4 trialPainting(vec2 at);uniform vec2 origin');
+  return source+`\nvec4 trialPainting(vec2 at){
+   if(trialPaged<.5)return texture2D(painting,at);
+   vec4 s=trialSource0,d=trialDest0;
+   if(at.y>=trialSource1.y&&at.y<=trialSource1.y+trialSource1.w&&trialSource1.w>0.){s=trialSource1;d=trialDest1;}
+   if(at.y>=trialSource2.y&&at.y<=trialSource2.y+trialSource2.w&&trialSource2.w>0.){s=trialSource2;d=trialDest2;}
+   return texture2D(painting,d.xy+clamp((at-s.xy)/max(s.zw,vec2(.000001)),vec2(0.),vec2(1.))*d.zw);
+  }`;
+ };
+ const image=url=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(Error('候选图片加载失败'));i.src=url;});
+ const loadManifest=()=>fetch('../art/new-art-trial/manifest.json').then(r=>{if(!r.ok)throw Error('候选清单加载失败');return r.json();});
+ class TrialScenes{
+  constructor(renderer){this.r=renderer;this.enabled=false;this.assets=new Map();this.originals=new Map();this.loading=new Set();this.failures={};this.manifest=null;}
+  async load(stage){
+   if(this.assets.has(stage))return this.assets.get(stage);
+   const promise=(async()=>{
+    const manifest=await(this.manifest??=loadManifest()),entry=manifest.stages.find(s=>s.stage===stage);if(!entry)throw Error('缺少关卡画稿');
+    const chunks=await Promise.all(entry.chunks.map(async c=>({...c,image:await image('../art/new-art-trial/'+c.file)})));
+    if(chunks.some(c=>c.image.width>4096||c.image.height>4096))throw Error('手机候选图片超过4096');
+    const canvas=document.createElement('canvas');canvas.width=canvas.height=1;
+    return {...entry,chunks,canvas,key:null,rects:[]};
+   })();this.assets.set(stage,promise);return promise;
+  }
+  copy(asset,context,box,dx,dy){
+   for(const c of asset.chunks){const x=Math.max(box[0],c.box[0]),y=Math.max(box[1],c.box[1]),right=Math.min(box[2],c.box[2]),bottom=Math.min(box[3],c.box[3]);if(right<=x||bottom<=y)continue;context.drawImage(c.image,x-c.box[0],y-c.box[1],right-x,bottom-y,dx+x-box[0],dy+y-box[1],right-x,bottom-y);}
+  }
+  async apply(stage){
+   const r=this.r,s=r.worldStages[stage-1];if(this.originals.has(stage)||this.loading.has(stage)||this.failures[stage])return;this.loading.add(stage);
+   try{
+    const a=await this.load(stage);if(!this.enabled)return;
+    const old={image:s.image,unified:stage===1?r.unifiedStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
+    if(stage===3){
+     a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;
+     r.guardianStates066=old.guardian.map(original=>{const c=document.createElement('canvas');c.width=a.width;c.height=a.height;const x=c.getContext('2d');x.drawImage(a.canvas,0,0);x.drawImage(original,0,0,original.width/3,original.height*320/896,0,0,c.width/3,c.height*320/896);return c;});
+     s.image=r.guardianStates066[0];
+    }else{s.image=a.canvas;s.trialAsset=a;if(stage===1)r.unifiedStageOne.image=a.canvas;if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
+    if(a.width<=4096&&a.height<=4096&&!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
+    r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};paint();
+   }catch(e){this.failures[stage]=e.message;window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}finally{this.loading.delete(stage);}
+  }
+  restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}
+  set(enabled){this.enabled=!!enabled;if(!enabled)this.restore();else this.apply((window.level||0)+1);window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}
+  bind(s,boss,origin,art){
+   const r=this.r,gl=r.gl,p=r.wholeProgram,u=n=>gl.getUniformLocation(p,n),a=s.trialAsset;
+   if(!this.enabled||boss||!a||art.image!==a.canvas||a.full){gl.uniform1f(u('trialPaged'),0);return;}
+   const ref=art.registration.reference,pack=s.packing,scaleX=a.width/ref[0],scaleY=a.height/ref[1],anchor=Math.floor(origin.x/64)*64,low=anchor-288,high=anchor+608,rects=[];
+   for(let row=0;row<pack.rows;row++){
+    const left=Math.max(0,low-row*pack.core+pack.overlap),right=Math.min(pack.width,high-row*pack.core+pack.overlap);if(right<=left)continue;
+    rects.push([Math.floor(left*scaleX),Math.round(row*240*scaleY),Math.ceil(right*scaleX),Math.round((row+1)*240*scaleY)]);
+   }
+   if(rects.length>3)throw Error('候选可见纹理页超过3');
+   const key=JSON.stringify(rects);if(a.key!==key){
+    const w=Math.max(...rects.map(b=>b[2]-b[0])),h=rects.reduce((n,b)=>n+b[3]-b[1],0);if(w>4096||h>4096||w>gl.getParameter(gl.MAX_TEXTURE_SIZE)||h>gl.getParameter(gl.MAX_TEXTURE_SIZE))throw Error('候选可见页超过手机纹理上限');
+    a.canvas.width=w;a.canvas.height=h;const x=a.canvas.getContext('2d');let dy=0;a.rects=rects.map(b=>{this.copy(a,x,b,0,dy);const d=[0,dy,w===0?0:(b[2]-b[0])/w,(b[3]-b[1])/h];d[1]/=h;dy+=b[3]-b[1];return {source:[b[0]/a.width,b[1]/a.height,(b[2]-b[0])/a.width,(b[3]-b[1])/a.height],dest:d};});
+    gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,r.wholeTextures[2]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,a.canvas);a.key=key;
+   }
+   gl.uniform1f(u('trialPaged'),1);for(let i=0;i<3;i++){gl.uniform4fv(u('trialSource'+i),a.rects[i]?.source||[0,0,0,0]);gl.uniform4fv(u('trialDest'+i),a.rects[i]?.dest||[0,0,0,0]);}
+   window.newArtTrialPaging={stage:s.stage,width:a.canvas.width,height:a.canvas.height,rects:a.rects.length};
+  }
+ }
+ const init=proto.init;proto.init=async function(){await init.call(this);this.trialScenes=new TrialScenes(this);};
+ const draw=proto.draw;proto.draw=function(...args){if(this.trialScenes?.enabled)this.trialScenes.apply(args[2]+1);return draw.apply(this,args);};
+ const extras=proto.bindWholeExtras;proto.bindWholeExtras=function(ppu,s,boss,origin,art,...rest){if(extras)extras.call(this,ppu,s,boss,origin,art,...rest);this.trialScenes?.bind(s,boss,origin,art);};
+ window.setNewArtTrial=enabled=>renderer.trialScenes.set(enabled);
+ window.CONTRA_FIRST_FIRE_CANDIDATE=false;
+ const installUI=()=>campaignReady059.then(()=>{
+  const settings=campaign059.profile.settings,container=$('settings-menu').querySelector('.settings');
+  for(const [id,label,checked,change]of [['new-art-trial','新版美术（试玩，可切回原版）',settings.newArtTrial??!!window.CONTRA_NEW_ART_TRIAL_DEFAULT,value=>{setNewArtTrial(value);settings.newArtTrial=value;}],['first-fire-candidate','首次开火距离（候选）',false,value=>{window.CONTRA_FIRST_FIRE_CANDIDATE=value;}]]){
+   const l=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.id=id;input.checked=checked;l.append(input,document.createTextNode(' '+label));container.append(l);input.onchange=()=>{change(input.checked);campaign059.persist(false);paint();};if(checked)Promise.resolve(window.hdReady).then(()=>change(true));
+  }
+ });
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',installUI,{once:true});else installUI();
+})();
