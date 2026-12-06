@@ -1,0 +1,19 @@
+[
+  {
+    "tile": "r0-c0",
+    "sourceCandidate": "art/composition-upscale/stage-1/tiles/r0-c0-round2-0.png",
+    "file": "art/composition-upscale/stage-1/tiles/r0-c0-landing-aligned.png",
+    "ssim": 0.8832729432824497,
+    "maximumLandingOffsetNative": 0.8003479773814821,
+    "landingPassed": true,
+    "history": [
+      1.5050021748586362,
+      0.8003479773814821
+    ],
+    "sourcePixelsBlended": false,
+    "bandRadiusNative": 4,
+    "majorOutlineStatus": "未开始",
+    "phoneReviewStatus": "未开始",
+    "installed": false
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "tile": "r2-c0",
+    "sourceCandidate": "art/composition-upscale/stage-8/tiles/r2-c0-round1-0.png",
+    "file": "art/composition-upscale/stage-8/tiles/r2-c0-landing-aligned.png",
+    "ssim": 0.8688535731030052,
+    "maximumLandingOffsetNative": 0.8701550876308163,
+    "landingPassed": true,
+    "history": [
+      5.042940470882442,
+      1.3658302862186422
+    ],
+    "sourcePixelsBlended": false,
+    "bandRadiusNative": 4,
+    "majorOutlineStatus": "未开始",
+    "phoneReviewStatus": "未开始",
+    "installed": false
+  },
+  {
+    "tile": "r2-c1",
+    "sourceCandidate": "art/composition-upscale/stage-8/tiles/r2-c1-round2-0.png",
+    "file": "art/composition-upscale/stage-8/tiles/r2-c1-landing-aligned.png",
+    "ssim": 0.8969036337638027,
+    "maximumLandingOffsetNative": 4.081794165232419,
+    "landingPassed": false,
+    "history": [
+      4.123792870607705,
+      4.090221790792433
+    ],
+    "sourcePixelsBlended": false,
+    "bandRadiusNative": 4,
+    "majorOutlineStatus": "未开始",
+    "phoneReviewStatus": "未开始",
+    "installed": false
+  },
+  {
+    "tile": "r2-c2",
+    "sourceCandidate": "art/composition-upscale/stage-8/tiles/r2-c2-round1-0.png",
+    "file": "art/composition-upscale/stage-8/tiles/r2-c2-landing-aligned.png",
+    "ssim": 0.8630337408422591,
+    "maximumLandingOffsetNative": 0.792055816013871,
+    "landingPassed": true,
+    "history": [
+      1.0226916706713964,
+      0.792055816013871
+    ],
+    "sourcePixelsBlended": false,
+    "bandRadiusNative": 4,
+    "majorOutlineStatus": "未开始",
+    "phoneReviewStatus": "未开始",
+    "installed": false
+  }
+]

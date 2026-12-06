@@ -1,0 +1,19 @@
+{
+  "stage": 1,
+  "atlas": "art/structure-redraw/stage-1/screens/stage-1-aligned-preview.webp",
+  "dimensions": [
+    4320,
+    4320
+  ],
+  "tiles": [
+    "r0-c0"
+  ],
+  "source": "art/v038-unified/stage-1-clean.png",
+  "bossRegion": "No Boss-region tiles selected; original Boss state assets untouched",
+  "defaultOff": true,
+  "installed": false,
+  "mainOutlineReview": "未开始",
+  "phoneReview": "未开始",
+  "densityOutsideSelectedTiles": "Original interpolated for review only; not counted as new detail",
+  "mobileTextureLimitStatus": "Preview atlas only; split <=4096 required before production installation"
+}
