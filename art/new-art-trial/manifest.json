@@ -1,0 +1,591 @@
+{
+  "status": "候选",
+  "maximumAssetEdge": 2048,
+  "stages": [
+    {
+      "stage": 1,
+      "width": 4320,
+      "height": 4320,
+      "source": "art/structure-redraw/stage-1/screens/stage-1-aligned-preview.webp",
+      "sourceSHA256": "096e45b9614a04ad14cbc9ce5b0505c8b74237791a71c56030e176519eca2297",
+      "chunks": [
+        {
+          "file": "stage-1/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-1/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            4096,
+            2048
+          ]
+        },
+        {
+          "file": "stage-1/4096-0.webp",
+          "box": [
+            4096,
+            0,
+            4320,
+            2048
+          ]
+        },
+        {
+          "file": "stage-1/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            4096
+          ]
+        },
+        {
+          "file": "stage-1/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            4096,
+            4096
+          ]
+        },
+        {
+          "file": "stage-1/4096-2048.webp",
+          "box": [
+            4096,
+            2048,
+            4320,
+            4096
+          ]
+        },
+        {
+          "file": "stage-1/0-4096.webp",
+          "box": [
+            0,
+            4096,
+            2048,
+            4320
+          ]
+        },
+        {
+          "file": "stage-1/2048-4096.webp",
+          "box": [
+            2048,
+            4096,
+            4096,
+            4320
+          ]
+        },
+        {
+          "file": "stage-1/4096-4096.webp",
+          "box": [
+            4096,
+            4096,
+            4320,
+            4320
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "width": 3456,
+      "height": 2160,
+      "source": "art/structure-redraw/stage-2/screens/stage-2-draft.webp",
+      "sourceSHA256": "8f1546b02a9dd5c05f6c318a699df87d4de983caebd37ee2372bf32b2da5d10f",
+      "chunks": [
+        {
+          "file": "stage-2/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-2/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            3456,
+            2048
+          ]
+        },
+        {
+          "file": "stage-2/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            2160
+          ]
+        },
+        {
+          "file": "stage-2/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            3456,
+            2160
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "width": 3456,
+      "height": 4032,
+      "source": "art/structure-redraw/stage-3/screens/stage-3-draft.webp",
+      "sourceSHA256": "39f07b934170dd3b8b8cf7d0db527a86626debbc2477c3b1217bfc6b8bf023ba",
+      "chunks": [
+        {
+          "file": "stage-3/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-3/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            3456,
+            2048
+          ]
+        },
+        {
+          "file": "stage-3/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            4032
+          ]
+        },
+        {
+          "file": "stage-3/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            3456,
+            4032
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "width": 3456,
+      "height": 2160,
+      "source": "art/structure-redraw/stage-4/screens/stage-4-draft.webp",
+      "sourceSHA256": "244a7ffbb6bfa62c5ee6ee2ac1be3a29f0bed6b9b72098d67ff330081c28b37c",
+      "chunks": [
+        {
+          "file": "stage-4/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-4/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            3456,
+            2048
+          ]
+        },
+        {
+          "file": "stage-4/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            2160
+          ]
+        },
+        {
+          "file": "stage-4/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            3456,
+            2160
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "width": 4608,
+      "height": 6480,
+      "source": "art/structure-redraw/stage-5/screens/stage-5-draft.webp",
+      "sourceSHA256": "c19e051c17bd982f053448ca3f773c8cf6ff916a1a92e9fdb1252cfd8345fcfd",
+      "chunks": [
+        {
+          "file": "stage-5/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-5/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            4096,
+            2048
+          ]
+        },
+        {
+          "file": "stage-5/4096-0.webp",
+          "box": [
+            4096,
+            0,
+            4608,
+            2048
+          ]
+        },
+        {
+          "file": "stage-5/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            4096
+          ]
+        },
+        {
+          "file": "stage-5/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            4096,
+            4096
+          ]
+        },
+        {
+          "file": "stage-5/4096-2048.webp",
+          "box": [
+            4096,
+            2048,
+            4608,
+            4096
+          ]
+        },
+        {
+          "file": "stage-5/0-4096.webp",
+          "box": [
+            0,
+            4096,
+            2048,
+            6144
+          ]
+        },
+        {
+          "file": "stage-5/2048-4096.webp",
+          "box": [
+            2048,
+            4096,
+            4096,
+            6144
+          ]
+        },
+        {
+          "file": "stage-5/4096-4096.webp",
+          "box": [
+            4096,
+            4096,
+            4608,
+            6144
+          ]
+        },
+        {
+          "file": "stage-5/0-6144.webp",
+          "box": [
+            0,
+            6144,
+            2048,
+            6480
+          ]
+        },
+        {
+          "file": "stage-5/2048-6144.webp",
+          "box": [
+            2048,
+            6144,
+            4096,
+            6480
+          ]
+        },
+        {
+          "file": "stage-5/4096-6144.webp",
+          "box": [
+            4096,
+            6144,
+            4608,
+            6480
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "width": 4320,
+      "height": 4320,
+      "source": "art/structure-redraw/stage-6/screens/stage-6-retry-draft.webp",
+      "sourceSHA256": "189a6727680afe1751136f4c6b6f9dbf681ae140b24bad06160844dcab266464",
+      "chunks": [
+        {
+          "file": "stage-6/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-6/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            4096,
+            2048
+          ]
+        },
+        {
+          "file": "stage-6/4096-0.webp",
+          "box": [
+            4096,
+            0,
+            4320,
+            2048
+          ]
+        },
+        {
+          "file": "stage-6/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            4096
+          ]
+        },
+        {
+          "file": "stage-6/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            4096,
+            4096
+          ]
+        },
+        {
+          "file": "stage-6/4096-2048.webp",
+          "box": [
+            4096,
+            2048,
+            4320,
+            4096
+          ]
+        },
+        {
+          "file": "stage-6/0-4096.webp",
+          "box": [
+            0,
+            4096,
+            2048,
+            4320
+          ]
+        },
+        {
+          "file": "stage-6/2048-4096.webp",
+          "box": [
+            2048,
+            4096,
+            4096,
+            4320
+          ]
+        },
+        {
+          "file": "stage-6/4096-4096.webp",
+          "box": [
+            4096,
+            4096,
+            4320,
+            4320
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "width": 4896,
+      "height": 4320,
+      "source": "art/structure-redraw/stage-7/screens/stage-7-draft.webp",
+      "sourceSHA256": "0236c45a964587bc06032d495bc2f5f3a22172caa2828f3f77eb9437026b3d66",
+      "chunks": [
+        {
+          "file": "stage-7/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-7/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            4096,
+            2048
+          ]
+        },
+        {
+          "file": "stage-7/4096-0.webp",
+          "box": [
+            4096,
+            0,
+            4896,
+            2048
+          ]
+        },
+        {
+          "file": "stage-7/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            4096
+          ]
+        },
+        {
+          "file": "stage-7/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            4096,
+            4096
+          ]
+        },
+        {
+          "file": "stage-7/4096-2048.webp",
+          "box": [
+            4096,
+            2048,
+            4896,
+            4096
+          ]
+        },
+        {
+          "file": "stage-7/0-4096.webp",
+          "box": [
+            0,
+            4096,
+            2048,
+            4320
+          ]
+        },
+        {
+          "file": "stage-7/2048-4096.webp",
+          "box": [
+            2048,
+            4096,
+            4096,
+            4320
+          ]
+        },
+        {
+          "file": "stage-7/4096-4096.webp",
+          "box": [
+            4096,
+            4096,
+            4896,
+            4320
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "width": 4802,
+      "height": 3240,
+      "source": "art/structure-redraw/stage-8/screens/stage-8-aligned-preview.webp",
+      "sourceSHA256": "1b3eaba6a381d884624506d85674c31ea58bd77cf494c6dc181c231c29071be7",
+      "chunks": [
+        {
+          "file": "stage-8/0-0.webp",
+          "box": [
+            0,
+            0,
+            2048,
+            2048
+          ]
+        },
+        {
+          "file": "stage-8/2048-0.webp",
+          "box": [
+            2048,
+            0,
+            4096,
+            2048
+          ]
+        },
+        {
+          "file": "stage-8/4096-0.webp",
+          "box": [
+            4096,
+            0,
+            4802,
+            2048
+          ]
+        },
+        {
+          "file": "stage-8/0-2048.webp",
+          "box": [
+            0,
+            2048,
+            2048,
+            3240
+          ]
+        },
+        {
+          "file": "stage-8/2048-2048.webp",
+          "box": [
+            2048,
+            2048,
+            4096,
+            3240
+          ]
+        },
+        {
+          "file": "stage-8/4096-2048.webp",
+          "box": [
+            4096,
+            2048,
+            4802,
+            3240
+          ]
+        }
+      ]
+    }
+  ]
+}
