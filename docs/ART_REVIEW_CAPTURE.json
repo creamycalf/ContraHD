@@ -15,6 +15,9 @@
       844,
       475
     ],
+    "captureDirectory": "verification-current/structure-redraw/stage-7/screens/mobile-v075",
+    "candidateAtlas": null,
+    "blankScreenCheckPassed": true,
     "defaultOff": true,
     "installed": false
   },
@@ -26,14 +29,17 @@
       1488,
       2381,
       3274,
-      4167,
-      5060
+      3500,
+      4167
     ],
     "entry": "pc-app/preview-v075.html",
     "viewport": [
       844,
       475
     ],
+    "captureDirectory": "verification-current/structure-redraw/stage-6/screens/mobile-v075-retry",
+    "candidateAtlas": "art/structure-redraw/stage-6/screens/stage-6-retry-draft.webp",
+    "blankScreenCheckPassed": true,
     "defaultOff": true,
     "installed": false
   },
@@ -41,18 +47,21 @@
     "stage": 3,
     "captured": true,
     "frames": [
-      658,
+      1100,
       1372,
       2195,
       3018,
-      3842,
-      4665
+      3500,
+      3841
     ],
     "entry": "pc-app/preview-v075.html",
     "viewport": [
       844,
       475
     ],
+    "captureDirectory": "verification-current/structure-redraw/stage-3/screens/mobile-v075",
+    "candidateAtlas": null,
+    "blankScreenCheckPassed": true,
     "defaultOff": true,
     "installed": false
   },
@@ -60,18 +69,21 @@
     "stage": 2,
     "captured": true,
     "frames": [
-      563,
+      1000,
       1173,
-      1878,
-      2582,
-      3286,
-      3990
+      1877,
+      2581,
+      3000,
+      3285
     ],
     "entry": "pc-app/preview-v075.html",
     "viewport": [
       844,
       475
     ],
+    "captureDirectory": "verification-current/structure-redraw/stage-2/screens/mobile-v075",
+    "candidateAtlas": null,
+    "blankScreenCheckPassed": true,
     "defaultOff": true,
     "installed": false
   },
@@ -91,6 +103,9 @@
       844,
       475
     ],
+    "captureDirectory": "verification-current/structure-redraw/stage-4/screens/mobile-v075",
+    "candidateAtlas": null,
+    "blankScreenCheckPassed": true,
     "defaultOff": true,
     "installed": false
   },
@@ -110,6 +125,9 @@
       844,
       475
     ],
+    "captureDirectory": "verification-current/structure-redraw/stage-5/screens/mobile-v075",
+    "candidateAtlas": null,
+    "blankScreenCheckPassed": true,
     "defaultOff": true,
     "installed": false
   }

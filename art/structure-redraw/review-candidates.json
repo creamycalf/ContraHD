@@ -1,0 +1,14 @@
+{
+  "6": {
+    "atlas": "art/structure-redraw/stage-6/screens/stage-6-retry-draft.webp",
+    "captureDirectory": "verification-current/structure-redraw/stage-6/screens/mobile-v075-retry",
+    "displayFrames": [
+      0,
+      1,
+      4
+    ],
+    "status": "候选",
+    "installed": false,
+    "scope": "Improved seam diagnostic only; original atlas retained; full silhouette/fixed-state acceptance pending"
+  }
+}

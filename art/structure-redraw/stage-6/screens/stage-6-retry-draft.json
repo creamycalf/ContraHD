@@ -1,0 +1,197 @@
+{
+  "status": "候选",
+  "atlas": "art/structure-redraw/stage-6/screens/stage-6-retry-draft.webp",
+  "dimensions": [
+    4320,
+    4320
+  ],
+  "detailDensity": 4.5,
+  "segments": [
+    {
+      "segment": "row0-screen0",
+      "file": "art/structure-redraw/stage-6/screens/row0-screen0-round1-1.png",
+      "sha256": "cb8162a5c7d3d3c526fd05e282a7eb54a321220dc292d4df66b9f87152759a65",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row0-screen1",
+      "file": "art/structure-redraw/stage-6/screens/row0-screen1-round1-1.png",
+      "sha256": "1bef1b50a5cb7fa1842a203806703851c0ee18920c2a32cf25e2ecc8fcba52d5",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row0-screen2",
+      "file": "art/structure-redraw/stage-6/screens/row0-screen2-round1-1.png",
+      "sha256": "6edcc2b208aa1cc7e966bf4a111bde282bb350a8a5ed09569e9b9df432336afc",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row0-screen3",
+      "file": "art/structure-redraw/stage-6/screens/row0-screen3-retry1.png",
+      "sha256": "ee82e47b4b75c2364bc34a0adc164a5d373ebc5aa9f92c763ce649707caecca9",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Diagnostic comparison only: three requested replacement variants; original selection unchanged"
+    },
+    {
+      "segment": "row1-screen0",
+      "file": "art/structure-redraw/stage-6/screens/row1-screen0-round1-1.png",
+      "sha256": "b212eef1adac9af735d4b8e8578792394811ab351fa557bb34b2368943af5339",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row1-screen1",
+      "file": "art/structure-redraw/stage-6/screens/row1-screen1-round1-1.png",
+      "sha256": "b2e31acc21fb1440e7436f1208a57ba19da71fd45fb0f61f3ef3ea72505984bd",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row1-screen2",
+      "file": "art/structure-redraw/stage-6/screens/row1-screen2-round1-1.png",
+      "sha256": "d5b625e18bccecf7156737645ce73a924ebef2a50aa303e479450446b5e0d04e",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row1-screen3",
+      "file": "art/structure-redraw/stage-6/screens/row1-screen3-round1-1.png",
+      "sha256": "6302947eefe288e3a488cc4283865b8c5f3ad6f63559a4b892d42c353e70d0a6",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row2-screen0",
+      "file": "art/structure-redraw/stage-6/screens/row2-screen0-round1-1.png",
+      "sha256": "9d48c958eaa73acd3909577c6f817e01739df203d2825d1bdaaa828eb402171c",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row2-screen1",
+      "file": "art/structure-redraw/stage-6/screens/row2-screen1-round1-1.png",
+      "sha256": "143e04e6f7236293ab2e920d69031ab012f2d96f76e955ae94271ae777b166af",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row2-screen2",
+      "file": "art/structure-redraw/stage-6/screens/row2-screen2-retry1.png",
+      "sha256": "cab8ec7fd1c95c6b23cfde8e2cd9481c185a7437f067ffe0e76ea29869a27e00",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Diagnostic comparison only: three requested replacement variants; original selection unchanged"
+    },
+    {
+      "segment": "row2-screen3",
+      "file": "art/structure-redraw/stage-6/screens/row2-screen3-retry1.png",
+      "sha256": "c46cb969ebd8ff2fc5e5fa9da27ca6bbf3112a130739a7a37ec28758bea068be",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.774281150159744,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Diagnostic comparison only: three requested replacement variants; original selection unchanged"
+    },
+    {
+      "segment": "row3-screen0",
+      "file": "art/structure-redraw/stage-6/screens/row3-screen0-round1-1.png",
+      "sha256": "30fea47d0a8e21d663db1a6fa5b41e181a47f55f3b43a18878bfbce077f1e244",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row3-screen1",
+      "file": "art/structure-redraw/stage-6/screens/row3-screen1-round1-1.png",
+      "sha256": "73c342a8b5446e7f0ed61d72f189b583911fec9b0624605fe5d20499e8f66904",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row3-screen2",
+      "file": "art/structure-redraw/stage-6/screens/row3-screen2-round1-1.png",
+      "sha256": "22164067a392ba0269a395dd37fb802d071cc7688f7dd915b52b42d3346f42eb",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    },
+    {
+      "segment": "row3-screen3",
+      "file": "art/structure-redraw/stage-6/screens/row3-screen3-round1-1.png",
+      "sha256": "2afd8829eeaf40abe07797b7a6922032ef90806fcb061bdc9c00ac2a903f9342",
+      "retainedSource": false,
+      "retainedSourceAboveSourceY": null,
+      "inputDensity": 4.766422872340425,
+      "retainedBandDensity": null,
+      "topBandShiftNative": 0,
+      "reason": "Offline draft; content and thin-ledge silhouettes still require focused checking; no installation or acceptance inferred"
+    }
+  ],
+  "worldCoverageMinimumWeight": 0.0001440061314497143,
+  "blend": "Normalized feather in native world space, including packing-row wraps. Explicit retained background bands are declared per segment; no hidden original-image layer elsewhere.",
+  "defaultOff": true,
+  "installed": false,
+  "seamCheckStatus": "未开始",
+  "gradingStatus": "未开始",
+  "screenshotStatus": "未开始",
+  "fixedObjectStateStatus": "未开始",
+  "wholeStageComplete": false,
+  "atlasSHA256": "189a6727680afe1751136f4c6b6f9dbf681ae140b24bad06160844dcab266464"
+}

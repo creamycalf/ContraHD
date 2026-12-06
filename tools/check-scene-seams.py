@@ -7,10 +7,11 @@ import numpy as np
 from PIL import Image,ImageFilter
 from scene_art_transforms import shift_top_band
 ROOT=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('--stage',type=int,required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--stage',type=int,required=True);p.add_argument('--selection');p.add_argument('--report-name',default='seams.json');a=p.parse_args()
+assert Path(a.report_name).name==a.report_name and a.report_name.endswith('.json')
 A=ROOT/f'art/structure-redraw/stage-{a.stage}/screens'
 plan=json.loads((A/'plan.json').read_text(encoding='utf8'))
-choice=json.loads((A/'selection.json').read_text(encoding='utf8'))
+choice=json.loads((Path(a.selection) if a.selection else A/'selection.json').read_text(encoding='utf8'))
 campaign=json.loads((ROOT/'art/v018-worlds/campaign.json').read_text(encoding='utf8'))
 stage=next(s for s in campaign['stages'] if s['stage']==a.stage);pack=stage['packing']
 sx=plan['sourceSize'][0]/pack['width'];patches=[]
@@ -53,5 +54,5 @@ report=dict(status='候选',stage=a.stage,scope='Offline overlap median RGB/luma
             colourFailures=sum(not x['colourPassed'] for x in results),dominantLineFailures=sum(not x['dominantHorizontalPassed'] for x in results),
             completeSeamAcceptance=False,charactersStatus='未开始',fixedObjectsStatus='未开始',defaultOff=True)
 out=ROOT/f'verification-current/structure-redraw/stage-{a.stage}/screens';out.mkdir(parents=True,exist_ok=True)
-(out/'seams.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
+(out/a.report_name).write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8')
 print(json.dumps(dict(stage=a.stage,seams=len(results),colourFailures=report['colourFailures'],dominantLineFailures=report['dominantLineFailures'],completeSeamAcceptance=False)))

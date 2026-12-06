@@ -1,0 +1,274 @@
+{
+  "status": "候选",
+  "stage": 6,
+  "scope": "Offline overlap median RGB/luma and dominant horizontal edge-profile shift only. Engineering diagnostic thresholds, not artistic approval. No runtime or complete-geometry acceptance.",
+  "thresholds": {
+    "medianRGB": 18,
+    "medianLuma": 12,
+    "dominantShiftNative": 1,
+    "minimumCorrelation": 0.5
+  },
+  "seams": [
+    {
+      "pair": [
+        "row0-screen0",
+        "row0-screen1"
+      ],
+      "worldOverlap": [
+        160.3062200956938,
+        223.8468899521531
+      ],
+      "medianRGBDifference": 2,
+      "medianLumaDifference": 1.8716000000000008,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0,
+      "correlation": 0.9676743305855974,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row0-screen1",
+        "row0-screen2"
+      ],
+      "worldOverlap": [
+        383.84688995215316,
+        448.1531100478469
+      ],
+      "medianRGBDifference": 4.666666666666667,
+      "medianLumaDifference": 5.360699999999994,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0,
+      "correlation": 0.9349870510005162,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row0-screen2",
+        "row0-screen3"
+      ],
+      "worldOverlap": [
+        608.1531100478469,
+        671.6937799043063
+      ],
+      "medianRGBDifference": 1.6666666666666667,
+      "medianLumaDifference": 1.2634000000000043,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0,
+      "correlation": 0.9108542512257108,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row0-screen3",
+        "row1-screen0"
+      ],
+      "worldOverlap": [
+        768,
+        896.0000000000001
+      ],
+      "medianRGBDifference": 0.3333333333333333,
+      "medianLumaDifference": 1.189700000000002,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": -0.5,
+      "correlation": 0.8541092418428158,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row1-screen0",
+        "row1-screen1"
+      ],
+      "worldOverlap": [
+        992.3062200956938,
+        1055.846889952153
+      ],
+      "medianRGBDifference": 4.333333333333333,
+      "medianLumaDifference": 5.135699999999996,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0,
+      "correlation": 0.9365862589979718,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row1-screen1",
+        "row1-screen2"
+      ],
+      "worldOverlap": [
+        1215.846889952153,
+        1280.153110047847
+      ],
+      "medianRGBDifference": 3.3333333333333335,
+      "medianLumaDifference": 2.6544999999999987,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0,
+      "correlation": 0.942522024826674,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row1-screen2",
+        "row1-screen3"
+      ],
+      "worldOverlap": [
+        1440.153110047847,
+        1503.6937799043062
+      ],
+      "medianRGBDifference": 1.6666666666666667,
+      "medianLumaDifference": 1.0048999999999992,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0,
+      "correlation": 0.9196228654170572,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row1-screen3",
+        "row2-screen0"
+      ],
+      "worldOverlap": [
+        1600,
+        1728
+      ],
+      "medianRGBDifference": 3.3333333333333335,
+      "medianLumaDifference": 2.289999999999999,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": -0.5,
+      "correlation": 0.8195505998531358,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row2-screen0",
+        "row2-screen1"
+      ],
+      "worldOverlap": [
+        1824.3062200956938,
+        1887.846889952153
+      ],
+      "medianRGBDifference": 2.6666666666666665,
+      "medianLumaDifference": 2.2002999999999986,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0.5,
+      "correlation": 0.8526275650922195,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row2-screen1",
+        "row2-screen2"
+      ],
+      "worldOverlap": [
+        2047.846889952153,
+        2112.153110047847
+      ],
+      "medianRGBDifference": 3.6666666666666665,
+      "medianLumaDifference": 2.734499999999997,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": -0.5,
+      "correlation": 0.9053820541759863,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row2-screen2",
+        "row2-screen3"
+      ],
+      "worldOverlap": [
+        2272.153110047847,
+        2335.693779904306
+      ],
+      "medianRGBDifference": 4.666666666666667,
+      "medianLumaDifference": 6.885000000000005,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0.5,
+      "correlation": 0.7800402417310704,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row2-screen3",
+        "row3-screen0"
+      ],
+      "worldOverlap": [
+        2432,
+        2560
+      ],
+      "medianRGBDifference": 3.6666666666666665,
+      "medianLumaDifference": 3.698900000000002,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0.5,
+      "correlation": 0.728067720442056,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row3-screen0",
+        "row3-screen1"
+      ],
+      "worldOverlap": [
+        2656.306220095694,
+        2719.846889952153
+      ],
+      "medianRGBDifference": 2.3333333333333335,
+      "medianLumaDifference": 2.3758999999999943,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": -0.5,
+      "correlation": 0.8279439318561708,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row3-screen1",
+        "row3-screen2"
+      ],
+      "worldOverlap": [
+        2879.846889952153,
+        2944.153110047847
+      ],
+      "medianRGBDifference": 7.666666666666667,
+      "medianLumaDifference": 9.155600000000003,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0,
+      "correlation": 0.9487640717069801,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    },
+    {
+      "pair": [
+        "row3-screen2",
+        "row3-screen3"
+      ],
+      "worldOverlap": [
+        3104.153110047847,
+        3167.693779904306
+      ],
+      "medianRGBDifference": 3,
+      "medianLumaDifference": 4.023399999999995,
+      "colourPassed": true,
+      "dominantHorizontalShiftNative": 0.5,
+      "correlation": 0.8685142311167473,
+      "dominantHorizontalPassed": true,
+      "completeStructuralStatus": "未开始：this profile does not certify each vertical wall/ladder or all landing lines"
+    }
+  ],
+  "colourFailures": 0,
+  "dominantLineFailures": 0,
+  "completeSeamAcceptance": false,
+  "charactersStatus": "未开始",
+  "fixedObjectsStatus": "未开始",
+  "defaultOff": true
+}
