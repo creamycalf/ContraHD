@@ -5,10 +5,12 @@
  const signed=(a,b)=>((a-b+128)&255)-128;
  class WorldActors094 {
   constructor(core,context){
-   this.core=core;this.context=context;this.slots=new Map();this.pending=null;this.stage=null;this.hitEvents=[];this.stats={calls:0,virtual:0,children:0,aims:0,distances:0,worldCombatHits:0};
+   this.core=core;this.context=context;this.slots=new Map();this.pending=null;this.stage=null;this.hitEvents=[];this.firstFire=new Map();this.fireAttempt=null;this.fireStats={blocked:0,firstShots:0};this.stats={calls:0,virtual:0,children:0,aims:0,distances:0,worldCombatHits:0};
    const c=core.cpu,emulate=c.emulate.bind(c),write=c.write.bind(c),self=this;
    c.emulate=function(){if(self.before())return 6;const t=self.pending;try{return emulate();}finally{if(t?.comparison){this.REG_ACC=t.comparison.value;delete t.comparison;}}};
    c.write=function(address,value){
+    if(address>=0x4b8&&address<0x4c8&&(!value||value===1&&!this.mem[address]))self.firstFire.delete(address-0x4b8);
+    if(self.fireAttempt&&address>=0x528&&address<0x538&&((self.fireAttempt.kind==='linked'&&value===self.fireAttempt.child&&this.REG_PC>=0xeac8&&this.REG_PC<=0xead0)||(self.fireAttempt.kind!=='linked'&&value===1&&this.REG_PC>=0xf24a&&this.REG_PC<=0xf260))){self.firstFire.set(self.fireAttempt.slot,true);self.fireStats.firstShots++;}
     const t=self.pending;if(t?.virtual&&address===0x578+t.p.slot&&value<this.mem[address]){const shot=core.liveProjectiles092?.slots.get(this.REG_X),enemyX=t.ox+this.mem[0x33e+t.p.slot],enemyOutside=enemyX<t.origin.x||enemyX>=t.origin.x+256;if(shot&&(shot.detached||enemyOutside)){self.stats.worldCombatHits++;if(self.hitEvents.length<32)self.hitEvents.push({stage:this.mem[0x30]+1,enemyX,enemyY:this.mem[0x324+t.p.slot],shotX:shot.x,shotY:shot.y,shotOutside:shot.detached,enemyOutside,hpBefore:this.mem[address],hpAfter:value});}}
     if(address>=0x4b8&&address<0x4c8){const slot=address-0x4b8;if(self.pending&&slot!==self.pending.p.slot&&value===1)self.pending.children.add(slot);if(!value&&slot!==self.pending?.p.slot)self.slots.delete(slot);}
     const result=write(address,value);
@@ -27,7 +29,24 @@
    const env=this.context();m[0x33e+slot]=Math.round(x-env.origin.x)&255;p.detached=x<env.origin.x||x>=env.origin.x+256;if(p.detached)m[0x30a+slot]=0;
    return p;
   }
-  reset(){this.slots.clear();this.pending=null;this.stage=null;}
+  reset(){this.slots.clear();this.pending=null;this.stage=null;this.firstFire.clear();this.fireAttempt=null;}
+  firstFirePermission(c,pc){
+   if(this.fireAttempt&&c.REG_PC===this.fireAttempt.returnPC)this.fireAttempt=null;
+   // Original common projectile permission entry. Denial follows the ROM's
+   // existing unsuccessful-generation return, without changing AI timers.
+   if(pc!==0xf23e&&pc!==0xeac3)return false;
+   const env=this.context(),m=c.mem,slot=m[0x83];
+   if(!env||env.view.width<=256||slot>=16||!m[0x4b8+slot]||m[0x528+slot]===1||this.firstFire.get(slot))return false;
+   const linked=pc===0xeac3,type=m[0x528+slot],child=m[0x0a],stage=m[0x30];
+   // Projectile identities from the ROM dispatch tables. Physical enemies,
+   // carts, claws and projectile splitting remain on their native path.
+   if(linked&&!(type===14&&child===15||type===12&&child===11||stage===4&&(type===16&&child===17||type===20&&child===22)||stage===5&&type===19&&child===20||stage===6&&type===23&&child===11||stage===7&&(type===16&&child===17||type===18&&child===19)))return false;
+   if(linked?(m[pc]!==0x20||m[pc+1]!==0x34||m[pc+2]!==0xed||m[0xeae9]!==0xa6||m[0xeaea]!==0x83):(m[pc]!==0xa5||m[pc+1]!==10||m[pc+2]!==0x29||m[pc+3]!==224||m[0xf295]!==0xa6||m[0xf296]!==0x83))throw Error('JP first-fire permission signature mismatch');
+   const t=this.pending,ox=t?.virtual?t.ox:env.origin.x,muzzleX=linked?ox+m[0x33e+slot]+((m[9]+128&255)-128):ox+m[9],nativeX=muzzleX-env.origin.x;
+   if(nativeX<8||nativeX>255){this.fireStats.blocked++;c.REG_PC=linked?0xeae8:0xf294;return false;}
+   this.fireAttempt={slot,kind:linked?'linked':'common',child:linked?child:1,returnPC:m[0x100|((c.REG_SP+1)&255)]+(m[0x100|((c.REG_SP+2)&255)]<<8)};
+   return false;
+  }
   rebase(t,ox){
    const m=this.core.cpu.mem;this.core.liveEnemies093.restoreBullets(t.bullets);t.ox=ox;
    for(const p of t.players){const local=p.worldX-ox;p.masked=local<0||local>255;p.projected=Math.max(0,Math.min(255,Math.round(local)));m[0x334+p.slot]=p.projected;}
@@ -49,6 +68,7 @@
   }
   before(){
    const c=this.core.cpu,m=c.mem,pc=c.REG_PC+1,t=this.pending;
+   this.firstFirePermission(c,pc);
    if(t?.aim&&c.REG_PC===t.aim.returnPC){m[8]=t.aim.x;m[9]=t.aim.y;t.aim=null;delete t.aimPlayer;}
    if(t?.collision&&c.REG_PC===t.collision.returnPC){for(const p of t.players)if(p.masked)m[0x90+p.slot]=p.state;t.collision=null;}
    if(t&&pc===0xe586){this.finish();return;}
@@ -99,7 +119,7 @@
    }
    this.pending=call;this.stats.calls++;
   }
-  snapshot(){let pending=null;if(this.pending){const {p,terrain,children,...rest}=this.pending;pending=JSON.parse(JSON.stringify({...rest,slot:p.slot,children:[...children]}));}return {format:'contra-world-actors-v094',stage:this.stage,slots:[...this.slots.values()].map(p=>({...p})),pending};}
+  snapshot(){let pending=null;if(this.pending){const {p,terrain,children,...rest}=this.pending;pending=JSON.parse(JSON.stringify({...rest,slot:p.slot,children:[...children]}));}return {format:'contra-world-actors-v094',stage:this.stage,slots:[...this.slots.values()].map(p=>({...p})),pending,firstFire:[...this.firstFire.keys()],fireAttempt:this.fireAttempt?{...this.fireAttempt}:null};}
   restore(s){
    if(!s){this.reset();return;}
    const integer=(v,max,min=0)=>Number.isInteger(v)&&v>=min&&v<=max,byte=v=>integer(v,255),finite=v=>Number.isFinite(v)&&Math.abs(v)<1e7,slot=v=>integer(v,15),returnPC=v=>integer(v,65535);
@@ -109,7 +129,12 @@
     if(!slots.has(t.slot)||typeof virtual!=='boolean'||![t.origin?.x,t.origin?.y,t.view?.x,t.view?.y,t.view?.width,t.view?.height].every(finite)||t.view.width<=0||t.view.height<=0||!byte(t.startX)||!byte(t.scroll)||virtual&&!finite(t.ox)||!Array.isArray(t.children)||t.children.length>15||t.children.some(v=>!slot(v)||v===t.slot)||new Set(t.children).size!==t.children.length||!Array.isArray(t.players)||t.players.length!==(virtual?2:0)||new Set(t.players.map(p=>p.slot)).size!==t.players.length||t.players.some(p=>!integer(p.slot,1)||![p.x,p.projected,p.state].every(byte)||!finite(p.worldX)||typeof p.masked!=='boolean')||!Array.isArray(t.bullets)||t.bullets.length!==(virtual?16:0)||new Set(t.bullets.map(p=>p.slot)).size!==t.bullets.length||t.bullets.some(p=>!slot(p.slot)||!byte(p.x)||!byte(p.sprite)))throw Error('Invalid pending world actor');
     if(t.aim&&(!returnPC(t.aim.returnPC)||!byte(t.aim.x)||!byte(t.aim.y))||t.collision&&!returnPC(t.collision.returnPC)||t.aimPlayer!==undefined&&t.aimPlayer!==null&&!integer(t.aimPlayer,1)||t.lastQuery&&![t.lastQuery.wx,t.lastQuery.wy].every(finite)||t.childOrigins&&(typeof t.childOrigins!=='object'||Array.isArray(t.childOrigins)||Object.keys(t.childOrigins).some(k=>!/^\d+$/.test(k)||!t.children.includes(+k)||!finite(t.childOrigins[k]))))throw Error('Invalid pending world actor helper');
     const saved=JSON.parse(JSON.stringify(t));pending={...saved,p:slots.get(t.slot),children:new Set(saved.children),terrain:(x,y)=>this.context().terrain(x,y)};
-   }this.slots=slots;this.stage=s.stage;this.pending=pending;
+   }
+   const firstFire=new Map();
+   if(s.firstFire!==undefined){if(!Array.isArray(s.firstFire)||s.firstFire.length>16||new Set(s.firstFire).size!==s.firstFire.length||s.firstFire.some(v=>!slot(v)))throw Error('Invalid first-fire state');for(const v of s.firstFire)firstFire.set(v,true);}
+   else{const m=this.core.cpu.mem;for(let i=0;i<16;i++)if(m[0x4b8+i]&&m[0x528+i]!==1)firstFire.set(i,true);}
+   let fireAttempt=null;if(s.fireAttempt){if(!slot(s.fireAttempt.slot)||!returnPC(s.fireAttempt.returnPC)||!['common','linked'].includes(s.fireAttempt.kind)||!byte(s.fireAttempt.child))throw Error('Invalid pending first-fire permission');fireAttempt={...s.fireAttempt};}
+   this.slots=slots;this.stage=s.stage;this.pending=pending;this.firstFire=firstFire;this.fireAttempt=fireAttempt;
   }
  }
  root.WorldActors094=WorldActors094;if(typeof module!=='undefined')module.exports=WorldActors094;

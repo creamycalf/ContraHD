@@ -1,0 +1,287 @@
+{
+  "policy": "2026-12-06 12:00: native-reference first-fire permission only; early movement retained",
+  "nativeParity": {
+    "cases": 352,
+    "failures": 0
+  },
+  "routes": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "completed": false,
+      "final": {
+        "level": 1,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "firstFire": {
+        "blocked": 11,
+        "firstShots": 5
+      },
+      "damage": [
+        {
+          "frame": 1222,
+          "bulletSlot": 6
+        },
+        {
+          "frame": 1517,
+          "bulletSlot": 11
+        },
+        {
+          "frame": 2439
+        }
+      ],
+      "lifeLossFrames": [
+        1321,
+        1616
+      ]
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "completed": false,
+      "final": {
+        "level": 5,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "firstFire": {
+        "blocked": 28,
+        "firstShots": 7
+      },
+      "damage": [
+        {
+          "frame": 949,
+          "actorType": 15
+        },
+        {
+          "frame": 1205,
+          "actorType": 14
+        },
+        {
+          "frame": 1469,
+          "actorType": 15
+        },
+        {
+          "frame": 1704,
+          "actorType": 14
+        },
+        {
+          "frame": 2193,
+          "actorType": 15
+        }
+      ],
+      "lifeLossFrames": [
+        1048,
+        1313,
+        1568,
+        1803
+      ]
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "completed": false,
+      "final": {
+        "level": 6,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "firstFire": {
+        "blocked": 53,
+        "firstShots": 6
+      },
+      "damage": [
+        {
+          "frame": 682,
+          "actorType": 5
+        },
+        {
+          "frame": 2486,
+          "actorType": 14
+        },
+        {
+          "frame": 2712,
+          "actorType": 14
+        },
+        {
+          "frame": 3067,
+          "actorType": 15
+        },
+        {
+          "frame": 3557
+        },
+        {
+          "frame": 3752
+        }
+      ],
+      "lifeLossFrames": [
+        781,
+        2584,
+        2810,
+        3166,
+        3666
+      ]
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "completed": false,
+      "final": {
+        "level": 7,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "firstFire": {
+        "blocked": 3,
+        "firstShots": 1
+      },
+      "damage": [
+        {
+          "frame": 1948,
+          "actorType": 20
+        },
+        {
+          "frame": 2175,
+          "actorType": 17
+        },
+        {
+          "frame": 2405,
+          "actorType": 17
+        },
+        {
+          "frame": 2651,
+          "actorType": 17
+        },
+        {
+          "frame": 2901,
+          "actorType": 17
+        },
+        {
+          "frame": 3151,
+          "actorType": 17
+        },
+        {
+          "frame": 3395,
+          "actorType": 17
+        }
+      ],
+      "lifeLossFrames": [
+        2047,
+        2277,
+        2504,
+        2773,
+        3023,
+        3267
+      ]
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "completed": false,
+      "final": {
+        "level": 8,
+        "routine": 6,
+        "mode": 5,
+        "page": 0,
+        "scroll": 0,
+        "lives": 0
+      },
+      "firstFire": {
+        "blocked": 0,
+        "firstShots": 1
+      },
+      "damage": [
+        {
+          "frame": 1055,
+          "actorType": 17
+        },
+        {
+          "frame": 2337,
+          "actorType": 17
+        },
+        {
+          "frame": 2855,
+          "actorType": 17
+        },
+        {
+          "frame": 3096,
+          "actorType": 17
+        },
+        {
+          "frame": 3496,
+          "actorType": 17
+        },
+        {
+          "frame": 3932,
+          "actorType": 17
+        },
+        {
+          "frame": 4159,
+          "actorType": 17
+        },
+        {
+          "frame": 4577,
+          "actorType": 17
+        }
+      ],
+      "lifeLossFrames": [
+        1153,
+        2436,
+        2968,
+        3195,
+        3602,
+        4031,
+        4258
+      ]
+    }
+  ],
+  "saveChecks": [
+    {
+      "passed": true,
+      "cases": [
+        "spawn",
+        "generation",
+        "actor",
+        "collision",
+        "aim",
+        "first-fire-denied",
+        "generation-query",
+        "shot",
+        "graphics",
+        "first-fire-common",
+        "first-fire-completed",
+        "enemy"
+      ],
+      "rejections": 15
+    },
+    {
+      "passed": true,
+      "cases": [
+        "spawn",
+        "generation",
+        "actor",
+        "collision",
+        "shot",
+        "first-fire-linked",
+        "first-fire-completed",
+        "generation-query"
+      ],
+      "rejections": 15
+    }
+  ],
+  "acceptance": false,
+  "reason": "All five archived wide-input runs still fail. First-fire deferral is observed; early contact hazards persist. Candidate remains default off."
+}
