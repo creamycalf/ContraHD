@@ -1,0 +1,10 @@
+{
+  "stage": 8,
+  "tile": "r2-c1",
+  "prompt": "Precise super-resolution edit of organic game terrain.1254x1254 square. Preserve EXACT normalized outline of pink platform top lips, brown organic underside silhouette, ceiling overhang, gaps, purple background webs and black packing divider. Platform landing edge and all major contours must shift <=1 native pixel. Add fine surface microdetail only INSIDE existing silhouettes, with same broad brushwork, colors and lighting. No new folds or changed silhouettes. Downsampling to384x384 SSIM>=0.85. Clearer at phone display size without compositional change. No text/border.",
+  "mode": "built-in image_gen edit",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a246d4-b747-7652-b3c5-49ff6aed4272\\exec-3e16aa75-0221-400b-be16-2dad3b122425.png",
+  "policy": "2026-12-06 12:00",
+  "installed": false,
+  "status": "候选"
+}

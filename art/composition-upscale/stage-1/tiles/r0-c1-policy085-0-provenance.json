@@ -1,0 +1,10 @@
+{
+  "stage": 1,
+  "tile": "r0-c1",
+  "prompt": "Conservative super-resolution EDIT,1254x1254 square. This is approved game art; keep identical arrangement and contours of ALL grass-topped terraces, cliff coastline, vegetation, mountains and waves. Keep exact normalized landing surface heights and platform widths/locations, within1 native pixel. Only resolve fine detail inside existing outlines; no stronger lighting, relocated grass edges or added rocks/plants. Preserve black horizontal atlas divider and cropped next-row fragment. Downsampled to352x352 SSIM>=0.85; at phone size clearer but composition identical. No text/border.",
+  "mode": "built-in image_gen edit",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a246d4-b747-7652-b3c5-49ff6aed4272\\exec-f4f5bf6d-dcc1-41f5-8615-db73007abcac.png",
+  "policy": "2026-12-06 12:00",
+  "installed": false,
+  "status": "候选"
+}

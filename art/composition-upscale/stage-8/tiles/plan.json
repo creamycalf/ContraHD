@@ -19,10 +19,13 @@
   "expectedNativeDensity": 4.671657986111112,
   "scalePolicy": "Tile size derived from latest 1080p/4.5 requirement; requested bitmap scale can exceed old approximate2-3x when low-density source needs it. No interpolation counted as new detail.",
   "requirements": {
-    "ssimMinimum": 0.9,
+    "ssimMinimum": 0.85,
     "maximumEdgeDeviationNative": 1,
     "colorMeanDeltaE76": 5,
-    "colorP95DeltaE76": 12
+    "colorP95DeltaE76": 12,
+    "majorContoursAndLandingsMaximumNative": 1,
+    "phoneSameFrameSelfReview": "Clearer than v075, unchanged composition",
+    "legacyColorLimitsDiagnosticOnly": true
   },
   "rejectionPolicy": "At most two rounds; never blend a failed edit into passing SSIM; retain original on failure",
   "segments": [

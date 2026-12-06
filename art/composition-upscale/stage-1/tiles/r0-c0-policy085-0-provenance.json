@@ -1,0 +1,10 @@
+{
+  "stage": 1,
+  "tile": "r0-c0",
+  "prompt": "Precise resolution restoration of approved game painting. Output1254x1254 square. Keep EXACT normalized coastline/cliff silhouette and grassy platform landing lines, same plants, rocks, water, mountains and sky. Source grass top is around y150 of352; second terrace around y193; all must stay within1 native pixel. Add only subtle stone/leaf/bark microdetail inside unchanged forms. Preserve composition, object count, palette and lighting; do not smooth or redesign. Downsampling to352x352 must retain SSIM>=0.85. At phone size it must look crisper, with no silhouette or foot-surface shifts. Keep black packing separator and next-row fragment unchanged. No text or borders.",
+  "mode": "built-in image_gen edit",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a246d4-b747-7652-b3c5-49ff6aed4272\\exec-e650c413-524c-495e-a8f5-11edac869d76.png",
+  "policy": "2026-12-06 12:00",
+  "installed": false,
+  "status": "候选"
+}
