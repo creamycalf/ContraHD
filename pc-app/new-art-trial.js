@@ -5,7 +5,9 @@
  const proto=SceneRenderer088.prototype,decorate=proto.decorateWholeFragment;
  proto.decorateWholeFragment=function(source){
   source=decorate.call(this,source);
-  source=source.replaceAll('texture2D(painting,at)','trialPainting(at)').replaceAll('texture2D(painting,primaryAt)','trialPainting(primaryAt)');
+  // Rewrite every existing painting sample, including nested clamp calls.
+  const needle='texture2D(painting,';let at=0;
+  while((at=source.indexOf(needle,at))>=0){let end=at+needle.length,depth=1;for(;end<source.length&&depth;end++){if(source[end]==='(')depth++;else if(source[end]===')')depth--;}const expression=source.slice(at+needle.length,end-1),replacement='trialPainting('+expression+')';source=source.slice(0,at)+replacement+source.slice(end);at+=replacement.length;}
   source=source.replace('uniform vec2 origin','uniform float trialPaged;uniform vec4 trialSource0,trialSource1,trialSource2,trialDest0,trialDest1,trialDest2;vec4 trialPainting(vec2 at);uniform vec2 origin');
   return source+`\nvec4 trialPainting(vec2 at){
    if(trialPaged<.5)return texture2D(painting,at);
@@ -36,17 +38,17 @@
    const r=this.r,s=r.worldStages[stage-1];if(this.originals.has(stage)||this.loading.has(stage)||this.failures[stage])return;this.loading.add(stage);
    try{
     const a=await this.load(stage);if(!this.enabled)return;
-    const old={image:s.image,unified:stage===1?r.unifiedStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
+    const old={image:s.image,unified:stage===1?r.unifiedStageOne.image:null,previous:stage===1?r.previousStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
     if(stage===3){
      a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;
      r.guardianStates066=old.guardian.map(original=>{const c=document.createElement('canvas');c.width=a.width;c.height=a.height;const x=c.getContext('2d');x.drawImage(a.canvas,0,0);x.drawImage(original,0,0,original.width/3,original.height*320/896,0,0,c.width/3,c.height*320/896);return c;});
      s.image=r.guardianStates066[0];
-    }else{s.image=a.canvas;s.trialAsset=a;if(stage===1)r.unifiedStageOne.image=a.canvas;if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
+    }else{s.image=a.canvas;s.trialAsset=a;if(stage===1){r.unifiedStageOne.image=a.canvas;r.previousStageOne.image=a.canvas;}if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
     if(a.width<=4096&&a.height<=4096&&!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
     r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};paint();
    }catch(e){this.failures[stage]=e.message;window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}finally{this.loading.delete(stage);}
   }
-  restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}
+  restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.previous)r.previousStageOne.image=o.previous;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}
   set(enabled){this.enabled=!!enabled;if(!enabled)this.restore();else this.apply((window.level||0)+1);window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}
   bind(s,boss,origin,art){
    const r=this.r,gl=r.gl,p=r.wholeProgram,u=n=>gl.getUniformLocation(p,n),a=s.trialAsset;
