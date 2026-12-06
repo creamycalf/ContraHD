@@ -20,11 +20,6 @@
           323
         ]
       ],
-      "maximumLandingOffsetNative": 5.042940470882442,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 61,
       "worstSamples": [
         {
@@ -92,7 +87,12 @@
           },
           "offsetNative": 3.8430702236961483
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 5.042940470882442,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-8/tiles/r2-c1-round1-0.png",
@@ -118,11 +118,6 @@
           348
         ]
       ],
-      "maximumLandingOffsetNative": 6.199513134884464,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 41,
       "worstSamples": [
         {
@@ -190,7 +185,12 @@
           },
           "offsetNative": 0.5889966550220052
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 6.199513134884464,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-8/tiles/r2-c1-round2-0.png",
@@ -216,11 +216,6 @@
           348
         ]
       ],
-      "maximumLandingOffsetNative": 4.123792870607705,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 41,
       "worstSamples": [
         {
@@ -288,7 +283,12 @@
           },
           "offsetNative": 0.4475241094911608
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 4.123792870607705,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-8/tiles/r2-c1-policy085-0.png",
@@ -314,11 +314,6 @@
           348
         ]
       ],
-      "maximumLandingOffsetNative": 3.925618468494634,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 41,
       "worstSamples": [
         {
@@ -386,7 +381,12 @@
           },
           "offsetNative": 0.2959573078740778
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 3.925618468494634,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-8/tiles/r2-c2-round1-0.png",
@@ -400,11 +400,6 @@
           323
         ]
       ],
-      "maximumLandingOffsetNative": 1.0226916706713964,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 46,
       "worstSamples": [
         {
@@ -472,7 +467,12 @@
           },
           "offsetNative": 0.26952901093081716
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 1.0226916706713964,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     }
   ]
 }

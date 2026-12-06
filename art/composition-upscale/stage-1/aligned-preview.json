@@ -12,8 +12,9 @@
   "bossRegion": "No Boss-region tiles selected; original Boss state assets untouched",
   "defaultOff": true,
   "installed": false,
-  "mainOutlineReview": "未开始",
-  "phoneReview": "未开始",
+  "mainOutlineReview": "落脚带有量化结果；其余主要轮廓目视未见构图改变，尚未逐边量化",
+  "phoneReview": "第1关局部更清楚，人物和平台未见明显改变",
   "densityOutsideSelectedTiles": "Original interpolated for review only; not counted as new detail",
-  "mobileTextureLimitStatus": "Preview atlas only; split <=4096 required before production installation"
+  "mobileTextureLimitStatus": "Preview atlas only; split <=4096 required before production installation",
+  "acceptance": "候选，未完成完整轮廓与手机硬件验收"
 }

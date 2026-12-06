@@ -11,8 +11,8 @@
 | 2 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-2-overview.jpg) | [对比1](../verification-current/review-summary/stage-2-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-2-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-2-runtime-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
 | 4 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-4-overview.jpg) | [对比1](../verification-current/review-summary/stage-4-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-4-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-4-runtime-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
 | 5 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-5-overview.jpg) | [对比1](../verification-current/review-summary/stage-5-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-5-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-5-runtime-3.jpg) | 24段48图；冰桥条带统一调色时增加自然变化 |
-| 8 | 否定：近景3块首轮和1块第二轮未通过，原图保留 | 待生成 | 待检查 | SSIM最高0.8998；轮廓与色差超限，见BLOCKERS |
-| 1 | 否定：前两块首轮及首块第二轮未通过 | 待检查 | 待检查 | 保留全关原图及堡垒三状态；第二轮SSIM0.8835仍不足 |
+| 8 | 候选：2块窄带对齐，其余保留原图 | 局部画稿 | [局部对比1](../verification-current/review-summary/stage-8-aligned-1.jpg) · [局部对比2](../verification-current/review-summary/stage-8-aligned-2.jpg) · [局部对比3](../verification-current/review-summary/stage-8-aligned-3.jpg) | SSIM0.8689/0.8630、落脚偏0.87/0.79；提升较轻，待用户判断 |
+| 1 | 候选：首块窄带对齐，Boss区域保留 | 局部画稿 | [局部对比1](../verification-current/review-summary/stage-1-aligned-1.jpg) · [局部对比2](../verification-current/review-summary/stage-1-aligned-2.jpg) · [局部对比3](../verification-current/review-summary/stage-1-aligned-3.jpg) | SSIM0.8833、落脚偏0.80；局部更清楚；其余主要轮廓仍待逐边量化 |
 
 踩坑清单：已核对任务约束；上述画稿尚未完成逐图与运行验收，不能视为踩坑检查通过。沿用原渲染、Boss状态和爆炸修整；不烘焙动态部件。
 

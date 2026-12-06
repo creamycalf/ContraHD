@@ -20,11 +20,6 @@
           203
         ]
       ],
-      "maximumLandingOffsetNative": 1.9004918526449717,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 28,
       "worstSamples": [
         {
@@ -92,7 +87,12 @@
           },
           "offsetNative": 1.0989524064774108
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 1.9004918526449717,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-1/tiles/r0-c0-round1-1.png",
@@ -112,11 +112,6 @@
           203
         ]
       ],
-      "maximumLandingOffsetNative": 3.66481667413422,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 28,
       "worstSamples": [
         {
@@ -184,7 +179,12 @@
           },
           "offsetNative": 1.6443828347418925
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 3.66481667413422,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-1/tiles/r0-c0-round2-0.png",
@@ -204,11 +204,6 @@
           203
         ]
       ],
-      "maximumLandingOffsetNative": 1.5050021748586362,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 28,
       "worstSamples": [
         {
@@ -276,7 +271,12 @@
           },
           "offsetNative": 0.7227686044562911
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 1.5050021748586362,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-1/tiles/r0-c0-policy085-0.png",
@@ -296,11 +296,6 @@
           203
         ]
       ],
-      "maximumLandingOffsetNative": 2.139770383796618,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 28,
       "worstSamples": [
         {
@@ -368,7 +363,12 @@
           },
           "offsetNative": 1.2847913760493028
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 2.139770383796618,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-1/tiles/r0-c1-round1-0.png",
@@ -406,11 +406,6 @@
           253
         ]
       ],
-      "maximumLandingOffsetNative": 1.5160268324540416,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 66,
       "worstSamples": [
         {
@@ -478,7 +473,12 @@
           },
           "offsetNative": 1.2004134913142142
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 1.5160268324540416,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-1/tiles/r0-c1-round1-1.png",
@@ -516,11 +516,6 @@
           253
         ]
       ],
-      "maximumLandingOffsetNative": 1.644176316945202,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 66,
       "worstSamples": [
         {
@@ -588,7 +583,12 @@
           },
           "offsetNative": 1.2666501518553004
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 1.644176316945202,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     },
     {
       "file": "art/composition-upscale/stage-1/tiles/r0-c1-policy085-0.png",
@@ -626,11 +626,6 @@
           253
         ]
       ],
-      "maximumLandingOffsetNative": 1.7592625324613564,
-      "landingPassed": false,
-      "majorOutlineStatus": "未开始",
-      "phoneReviewStatus": "未开始",
-      "adopted": false,
       "sampleCount": 66,
       "worstSamples": [
         {
@@ -698,7 +693,12 @@
           },
           "offsetNative": 1.172694582305558
         }
-      ]
+      ],
+      "maximumLandingOffsetNative": 1.7592625324613564,
+      "landingPassed": false,
+      "majorOutlineStatus": "未开始",
+      "phoneReviewStatus": "未开始",
+      "adopted": false
     }
   ]
 }
