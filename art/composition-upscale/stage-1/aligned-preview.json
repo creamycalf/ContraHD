@@ -9,12 +9,14 @@
     "r0-c0"
   ],
   "source": "art/v038-unified/stage-1-clean.png",
+  "retainedStage1SourceBelowY": 230,
   "bossRegion": "No Boss-region tiles selected; original Boss state assets untouched",
   "defaultOff": true,
   "installed": false,
-  "mainOutlineReview": "落脚带有量化结果；其余主要轮廓目视未见构图改变，尚未逐边量化",
-  "phoneReview": "第1关局部更清楚，人物和平台未见明显改变",
+  "mainOutlineReview": "See sampled main-boundary-check.json; stage1 unverified waterline retained original",
+  "phoneReview": "局部细节更清楚、构图未见变化；第8关提升较轻",
   "densityOutsideSelectedTiles": "Original interpolated for review only; not counted as new detail",
   "mobileTextureLimitStatus": "Preview atlas only; split <=4096 required before production installation",
-  "acceptance": "候选，未完成完整轮廓与手机硬件验收"
+  "trialSelection": "Use selected local tiles in requested new-art trial; preserve all other A regions and Boss states",
+  "mainBoundaryEvidence": "main-boundary-check.json，未能可靠提取的第1关水线已保留原图"
 }

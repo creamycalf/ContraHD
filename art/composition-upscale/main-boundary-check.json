@@ -1,0 +1,412 @@
+[
+  {
+    "stage": 1,
+    "tile": "r0-c0",
+    "boundary": "coast",
+    "axis": "x",
+    "range": [
+      172,
+      237,
+      95,
+      150
+    ],
+    "sampleCount": 9,
+    "maximumNativeOffset": 0.5197530219387203,
+    "passed": true,
+    "worstSamples": [
+      {
+        "source": {
+          "position": 228,
+          "edge": 120.44897959183673,
+          "strength": 27.75
+        },
+        "candidate": {
+          "position": 228,
+          "edge": 121.12790697674419,
+          "strength": 30.0
+        },
+        "offsetNative": 0.5197530219387203
+      },
+      {
+        "source": {
+          "position": 196,
+          "edge": 121.7803738317757,
+          "strength": 27.375
+        },
+        "candidate": {
+          "position": 196,
+          "edge": 122.16666666666667,
+          "strength": 31.125
+        },
+        "offsetNative": 0.295726572165333
+      },
+      {
+        "source": {
+          "position": 220,
+          "edge": 124.86241610738254,
+          "strength": 29.8125
+        },
+        "candidate": {
+          "position": 220,
+          "edge": 125.07065217391305,
+          "strength": 34.1875
+        },
+        "offsetNative": 0.15941517054966753
+      },
+      {
+        "source": {
+          "position": 180,
+          "edge": 124.15811965811966,
+          "strength": 36.125
+        },
+        "candidate": {
+          "position": 180,
+          "edge": 124.34959349593495,
+          "strength": 38.4375
+        },
+        "offsetNative": 0.1465828423466371
+      },
+      {
+        "source": {
+          "position": 236,
+          "edge": 118.20481927710843,
+          "strength": 35.25
+        },
+        "candidate": {
+          "position": 236,
+          "edge": 118.02582159624413,
+          "strength": 40.0
+        },
+        "offsetNative": 0.13703171740807582
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "tile": "r0-c0",
+    "boundary": "waterline",
+    "axis": "y",
+    "range": [
+      145,
+      275,
+      226,
+      282
+    ],
+    "sampleCount": 7,
+    "maximumNativeOffset": 10.632642211589578,
+    "passed": false,
+    "worstSamples": [
+      {
+        "source": {
+          "position": 193,
+          "edge": 238.11111111111111,
+          "strength": 3.375
+        },
+        "candidate": {
+          "position": 193,
+          "edge": 252.0,
+          "strength": 3.125
+        },
+        "offsetNative": 10.632642211589578
+      },
+      {
+        "source": {
+          "position": 265,
+          "edge": 251.4,
+          "strength": 3.125
+        },
+        "candidate": {
+          "position": 265,
+          "edge": 253.54166666666666,
+          "strength": 3.0
+        },
+        "offsetNative": 1.6395534290271017
+      },
+      {
+        "source": {
+          "position": 161,
+          "edge": 256.6470588235294,
+          "strength": 4.25
+        },
+        "candidate": {
+          "position": 161,
+          "edge": 257.38235294117646,
+          "strength": 8.5
+        },
+        "offsetNative": 0.5629045876723998
+      },
+      {
+        "source": {
+          "position": 233,
+          "edge": 256.68,
+          "strength": 9.375
+        },
+        "candidate": {
+          "position": 233,
+          "edge": 257.0751879699248,
+          "strength": 16.625
+        },
+        "offsetNative": 0.3025362449185004
+      },
+      {
+        "source": {
+          "position": 145,
+          "edge": 258.9668874172185,
+          "strength": 18.875
+        },
+        "candidate": {
+          "position": 145,
+          "edge": 258.688679245283,
+          "strength": 26.5
+        },
+        "offsetNative": 0.2129823325821927
+      }
+    ]
+  },
+  {
+    "stage": 8,
+    "tile": "r2-c0",
+    "boundary": "ceiling-bottom",
+    "axis": "y",
+    "range": [
+      5,
+      375,
+      62,
+      125
+    ],
+    "sampleCount": 35,
+    "maximumNativeOffset": 0.27537511032657447,
+    "passed": true,
+    "worstSamples": [
+      {
+        "source": {
+          "position": 325,
+          "edge": 101.02272727272727,
+          "strength": 5.5
+        },
+        "candidate": {
+          "position": 325,
+          "edge": 101.41666666666667,
+          "strength": 6.0
+        },
+        "offsetNative": 0.27537511032657447
+      },
+      {
+        "source": {
+          "position": 117,
+          "edge": 102.24,
+          "strength": 6.25
+        },
+        "candidate": {
+          "position": 117,
+          "edge": 101.84705882352941,
+          "strength": 10.625
+        },
+        "offsetNative": 0.2746773272415748
+      },
+      {
+        "source": {
+          "position": 181,
+          "edge": 98.94736842105263,
+          "strength": 9.5
+        },
+        "candidate": {
+          "position": 181,
+          "edge": 99.23809523809524,
+          "strength": 5.25
+        },
+        "offsetNative": 0.20322651288415505
+      },
+      {
+        "source": {
+          "position": 221,
+          "edge": 99.78651685393258,
+          "strength": 11.125
+        },
+        "candidate": {
+          "position": 221,
+          "edge": 100.0677966101695,
+          "strength": 7.375
+        },
+        "offsetNative": 0.1966227422238613
+      },
+      {
+        "source": {
+          "position": 317,
+          "edge": 99.63793103448276,
+          "strength": 7.25
+        },
+        "candidate": {
+          "position": 317,
+          "edge": 99.35849056603773,
+          "strength": 6.625
+        },
+        "offsetNative": 0.19533702648584714
+      }
+    ]
+  },
+  {
+    "stage": 8,
+    "tile": "r2-c0",
+    "boundary": "platform-bottom",
+    "axis": "y",
+    "range": [
+      55,
+      375,
+      214,
+      280
+    ],
+    "sampleCount": 13,
+    "maximumNativeOffset": 0.4630709362092174,
+    "passed": true,
+    "worstSamples": [
+      {
+        "source": {
+          "position": 63,
+          "edge": 240.72058823529412,
+          "strength": 8.5
+        },
+        "candidate": {
+          "position": 63,
+          "edge": 240.0581395348837,
+          "strength": 10.75
+        },
+        "offsetNative": 0.4630709362092174
+      },
+      {
+        "source": {
+          "position": 95,
+          "edge": 238.31578947368422,
+          "strength": 4.75
+        },
+        "candidate": {
+          "position": 95,
+          "edge": 237.72151898734177,
+          "strength": 9.875
+        },
+        "offsetNative": 0.415412378802491
+      },
+      {
+        "source": {
+          "position": 151,
+          "edge": 238.32432432432432,
+          "strength": 4.625
+        },
+        "candidate": {
+          "position": 151,
+          "edge": 237.82558139534885,
+          "strength": 10.75
+        },
+        "offsetNative": 0.34863583384693353
+      },
+      {
+        "source": {
+          "position": 263,
+          "edge": 263.6333333333333,
+          "strength": 3.75
+        },
+        "candidate": {
+          "position": 263,
+          "edge": 263.14285714285717,
+          "strength": 4.375
+        },
+        "offsetNative": 0.34285714285712054
+      },
+      {
+        "source": {
+          "position": 55,
+          "edge": 240.80769230769232,
+          "strength": 9.75
+        },
+        "candidate": {
+          "position": 55,
+          "edge": 240.37373737373738,
+          "strength": 12.375
+        },
+        "offsetNative": 0.30334713829859633
+      }
+    ]
+  },
+  {
+    "stage": 8,
+    "tile": "r2-c2",
+    "boundary": "ceiling-bottom",
+    "axis": "y",
+    "range": [
+      5,
+      375,
+      60,
+      270
+    ],
+    "sampleCount": 9,
+    "maximumNativeOffset": 0.1774941220971979,
+    "passed": true,
+    "worstSamples": [
+      {
+        "source": {
+          "position": 53,
+          "edge": 240.02597402597402,
+          "strength": 9.625
+        },
+        "candidate": {
+          "position": 53,
+          "edge": 239.77205882352942,
+          "strength": 17.0
+        },
+        "offsetNative": 0.1774941220971979
+      },
+      {
+        "source": {
+          "position": 61,
+          "edge": 234.3,
+          "strength": 2.5
+        },
+        "candidate": {
+          "position": 61,
+          "edge": 234.55172413793105,
+          "strength": 3.625
+        },
+        "offsetNative": 0.17596250418480108
+      },
+      {
+        "source": {
+          "position": 301,
+          "edge": 166.95555555555555,
+          "strength": 5.625
+        },
+        "candidate": {
+          "position": 301,
+          "edge": 166.76923076923077,
+          "strength": 4.875
+        },
+        "offsetNative": 0.13024645257654174
+      },
+      {
+        "source": {
+          "position": 285,
+          "edge": 182.35849056603774,
+          "strength": 6.625
+        },
+        "candidate": {
+          "position": 285,
+          "edge": 182.53333333333333,
+          "strength": 5.625
+        },
+        "offsetNative": 0.12222018684740063
+      },
+      {
+        "source": {
+          "position": 13,
+          "edge": 229.28,
+          "strength": 3.125
+        },
+        "candidate": {
+          "position": 13,
+          "edge": 229.1578947368421,
+          "strength": 2.375
+        },
+        "offsetNative": 0.08535513541134156
+      }
+    ]
+  }
+]
