@@ -1,0 +1,195 @@
+{
+  "scope": "Existing fixed renderer, archived controller prefixes, isolated profile; not full campaign or phone hardware acceptance",
+  "stages": [
+    {
+      "stage": 1,
+      "loaded": [],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Capture saved; remaining detailed review pending"
+    },
+    {
+      "stage": 2,
+      "loaded": [
+        2
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 2,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Inspected stage2 battle, stage3 chain explosion, stage6 boss removed, stage8 heart removed; no newly introduced obvious rectangular clipping in these samples"
+    },
+    {
+      "stage": 3,
+      "loaded": [
+        3
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 3,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Inspected stage2 battle, stage3 chain explosion, stage6 boss removed, stage8 heart removed; no newly introduced obvious rectangular clipping in these samples"
+    },
+    {
+      "stage": 4,
+      "loaded": [
+        4
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 4,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Capture saved; remaining detailed review pending"
+    },
+    {
+      "stage": 5,
+      "loaded": [
+        5
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "paging": {
+        "stage": 5,
+        "width": 2736,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 5,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Capture saved; remaining detailed review pending"
+    },
+    {
+      "stage": 6,
+      "loaded": [
+        6
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "paging": {
+        "stage": 6,
+        "width": 2736,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 6,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Inspected stage2 battle, stage3 chain explosion, stage6 boss removed, stage8 heart removed; no newly introduced obvious rectangular clipping in these samples"
+    },
+    {
+      "stage": 7,
+      "loaded": [
+        7
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "paging": {
+        "stage": 7,
+        "width": 2736,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 7,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Capture saved; remaining detailed review pending"
+    },
+    {
+      "stage": 8,
+      "loaded": [],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图",
+        "8": "当前分页复测未通过，试玩保留原图"
+      },
+      "paging": {
+        "stage": 7,
+        "width": 2736,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 8,
+        "branch": "original",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "nonblank": true,
+      "restoredExact": true,
+      "visualSample": "Inspected stage2 battle, stage3 chain explosion, stage6 boss removed, stage8 heart removed; no newly introduced obvious rectangular clipping in these samples"
+    }
+  ],
+  "errors": []
+}
