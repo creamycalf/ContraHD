@@ -1,0 +1,20 @@
+{
+  "status": "候选",
+  "build": "assembleRelease/lintVitalRelease passed offline",
+  "versionCode": 98,
+  "versionName": "0.98-art-trial",
+  "package": "local.contrahd.playtest",
+  "signed": false,
+  "signingBlocker": "Existing project key does not match old v076 certificate; original signing-key path requested",
+  "bytes": 480955792,
+  "sha256": "db78191aa030c3e91e08e3be3b3b042db25bf89bc2494b904fb1332a6892d682",
+  "chunks": 57,
+  "maximumChunkEdge": 2048,
+  "newArtDefault": true,
+  "firstFireDefault": false,
+  "fallbackStages": [
+    1,
+    8
+  ],
+  "completePhoneAcceptance": false
+}

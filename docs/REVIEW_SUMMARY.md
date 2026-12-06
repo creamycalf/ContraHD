@@ -28,3 +28,7 @@
 - 第6关：[三状态候选图](../verification-current/state-review/stage-6-boss-states.jpg)
 - 第7关：[三状态候选图](../verification-current/state-review/stage-7-boss-states.jpg)
 - 第8关：[三状态候选图](../verification-current/state-review/stage-8-boss-states.jpg)
+
+## 手机新美术试玩v098
+
+安卓离线构建与包内容检查已通过；尚未签名，暂不能安装。原签名路径待补，不能用不同证书覆盖v076，也不要求卸载丢档。第2～7关新图默认开，第1/8关接入问题已回退原图；设置可切回原美术，首次开火候选默认关。手机实机与完整切关检查未完成。
