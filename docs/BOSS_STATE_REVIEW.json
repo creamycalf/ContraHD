@@ -1,517 +1,109 @@
 {
-  "scope": "Archived native controller inputs; no HP/pose/state injection. Candidate frame labels require visual inspection. Files remain local.",
+  "scope": "Native controller observations, no state injection. Current capture batch finished; not full Boss acceptance.",
   "cards": [
     {
       "stage": 1,
-      "status": "候选",
-      "installedOnly": true,
-      "captureDirectory": "verification-current/structure-redraw/stage-1/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 3117,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3117-v075.png",
-            "frame-3117-candidate.png"
-          ]
-        },
-        {
-          "target": 3245,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3245-v075.png",
-            "frame-3245-candidate.png"
-          ]
-        },
-        {
-          "target": 3385,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3385-v075.png",
-            "frame-3385-candidate.png"
-          ]
-        },
-        {
-          "target": 3385,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3385-v075.png",
-            "frame-3385-candidate.png"
-          ]
-        },
-        {
-          "target": 3499,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-3499-v075.png",
-            "frame-3499-candidate.png"
-          ]
-        },
-        {
-          "target": 3500,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-3500-v075.png",
-            "frame-3500-candidate.png"
-          ]
-        }
+        3200,
+        3245,
+        3500
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-1-boss-states.jpg",
+      "installedOnly": true,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     },
     {
       "stage": 2,
-      "status": "候选",
-      "installedOnly": false,
-      "captureDirectory": "verification-current/structure-redraw/stage-2/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 3064,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3064-v075.png",
-            "frame-3064-candidate.png"
-          ]
-        },
-        {
-          "target": 3174,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3174-v075.png",
-            "frame-3174-candidate.png"
-          ]
-        },
-        {
-          "target": 3296,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3296-v075.png",
-            "frame-3296-candidate.png"
-          ]
-        },
-        {
-          "target": 3326,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3326-v075.png",
-            "frame-3326-candidate.png"
-          ]
-        },
-        {
-          "target": 3368,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-3368-v075.png",
-            "frame-3368-candidate.png"
-          ]
-        },
-        {
-          "target": 3369,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-3369-v075.png",
-            "frame-3369-candidate.png"
-          ]
-        }
+        3120,
+        3174,
+        3369
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-2-boss-states.jpg",
+      "installedOnly": false,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     },
     {
       "stage": 3,
-      "status": "候选",
-      "installedOnly": false,
-      "captureDirectory": "verification-current/structure-redraw/stage-3/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 3955,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3955-v075.png",
-            "frame-3955-candidate.png"
-          ]
-        },
-        {
-          "target": 4122,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4122-v075.png",
-            "frame-4122-candidate.png"
-          ]
-        },
-        {
-          "target": 4301,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4301-v075.png",
-            "frame-4301-candidate.png"
-          ]
-        },
-        {
-          "target": 4301,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4301-v075.png",
-            "frame-4301-candidate.png"
-          ]
-        },
-        {
-          "target": 4358,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-4358-v075.png",
-            "frame-4358-candidate.png"
-          ]
-        },
-        {
-          "target": 4359,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-4359-v075.png",
-            "frame-4359-candidate.png"
-          ]
-        }
+        3955,
+        4122,
+        4359
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-3-boss-states.jpg",
+      "installedOnly": false,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     },
     {
       "stage": 4,
-      "status": "候选",
-      "installedOnly": false,
-      "captureDirectory": "verification-current/structure-redraw/stage-4/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 4441,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4441-v075.png",
-            "frame-4441-candidate.png"
-          ]
-        },
-        {
-          "target": 4543,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4543-v075.png",
-            "frame-4543-candidate.png"
-          ]
-        },
-        {
-          "target": 4657,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4657-v075.png",
-            "frame-4657-candidate.png"
-          ]
-        },
-        {
-          "target": 4696,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4696-v075.png",
-            "frame-4696-candidate.png"
-          ]
-        },
-        {
-          "target": 4738,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-4738-v075.png",
-            "frame-4738-candidate.png"
-          ]
-        },
-        {
-          "target": 4739,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-4739-v075.png",
-            "frame-4739-candidate.png"
-          ]
-        }
+        4500,
+        4543,
+        4739
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-4-boss-states.jpg",
+      "installedOnly": false,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     },
     {
       "stage": 5,
-      "status": "候选",
-      "installedOnly": false,
-      "captureDirectory": "verification-current/structure-redraw/stage-5/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 6079,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-6079-v075.png",
-            "frame-6079-candidate.png"
-          ]
-        },
-        {
-          "target": 6420,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-6420-v075.png",
-            "frame-6420-candidate.png"
-          ]
-        },
-        {
-          "target": 6772,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-6772-v075.png",
-            "frame-6772-candidate.png"
-          ]
-        },
-        {
-          "target": 6834,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-6834-v075.png",
-            "frame-6834-candidate.png"
-          ]
-        },
-        {
-          "target": 6865,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-6865-v075.png",
-            "frame-6865-candidate.png"
-          ]
-        },
-        {
-          "target": 6866,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-6866-v075.png",
-            "frame-6866-candidate.png"
-          ]
-        }
+        6200,
+        6420,
+        6866
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-5-boss-states.jpg",
+      "installedOnly": false,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     },
     {
       "stage": 6,
-      "status": "候选",
-      "installedOnly": false,
-      "captureDirectory": "verification-current/structure-redraw/stage-6/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 4252,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4252-v075.png",
-            "frame-4252-candidate.png"
-          ]
-        },
-        {
-          "target": 4374,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4374-v075.png",
-            "frame-4374-candidate.png"
-          ]
-        },
-        {
-          "target": 4507,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4507-v075.png",
-            "frame-4507-candidate.png"
-          ]
-        },
-        {
-          "target": 4507,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4507-v075.png",
-            "frame-4507-candidate.png"
-          ]
-        },
-        {
-          "target": 4613,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-4613-v075.png",
-            "frame-4613-candidate.png"
-          ]
-        },
-        {
-          "target": 4614,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-4614-v075.png",
-            "frame-4614-candidate.png"
-          ]
-        }
+        4252,
+        4374,
+        4614
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-6-boss-states.jpg",
+      "installedOnly": false,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     },
     {
       "stage": 7,
-      "status": "候选",
-      "installedOnly": false,
-      "captureDirectory": "verification-current/structure-redraw/stage-7/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 4843,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4843-v075.png",
-            "frame-4843-candidate.png"
-          ]
-        },
-        {
-          "target": 4985,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-4985-v075.png",
-            "frame-4985-candidate.png"
-          ]
-        },
-        {
-          "target": 5139,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-5139-v075.png",
-            "frame-5139-candidate.png"
-          ]
-        },
-        {
-          "target": 5140,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-5140-v075.png",
-            "frame-5140-candidate.png"
-          ]
-        },
-        {
-          "target": 5184,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-5184-v075.png",
-            "frame-5184-candidate.png"
-          ]
-        },
-        {
-          "target": 5185,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-5185-v075.png",
-            "frame-5185-candidate.png"
-          ]
-        }
+        4843,
+        4985,
+        5185
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-7-boss-states.jpg",
+      "installedOnly": false,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     },
     {
       "stage": 8,
-      "status": "候选",
-      "installedOnly": true,
-      "captureDirectory": "verification-current/structure-redraw/stage-8/screens/mobile-v075-boss-states",
+      "captured": true,
       "frames": [
-        {
-          "target": 3504,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3504-v075.png",
-            "frame-3504-candidate.png"
-          ]
-        },
-        {
-          "target": 3620,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3620-v075.png",
-            "frame-3620-candidate.png"
-          ]
-        },
-        {
-          "target": 3748,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3748-v075.png",
-            "frame-3748-candidate.png"
-          ]
-        },
-        {
-          "target": 3748,
-          "mode": 5,
-          "routine": 4,
-          "files": [
-            "frame-3748-v075.png",
-            "frame-3748-candidate.png"
-          ]
-        },
-        {
-          "target": 3811,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-3811-v075.png",
-            "frame-3811-candidate.png"
-          ]
-        },
-        {
-          "target": 3812,
-          "mode": 5,
-          "routine": 8,
-          "files": [
-            "frame-3812-v075.png",
-            "frame-3812-candidate.png"
-          ]
-        }
+        3550,
+        3620,
+        3812
       ],
-      "visualReview": "未开始",
-      "acceptance": false
+      "gallery": "verification-current/state-review/stage-8-boss-states.jpg",
+      "installedOnly": true,
+      "acceptance": false,
+      "note": "Screens visually inspected at contact-sheet scale; complete explosion/frame clipping and fixed-object checks remain pending."
     }
   ]
 }

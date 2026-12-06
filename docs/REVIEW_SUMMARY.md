@@ -15,3 +15,16 @@
 | 1 | 否定：前两块首轮及首块第二轮未通过 | 待检查 | 待检查 | 保留全关原图及堡垒三状态；第二轮SSIM0.8835仍不足 |
 
 踩坑清单：已核对任务约束；上述画稿尚未完成逐图与运行验收，不能视为踩坑检查通过。沿用原渲染、Boss状态和爆炸修整；不烘焙动态部件。
+
+## Boss状态截图
+
+八关均已补当前批次，依次为完整外观、交战画面、原生对象移除后；交战连爆覆盖和固定物状态完整验收仍待补。
+
+- 第1关：[三状态候选图](../verification-current/state-review/stage-1-boss-states.jpg)
+- 第2关：[三状态候选图](../verification-current/state-review/stage-2-boss-states.jpg)
+- 第3关：[三状态候选图](../verification-current/state-review/stage-3-boss-states.jpg)
+- 第4关：[三状态候选图](../verification-current/state-review/stage-4-boss-states.jpg)
+- 第5关：[三状态候选图](../verification-current/state-review/stage-5-boss-states.jpg)
+- 第6关：[三状态候选图](../verification-current/state-review/stage-6-boss-states.jpg)
+- 第7关：[三状态候选图](../verification-current/state-review/stage-7-boss-states.jpg)
+- 第8关：[三状态候选图](../verification-current/state-review/stage-8-boss-states.jpg)
