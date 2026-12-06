@@ -36,7 +36,7 @@ for tile,bands in guides[a.stage].items():
     for f in sorted(base.glob(tile+'-round*-*.png'))+sorted(base.glob(tile+'-policy085-*.png')):
         raw=Image.open(f).convert('RGB');small=raw.resize(source.size,Image.Resampling.LANCZOS);dst=lines(small,bands,src)
         offsets=[abs(s['y']-d['y'])/density for s,d in zip(src,dst)]
-        row=dict(file=str(f.relative_to(R)).replace('\\','/'),ssim=m.ssim(np.asarray(source,float),np.asarray(small,float)),ssimMinimum=.85,landingBands=bands,samples=[dict(source=s,candidate=d,offsetNative=v) for s,d,v in zip(src,dst,offsets)],maximumLandingOffsetNative=max(offsets),landingPassed=max(offsets)<=1,majorOutlineStatus='未开始',phoneReviewStatus='未开始',adopted=False)
+        row=dict(file=str(f.relative_to(R)).replace('\\','/'),ssim=m.ssim(np.asarray(source,float),np.asarray(small,float)),ssimMinimum=.85,landingBands=bands,sampleCount=len(src),worstSamples=sorted([dict(source=s,candidate=d,offsetNative=v) for s,d,v in zip(src,dst,offsets)],key=lambda x:x['offsetNative'],reverse=True)[:5],maximumLandingOffsetNative=max(offsets),landingPassed=max(offsets)<=1,majorOutlineStatus='未开始',phoneReviewStatus='未开始',adopted=False)
         rows.append(row);print(json.dumps({k:row[k] for k in ['file','ssim','maximumLandingOffsetNative','landingPassed']}))
 out=R/f'art/composition-upscale/stage-{a.stage}/landing-rejudge-085.json'
 out.write_text(json.dumps(dict(scope=__doc__,sourceDensity=density,candidates=rows),ensure_ascii=False,indent=2),encoding='utf8')
