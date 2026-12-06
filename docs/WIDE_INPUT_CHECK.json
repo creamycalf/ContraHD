@@ -1,0 +1,48 @@
+[
+  {
+    "variant": "fire",
+    "scope": "Normal controller buttons only; unchanged archived seed and gameplay RAM",
+    "frames": 4560,
+    "final": {
+      "level": 1,
+      "routine": 6,
+      "mode": 5,
+      "page": 0,
+      "scroll": 0,
+      "lives": 0
+    },
+    "completed": false,
+    "damageFrames": [
+      128,
+      644,
+      2172
+    ],
+    "lifeLossFrames": [
+      227,
+      743
+    ]
+  },
+  {
+    "variant": "jump-first",
+    "scope": "Normal controller buttons only; unchanged archived seed and gameplay RAM",
+    "frames": 4560,
+    "final": {
+      "level": 1,
+      "routine": 6,
+      "mode": 5,
+      "page": 0,
+      "scroll": 0,
+      "lives": 0
+    },
+    "completed": false,
+    "damageFrames": [
+      1164,
+      1609,
+      2291
+    ],
+    "lifeLossFrames": [
+      1298,
+      1723
+    ]
+  }
+]
