@@ -1,0 +1,335 @@
+{
+  "scope": "Six differences retained and explained; no RAM bytes ignored in native parity check. Fixed-gun trigger entries separately compared against native CPU.",
+  "differences": [
+    {
+      "stage": 1,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "319",
+          "actual": 0,
+          "expected": 1
+        },
+        {
+          "address": "34d",
+          "actual": 0,
+          "expected": 16
+        }
+      ],
+      "edgeChecks": [],
+      "ownership": [
+        {
+          "slot": 15,
+          "type": 3,
+          "x": -15,
+          "y": 96,
+          "sprite": 1,
+          "detached": true,
+          "projectedX": 0,
+          "projectedSprite": 0
+        }
+      ],
+      "classification": "Flying capsule starts16 pixels from wide left edge; native projection wraps X and hides off-window sprite",
+      "acceptance": "Coordinate explanation only, not complete route acceptance"
+    },
+    {
+      "stage": 5,
+      "type": 16,
+      "routine": 1,
+      "x": 240,
+      "steps": 58,
+      "error": null,
+      "differences": [
+        {
+          "address": "4c7",
+          "actual": 2,
+          "expected": 1
+        },
+        {
+          "address": "547",
+          "actual": 1,
+          "expected": 0
+        }
+      ],
+      "edgeChecks": [
+        {
+          "pc": "a3ab",
+          "kind": "x-immediate-compare",
+          "nativeOperand": 200,
+          "actorWorldX": 272,
+          "nativeThreshold": 233,
+          "wideThreshold": 505,
+          "view": {
+            "x": -239,
+            "width": 800
+          }
+        }
+      ],
+      "ownership": [
+        {
+          "slot": 15,
+          "type": 16,
+          "x": 272,
+          "y": 96,
+          "sprite": 1,
+          "detached": false,
+          "projectedX": 239,
+          "projectedSprite": 1
+        }
+      ],
+      "classification": "Stage5 type16 compares against native200 shifted to wide right-edge threshold; initialization occurs earlier",
+      "acceptance": "Coordinate explanation only, not complete route acceptance"
+    },
+    {
+      "stage": 5,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "319",
+          "actual": 0,
+          "expected": 1
+        },
+        {
+          "address": "34d",
+          "actual": 0,
+          "expected": 16
+        }
+      ],
+      "edgeChecks": [],
+      "ownership": [
+        {
+          "slot": 15,
+          "type": 3,
+          "x": 609,
+          "y": 80,
+          "sprite": 1,
+          "detached": true,
+          "projectedX": 0,
+          "projectedSprite": 0
+        }
+      ],
+      "classification": "Flying capsule starts16 pixels from wide left edge; native projection wraps X and hides off-window sprite",
+      "acceptance": "Coordinate explanation only, not complete route acceptance"
+    },
+    {
+      "stage": 7,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "310",
+          "actual": 0,
+          "expected": 1
+        },
+        {
+          "address": "344",
+          "actual": 0,
+          "expected": 16
+        }
+      ],
+      "edgeChecks": [],
+      "ownership": [
+        {
+          "slot": 6,
+          "type": 3,
+          "x": 1,
+          "y": 192,
+          "sprite": 1,
+          "detached": true,
+          "projectedX": 0,
+          "projectedSprite": 0
+        }
+      ],
+      "classification": "Flying capsule starts16 pixels from wide left edge; native projection wraps X and hides off-window sprite",
+      "acceptance": "Coordinate explanation only, not complete route acceptance"
+    },
+    {
+      "stage": 7,
+      "type": 19,
+      "routine": 2,
+      "x": 240,
+      "steps": 175,
+      "error": null,
+      "differences": [
+        {
+          "address": "310",
+          "actual": 0,
+          "expected": 42
+        },
+        {
+          "address": "344",
+          "actual": 8,
+          "expected": 248
+        }
+      ],
+      "edgeChecks": [],
+      "ownership": [
+        {
+          "slot": 7,
+          "type": 19,
+          "x": 1377,
+          "y": 64,
+          "sprite": 1,
+          "detached": false,
+          "projectedX": 239,
+          "projectedSprite": 1
+        },
+        {
+          "slot": 6,
+          "type": 20,
+          "x": 1658,
+          "y": 200,
+          "sprite": 42,
+          "detached": true,
+          "projectedX": 8,
+          "projectedSprite": 0
+        }
+      ],
+      "classification": "Linked child type20 starts248 pixels into wide right-edge frame; child sprite hidden outside native window",
+      "acceptance": "Coordinate explanation only, not complete route acceptance"
+    },
+    {
+      "stage": 8,
+      "type": 3,
+      "routine": 1,
+      "x": 240,
+      "steps": 171,
+      "error": null,
+      "differences": [
+        {
+          "address": "319",
+          "actual": 0,
+          "expected": 1
+        },
+        {
+          "address": "34d",
+          "actual": 0,
+          "expected": 16
+        }
+      ],
+      "edgeChecks": [],
+      "ownership": [
+        {
+          "slot": 15,
+          "type": 3,
+          "x": -191,
+          "y": 80,
+          "sprite": 1,
+          "detached": true,
+          "projectedX": 0,
+          "projectedSprite": 0
+        }
+      ],
+      "classification": "Flying capsule starts16 pixels from wide left edge; native projection wraps X and hides off-window sprite",
+      "acceptance": "Coordinate explanation only, not complete route acceptance"
+    }
+  ],
+  "fixedGuns": [
+    {
+      "stage": 1,
+      "origin": {
+        "x": 1026,
+        "y": 0
+      },
+      "view": {
+        "kind": "horizontal",
+        "x": 754,
+        "y": 0,
+        "width": 800,
+        "height": 240
+      },
+      "type": 4,
+      "routine": 2,
+      "x": 239,
+      "steps": 55,
+      "error": null,
+      "differences": [],
+      "edgeChecks": [
+        {
+          "pc": "84ab",
+          "kind": "shared-trigger",
+          "nativeOperand": 240,
+          "actorWorldX": 1264,
+          "nativeThreshold": 1266,
+          "fixedGun": true,
+          "wideThreshold": 1538,
+          "view": {
+            "x": 754,
+            "width": 800
+          }
+        }
+      ],
+      "ownership": [
+        {
+          "slot": 15,
+          "type": 4,
+          "x": 1264,
+          "y": 160,
+          "sprite": 1,
+          "detached": false,
+          "projectedX": 238,
+          "projectedSprite": 1
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "origin": {
+        "x": 1826,
+        "y": 0
+      },
+      "view": {
+        "kind": "horizontal",
+        "x": 1554,
+        "y": 0,
+        "width": 800,
+        "height": 240
+      },
+      "type": 7,
+      "routine": 2,
+      "x": 238,
+      "steps": 55,
+      "error": null,
+      "differences": [],
+      "edgeChecks": [
+        {
+          "pc": "84ab",
+          "kind": "shared-trigger",
+          "nativeOperand": 240,
+          "actorWorldX": 2064,
+          "nativeThreshold": 2066,
+          "fixedGun": true,
+          "wideThreshold": 2338,
+          "view": {
+            "x": 1554,
+            "width": 800
+          }
+        }
+      ],
+      "ownership": [
+        {
+          "slot": 15,
+          "type": 7,
+          "x": 2063,
+          "y": 160,
+          "sprite": 1,
+          "detached": false,
+          "projectedX": 237,
+          "projectedSprite": 1
+        }
+      ]
+    }
+  ],
+  "gunScope": "Two real type4/7 routine2 entry fixtures from stage1; all compared RAM equal. Does not cover every cannon or full first-shot timeline."
+}
