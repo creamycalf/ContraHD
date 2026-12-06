@@ -1,0 +1,126 @@
+{
+  "scope": "Existing fixed renderer, archived controller prefixes, isolated profile; not full campaign or phone hardware acceptance",
+  "stages": [
+    {
+      "stage": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 3024,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 2,
+      "loaded": [
+        2
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 3024,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 3,
+      "loaded": [
+        3
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 3024,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 4,
+      "loaded": [
+        4
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 3024,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 5,
+      "loaded": [
+        5
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 5,
+        "width": 4032,
+        "height": 3240,
+        "rects": 3
+      },
+      "glError": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 6,
+      "loaded": [
+        6
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 6,
+        "width": 3600,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 7,
+      "loaded": [
+        7
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 7,
+        "width": 3312,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 8,
+      "loaded": [
+        8
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 8,
+        "width": 3794,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false
+    }
+  ],
+  "errors": []
+}
