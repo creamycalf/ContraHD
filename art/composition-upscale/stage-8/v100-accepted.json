@@ -1,1 +1,33 @@
-{"baselineTiles":["r2-c0","r2-c2"],"newTiles":[{"tile":"r0-c0","file":"v100-row-crops/r0-c0-detail.png","box":[0,0,384,343],"ssim":0.9279569388,"maximumNativeOffset":0.2684677079}],"boss":"Retain original live heart/jaw/native state assets"}
+{
+  "baselineTiles": [
+    "r2-c0",
+    "r2-c2"
+  ],
+  "newTiles": [
+    {
+      "tile": "r0-c0",
+      "file": "v100-row-crops/r0-c0-detail.png",
+      "box": [
+        0,
+        0,
+        384,
+        343
+      ],
+      "ssim": 0.9279569388405688,
+      "maximumNativeOffset": 0.5339443189872662
+    },
+    {
+      "tile": "r0-c4",
+      "file": "v100-row-crops/r0-c4-detail.png",
+      "box": [
+        1143,
+        0,
+        1527,
+        343
+      ],
+      "ssim": 0.8945068329288001,
+      "maximumNativeOffset": 0.509899105273155
+    }
+  ],
+  "boss": "Retain original live heart/jaw/native state assets"
+}

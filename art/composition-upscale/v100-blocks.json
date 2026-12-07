@@ -127,11 +127,11 @@
       "stage": 1
     },
     {
-      "reason": "Primary contour samples and true packed-row seam visually checked; PC packaged replay still pending",
+      "reason": "Raw metrics and sampled contours passed; pending PC acceptance",
       "status": "候选",
       "installed": false,
       "ssim": 0.9279569388405688,
-      "maximumNativeOffset": 0.2684677079,
+      "maximumNativeOffset": 0.5339443189872662,
       "tile": "r0-c0",
       "stage": 8
     },
@@ -149,6 +149,104 @@
       "installed": false,
       "stage": 1,
       "tile": "r3-c3"
+    },
+    {
+      "stage": 8,
+      "tile": "r0-c1",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.8945428291360882,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation",
+      "maximumNativeOffset": 10.041939957943699
+    },
+    {
+      "stage": 8,
+      "tile": "r0-c2",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.8214394038370118,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation",
+      "maximumNativeOffset": 2.059760255325573
+    },
+    {
+      "stage": 8,
+      "tile": "r0-c3",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.40866437970652514,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation",
+      "maximumNativeOffset": 6.272913317562257
+    },
+    {
+      "stage": 8,
+      "tile": "r0-c4",
+      "status": "候选",
+      "installed": false,
+      "ssim": 0.8945068329288001,
+      "reason": "Raw metrics and sampled contours passed; pending PC acceptance",
+      "maximumNativeOffset": 0.509899105273155
+    },
+    {
+      "stage": 8,
+      "tile": "r1-c0",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.7080913229893021,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation"
+    },
+    {
+      "stage": 8,
+      "tile": "r1-c1",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.8639812853496357,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation",
+      "maximumNativeOffset": 9.845964881913977
+    },
+    {
+      "stage": 8,
+      "tile": "r2-c1",
+      "status": "否定",
+      "installed": false,
+      "reason": "Prior rounds exhausted; contour4.08179 native pixels, retain original"
+    },
+    {
+      "stage": 8,
+      "tile": "r2-c3",
+      "status": "否定",
+      "installed": false,
+      "reason": "Preserve original Boss/state region"
+    },
+    {
+      "stage": 8,
+      "tile": "r2-c4",
+      "status": "否定",
+      "installed": false,
+      "reason": "Preserve original Boss/state region"
+    },
+    {
+      "stage": 8,
+      "tile": "r1-c2",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.6472373013731245,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation"
+    },
+    {
+      "stage": 8,
+      "tile": "r1-c3",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.5351690187175763,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation"
+    },
+    {
+      "stage": 8,
+      "tile": "r1-c4",
+      "status": "否定",
+      "installed": false,
+      "ssim": 0.7357873324706917,
+      "reason": "One row-only round failed SSIM/density or sampled primary contour; retain original, no extra generation"
     }
   ],
   "phoneBuild": "Paused by21:30 user instruction; PC only"

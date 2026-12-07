@@ -3,14 +3,15 @@
   "tiles": [
     "r2-c0",
     "r2-c2",
-    "r0-c0"
+    "r0-c0",
+    "r0-c4"
   ],
-  "count": 3,
+  "count": 4,
   "newBlocks": [
     {
       "tile": "r0-c0",
       "ssim": 0.9279569388405688,
-      "maximumNativeOffset": 0.2684677079,
+      "maximumNativeOffset": 0.5339443189872662,
       "sourceBox": [
         0,
         0,
@@ -21,6 +22,23 @@
         0,
         0,
         1208,
+        1079
+      ]
+    },
+    {
+      "tile": "r0-c4",
+      "ssim": 0.8945068329288001,
+      "maximumNativeOffset": 0.509899105273155,
+      "sourceBox": [
+        1143,
+        0,
+        1527,
+        343
+      ],
+      "destinationBox": [
+        3594,
+        0,
+        4802,
         1079
       ]
     }
