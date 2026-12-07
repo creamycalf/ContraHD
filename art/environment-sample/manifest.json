@@ -1,6 +1,8 @@
 {
-  "status": "候选",
+  "status": "否定",
   "installed": false,
+  "runtimeEnabled": false,
+  "reason": "User identified a straight cut through overlapping leaves; both revised manual masks still reveal an internal cut. Keep original static art.",
   "source": "stage1 archived prefix1400 fixed scene; no actors",
   "nativeScale": 4,
   "size": [
@@ -12,19 +14,19 @@
   "allowedMask": "../art/environment-sample/stage-1-allowed-mask.png",
   "crowns": [
     {
-      "id": "left-crown",
+      "id": "left-complete-frond",
       "pivot": [
-        419,
-        112
+        416,
+        127
       ],
       "period": 3.0,
       "phase": 0.0,
-      "image": "../art/environment-sample/left-crown.png",
+      "image": "../art/environment-sample/left-complete-frond.png",
       "rect": [
-        261,
-        61,
-        513,
-        206
+        309,
+        115,
+        429,
+        232
       ],
       "maxTipNativePixels": 2.0
     }
