@@ -6,8 +6,8 @@
       "stage": 1,
       "width": 4320,
       "height": 4320,
-      "source": "art/structure-redraw/stage-1/screens/stage-1-aligned-preview.webp",
-      "sourceSHA256": "096e45b9614a04ad14cbc9ce5b0505c8b74237791a71c56030e176519eca2297",
+      "source": "art/structure-redraw/stage-1/screens/stage-1-v100-preview.webp",
+      "sourceSHA256": "804a1699fc739052c6235561fb81fbb8dc85acf52c17d1db29ee2f7e4a51140f",
       "chunks": [
         {
           "file": "stage-1/0-0.webp",

@@ -1,0 +1,48 @@
+{
+  "stage": 1,
+  "tiles": [
+    "r0-c0",
+    "r2-c3",
+    "r3-c1"
+  ],
+  "count": 3,
+  "newBlocks": [
+    {
+      "tile": "r2-c3",
+      "ssim": 0.9129871661184685,
+      "maximumNativeOffset": 0.7200214731,
+      "sourceBox": [
+        902,
+        627,
+        1254,
+        940
+      ],
+      "destinationBox": [
+        3107,
+        2160,
+        4320,
+        3238
+      ]
+    },
+    {
+      "tile": "r3-c1",
+      "ssim": 0.9030589404117758,
+      "maximumNativeOffset": 0.9136127031,
+      "sourceBox": [
+        301,
+        941,
+        653,
+        1254
+      ],
+      "destinationBox": [
+        1037,
+        3242,
+        2250,
+        4320
+      ]
+    }
+  ],
+  "boss": "Retain all existing fortress states; no Boss tile adopted",
+  "installed": false,
+  "scope": "Only accepted row-only blocks; failed tiles kept original, scores measured before feathering"
+}

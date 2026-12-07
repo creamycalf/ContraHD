@@ -337,5 +337,110 @@
       }
     ],
     "scope": "Source-defined primary grass lips and sampled cliff boundaries; other silhouettes require visual review"
+  },
+  {
+    "tile": "r3-c1",
+    "bands": {
+      "h": [
+        [
+          5,
+          140,
+          183,
+          212
+        ],
+        [
+          244,
+          345,
+          221,
+          248
+        ],
+        [
+          78,
+          188,
+          266,
+          298
+        ]
+      ],
+      "v": [
+        [
+          216,
+          288,
+          148,
+          176
+        ],
+        [
+          260,
+          300,
+          230,
+          258
+        ]
+      ]
+    },
+    "samples": 55,
+    "maximumNativeOffset": 0.9136127030863869,
+    "passed": true,
+    "worst": [
+      {
+        "source": {
+          "axis": "v",
+          "cross": 256,
+          "at": 168.88571428571427,
+          "strength": 14.041666666666668
+        },
+        "candidate": {
+          "axis": "v",
+          "cross": 256,
+          "at": 167.69230769230768,
+          "strength": 10.833333333333332
+        },
+        "offsetNative": 0.9136127030863869
+      },
+      {
+        "source": {
+          "axis": "h",
+          "cross": 61,
+          "at": 189.34615384615384,
+          "strength": 11.625000000000002
+        },
+        "candidate": {
+          "axis": "h",
+          "cross": 61,
+          "at": 188.38970588235293,
+          "strength": 9.395833333333334
+        },
+        "offsetNative": 0.7322089675030904
+      },
+      {
+        "source": {
+          "axis": "h",
+          "cross": 125,
+          "at": 190.21337579617835,
+          "strength": 15.124999999999998
+        },
+        "candidate": {
+          "axis": "h",
+          "cross": 125,
+          "at": 191.01333333333332,
+          "strength": 17.249999999999996
+        },
+        "offsetNative": 0.6124076839463861
+      },
+      {
+        "source": {
+          "axis": "h",
+          "cross": 134,
+          "at": 275.0977011494253,
+          "strength": 17.624999999999996
+        },
+        "candidate": {
+          "axis": "h",
+          "cross": 134,
+          "at": 274.46603773584906,
+          "strength": 19.145833333333332
+        },
+        "offsetNative": 0.4835700773789353
+      }
+    ],
+    "scope": "Source-defined primary grass lips and sampled cliff boundaries; other silhouettes require visual review"
   }
 ]

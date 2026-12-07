@@ -1,0 +1,31 @@
+{
+  "stage": 8,
+  "tiles": [
+    "r2-c0",
+    "r2-c2",
+    "r0-c0"
+  ],
+  "count": 3,
+  "newBlocks": [
+    {
+      "tile": "r0-c0",
+      "ssim": 0.9279569388405688,
+      "maximumNativeOffset": 0.2684677079,
+      "sourceBox": [
+        0,
+        0,
+        384,
+        343
+      ],
+      "destinationBox": [
+        0,
+        0,
+        1208,
+        1079
+      ]
+    }
+  ],
+  "boss": "Retain original live heart/jaw/native state assets",
+  "installed": false,
+  "scope": "Only accepted row-only blocks; failed tiles kept original, scores measured before feathering"
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "tile": "r0-c0",
+    "ssim": 0.9279569388405688,
+    "density": 4.942298347910593,
+    "size": [
+      1327,
+      1185
+    ],
+    "box": [
+      0,
+      0,
+      384,
+      343
+    ],
+    "numericPassed": true,
+    "outlineStatus": "待检查",
+    "seamStatus": "待检查",
+    "installed": false
+  }
+]
