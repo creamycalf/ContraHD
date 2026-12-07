@@ -1,0 +1,516 @@
+{
+  "scope": "Aspect geometry, frozen-core read-only resize, settings persistence and stage entry presentation. Not combat/campaign acceptance.",
+  "cases": [
+    {
+      "width": 1280,
+      "height": 720,
+      "request": "auto",
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720
+      },
+      "canvas": {
+        "width": 1707,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "request": "auto",
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+      },
+      "canvas": {
+        "width": 1536,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 384,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "request": "auto",
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "frame": {
+          "width": 1920,
+          "height": 1080
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "canvas": {
+        "width": 1707,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    },
+    {
+      "width": 1920,
+      "height": 1200,
+      "request": "auto",
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1200
+        },
+        "frame": {
+          "width": 1920,
+          "height": 1200
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1200
+      },
+      "canvas": {
+        "width": 1536,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 384,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "request": "16:9",
+      "layout": {
+        "requested": "16:9",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 0,
+        "y": 40,
+        "width": 1280,
+        "height": 720
+      },
+      "canvas": {
+        "width": 1707,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "request": "16:10",
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1152,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "width": 1152,
+        "height": 720
+      },
+      "canvas": {
+        "width": 1536,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 384,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    },
+    {
+      "width": 2560,
+      "height": 1080,
+      "request": "auto",
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 2560,
+          "height": 1080
+        },
+        "frame": {
+          "width": 1920,
+          "height": 1080
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "canvas": {
+        "width": 1707,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    },
+    {
+      "width": 1000,
+      "height": 900,
+      "request": "auto",
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1000,
+          "height": 900
+        },
+        "frame": {
+          "width": 1000,
+          "height": 625
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "x": 0,
+        "y": 137.5,
+        "width": 1000,
+        "height": 625
+      },
+      "canvas": {
+        "width": 1536,
+        "height": 960,
+        "hidden": false,
+        "objectFit": "contain"
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 384,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "gl": 0
+    }
+  ],
+  "stages": [
+    {
+      "stage": 2,
+      "branch": "unsupported-projection",
+      "sides": {
+        "stage": 2,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 256,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "gl": 0,
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      }
+    },
+    {
+      "stage": 3,
+      "branch": "unsupported-projection",
+      "sides": {
+        "stage": 3,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 256,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "gl": 0,
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      }
+    },
+    {
+      "stage": 4,
+      "branch": "unsupported-projection",
+      "sides": {
+        "stage": 4,
+        "enabled": true,
+        "drawn": true,
+        "nativeRect": {
+          "x": 256,
+          "y": 0,
+          "width": 1024,
+          "height": 960
+        }
+      },
+      "gl": 0,
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      }
+    },
+    {
+      "stage": 5,
+      "branch": "horizontal-scene",
+      "sides": null,
+      "gl": 0,
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      }
+    },
+    {
+      "stage": 6,
+      "branch": "horizontal-scene",
+      "sides": null,
+      "gl": 0,
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      }
+    },
+    {
+      "stage": 7,
+      "branch": "horizontal-scene",
+      "sides": null,
+      "gl": 0,
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      }
+    },
+    {
+      "stage": 8,
+      "branch": "horizontal-scene",
+      "sides": null,
+      "gl": 0,
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      }
+    }
+  ],
+  "errors": [],
+  "persisted": "16:9",
+  "passed": true
+}

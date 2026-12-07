@@ -2,7 +2,7 @@
 (()=>{
  const colors={1:['#081323','#294457','#658ca3'],2:['#071b22','#224951','#71a6ac'],3:['#210e17','#57323b','#a06b65']};
  window.drawProjectionSides=(ctx,width,height,stage)=>{
-  const enabled=!!window.campaign059?.profile?.settings?.projectionSides;
+  const enabled=window.campaign059?.profile?.settings?.projectionSides??!!window.CONTRA_WIDE_LAYOUT_DEFAULT;
   const palette=colors[stage],side=(width-1024)/2;
   window.projectionSidesAudit={stage:stage+1,enabled,drawn:false,nativeRect:{x:Math.max(0,side),y:0,width:Math.min(width,1024),height}};
   if(!enabled||!palette||side<=0)return;
@@ -26,7 +26,7 @@
   ctx.restore();window.projectionSidesAudit.drawn=true;
  };
  campaignReady059.then(()=>{
-  const label=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.id='projection-sides';input.checked=!!campaign059.profile.settings.projectionSides;
+  const label=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.id='projection-sides';input.checked=campaign059.profile.settings.projectionSides??!!window.CONTRA_WIDE_LAYOUT_DEFAULT;
   label.append(input,document.createTextNode(' 基地与瀑布侧边装饰（候选）'));$('settings-menu').querySelector('.settings').append(label);
   input.onchange=()=>{campaign059.profile.settings.projectionSides=input.checked;campaign059.persist(false);paint();};
  });
