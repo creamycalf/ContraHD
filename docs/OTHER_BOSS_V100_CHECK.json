@@ -1,0 +1,408 @@
+{
+  "scope": "Targeted Boss state coverage for stages2-7, separate archived entries and ordinary controller input; native routine4/8/9 observations. No injected HP, positions or defeat flags. Not another continuous campaign.",
+  "stages": [
+    {
+      "stage": 2,
+      "defeat": 3327,
+      "exit": 3465,
+      "shots": [
+        {
+          "label": "before-native-defeat",
+          "frame": 3324,
+          "routine": 4,
+          "stage": 2,
+          "observedRoutine": "Previous gameplay paint before routine8",
+          "file": "stage-2-before-native-defeat-3324.png"
+        },
+        {
+          "label": "native-defeat-entry",
+          "frame": 3327,
+          "routine": 8,
+          "mode": 5,
+          "stage": 2,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-2-native-defeat-entry-3327.png"
+        },
+        {
+          "label": "defeat-plus-18",
+          "frame": 3345,
+          "routine": 8,
+          "mode": 5,
+          "stage": 2,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-2-defeat-plus-18-3345.png"
+        },
+        {
+          "label": "defeat-plus-40",
+          "frame": 3367,
+          "routine": 8,
+          "mode": 5,
+          "stage": 2,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-2-defeat-plus-40-3367.png"
+        },
+        {
+          "label": "native-exit-plus60",
+          "frame": 3525,
+          "routine": 9,
+          "mode": 5,
+          "stage": 2,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-2-native-exit-plus60-3525.png"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "defeat": 4302,
+      "exit": 4455,
+      "shots": [
+        {
+          "label": "before-native-defeat",
+          "frame": 4296,
+          "routine": 4,
+          "stage": 3,
+          "observedRoutine": "Previous gameplay paint before routine8",
+          "file": "stage-3-before-native-defeat-4296.png"
+        },
+        {
+          "label": "native-defeat-entry",
+          "frame": 4302,
+          "routine": 8,
+          "mode": 5,
+          "stage": 3,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-3-native-defeat-entry-4302.png"
+        },
+        {
+          "label": "defeat-plus-18",
+          "frame": 4320,
+          "routine": 8,
+          "mode": 5,
+          "stage": 3,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-3-defeat-plus-18-4320.png"
+        },
+        {
+          "label": "defeat-plus-40",
+          "frame": 4342,
+          "routine": 8,
+          "mode": 5,
+          "stage": 3,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-3-defeat-plus-40-4342.png"
+        },
+        {
+          "label": "native-exit-plus60",
+          "frame": 4515,
+          "routine": 9,
+          "mode": 5,
+          "stage": 3,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-3-native-exit-plus60-4515.png"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "defeat": 4697,
+      "exit": 4835,
+      "shots": [
+        {
+          "label": "before-native-defeat",
+          "frame": 4692,
+          "routine": 4,
+          "stage": 4,
+          "observedRoutine": "Previous gameplay paint before routine8",
+          "file": "stage-4-before-native-defeat-4692.png"
+        },
+        {
+          "label": "native-defeat-entry",
+          "frame": 4697,
+          "routine": 8,
+          "mode": 5,
+          "stage": 4,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-4-native-defeat-entry-4697.png"
+        },
+        {
+          "label": "defeat-plus-18",
+          "frame": 4715,
+          "routine": 8,
+          "mode": 5,
+          "stage": 4,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-4-defeat-plus-18-4715.png"
+        },
+        {
+          "label": "defeat-plus-40",
+          "frame": 4737,
+          "routine": 8,
+          "mode": 5,
+          "stage": 4,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-4-defeat-plus-40-4737.png"
+        },
+        {
+          "label": "native-exit-plus60",
+          "frame": 4895,
+          "routine": 9,
+          "mode": 5,
+          "stage": 4,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-4-native-exit-plus60-4895.png"
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "defeat": 6867,
+      "exit": 6916,
+      "shots": [
+        {
+          "label": "before-native-defeat",
+          "frame": 6864,
+          "routine": 4,
+          "stage": 5,
+          "observedRoutine": "Previous gameplay paint before routine8",
+          "file": "stage-5-before-native-defeat-6864.png"
+        },
+        {
+          "label": "native-defeat-entry",
+          "frame": 6867,
+          "routine": 8,
+          "mode": 5,
+          "stage": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-5-native-defeat-entry-6867.png"
+        },
+        {
+          "label": "defeat-plus-18",
+          "frame": 6885,
+          "routine": 8,
+          "mode": 5,
+          "stage": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-5-defeat-plus-18-6885.png"
+        },
+        {
+          "label": "defeat-plus-40",
+          "frame": 6907,
+          "routine": 8,
+          "mode": 5,
+          "stage": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-5-defeat-plus-40-6907.png"
+        },
+        {
+          "label": "native-exit-plus60",
+          "frame": 6976,
+          "routine": 9,
+          "mode": 5,
+          "stage": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-5-native-exit-plus60-6976.png"
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "defeat": 4508,
+      "exit": 4615,
+      "shots": [
+        {
+          "label": "before-native-defeat",
+          "frame": 4500,
+          "routine": 4,
+          "stage": 6,
+          "observedRoutine": "Previous gameplay paint before routine8",
+          "file": "stage-6-before-native-defeat-4500.png"
+        },
+        {
+          "label": "native-defeat-entry",
+          "frame": 4508,
+          "routine": 8,
+          "mode": 5,
+          "stage": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-6-native-defeat-entry-4508.png"
+        },
+        {
+          "label": "defeat-plus-18",
+          "frame": 4526,
+          "routine": 8,
+          "mode": 5,
+          "stage": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-6-defeat-plus-18-4526.png"
+        },
+        {
+          "label": "defeat-plus-40",
+          "frame": 4548,
+          "routine": 8,
+          "mode": 5,
+          "stage": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-6-defeat-plus-40-4548.png"
+        },
+        {
+          "label": "native-exit-plus60",
+          "frame": 4675,
+          "routine": 9,
+          "mode": 5,
+          "stage": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-6-native-exit-plus60-4675.png"
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "defeat": 5141,
+      "exit": 5313,
+      "shots": [
+        {
+          "label": "before-native-defeat",
+          "frame": 5136,
+          "routine": 4,
+          "stage": 7,
+          "observedRoutine": "Previous gameplay paint before routine8",
+          "file": "stage-7-before-native-defeat-5136.png"
+        },
+        {
+          "label": "native-defeat-entry",
+          "frame": 5141,
+          "routine": 8,
+          "mode": 5,
+          "stage": 7,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-7-native-defeat-entry-5141.png"
+        },
+        {
+          "label": "defeat-plus-18",
+          "frame": 5159,
+          "routine": 8,
+          "mode": 5,
+          "stage": 7,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-7-defeat-plus-18-5159.png"
+        },
+        {
+          "label": "defeat-plus-40",
+          "frame": 5181,
+          "routine": 8,
+          "mode": 5,
+          "stage": 7,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-7-defeat-plus-40-5181.png"
+        },
+        {
+          "label": "native-exit-plus60",
+          "frame": 5373,
+          "routine": 9,
+          "mode": 5,
+          "stage": 7,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "file": "stage-7-native-exit-plus60-5373.png"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
