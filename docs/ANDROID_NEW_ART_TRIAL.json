@@ -3,11 +3,11 @@
   "build": "assembleRelease/lintVitalRelease passed offline",
   "versionCode": 98,
   "versionName": "0.98-art-trial",
-  "package": "local.contrahd.playtest",
-  "signed": false,
-  "signingBlocker": "Existing project key does not match old v076 certificate; original signing-key path requested",
-  "bytes": 480955792,
-  "sha256": "db78191aa030c3e91e08e3be3b3b042db25bf89bc2494b904fb1332a6892d682",
+  "package": "local.contrahd.arttrial",
+  "signed": true,
+  "signingBlocker": "Original identity still needed only for in-place upgrade; independent trial signed with existing local test key",
+  "bytes": 582591269,
+  "sha256": "90b024c30a68650371c31cf60a1e35c9a48bd43bccee88c14f0e7ec15ee84677",
   "chunks": 57,
   "maximumChunkEdge": 2048,
   "newArtDefault": true,
@@ -16,5 +16,8 @@
     1,
     8
   ],
-  "completePhoneAcceptance": false
+  "completePhoneAcceptance": false,
+  "installMode": "Side-by-side independent app; cannot upgrade original v076; original package/save untouched, separate progress",
+  "file": "dist/ContraHD-NewArt-v098-SideBySide-Test.apk",
+  "mobileStagingCheck": "passed; touch browser, not physical phone"
 }
