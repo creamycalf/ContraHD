@@ -37,6 +37,8 @@
 
 后续修整：能源Boss四个高清姿态已随新版美术预览开启，不再要求单独勾角色候选。原生输入及自然等待观察到全部4姿态，开关组合/恢复原图像素/CPU状态只读/GL0通过。[新版开火姿态](../verification-current/trial-energy-boss/energy-boss-0-5.png) · [验证](TRIAL_ENERGY_BOSS_CHECK.json)。上面的连续战役和Boss旧图保留为修整前记录。
 
+固定物已补[第1关两类固定枪的真实摧毁证据](FIXED_A100_REVIEW.md)：各5图，原生HP实际归零，火团与破坏后底图已审看。此前带血离屏的槽转换不算摧毁。此项不代表全八关固定物通过。
+
 ## v099测试版交付
 
 [PC测试版：运行ContraHD.exe](../dist/ContraHD-PC-v099-NewArt-Test/ContraHD.exe) · [安卓v099并存测试包，约569 MiB](../dist/ContraHD-NewArt-v099-SideBySide-Test.apk)

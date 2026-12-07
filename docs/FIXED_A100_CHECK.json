@@ -1,0 +1,126 @@
+{
+  "scope": "Stage1 native archived inputs. Select actual killed type7 slot14 and type4 slot13, not first visible guns that despawned alive. HP and native routine read-only.",
+  "captures": [
+    {
+      "label": "type7-alive",
+      "file": "type7-alive-2076.png",
+      "frame": 2076,
+      "slot": 14,
+      "type": 7,
+      "routine": 4,
+      "hp": 8,
+      "x": 215,
+      "y": 64,
+      "gl": 0
+    },
+    {
+      "label": "type7-hit",
+      "file": "type7-hit-2085.png",
+      "frame": 2085,
+      "slot": 14,
+      "type": 7,
+      "routine": 4,
+      "hp": 4,
+      "x": 206,
+      "y": 64,
+      "gl": 0
+    },
+    {
+      "label": "type7-zero-hp",
+      "file": "type7-zero-hp-2106.png",
+      "frame": 2106,
+      "slot": 14,
+      "type": 7,
+      "routine": 6,
+      "hp": 0,
+      "x": 185,
+      "y": 64,
+      "gl": 0
+    },
+    {
+      "label": "type7-blast",
+      "file": "type7-blast-2124.png",
+      "frame": 2124,
+      "slot": 14,
+      "type": 7,
+      "routine": 8,
+      "hp": 0,
+      "x": 167,
+      "y": 64,
+      "gl": 0
+    },
+    {
+      "label": "type7-after",
+      "file": "type7-after-2155.png",
+      "frame": 2155,
+      "slot": 14,
+      "type": 7,
+      "routine": 0,
+      "hp": 0,
+      "x": 141,
+      "y": 64,
+      "gl": 0
+    },
+    {
+      "label": "type4-alive",
+      "file": "type4-alive-3190.png",
+      "frame": 3190,
+      "slot": 13,
+      "type": 4,
+      "routine": 4,
+      "hp": 8,
+      "x": 48,
+      "y": 192,
+      "gl": 0
+    },
+    {
+      "label": "type4-hit",
+      "file": "type4-hit-3234.png",
+      "frame": 3234,
+      "slot": 13,
+      "type": 4,
+      "routine": 4,
+      "hp": 2,
+      "x": 48,
+      "y": 192,
+      "gl": 0
+    },
+    {
+      "label": "type4-zero-hp",
+      "file": "type4-zero-hp-3238.png",
+      "frame": 3238,
+      "slot": 13,
+      "type": 4,
+      "routine": 7,
+      "hp": 0,
+      "x": 48,
+      "y": 192,
+      "gl": 0
+    },
+    {
+      "label": "type4-blast",
+      "file": "type4-blast-3256.png",
+      "frame": 3256,
+      "slot": 13,
+      "type": 4,
+      "routine": 9,
+      "hp": 0,
+      "x": 48,
+      "y": 192,
+      "gl": 0
+    },
+    {
+      "label": "type4-after",
+      "file": "type4-after-3290.png",
+      "frame": 3290,
+      "slot": 13,
+      "type": 4,
+      "routine": 0,
+      "hp": 0,
+      "x": 48,
+      "y": 192,
+      "gl": 0
+    }
+  ],
+  "errors": []
+}
