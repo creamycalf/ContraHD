@@ -35,7 +35,6 @@
    for(const c of asset.chunks){const x=Math.max(box[0],c.box[0]),y=Math.max(box[1],c.box[1]),right=Math.min(box[2],c.box[2]),bottom=Math.min(box[3],c.box[3]);if(right<=x||bottom<=y)continue;context.drawImage(c.image,x-c.box[0],y-c.box[1],right-x,bottom-y,dx+x-box[0],dy+y-box[1],right-x,bottom-y);}
   }
   async apply(stage){
-   if(stage===1||stage===8){this.failures[stage]='当前分页复测未通过，试玩保留原图';return;}
    const r=this.r,s=r.worldStages[stage-1];if(this.originals.has(stage)||this.loading.has(stage)||this.failures[stage])return;this.loading.add(stage);
    try{
     const a=await this.load(stage);if(!this.enabled)return;
@@ -76,7 +75,7 @@
  // Start loading on the native stage change, while its intermission runs,
  // rather than waiting for the first visible gameplay background draw.
  window.prepareNewArtStage=stage=>{
-  const trial=renderer.trialScenes;if(trial?.enabled&&stage!==1&&stage!==8)return trial.apply(stage);
+  const trial=renderer.trialScenes;if(trial?.enabled)return trial.apply(stage);
  };
  window.CONTRA_FIRST_FIRE_CANDIDATE=false;
  const installUI=()=>campaignReady059.then(()=>{
