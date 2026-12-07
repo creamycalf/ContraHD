@@ -12,6 +12,9 @@ window.RigidFoliageSample=class {
  }
  draw(ctx,nativeFrame,enabled=true){
   ctx.drawImage(this.static,0,0);if(!enabled)return;
+  this.drawOverlay(ctx,nativeFrame);
+ }
+ drawOverlay(ctx,nativeFrame){
   const x=this.work.getContext('2d');x.clearRect(0,0,1024,960);x.drawImage(this.backing,0,0);
   for(const r of this.crowns){
    const [px,py]=r.pivot,[l,t,rr,bb]=r.rect;

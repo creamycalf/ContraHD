@@ -53,6 +53,8 @@ v098试玩中第2～7关新美术默认开启，可切回原版，第1/8关回�
 
 ## 第1关树冠样片
 
-[首版十秒对照](../video/environment-sample/stage-1-rigid-foliage-10s.mp4)：用户反馈“完全看不出来动了”，未认可，不铺开。正在上限2原生像素内调整，并增加局部放大对照。
+[首版十秒对照](../video/environment-sample/stage-1-rigid-foliage-10s.mp4)：用户反馈“完全看不出来动了”。后调整到2原生像素上限，并增加局部放大对照。
 
-[调整版：整屏＋树冠局部放大，十秒](../video/environment-sample/stage-1-rigid-foliage-visible-10s.mp4)。叶尖上限2原生像素、周期3秒；关闭/暂停同帧/遮罩外/地面/树干差异0。仅左侧一冠、固定场景演示，右冠保持静态；未接入默认。等待用户审看是否值得采用。
+[调整版：整屏＋树冠局部放大，十秒](../video/environment-sample/stage-1-rigid-foliage-visible-10s.mp4)。用户已确认“树叶可以”。叶尖上限2原生像素、周期3秒；关闭/暂停同帧/遮罩外/地面/树干差异0。
+
+首块现已接入实际第1关，受“环境动态”控制，在人物之前合成。三个原生输入滚动位置检查通过；[实际原比例画面](../verification-current/foliage-world/1400-original.png) · [实际宽屏画面](../verification-current/foliage-world/1400-wide.png)。仅覆盖世界横坐标约1365～1432的左树冠，右冠与其余树暂静态；非整关覆盖，未改已交付v098。

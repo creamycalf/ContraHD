@@ -1,0 +1,124 @@
+{
+  "scope": "Actual fixed-entry renderer, native controller prefixes, three scrolling origins. One accepted world crown patch only; not full-stage coverage or phone performance acceptance.",
+  "samples": [
+    {
+      "origin": {
+        "x": 1252,
+        "y": 0
+      },
+      "different": 23579,
+      "paused": 0,
+      "outside": 0,
+      "disabled": 0,
+      "solid": 0,
+      "readOnly": true,
+      "gl": 0,
+      "audit": {
+        "stage": 1,
+        "patches": 1,
+        "origin": {
+          "x": 1252,
+          "y": 0
+        },
+        "sourceOrigin": {
+          "x": 1302,
+          "y": 0
+        },
+        "nativeFrame": 1350,
+        "maxTipNativePixels": 2,
+        "periodSeconds": 3,
+        "beforeActors": true
+      },
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    },
+    {
+      "origin": {
+        "x": 1302,
+        "y": 0
+      },
+      "different": 23560,
+      "paused": 0,
+      "outside": 0,
+      "disabled": 0,
+      "solid": 0,
+      "readOnly": true,
+      "gl": 0,
+      "audit": {
+        "stage": 1,
+        "patches": 1,
+        "origin": {
+          "x": 1302,
+          "y": 0
+        },
+        "sourceOrigin": {
+          "x": 1302,
+          "y": 0
+        },
+        "nativeFrame": 1400,
+        "maxTipNativePixels": 2,
+        "periodSeconds": 3,
+        "beforeActors": true
+      },
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    },
+    {
+      "origin": {
+        "x": 1351,
+        "y": 0
+      },
+      "different": 23468,
+      "paused": 0,
+      "outside": 0,
+      "disabled": 0,
+      "solid": 0,
+      "readOnly": true,
+      "gl": 0,
+      "audit": {
+        "stage": 1,
+        "patches": 1,
+        "origin": {
+          "x": 1351,
+          "y": 0
+        },
+        "sourceOrigin": {
+          "x": 1302,
+          "y": 0
+        },
+        "nativeFrame": 1450,
+        "maxTipNativePixels": 2,
+        "periodSeconds": 3,
+        "beforeActors": true
+      },
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
