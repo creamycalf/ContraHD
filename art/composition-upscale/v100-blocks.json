@@ -1,0 +1,13 @@
+{
+  "version": 100,
+  "scope": "Remaining A blocks, stage1 first; each block20minutes; prior releases retained",
+  "rows": [
+    {"stage":1,"tile":"r0-c0","status":"已安装","version":99},
+    {"stage":1,"tile":"r0-c1","status":"否定","reason":"Inventory best SSIM0.8499922208 <0.85 and landing deviation1.644native pixels; prior multiple attempts already exhausted, retain original rather than round score upward."},
+    {"stage":1,"tile":"r0-c2","status":"候选","phase":"first detail edit requested"},
+    {"stage":1,"tile":"r0-c3","status":"候选","phase":"first detail edit requested"},
+    {"stage":1,"tile":"r1-c0","status":"候选","phase":"first detail edit requested"},
+    {"stage":8,"tile":"r2-c0","status":"已安装","version":99},
+    {"stage":8,"tile":"r2-c2","status":"已安装","version":99}
+  ]
+}
