@@ -1,0 +1,44 @@
+{
+  "status": "候选",
+  "checkedFiles": 244,
+  "mismatches": [],
+  "newArtDefault": true,
+  "independentProfile": true,
+  "sceneIntegrationSHA256": "ceba9a1cbb5d28f764779771d9c2f84a2cc3e1b16915ab1ebb9b65cd9cd91802",
+  "oldV099SceneIntegrationSHA256": "a3b837d26260cd2dea3d5ef6f02f565088cb72a4208144a436485d1176a708e6",
+  "sourceStages": [
+    {
+      "stage": 1,
+      "source": "art/structure-redraw/stage-1/screens/stage-1-v100-preview.webp"
+    },
+    {
+      "stage": 2,
+      "source": "art/structure-redraw/stage-2/screens/stage-2-metal-rim-v099.webp"
+    },
+    {
+      "stage": 3,
+      "source": "art/structure-redraw/stage-3/screens/stage-3-draft.webp"
+    },
+    {
+      "stage": 4,
+      "source": "art/structure-redraw/stage-4/screens/stage-4-draft.webp"
+    },
+    {
+      "stage": 5,
+      "source": "art/structure-redraw/stage-5/screens/stage-5-draft.webp"
+    },
+    {
+      "stage": 6,
+      "source": "art/structure-redraw/stage-6/screens/stage-6-retry-draft.webp"
+    },
+    {
+      "stage": 7,
+      "source": "art/structure-redraw/stage-7/screens/stage-7-draft.webp"
+    },
+    {
+      "stage": 8,
+      "source": "art/structure-redraw/stage-8/screens/stage-8-v100-preview.webp"
+    }
+  ],
+  "passed": true
+}

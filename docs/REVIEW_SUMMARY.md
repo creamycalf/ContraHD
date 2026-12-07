@@ -31,6 +31,8 @@
 
 第1/8关Boss局部近照已补：[Boss存在、连爆、破坏后及结尾](A100_BOSS_REVIEW.md)。第8关顶部额外查出天气雾光形成暗红方块，已移除大片雾光；[修复后同帧](../verification-current/a100-boss-inspect/stage-8-frame-3300.png)。尚未证明其他6关完整Boss状态。
 
+修复已同步v100-PC：244个脚本/样式/切片文件哈希一致，exe第1/8关入口新图默认开、GL0。[包核对](PC_V100_PACKAGE_CHECK.json)。普通99命入口另外真实触发一次死亡，99降98；已审看[死亡](../verification-current/pc100-death/death-observed-2416.png)、[翻转](../verification-current/pc100-death/after-24-2440.png)、[复生](../verification-current/pc100-death/after-120-2536.png)，未见回退像素画面。[7图记录](PUBLIC_DEATH_V100_CHECK.json)。仅第1关，非全部死亡场景。
+
 ## v099测试版交付
 
 [PC测试版：运行ContraHD.exe](../dist/ContraHD-PC-v099-NewArt-Test/ContraHD.exe) · [安卓v099并存测试包，约569 MiB](../dist/ContraHD-NewArt-v099-SideBySide-Test.apk)

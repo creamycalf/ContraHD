@@ -1,0 +1,99 @@
+{
+  "scope": "Public 99-life new campaign, ordinary archived controls that genuinely cause death; no HP/position/state injection. Browser renderer, not phone hardware",
+  "errors": [],
+  "diedAt": 2416,
+  "shots": [
+    {
+      "label": "before-death",
+      "frame": 2412,
+      "state": 1,
+      "lives": 99,
+      "flow": {
+        "branch": "gameplay",
+        "held": false
+      },
+      "actor": "source-pose-hd",
+      "gl": 0,
+      "file": "before-death-2412.png"
+    },
+    {
+      "label": "death-observed",
+      "frame": 2416,
+      "state": 2,
+      "lives": 99,
+      "flow": {
+        "branch": "gameplay",
+        "held": false
+      },
+      "actor": "source-pose-hd",
+      "gl": 0,
+      "file": "death-observed-2416.png"
+    },
+    {
+      "label": "after-6",
+      "frame": 2422,
+      "state": 2,
+      "lives": 99,
+      "flow": {
+        "branch": "gameplay",
+        "held": false
+      },
+      "actor": "source-pose-hd",
+      "gl": 0,
+      "file": "after-6-2422.png"
+    },
+    {
+      "label": "after-24",
+      "frame": 2440,
+      "state": 2,
+      "lives": 99,
+      "flow": {
+        "branch": "gameplay",
+        "held": false
+      },
+      "actor": "source-pose-hd",
+      "gl": 0,
+      "file": "after-24-2440.png"
+    },
+    {
+      "label": "after-60",
+      "frame": 2476,
+      "state": 2,
+      "lives": 99,
+      "flow": {
+        "branch": "gameplay",
+        "held": false
+      },
+      "actor": "original-hidden",
+      "gl": 0,
+      "file": "after-60-2476.png"
+    },
+    {
+      "label": "after-120",
+      "frame": 2536,
+      "state": 1,
+      "lives": 98,
+      "flow": {
+        "branch": "gameplay",
+        "held": false
+      },
+      "actor": "source-pose-hd",
+      "gl": 0,
+      "file": "after-120-2536.png"
+    },
+    {
+      "label": "after-180",
+      "frame": 2596,
+      "state": 1,
+      "lives": 98,
+      "flow": {
+        "branch": "gameplay",
+        "held": false
+      },
+      "actor": "source-pose-hd",
+      "gl": 0,
+      "file": "after-180-2596.png"
+    }
+  ],
+  "deaths": 1
+}
