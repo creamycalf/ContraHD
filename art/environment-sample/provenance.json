@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-07",
+  "source": "verification-current/water-masks/stage-1-off.png",
+  "editTool": "image_gen",
+  "prompt": "Edit target: existing Contra HD game scene. Only remove two foreground PALM LEAF CROWNS at upper center-left (center x420 y115, spanning x250..580 y45..240) and upper center-right (center x750 y110, spanning x630..850 y45..250), on this 1024x960 image. Fill their silhouettes with coherent existing dark blue night sky and distant forest. Keep the brown vertical tree TRUNKS exactly in place and unchanged. Keep ALL rocks, platforms, river, ground, other bushes, lighting, camera and geometry absolutely unchanged. No new tree, no new objects. This is only a clean backing plate for two extracted moving leaf clusters, with about16pixels of local continuation behind leaves. Preserve original scene elsewhere, matching the dark blue sky.",
+  "output": "stage-1-clean-plate-generated.png",
+  "use": "Only local crown backing band; source outside mask preserved. Crowns extracted from source, never generated."
+}

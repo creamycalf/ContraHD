@@ -1,0 +1,32 @@
+{
+  "status": "候选",
+  "installed": false,
+  "source": "stage1 archived prefix1400 fixed scene; no actors",
+  "nativeScale": 4,
+  "size": [
+    1024,
+    960
+  ],
+  "static": "../art/environment-sample/stage-1-static.png",
+  "backing": "../art/environment-sample/stage-1-backing.png",
+  "allowedMask": "../art/environment-sample/stage-1-allowed-mask.png",
+  "crowns": [
+    {
+      "id": "left-crown",
+      "pivot": [
+        419,
+        112
+      ],
+      "period": 4.2,
+      "phase": 0.0,
+      "image": "../art/environment-sample/left-crown.png",
+      "rect": [
+        261,
+        61,
+        513,
+        206
+      ],
+      "maxTipNativePixels": 1.5
+    }
+  ]
+}

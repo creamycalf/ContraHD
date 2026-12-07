@@ -1,0 +1,23 @@
+{
+  "scope": "Isolated fixed stage1 environment art sample; 600 native clock ticks at60Hz, 300 video frames at30fps; no gameplay or phone performance claim",
+  "errors": [],
+  "check": {
+    "disabled": 0,
+    "paused": 0,
+    "outside": 0,
+    "ground": 0,
+    "trunks": 0,
+    "changed": 20263,
+    "meanDrawMs": 0.026666667064030966,
+    "maxTipNativePixels": [
+      1.5
+    ],
+    "periodSeconds": [
+      4.2
+    ],
+    "wallClockUsed": false
+  },
+  "videoFrames": 300,
+  "durationSeconds": 10,
+  "passed": true
+}
