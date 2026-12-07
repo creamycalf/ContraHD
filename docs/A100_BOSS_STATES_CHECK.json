@@ -1,0 +1,569 @@
+{
+  "scope": "Targeted stage1/8 archived input replays, native state only, frequent paints for transition cache; not another eight-stage regression",
+  "stages": [
+    {
+      "stage": 1,
+      "captures": [
+        {
+          "file": "stage-1-frame-2850.png",
+          "frame": 2850,
+          "stage": 1,
+          "routine": 4,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/3",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "weapons-effects-0/12",
+              "source": "v011-campaign/weapons-effects-0.png"
+            },
+            {
+              "index": "combat-0/3",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-1-frame-3000.png",
+          "frame": 3000,
+          "stage": 1,
+          "routine": 4,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/2",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/2",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-1-frame-3100.png",
+          "frame": 3100,
+          "stage": 1,
+          "routine": 4,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-1-frame-3200.png",
+          "frame": 3200,
+          "stage": 1,
+          "routine": 4,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "soldiers-0/15",
+              "source": "v011-campaign/soldiers-fixed-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/3",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/10",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/3",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-1-frame-3300.png",
+          "frame": 3300,
+          "stage": 1,
+          "routine": 4,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/3",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/3",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "soldiers-0/5",
+              "source": "v011-campaign/soldiers-fixed-0.png"
+            },
+            {
+              "index": "combat-0/0",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-1-frame-3400.png",
+          "frame": 3400,
+          "stage": 1,
+          "routine": 8,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/2",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/2",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "soldiers-0/3",
+              "source": "v011-campaign/soldiers-fixed-0.png"
+            },
+            {
+              "index": "combat-0/8",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/8",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/8",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-1-frame-3500.png",
+          "frame": 3500,
+          "stage": 1,
+          "routine": 8,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/10",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/9",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/10",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/9",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/8",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-1-frame-3600.png",
+          "frame": 3600,
+          "stage": 1,
+          "routine": 9,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-1-frame-3800.png",
+          "frame": 3800,
+          "stage": 1,
+          "routine": 9,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": []
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "captures": [
+        {
+          "file": "stage-8-frame-3300.png",
+          "frame": 3300,
+          "stage": 8,
+          "routine": 4,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "alien-creatures-0/5",
+              "source": "v011-campaign/alien-creatures-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "alien-creatures-0/4",
+              "source": "v011-campaign/alien-creatures-0.png"
+            },
+            {
+              "index": "alien-creatures-0/9",
+              "source": "v011-campaign/alien-creatures-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-8-frame-3600.png",
+          "frame": 3600,
+          "stage": 8,
+          "routine": 4,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/14",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "alien-creatures-0/5",
+              "source": "v011-campaign/alien-creatures-0.png"
+            },
+            {
+              "index": "combat-0/14",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/1",
+              "source": "v032-combat/combat-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-8-frame-3800.png",
+          "frame": 3800,
+          "stage": 8,
+          "routine": 8,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": [
+            {
+              "index": "combat-0/10",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/9",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "combat-0/10",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "alien-creatures-0/8",
+              "source": "v011-campaign/alien-creatures-0.png"
+            },
+            {
+              "index": "combat-0/8",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "alien-creatures-0/5",
+              "source": "v011-campaign/alien-creatures-0.png"
+            },
+            {
+              "index": "combat-0/9",
+              "source": "v032-combat/combat-0.png"
+            },
+            {
+              "index": "alien-creatures-0/8",
+              "source": "v011-campaign/alien-creatures-0.png"
+            }
+          ]
+        },
+        {
+          "file": "stage-8-frame-4000.png",
+          "frame": 4000,
+          "stage": 8,
+          "routine": 9,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-8-frame-4200.png",
+          "frame": 4200,
+          "stage": 8,
+          "routine": 9,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-8-frame-4400.png",
+          "frame": 4400,
+          "stage": 8,
+          "routine": 9,
+          "mode": 5,
+          "gl": 0,
+          "flow": {
+            "branch": "gameplay",
+            "held": false
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-8-frame-4600.png",
+          "frame": 4600,
+          "stage": 8,
+          "routine": 0,
+          "mode": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "ending",
+            "held": true,
+            "stage": 8,
+            "frame": 4600,
+            "nativeRoutine": 0
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-8-frame-4800.png",
+          "frame": 4800,
+          "stage": 8,
+          "routine": 0,
+          "mode": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "ending",
+            "held": true,
+            "stage": 8,
+            "frame": 4800,
+            "nativeRoutine": 0
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-8-frame-5000.png",
+          "frame": 5000,
+          "stage": 8,
+          "routine": 0,
+          "mode": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "ending",
+            "held": true,
+            "stage": 8,
+            "frame": 5000,
+            "nativeRoutine": 0
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-8-frame-5200.png",
+          "frame": 5200,
+          "stage": 8,
+          "routine": 0,
+          "mode": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "ending",
+            "held": true,
+            "stage": 8,
+            "frame": 5200,
+            "nativeRoutine": 0
+          },
+          "actors": []
+        },
+        {
+          "file": "stage-8-frame-5400.png",
+          "frame": 5400,
+          "stage": 8,
+          "routine": 0,
+          "mode": 6,
+          "gl": 0,
+          "flow": {
+            "branch": "ending",
+            "held": true,
+            "stage": 8,
+            "frame": 5400,
+            "nativeRoutine": 0
+          },
+          "actors": []
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

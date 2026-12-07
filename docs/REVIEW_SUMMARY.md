@@ -29,6 +29,8 @@
 
 步行动作专项：第1/2/4/5/6/7/8关各前3000帧抽样，士兵9姿态、基地通道4姿态，映射脚底相对原生轮廓偏差0；自动规则未检出“移动超过12像素且连续32帧同姿态”的案例。仅覆盖抽样及映射，未代替全部敌人的逐帧视觉检查。[记录](WALKING_POSES_V100_CHECK.json)。
 
+第1/8关Boss局部近照已补：[Boss存在、连爆、破坏后及结尾](A100_BOSS_REVIEW.md)。第8关顶部额外查出天气雾光形成暗红方块，已移除大片雾光；[修复后同帧](../verification-current/a100-boss-inspect/stage-8-frame-3300.png)。尚未证明其他6关完整Boss状态。
+
 ## v099测试版交付
 
 [PC测试版：运行ContraHD.exe](../dist/ContraHD-PC-v099-NewArt-Test/ContraHD.exe) · [安卓v099并存测试包，约569 MiB](../dist/ContraHD-NewArt-v099-SideBySide-Test.apk)
