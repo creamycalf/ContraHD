@@ -1,0 +1,51 @@
+{
+  "status": "已安装",
+  "testOnly": true,
+  "apk": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-NewArt-v099-SideBySide-Test.apk",
+  "bytes": 596538404,
+  "sha256": "080c4cf0ab6bbca4f43d99abf1460e975067eed31cccbe4b6bb2b54cd12a45ed",
+  "package": "local.contrahd.arttrial",
+  "versionCode": 99,
+  "versionName": "0.99-art-trial",
+  "signatureV2Verified": true,
+  "certificateSHA256": "f239ec5ec5ee06ad68c26a13110f7fc8c3fbdce5b78c788582ab45c87850bbc2",
+  "updatesV098": true,
+  "coexistsV076": true,
+  "oldV098SHA256": "90b024c30a68650371c31cf60a1e35c9a48bd43bccee88c14f0e7ec15ee84677",
+  "assetChecks": [
+    "pc-app/new-art-trial.js",
+    "pc-app/game-modern-v088.js",
+    "pc-app/refinements-v046.js",
+    "art/new-art-trial/manifest.json"
+  ],
+  "chunks": 57,
+  "largestChunk": 2048,
+  "stage1": "one passing aligned tile; other regions/Boss kept original",
+  "stage8": "two passing aligned tiles; other regions/Boss kept original",
+  "stage2": "metal outer frame, central corridor/native state retained",
+  "stage7": "removed synthetic sky lamp/glow cards",
+  "foliage": false,
+  "water": true,
+  "firstFireDefault": false,
+  "pcSmoke": {
+    "defaultArt": true,
+    "stages": [
+      {
+        "stage": 1,
+        "newArtReady": true,
+        "gl": 0,
+        "firstFire": false
+      },
+      {
+        "stage": 8,
+        "newArtReady": true,
+        "gl": 0,
+        "firstFire": false
+      }
+    ],
+    "passed": true
+  },
+  "mobileBrowserPassed": true,
+  "phoneHardwareTested": false,
+  "continuousEightStageClear": false
+}

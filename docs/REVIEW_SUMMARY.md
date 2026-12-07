@@ -1,19 +1,29 @@
 # 美术审看总览
-下午收尾：第1/8关已解除遗留整关硬回退，实际接入第1关首块和第8关两块已通过A局部，其余区域和Boss状态保留旧图。9处宽屏/跨页/Boss采样实际选中新图，分页上限4033×3240，GL0；原图开关恢复逐像素一致。是局部提升，不是整关重画。[九组同帧对照](../verification-current/a099/a099-contact.jpg)。PC测试版及v099待后续交付，旧v098不改。
 
-第2关六视图绿色菱形外圈已局部改为蓝灰金属机械边框，中央走廊和原生物件保留。第7关入口灰方块定位为旧天气层悬空灯具与被裁切光晕，已移除这组装饰，原黑色太空与原生机关保留。[修整后第7关背景/天气](../verification-current/entry-block099/weather.png)。PC v099测试目录已生成，正在验包；安卓v099尚未交付。
+## v099测试版交付
+
+[PC测试版：运行ContraHD.exe](../dist/ContraHD-PC-v099-NewArt-Test/ContraHD.exe) · [安卓v099并存测试包，约569 MiB](../dist/ContraHD-NewArt-v099-SideBySide-Test.apk)
+
+PC先生成并通过打包exe的第1/8关检查，独立测试存档。安卓包名local.contrahd.arttrial、版本99、证书与v098一致，可直接覆盖v098保留其进度；继续与v076并存，不卸载v076。第1关首块、第8关两块已接上，其余与Boss保留旧素材。第2关金属外圈和第7关灰方块修整已包含；水流保留，树叶不加载，首次开火候选默认关闭。
+
+包内源码/57张切片核对、v2验签、PC exe启动及第1/2/7/8关触屏浏览器采样通过，0缺文件/脚本错/GL错；旧v098哈希未变。尚未手机硬件和连续八关实战验收。[第2关修整后](../verification-current/mobile-art-v099/stage-2.png) · [第7关修整后](../verification-current/mobile-art-v099/stage-7.png)。完整记录：ANDROID_ART_TRIAL_V099、PC_V099_SMOKE、MOBILE_ART_V099_CHECK。
+
+## 过程与历史记录
+下午收尾：第1/8关已解除遗留整关硬回退，实际接入第1关首块和第8关两块已通过A局部，其余区域和Boss状态保留旧图。9处宽屏/跨页/Boss采样实际选中新图，分页上限4033×3240，GL0；原图开关恢复逐像素一致。是局部提升，不是整关重画。[九组同帧对照](../verification-current/a099/a099-contact.jpg)。PC和安卓v099均已交付，旧v098保留。
+
+第2关六视图绿色菱形外圈已局部改为蓝灰金属机械边框，中央走廊和原生物件保留。第7关入口灰方块定位为旧天气层悬空灯具与被裁切光晕，已移除这组装饰，原黑色太空与原生机关保留。[修整后第7关背景/天气](../verification-current/entry-block099/weather.png)。已包含在PC和安卓v099。
 更新：2026-12-07
 
 v098试玩中第2～7关新美术默认开启，可切回原版，第1/8关回退原图。下表记录离线候选与原图对比；截图来自现有v075渲染路径、844×475手机16:9视口，每关截6组、展示3组；在电脑隔离浏览器采集，并非手机硬件验收。整关缩略图来自离线画稿。固定物摧毁/Boss连爆、指定接缝和平台边缘完整覆盖仍待补。
 
 | 关卡 | 状态 | 整关画稿 | v075 / 新版 | 待办 |
 |---|---|---|---|---|
-| 7 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-7-overview.jpg) | [对比1](../verification-current/review-summary/stage-7-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-7-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-7-runtime-3.jpg) | 上部管线部分保留原图；3000帧为原生20px蜷身跳姿态；扫描线完整、跳过裁切逐像素无变化，未证实新图遮挡 |
-| 6 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-6-overview.jpg) | [对比1](../verification-current/review-summary/stage-6-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-6-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-6-runtime-3.jpg) | 3变体已拼独立候选；15接缝诊断全过、跨行主线偏差0.5原生像素；完整轮廓/固定物待验 |
-| 3 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-3-overview.jpg) | [对比1](../verification-current/review-summary/stage-3-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-3-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-3-runtime-3.jpg) | Boss背衬暗洞保留；水流动态待统一接入 |
-| 2 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-2-overview.jpg) | [对比1](../verification-current/review-summary/stage-2-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-2-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-2-runtime-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
-| 4 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-4-overview.jpg) | [对比1](../verification-current/review-summary/stage-4-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-4-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-4-runtime-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
-| 5 | 候选：整屏画稿完成，未安装 | ![整关缩略图](../verification-current/review-summary/stage-5-overview.jpg) | [对比1](../verification-current/review-summary/stage-5-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-5-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-5-runtime-3.jpg) | 24段48图；冰桥条带统一调色时增加自然变化 |
+| 7 | 已接入v099试玩：整屏画稿完成，待真机审看 | ![整关缩略图](../verification-current/review-summary/stage-7-overview.jpg) | [对比1](../verification-current/review-summary/stage-7-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-7-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-7-runtime-3.jpg) | 上部管线部分保留原图；3000帧为原生20px蜷身跳姿态；扫描线完整、跳过裁切逐像素无变化，未证实新图遮挡 |
+| 6 | 已接入v099试玩：整屏画稿完成，待真机审看 | ![整关缩略图](../verification-current/review-summary/stage-6-overview.jpg) | [对比1](../verification-current/review-summary/stage-6-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-6-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-6-runtime-3.jpg) | 3变体已拼独立候选；15接缝诊断全过、跨行主线偏差0.5原生像素；完整轮廓/固定物待验 |
+| 3 | 已接入v099试玩：整屏画稿完成，待真机审看 | ![整关缩略图](../verification-current/review-summary/stage-3-overview.jpg) | [对比1](../verification-current/review-summary/stage-3-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-3-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-3-runtime-3.jpg) | Boss背衬暗洞保留；水流动态待统一接入 |
+| 2 | 已接入v099试玩：整屏画稿完成，待真机审看 | ![整关缩略图](../verification-current/review-summary/stage-2-overview.jpg) | [对比1](../verification-current/review-summary/stage-2-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-2-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-2-runtime-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
+| 4 | 已接入v099试玩：整屏画稿完成，待真机审看 | ![整关缩略图](../verification-current/review-summary/stage-4-overview.jpg) | [对比1](../verification-current/review-summary/stage-4-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-4-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-4-runtime-3.jpg) | 六视图画稿齐；门墙及枪炮独立状态层保留 |
+| 5 | 已接入v099试玩：整屏画稿完成，待真机审看 | ![整关缩略图](../verification-current/review-summary/stage-5-overview.jpg) | [对比1](../verification-current/review-summary/stage-5-runtime-1.jpg) · [对比2](../verification-current/review-summary/stage-5-runtime-2.jpg) · [对比3](../verification-current/review-summary/stage-5-runtime-3.jpg) | 24段48图；冰桥条带统一调色时增加自然变化 |
 | 8 | 候选：2块窄带对齐，其余保留原图 | 局部画稿 | [局部对比1](../verification-current/review-summary/stage-8-aligned-1.jpg) · [局部对比2](../verification-current/review-summary/stage-8-aligned-2.jpg) · [局部对比3](../verification-current/review-summary/stage-8-aligned-3.jpg) | SSIM0.8689/0.8630、落脚偏0.87/0.79；提升较轻，待用户判断 |
 | 1 | 候选：首块窄带对齐，Boss区域保留 | 局部画稿 | [局部对比1](../verification-current/review-summary/stage-1-aligned-1.jpg) · [局部对比2](../verification-current/review-summary/stage-1-aligned-2.jpg) · [局部对比3](../verification-current/review-summary/stage-1-aligned-3.jpg) | SSIM0.8833、落脚偏0.80；局部更清楚；其余主要轮廓仍待逐边量化 |
 

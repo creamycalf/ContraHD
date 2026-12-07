@@ -1,0 +1,18 @@
+{
+  "defaultArt": true,
+  "stages": [
+    {
+      "stage": 1,
+      "newArtReady": true,
+      "gl": 0,
+      "firstFire": false
+    },
+    {
+      "stage": 8,
+      "newArtReady": true,
+      "gl": 0,
+      "firstFire": false
+    }
+  ],
+  "passed": true
+}
