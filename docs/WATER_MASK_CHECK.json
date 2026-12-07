@@ -1,0 +1,65 @@
+{
+  "scope": "Frozen archived controller-prefix scenes, fixed painting UV, current renderer and stage3 new art",
+  "stages": [
+    {
+      "stage": 1,
+      "origin": {
+        "x": 1302,
+        "y": 0
+      },
+      "water": 2184,
+      "changed": 33297,
+      "outside": 0,
+      "disabled": 0,
+      "pause": 0,
+      "protectedBandMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "stats": {
+        "stage": 1,
+        "motion": true,
+        "far": false,
+        "waterPixels": 2184,
+        "foliagePixels": 0,
+        "farCandidatePixels": 7593,
+        "foregroundCoordinateWarp": false,
+        "foamPixels": 1716,
+        "sourceUVDisplacement": 0,
+        "waterMethod": "advected procedural sheets, droplets and boundary foam",
+        "treeMotion": false,
+        "farCameraRate": 0
+      }
+    },
+    {
+      "stage": 3,
+      "origin": {
+        "x": 0,
+        "y": 1423
+      },
+      "water": 18404,
+      "changed": 294102,
+      "outside": 0,
+      "disabled": 0,
+      "pause": 0,
+      "protectedBandMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "stats": {
+        "stage": 3,
+        "motion": true,
+        "far": false,
+        "waterPixels": 18221,
+        "foliagePixels": 0,
+        "farCandidatePixels": 0,
+        "foregroundCoordinateWarp": false,
+        "foamPixels": 4202,
+        "sourceUVDisplacement": 0,
+        "waterMethod": "advected procedural sheets, droplets and boundary foam",
+        "treeMotion": false,
+        "farCameraRate": 0
+      }
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

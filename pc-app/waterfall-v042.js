@@ -68,6 +68,22 @@ class FlowingWaterRenderer extends LivingCampaignRenderer {
     if(farScene>.5){`);
   return source;
  }
+ bindWholeExtras(...args){
+  const d=this.environmentData,codes=this.sourceSurface?.codes;
+  // Protect the full two-native-pixel square around every solid edge,
+  // including diagonal corners that the parent's Manhattan distance misses.
+  if(codes)for(let y=0;y<240;y++)for(let x=0;x<256;x++){
+   const o=(y*256+x)*4;if(!d[o])continue;let protectedEdge=false;
+   for(let dy=-2;dy<=2&&!protectedEdge;dy++)for(let dx=-2;dx<=2;dx++){
+    const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;
+    if(codes[yy*256+xx]===1||codes[yy*256+xx]===3){protectedEdge=true;break;}
+   }
+   if(protectedEdge)d[o]=d[o+1]=0;
+  }
+  // Later native-state repairs also write this mask. Apply protection at
+  // upload time, after those repairs, rather than in the parent builder.
+  return super.bindWholeExtras(...args);
+ }
  buildWholeState(...args){
   super.buildWholeState(...args);
   const d=this.environmentData;let foamPixels=0;
