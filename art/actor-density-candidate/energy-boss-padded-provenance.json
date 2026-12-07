@@ -1,0 +1,7 @@
+{
+  "prompt": "Repack the FOUR red-armored soldier poses from this source into a transparent2x2 game animation sheet,1254x1254. Exactly preserve each pose, silhouette, proportions, armor identity and limb placement: top-left bent-leg running, top-right upright running, bottom-left leaping sideways, bottom-right firing two arms. Exclude both blue mines. Critical: ALL sprites must be completely inside their627x627 cells with at least60pixels transparent padding on all sides, especially helmet tops and feet. Each red figure approx450px high. Do not crop any limb or helmet, no overlap, no ground shadow, no text. Same source colors and lighting, crisp fine armor detail. True alpha.",
+  "tool": "image_gen edit",
+  "source": "art/v011-campaign/energy-boss-0.png",
+  "output": "art/actor-density-candidate/energy-boss-padded-batch.png",
+  "date": "2026-12-07"
+}

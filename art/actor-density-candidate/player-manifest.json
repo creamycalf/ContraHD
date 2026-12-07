@@ -456,5 +456,89 @@
     "baselinePassed": false,
     "candidateDensity": 40.57142857142857,
     "status": "候选"
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 183,
+    "config": 16,
+    "index": "energy-boss-0/0",
+    "native": [
+      52,
+      62
+    ],
+    "crop": [
+      4,
+      4,
+      361,
+      446
+    ],
+    "image": "../art/actor-density-candidate/energy-boss-padded-0.png",
+    "candidateDensity": 6.9423076923076925,
+    "baselineDensity": 4.225806451612903,
+    "status": "候选"
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 185,
+    "config": 16,
+    "index": "energy-boss-0/1",
+    "native": [
+      52,
+      61
+    ],
+    "crop": [
+      4,
+      4,
+      333,
+      446
+    ],
+    "image": "../art/actor-density-candidate/energy-boss-padded-1.png",
+    "candidateDensity": 6.403846153846154,
+    "baselineDensity": 4.269230769230769,
+    "status": "候选"
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 186,
+    "config": 16,
+    "index": "energy-boss-0/2",
+    "native": [
+      63,
+      58
+    ],
+    "crop": [
+      4,
+      4,
+      448,
+      382
+    ],
+    "image": "../art/actor-density-candidate/energy-boss-padded-2.png",
+    "candidateDensity": 6.586206896551724,
+    "baselineDensity": 4.095238095238095,
+    "status": "候选"
+  },
+  {
+    "pool": "campaign",
+    "source": "v011-campaign/energy-boss-0.png",
+    "code": 195,
+    "config": 16,
+    "index": "energy-boss-0/5",
+    "native": [
+      60,
+      60
+    ],
+    "crop": [
+      4,
+      4,
+      427,
+      442
+    ],
+    "image": "../art/actor-density-candidate/energy-boss-padded-5.png",
+    "candidateDensity": 7.116666666666666,
+    "baselineDensity": 4.333333333333333,
+    "status": "候选"
   }
 ]

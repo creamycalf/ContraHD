@@ -1,0 +1,71 @@
+{
+  "status": "候选",
+  "installed": false,
+  "size": [
+    1254,
+    1254
+  ],
+  "items": [
+    {
+      "index": "energy-boss-0/0",
+      "alphaBounds": [
+        145,
+        83,
+        506,
+        529
+      ],
+      "density": 6.9423076923076925,
+      "native": [
+        52,
+        62
+      ],
+      "complete": true
+    },
+    {
+      "index": "energy-boss-0/1",
+      "alphaBounds": [
+        150,
+        82,
+        483,
+        528
+      ],
+      "density": 6.403846153846154,
+      "native": [
+        52,
+        61
+      ],
+      "complete": true
+    },
+    {
+      "index": "energy-boss-0/2",
+      "alphaBounds": [
+        87,
+        108,
+        535,
+        490
+      ],
+      "density": 6.586206896551724,
+      "native": [
+        63,
+        58
+      ],
+      "complete": true
+    },
+    {
+      "index": "energy-boss-0/5",
+      "alphaBounds": [
+        105,
+        97,
+        532,
+        539
+      ],
+      "density": 7.116666666666666,
+      "native": [
+        60,
+        60
+      ],
+      "complete": true
+    }
+  ],
+  "scope": "Original pose keys, target rectangles and animation timing retained. Separate candidate art toggle; not in delivered v098 APK."
+}
