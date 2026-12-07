@@ -89,6 +89,33 @@
       "installed": false,
       "reason": "One row-only detail attempt belowSSIM0.85; preserve original",
       "status": "否定"
+    },
+    {
+      "installed": false,
+      "stage": 1,
+      "tile": "r2-c2",
+      "status": "否定",
+      "reason": "Main contour samples remain >1native pixel within timebox; preserve original.",
+      "maximumNativeOffset": 2.284631029899879,
+      "ssim": 0.9030369874675432
+    },
+    {
+      "installed": false,
+      "stage": 1,
+      "tile": "r2-c3",
+      "status": "候选",
+      "reason": "SSIM and source-defined main lip/cliff samples passed; actual packed-row seam inspected, awaiting runtime view.",
+      "maximumNativeOffset": 0.7200214731473783,
+      "ssim": 0.9129871661184685
+    },
+    {
+      "installed": false,
+      "stage": 1,
+      "tile": "r3-c0",
+      "status": "否定",
+      "reason": "Main contour samples remain >1native pixel within timebox; preserve original.",
+      "maximumNativeOffset": 1.6644288663872466,
+      "ssim": 0.8847987346539
     }
   ],
   "phoneBuild": "Paused by21:30 user instruction; PC only"

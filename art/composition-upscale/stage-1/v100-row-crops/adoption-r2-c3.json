@@ -1,0 +1,29 @@
+{
+  "stage": 1,
+  "tile": "r2-c3",
+  "status": "候选",
+  "sourceBox": [
+    902,
+    627,
+    1254,
+    940
+  ],
+  "destinationBox": [
+    3107,
+    2160,
+    4320,
+    3238
+  ],
+  "leftOverlapSourcePixels": 51,
+  "rawOverlapMeanAbsRGB": 4.503489205599595,
+  "rawOverlapMeanLumaDifference": 4.27519512987013,
+  "featherSourcePixels": 16,
+  "newTiles": [
+    "r0-c0",
+    "r2-c3"
+  ],
+  "preservedBoss": true,
+  "atlas": "art/structure-redraw/stage-1/screens/stage-1-v100-preview.webp",
+  "installed": false,
+  "scope": "Only r2-c3 newly added; r0-c0 from v099. Rejected blocks retained unchanged, not blended into acceptance scores."
+}
