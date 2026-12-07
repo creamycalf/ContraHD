@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "rejectedAtlas": [
+    {
+      "tile": "r0-c2",
+      "prompt": "Composition-preserving super-resolution EDIT of this approved Contra HD jungle painting. Output actual1254x1254 or larger square pixels, keeping EXACT normalized coordinates, colors, contrast, light and every silhouette. Add only fine natural stone, grass, bark and leaf surface microdetail inside existing forms. Do NOT redesign trees, rocks, cliffs, waves, mountains, stars, sky or clouds; do NOT add, complete, remove, move or resize any object. Keep platform landing edges, rock outer edges and river banks exactly; no new platforms or geometry. There is an atlas strip boundary near y314 of the352px source: bottom38pixels belong to a DIFFERENT scene row. Preserve that horizontal boundary exactly; do not merge or continue the upper scene downward. No border, text, character or enemy. Downsampling to352x352 must reproduce the source with SSIM>=0.85 and primary contours within1 native pixel; be extremely conservative. This is additional resolved detail, not a style change.",
+      "file": "tiles/r0-c2-v100-rejected-atlas.png",
+      "installed": false
+    },
+    {
+      "tile": "r0-c3",
+      "prompt": "Composition-preserving super-resolution EDIT of this approved Contra HD jungle painting. Output actual1254x1254 or larger square pixels, keeping EXACT normalized coordinates, colors, contrast, light and every silhouette. Add only fine natural stone, grass, bark and leaf surface microdetail inside existing forms. Do NOT redesign trees, rocks, cliffs, waves, mountains, stars, sky or clouds; do NOT add, complete, remove, move or resize any object. Keep platform landing edges, rock outer edges and river banks exactly; no new platforms or geometry. There is an atlas strip boundary near y314 of the352px source: bottom38pixels belong to a DIFFERENT scene row. Preserve that horizontal boundary exactly; do not merge or continue the upper scene downward. No border, text, character or enemy. Downsampling to352x352 must reproduce the source with SSIM>=0.85 and primary contours within1 native pixel; be extremely conservative. This is additional resolved detail, not a style change.",
+      "file": "tiles/r0-c3-v100-rejected-atlas.png",
+      "installed": false
+    },
+    {
+      "tile": "r1-c0",
+      "prompt": "Composition-preserving super-resolution EDIT of this approved Contra HD jungle painting. Output actual1254x1254 or larger square pixels, keeping EXACT normalized coordinates, colors, contrast, light and every silhouette. Add only fine natural stone, grass, bark and leaf surface microdetail inside existing forms. Do NOT redesign trees, rocks, cliffs, waves, mountains, stars, sky or clouds; do NOT add, complete, remove, move or resize any object. Keep platform landing edges, rock outer edges and river banks exactly; no new platforms or geometry. This is a packed atlas crop: top12pixels and bottom26pixels are DIFFERENT adjacent scene rows, with the main scene between. Preserve these horizontal packing boundaries exactly, including the crops of water and leaves. No border, text, character or enemy. Downsampling to352x352 must reproduce the source with SSIM>=0.85 and primary contours within1 native pixel; be extremely conservative. This is additional resolved detail, not a style change.",
+      "file": "tiles/r1-c0-v100-rejected-atlas.png",
+      "installed": false
+    }
+  ],
+  "rowOnlyRedo": [
+    {
+      "tile": "r0-c2",
+      "prompt": "EDIT IMAGE1 only, existing Contra jungle art, composition-preserving detail super-resolution. IMAGE2 is adopted adjacent r0-c0 STYLE reference ONLY, do not copy its moon, island, objects or layout. IMAGE3 is unchanged adjacent r0-c1 for color continuity ONLY. Preserve IMAGE1 mountains, palms, stars, clouds, platform/grass edges, island outline and all coordinates exactly. Keep original broad colors/lighting; add only conservative surface microdetail like image2. Output1254x1115 pixels or larger with the exact352:313 aspect ratio and framing. Critical: this image is ONE horizontal game-screen row, NOT an atlas. Below the waterline is ONLY WATER down to the BOTTOM EDGE; absolutely NO SKY, STARS, CLOUDS or NEXT-ROW TREE CROWNS below the horizon or beneath the water. Ocean must be visibly distinct from the dark navy sky: slightly brighter cyan-blue with fine horizontal ripples and narrow VERTICAL reflected-light streaks; preserve a clearly readable level distant horizon and the existing bank boundaries. No added moon, islands, props, creatures, platforms, text, borders or camera changes. Preserve cropped edge objects as crops. Downsampling to352x313 must retain SSIM>=0.85 and main contours within1 native pixel.",
+      "file": "v100-row-crops/r0-c2-redo.png",
+      "installed": false
+    },
+    {
+      "tile": "r0-c3",
+      "prompt": "EDIT IMAGE1 only, existing Contra jungle art, composition-preserving detail super-resolution. IMAGE2 is adopted adjacent r0-c0 STYLE reference ONLY, do not copy its moon, island, objects or layout. IMAGE3 is unchanged adjacent r0-c1 for color continuity ONLY. Preserve IMAGE1 mountains, palms, stars, clouds, platform/grass edges, island outline and all coordinates exactly. Keep original broad colors/lighting; add only conservative surface microdetail like image2. Output1254x1115 pixels or larger with the exact352:313 aspect ratio and framing. Critical: this image is ONE horizontal game-screen row, NOT an atlas. Below the waterline is ONLY WATER down to the BOTTOM EDGE; absolutely NO SKY, STARS, CLOUDS or NEXT-ROW TREE CROWNS below the horizon or beneath the water. Ocean must be visibly distinct from the dark navy sky: slightly brighter cyan-blue with fine horizontal ripples and narrow VERTICAL reflected-light streaks; preserve a clearly readable level distant horizon and the existing bank boundaries. No added moon, islands, props, creatures, platforms, text, borders or camera changes. Preserve cropped edge objects as crops. Downsampling to352x313 must retain SSIM>=0.85 and main contours within1 native pixel.",
+      "file": "v100-row-crops/r0-c3-redo.png",
+      "installed": false
+    }
+  ]
+}

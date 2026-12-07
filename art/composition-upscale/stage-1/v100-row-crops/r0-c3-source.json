@@ -1,0 +1,17 @@
+{
+  "tile": "r0-c3",
+  "box": [
+    902,
+    0,
+    1254,
+    313
+  ],
+  "originalBox": [
+    902,
+    0,
+    1254,
+    352
+  ],
+  "sourcePixelsPerNative": 1.30625,
+  "reason": "21:55 crop within current packed row; below horizon only water"
+}

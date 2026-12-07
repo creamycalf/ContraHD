@@ -2,12 +2,53 @@
   "version": 100,
   "scope": "Remaining A blocks, stage1 first; each block20minutes; prior releases retained",
   "rows": [
-    {"stage":1,"tile":"r0-c0","status":"已安装","version":99},
-    {"stage":1,"tile":"r0-c1","status":"否定","reason":"Inventory best SSIM0.8499922208 <0.85 and landing deviation1.644native pixels; prior multiple attempts already exhausted, retain original rather than round score upward."},
-    {"stage":1,"tile":"r0-c2","status":"候选","phase":"first detail edit requested"},
-    {"stage":1,"tile":"r0-c3","status":"候选","phase":"first detail edit requested"},
-    {"stage":1,"tile":"r1-c0","status":"候选","phase":"first detail edit requested"},
-    {"stage":8,"tile":"r2-c0","status":"已安装","version":99},
-    {"stage":8,"tile":"r2-c2","status":"已安装","version":99}
-  ]
+    {
+      "stage": 1,
+      "tile": "r0-c0",
+      "status": "已安装",
+      "version": 99
+    },
+    {
+      "stage": 1,
+      "tile": "r0-c1",
+      "status": "否定",
+      "reason": "Inventory best SSIM0.8499922208 <0.85 and landing deviation1.644native pixels; prior multiple attempts already exhausted, retain original rather than round score upward."
+    },
+    {
+      "stage": 1,
+      "tile": "r0-c2",
+      "status": "否定",
+      "phase": "first detail edit requested",
+      "reason": "21:55 row-only redo SSIM0.533399<0.85; mountain/island outlines shifted. Retain original; no further round.",
+      "installed": false
+    },
+    {
+      "stage": 1,
+      "tile": "r0-c3",
+      "status": "否定",
+      "phase": "first detail edit requested",
+      "reason": "21:55 row-only redo SSIM0.720462<0.85; mountain/island outlines shifted. Retain original; no further round.",
+      "installed": false
+    },
+    {
+      "stage": 1,
+      "tile": "r1-c0",
+      "status": "否定",
+      "phase": "first detail edit requested",
+      "reason": "First crop crossed packed rows; raw candidate retained but not installed. Must use row-only input for any further independent task."
+    },
+    {
+      "stage": 8,
+      "tile": "r2-c0",
+      "status": "已安装",
+      "version": 99
+    },
+    {
+      "stage": 8,
+      "tile": "r2-c2",
+      "status": "已安装",
+      "version": 99
+    }
+  ],
+  "phoneBuild": "Paused by21:30 user instruction; PC only"
 }

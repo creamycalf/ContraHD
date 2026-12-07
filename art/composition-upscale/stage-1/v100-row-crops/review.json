@@ -1,0 +1,44 @@
+[
+  {
+    "tile": "r0-c2",
+    "ssim": 0.5333990697046402,
+    "density": 4.932867412140575,
+    "size": [
+      1330,
+      1182
+    ],
+    "box": [
+      601,
+      0,
+      953,
+      313
+    ],
+    "numericPassed": false,
+    "outlineStatus": "Island/mountain/landing contours visibly moved",
+    "seamStatus": "Not installed; actual final row keeps original for this block",
+    "installed": false,
+    "status": "否定",
+    "reason": "One corrected-row attempt failed SSIM; do not disguise composition drift with blending"
+  },
+  {
+    "tile": "r0-c3",
+    "ssim": 0.7204622878127128,
+    "density": 4.932867412140575,
+    "size": [
+      1330,
+      1182
+    ],
+    "box": [
+      902,
+      0,
+      1254,
+      313
+    ],
+    "numericPassed": false,
+    "outlineStatus": "Island/mountain/landing contours visibly moved",
+    "seamStatus": "Not installed; actual final row keeps original for this block",
+    "installed": false,
+    "status": "否定",
+    "reason": "One corrected-row attempt failed SSIM; do not disguise composition drift with blending"
+  }
+]

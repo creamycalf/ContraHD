@@ -1,5 +1,13 @@
 # 美术审看总览
 
+## v100-PC当前检查
+
+手机按21:30要求暂停。用户否定的第1关r0-c2/c3原跨行稿未接入；裁到单行后重做一轮仍改变山/岛/水线，SSIM0.533/0.720，按要求保留原图。此前“原图/重做”左右对照不是相邻块拼接，已停止用它充当拼接证据。
+
+[第1行真实图集坐标合成：当前保留状态](../verification-current/a100-seams/stage1-row0-actual-retained.png) · [源坐标与重叠范围](../verification-current/a100-seams/stage1-row0-source-coordinates.png)
+
+第1行当前只有原已采用r0-c0为新图，其余保留旧图，未新增到v099包。剩余块、PC连续八关和v100-PC包尚未完成。
+
 ## v099测试版交付
 
 [PC测试版：运行ContraHD.exe](../dist/ContraHD-PC-v099-NewArt-Test/ContraHD.exe) · [安卓v099并存测试包，约569 MiB](../dist/ContraHD-NewArt-v099-SideBySide-Test.apk)
