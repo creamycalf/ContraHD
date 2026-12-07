@@ -1,0 +1,6 @@
+{
+  "status": "候选",
+  "scope": "Outer frame only, all six native views; original central corridor x32..224/y48..208 and native objects retained pixel-for-pixel before WebP encoding",
+  "source": "stage-2-draft.webp",
+  "output": "stage-2-metal-rim-v099.webp"
+}

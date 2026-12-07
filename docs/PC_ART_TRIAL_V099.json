@@ -1,0 +1,13 @@
+{
+  "status": "候选",
+  "path": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v099-NewArt-Test",
+  "entry": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v099-NewArt-Test\\ContraHD.exe",
+  "version": "0.99.0-art-test",
+  "separateUserData": "ContraHD-NewArt-PC-v099",
+  "newArtDefault": true,
+  "firstFireDefault": false,
+  "foliage": false,
+  "stage1": "passing first tile",
+  "stage8": "two passing tiles",
+  "sourceSHA256": "9dc189f5e32c7cf571135e4f6765f90d3008fea3def0662fc8c3ed1fe7509b04"
+}

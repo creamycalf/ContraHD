@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-07",
+  "tool": "image_gen edit",
+  "prompt": "Edit this existing Contra HD corridor background. Change ONLY the OUTER BORDER surrounding the central perspective corridor: replace every repeated green diamond/brick block in the outer ring with coherent dark blue-grey steel machinery panels, recessed seams, bolts and restrained industrial conduits matching the central corridor's brushed steel, blue floor, lighting and perspective. No repeated green diamond tiles anywhere in the border. Keep the central corridor rectangle (its exact boundary, silver walls, blue floor, red back wall, ceiling pipes, lights, steps and all objects) precisely unchanged, no geometry or camera changes. Keep the image size/aspect and black topmost strip unchanged. No enemy, no soldier, no weapon, no text. This is a local border material repair, not a new scene.",
+  "input": "view0-round1-0.png",
+  "output": "metal-rim-v099-generated.png",
+  "composition": "Only outer frame, central source corridor/native state pixels retained in six views"
+}

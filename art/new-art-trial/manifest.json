@@ -96,8 +96,8 @@
       "stage": 2,
       "width": 3456,
       "height": 2160,
-      "source": "art/structure-redraw/stage-2/screens/stage-2-draft.webp",
-      "sourceSHA256": "8f1546b02a9dd5c05f6c318a699df87d4de983caebd37ee2372bf32b2da5d10f",
+      "source": "art/structure-redraw/stage-2/screens/stage-2-metal-rim-v099.webp",
+      "sourceSHA256": "544ca940e25a5b3832e0362d09afdff6997dc03a0df2920bd9c3997dcbbe22c5",
       "chunks": [
         {
           "file": "stage-2/0-0.webp",
