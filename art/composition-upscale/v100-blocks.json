@@ -65,6 +65,30 @@
       "reason": "SSIM below0.85 in one row-only attempt; preserve original.",
       "installed": false,
       "tile": "r1-c2"
+    },
+    {
+      "ssim": 0.8304927135616138,
+      "stage": 1,
+      "tile": "r1-c3",
+      "installed": false,
+      "reason": "One row-only detail attempt belowSSIM0.85; preserve original",
+      "status": "否定"
+    },
+    {
+      "ssim": 0.8444857460566302,
+      "stage": 1,
+      "tile": "r2-c0",
+      "installed": false,
+      "reason": "One row-only detail attempt belowSSIM0.85; preserve original",
+      "status": "否定"
+    },
+    {
+      "ssim": 0.8311414504507099,
+      "stage": 1,
+      "tile": "r2-c1",
+      "installed": false,
+      "reason": "One row-only detail attempt belowSSIM0.85; preserve original",
+      "status": "否定"
     }
   ],
   "phoneBuild": "Paused by21:30 user instruction; PC only"

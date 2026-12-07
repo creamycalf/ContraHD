@@ -1,0 +1,59 @@
+[
+  {
+    "tile": "r1-c3",
+    "ssim": 0.8304927135616138,
+    "density": 4.932867412140575,
+    "size": [
+      1330,
+      1182
+    ],
+    "box": [
+      902,
+      314,
+      1254,
+      627
+    ],
+    "numericPassed": false,
+    "outlineStatus": "待检查",
+    "seamStatus": "待检查",
+    "installed": false
+  },
+  {
+    "tile": "r2-c0",
+    "ssim": 0.8444857460566302,
+    "density": 4.932867412140575,
+    "size": [
+      1330,
+      1182
+    ],
+    "box": [
+      0,
+      627,
+      352,
+      940
+    ],
+    "numericPassed": false,
+    "outlineStatus": "待检查",
+    "seamStatus": "待检查",
+    "installed": false
+  },
+  {
+    "tile": "r2-c1",
+    "ssim": 0.8311414504507099,
+    "density": 4.932867412140575,
+    "size": [
+      1330,
+      1182
+    ],
+    "box": [
+      301,
+      627,
+      653,
+      940
+    ],
+    "numericPassed": false,
+    "outlineStatus": "待检查",
+    "seamStatus": "待检查",
+    "installed": false
+  }
+]

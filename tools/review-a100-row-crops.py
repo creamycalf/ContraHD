@@ -9,4 +9,4 @@ for tile in args.tiles.split(','):
  info=json.loads((A/(tile+'-source.json')).read_text(encoding='utf8'));ssim=m.ssim(np.asarray(src,float),np.asarray(small,float));density=min(raw.width/src.width,raw.height/src.height)*info['sourcePixelsPerNative']
  row=dict(tile=tile,ssim=ssim,density=density,size=list(raw.size),box=info['box'],numericPassed=ssim>=.85 and density>=4.5,outlineStatus='待检查',seamStatus='待检查',installed=False)
  rows.append(row);sheet=Image.new('RGB',(src.width*2,src.height+24),'#101820');d=ImageDraw.Draw(sheet);d.text((4,4),'Original / redo reduced',fill='white');sheet.paste(src,(0,24));sheet.paste(small,(src.width,24));sheet.save(A/(tile+'-comparison.png'))
-(A/('review.json' if args.suffix=='redo' else 'review-'+args.suffix+'.json')).write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf8');print(json.dumps(rows))
+(A/('review.json' if args.suffix=='redo' else 'review-'+args.suffix+'-'+args.tiles.replace(',','_')+'.json')).write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf8');print(json.dumps(rows))
