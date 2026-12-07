@@ -1,0 +1,237 @@
+{
+  "scope": "Fresh decoded runtime pose-crop density with new-art preview on and full actor option off. Size audit only; not full visual approval or route usage proof.",
+  "threshold": 4.5,
+  "errors": [],
+  "poses": 312,
+  "failures": [],
+  "energyBoss": [
+    {
+      "pool": "campaign",
+      "source": "../art/actor-density-candidate/energy-boss-padded-0.png",
+      "index": "energy-boss-0/0",
+      "native": [
+        52,
+        62
+      ],
+      "crop": [
+        4,
+        4,
+        361,
+        446
+      ],
+      "density": 6.9423076923076925
+    },
+    {
+      "pool": "campaign",
+      "source": "../art/actor-density-candidate/energy-boss-padded-1.png",
+      "index": "energy-boss-0/1",
+      "native": [
+        52,
+        61
+      ],
+      "crop": [
+        4,
+        4,
+        333,
+        446
+      ],
+      "density": 6.403846153846154
+    },
+    {
+      "pool": "campaign",
+      "source": "../art/actor-density-candidate/energy-boss-padded-2.png",
+      "index": "energy-boss-0/2",
+      "native": [
+        63,
+        58
+      ],
+      "crop": [
+        4,
+        4,
+        448,
+        382
+      ],
+      "density": 6.586206896551724
+    },
+    {
+      "pool": "campaign",
+      "source": "v011-campaign/energy-boss-0.png",
+      "index": "energy-boss-0/3",
+      "native": [
+        16,
+        11
+      ],
+      "crop": [
+        1034.5,
+        125,
+        128,
+        61
+      ],
+      "density": 5.545454545454546
+    },
+    {
+      "pool": "campaign",
+      "source": "v011-campaign/energy-boss-0.png",
+      "index": "energy-boss-0/4",
+      "native": [
+        16,
+        11
+      ],
+      "crop": [
+        92,
+        439.5,
+        131,
+        64
+      ],
+      "density": 5.818181818181818
+    },
+    {
+      "pool": "campaign",
+      "source": "../art/actor-density-candidate/energy-boss-padded-5.png",
+      "index": "energy-boss-0/5",
+      "native": [
+        60,
+        60
+      ],
+      "crop": [
+        4,
+        4,
+        427,
+        442
+      ],
+      "density": 7.116666666666666
+    }
+  ],
+  "energyBossNewPoses": 4,
+  "lowestPassing": [
+    {
+      "pool": "base-player",
+      "source": "v018-worlds/base-player.png",
+      "index": "base-player/3",
+      "native": [
+        16,
+        43
+      ],
+      "crop": [
+        1058.5,
+        64,
+        74,
+        210
+      ],
+      "density": 4.625
+    },
+    {
+      "pool": "early-enemy",
+      "source": "v009-faithful/enemy-source-poses-v009.png",
+      "index": 7,
+      "native": [
+        32,
+        32
+      ],
+      "crop": [
+        1022,
+        395,
+        153,
+        149
+      ],
+      "density": 4.65625
+    },
+    {
+      "pool": "campaign",
+      "source": "v011-campaign/campaign-details.png",
+      "index": "campaign-details/12",
+      "native": [
+        16,
+        12
+      ],
+      "crop": [
+        90,
+        1056.5,
+        75,
+        72
+      ],
+      "density": 4.6875
+    },
+    {
+      "pool": "base-player",
+      "source": "v018-worlds/base-player.png",
+      "index": "base-player/0",
+      "native": [
+        19,
+        45
+      ],
+      "crop": [
+        107,
+        62,
+        100,
+        212
+      ],
+      "density": 4.711111111111111
+    },
+    {
+      "pool": "early-enemy",
+      "source": "v009-faithful/enemy-source-poses-v009.png",
+      "index": 14,
+      "native": [
+        24,
+        16
+      ],
+      "crop": [
+        706,
+        1019,
+        125,
+        77
+      ],
+      "density": 4.8125
+    },
+    {
+      "pool": "base-player",
+      "source": "v018-worlds/base-player.png",
+      "index": "base-player/2",
+      "native": [
+        20,
+        41
+      ],
+      "crop": [
+        721,
+        67,
+        128,
+        198
+      ],
+      "density": 4.829268292682927
+    },
+    {
+      "pool": "early-enemy",
+      "source": "v009-faithful/enemy-source-poses-v009.png",
+      "index": 10,
+      "native": [
+        18,
+        38
+      ],
+      "crop": [
+        709,
+        703,
+        93,
+        186
+      ],
+      "density": 4.894736842105263
+    },
+    {
+      "pool": "early-enemy",
+      "source": "v009-faithful/enemy-source-poses-v009.png",
+      "index": 1,
+      "native": [
+        16,
+        31
+      ],
+      "crop": [
+        391,
+        77,
+        89,
+        152
+      ],
+      "density": 4.903225806451613
+    }
+  ],
+  "passed": true
+}

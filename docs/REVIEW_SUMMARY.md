@@ -39,6 +39,8 @@
 
 固定物已补[第1关两类固定枪的真实摧毁证据](FIXED_A100_REVIEW.md)：各5图，原生HP实际归零，火团与破坏后底图已审看。此前带血离屏的槽转换不算摧毁。此项不代表全八关固定物通过。
 
+角色清晰度按当前4.5标准已无尺寸缺口：新版美术开启、完整角色候选关闭时，实际解码312个裁片全部通过，最低4.625。旧“58项不足”来自已废弃的6门槛；不继续按旧门槛生图。[新鲜尺寸审计](ACTOR_1080P_CURRENT_CHECK.json)。尺寸通过仍不等于全部姿态的视觉验收。
+
 ## v099测试版交付
 
 [PC测试版：运行ContraHD.exe](../dist/ContraHD-PC-v099-NewArt-Test/ContraHD.exe) · [安卓v099并存测试包，约569 MiB](../dist/ContraHD-NewArt-v099-SideBySide-Test.apk)
