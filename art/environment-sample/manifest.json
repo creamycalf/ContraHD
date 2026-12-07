@@ -17,7 +17,7 @@
         419,
         112
       ],
-      "period": 4.2,
+      "period": 3.0,
       "phase": 0.0,
       "image": "../art/environment-sample/left-crown.png",
       "rect": [
@@ -26,7 +26,7 @@
         513,
         206
       ],
-      "maxTipNativePixels": 1.5
+      "maxTipNativePixels": 2.0
     }
   ]
 }
