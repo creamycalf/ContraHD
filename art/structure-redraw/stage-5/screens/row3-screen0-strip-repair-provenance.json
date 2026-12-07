@@ -1,0 +1,9 @@
+{
+  "status": "候选",
+  "mode": "built-in image_gen edit",
+  "prompt": "Localized material edit of this existing snow level painting. Keep exact composition, sky, trees, mountains, lighting, palette and ALL three horizontal snow/ice ledge tops and silhouettes at identical normalized positions. Change only the ice and snow surface interiors of the bottom horizontal strips: remove the stretched repeated-wave texture; introduce irregular delicate ice cracks, uneven small snow drifts and varied faint reflections, different on each strip, natural nonrepeating detail. Do not change ledge heights, widths, count or outlines; no extra platforms, rocks, props, enemies or text. Same image aspect and at least1355x1160. Do not touch sky/forest. Preserve foot surfaces within1 native pixel. This is one local repair candidate, no stylistic overhaul.",
+  "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a246d4-b747-7652-b3c5-49ff6aed4272\\exec-f4d73216-2cad-40ba-ba4e-70f72ee26a42.png",
+  "file": "art/structure-redraw/stage-5/screens/row3-screen0-strip-repair.png",
+  "installed": false,
+  "decision": "Keep current trial: overall repeated strip layout not materially improved"
+}

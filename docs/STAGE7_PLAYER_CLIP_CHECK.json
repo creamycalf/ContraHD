@@ -1,0 +1,151 @@
+{
+  "p": {
+    "x": 120,
+    "y": 137,
+    "w": 16,
+    "h": 20,
+    "bottom": 157,
+    "centerX": 128,
+    "centerY": 144,
+    "parts": [
+      {
+        "y": 148,
+        "tile": 74,
+        "attr": 0,
+        "x": 128,
+        "oam": 15
+      },
+      {
+        "y": 148,
+        "tile": 70,
+        "attr": 0,
+        "x": 120,
+        "oam": 30
+      },
+      {
+        "y": 132,
+        "tile": 72,
+        "attr": 1,
+        "x": 128,
+        "oam": 45
+      },
+      {
+        "y": 132,
+        "tile": 68,
+        "attr": 1,
+        "x": 120,
+        "oam": 60
+      }
+    ]
+  },
+  "pose": {
+    "index": 10,
+    "source": "v009-faithful/player-source-poses-v009.png"
+  },
+  "rows": [
+    {
+      "y": 137,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 138,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 139,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 140,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 141,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 142,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 143,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 144,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 145,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 146,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 147,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 148,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 149,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 150,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 151,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 152,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 153,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 154,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 155,
+      "selected": 2,
+      "expected": 2
+    },
+    {
+      "y": 156,
+      "selected": 2,
+      "expected": 2
+    }
+  ],
+  "scope": "Temporary presentation-only clip bypass; no core RAM writes or permanent renderer changes",
+  "clipBypassPixelIdentical": true,
+  "allRowsSelected": true,
+  "conclusion": "Original native pose index10 has20px bounds, curled jump next to platform; clip bypass has no effect. No evidence of new-scene covering or hardware sprite dropout in this frame. Do not alter animation/collision."
+}
