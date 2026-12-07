@@ -1,0 +1,312 @@
+{
+  "scope": "Nine frozen native-controller prefix views, actual A image selected, mobile paging <=4096; source partial tiles only, original Boss assets retained",
+  "stages": [
+    {
+      "stage": 1,
+      "frame": 140,
+      "origin": {
+        "x": 58,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 3024,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 310300,
+      "restoredExact": true
+    },
+    {
+      "stage": 1,
+      "frame": 850,
+      "origin": {
+        "x": 754,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 2448,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 291340,
+      "restoredExact": true
+    },
+    {
+      "stage": 1,
+      "frame": 1800,
+      "origin": {
+        "x": 1701,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 3024,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 370746,
+      "restoredExact": true
+    },
+    {
+      "stage": 1,
+      "frame": 2600,
+      "origin": {
+        "x": 2491,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 367165,
+      "restoredExact": true
+    },
+    {
+      "stage": 1,
+      "frame": 3500,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 276183,
+      "restoredExact": true
+    },
+    {
+      "stage": 8,
+      "frame": 2200,
+      "origin": {
+        "x": 1316,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        8
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 8,
+        "width": 4033,
+        "height": 3240,
+        "rects": 3
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 8,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 308233,
+      "restoredExact": true
+    },
+    {
+      "stage": 8,
+      "frame": 2800,
+      "origin": {
+        "x": 1824,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        8
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 8,
+        "width": 2638,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 8,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 338023,
+      "restoredExact": true
+    },
+    {
+      "stage": 8,
+      "frame": 3100,
+      "origin": {
+        "x": 2118,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        8
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 8,
+        "width": 4033,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 8,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 341949,
+      "restoredExact": true
+    },
+    {
+      "stage": 8,
+      "frame": 3812,
+      "origin": {
+        "x": 2560,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        8
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 8,
+        "width": 2741,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 8,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      },
+      "changedPixels": 325539,
+      "restoredExact": true
+    }
+  ],
+  "errors": []
+}
