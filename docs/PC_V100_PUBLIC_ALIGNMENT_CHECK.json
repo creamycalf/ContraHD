@@ -1,0 +1,65 @@
+{
+  "scope": "Packaged PC, one public new campaign, archived controller inputs, no state restores or combat writes",
+  "initial": {
+    "stage": 1,
+    "lives": 99,
+    "x": 48,
+    "y": 100,
+    "frame": 658,
+    "active": true
+  },
+  "inputAlignment": {
+    "frames": 35,
+    "rightFrames": 34,
+    "targetX": 82,
+    "reason": "Observed archived first35frames end at x82,y100; public entry already grounded. Only controller inputs changed."
+  },
+  "continuousCompleted": false,
+  "stages": [
+    {
+      "stage": 1,
+      "advanced": false,
+      "captures": [
+        {
+          "file": "stage-1-frame-912.png",
+          "nativeStage": 1,
+          "lives": 98,
+          "deaths": 1,
+          "gl": 0
+        },
+        {
+          "file": "stage-1-frame-2052.png",
+          "nativeStage": 1,
+          "lives": 98,
+          "deaths": 1,
+          "gl": 0
+        },
+        {
+          "file": "stage-1-frame-3192.png",
+          "nativeStage": 1,
+          "lives": 95,
+          "deaths": 4,
+          "gl": 0
+        },
+        {
+          "file": "stage-1-frame-4012.png",
+          "nativeStage": 1,
+          "lives": 93,
+          "deaths": 6,
+          "gl": 0
+        },
+        {
+          "file": "stage-1-frame-4560.png",
+          "nativeStage": 1,
+          "lives": 92,
+          "deaths": 7,
+          "gl": 0
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Error: Archived route did not advance public new campaign at stage 1; retain real failure, no state correction\n    at module.exports (F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v100-NewArt-Test\\resources\\app\\campaign-art-check.cjs:38:27)\n    at async F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v100-NewArt-Test\\resources\\app\\main.cjs:29:20"
+  ],
+  "decision": "Second old-route public-entry attempt failed. Stop this branch under the two-failure rule; do not inject state or label acceptance passed."
+}

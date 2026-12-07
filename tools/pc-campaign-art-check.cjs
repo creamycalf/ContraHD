@@ -14,9 +14,17 @@ module.exports=async({app,win,folder,routes})=>{
    report.scope='Packaged PC continuous rendering diagnostic: original archived initial stage1 seed once, then controller inputs through all stages, no later restores or combat writes. Separate from public new-campaign acceptance.';
    report.initialSeedRestores=1;
   }
-  report.initial=await run('({stage:nes.cpu.mem[0x30]+1,lives:nes.cpu.mem[0x32]+1,frame,active:campaign059.active})');
+  report.initial=await run('({stage:nes.cpu.mem[0x30]+1,lives:nes.cpu.mem[0x32]+1,x:nes.cpu.mem[0x334],y:nes.cpu.mem[0x31a],frame,active:campaign059.active})');
   for(let stage=1;stage<=8;stage++){
    const inputs=JSON.parse(fs.readFileSync(path.join(routes,stage+'.json'),'utf8')).inputs;
+   if(stage===1&&process.argv.includes('--first-spawn-input-alignment')){
+    // The old route spends35frames entering at x48 and drifting to x82.
+    // Public new game starts already grounded at x48. Reproduce that missing
+    // travel with ordinary RIGHT inputs; never change player/native state.
+    const rightFrames=82-report.initial.x;if(rightFrames<0||rightFrames>35||report.initial.y!==100)throw Error('Unexpected public entry geometry');
+    for(let f=0;f<35;f++)inputs[f]=f<rightFrames?[7]:[];
+    report.inputAlignment={frames:35,rightFrames,targetX:82,reason:'Observed archived first35frames end at x82,y100; public entry already grounded. Only controller inputs changed.'};
+   }
    const row={stage,frames:inputs.length,captures:[]};report.stages.push(row);
    let previous=0;
    for(const target of [...new Set([Math.floor(inputs.length*.2),Math.floor(inputs.length*.45),Math.floor(inputs.length*.7),Math.floor(inputs.length*.88),inputs.length])]){
