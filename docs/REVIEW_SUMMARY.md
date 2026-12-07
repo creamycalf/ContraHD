@@ -10,6 +10,8 @@
 
 [v100-PC候选：运行ContraHD.exe](../dist/ContraHD-PC-v100-NewArt-Test/ContraHD.exe)，独立存档；手机暂停。
 
+[v100-PC独立测试ZIP，约793MiB](../dist/ContraHD-PC-v100-NewArt-Test-20261208.zip)已存包，1203条目CRC通过，关键文件哈希匹配。[存包记录](PC_V100_ARCHIVE_CHECK.json)。旧v099及旧包保留。
+
 2026-12-08：PC中第1/8关新增区域4个宽屏同帧采样均选中新图、分页开启、GL0。实际相邻整行：[第1关第3行](../verification-current/a100-seams/stage1-row2-accepted.png) · [第1关第4行](../verification-current/a100-seams/stage1-row3-accepted.png) · [第8关首行](../verification-current/a100-seams/stage8-row0-accepted.png)。
 
 **验收仍为候选。** 普通99命新战役套用旧输入在第1关失败（损失6命，未前进至第2关）；旧路线录制起点与普通入口不同。另一次使用旧路线最初的原生状态、仅初始化一次后连续输入，真实运行到第8关结尾，3命开局、0死亡、中途0次状态恢复。该项是PC连续渲染诊断，不是普通入口人工通关，也不是宽屏战斗通关。每关保存5图；切关时部分截图保持上一关高清画面，不能当本关Boss状态证据。[连续记录](PC_V100_CONTINUOUS_RENDER_CHECK.json) · [普通入口失败记录](PC_V100_PUBLIC_ENTRY_CHECK.json)。

@@ -1,0 +1,36 @@
+{
+  "status": "候选",
+  "archive": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v100-NewArt-Test-20261208.zip",
+  "bytes": 831755163,
+  "sha256": "fb47342d5e5bd31fb89719d20c16ebac163eda8ef3a38375083e62e9dac865c8",
+  "entries": 1203,
+  "crcPassed": true,
+  "criticalFiles": [
+    {
+      "file": "ContraHD.exe",
+      "sha256": "fe3624e53cf77c016b039e0ee48a907181070b8b9a43cbe0497371787cd1cbb6"
+    },
+    {
+      "file": "resources/app/main.cjs",
+      "sha256": "c6f62c9b339482f94aaf34e37355d192d1940e654067085961debc0caf8fa873"
+    },
+    {
+      "file": "resources/app/game/pc-app/new-art-trial.js",
+      "sha256": "698244e6b25f5e0187f73b01907885c6007c3a379b517209630aba3da2885e01"
+    },
+    {
+      "file": "resources/app/game/pc-app/actor-density.js",
+      "sha256": "98dcf26681369a96e9da9fa67b82fecaaa99c818b3583862b9a4b1ac56c24b61"
+    },
+    {
+      "file": "resources/app/game/pc-app/scene-integration-v062.js",
+      "sha256": "ceba9a1cbb5d28f764779771d9c2f84a2cc3e1b16915ab1ebb9b65cd9cd91802"
+    }
+  ],
+  "independentUserData": "ContraHD-NewArt-PC-v100",
+  "androidBuilt": false,
+  "limitations": [
+    "Public-entry old-route replay failed twice; no ordinary public-entry campaign acceptance",
+    "Continuous archived-initial-state rendering diagnostic passed eight stages; not human gameplay or wide-combat acceptance"
+  ]
+}
