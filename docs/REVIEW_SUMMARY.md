@@ -1,5 +1,13 @@
 # 美术审看总览
 
+## v101-PC宽屏测试版
+
+[运行ContraHD.exe](../dist/ContraHD-PC-v101-Widescreen-Test/ContraHD.exe) · [独立测试ZIP，约726MiB](../dist/ContraHD-PC-v101-Widescreen-Test-20261208.zip)。同一版本自动适配16:9/16:10，设置→宽屏比例可手动锁定，F11全屏。横向关扩展视野，人物/地形等比；基地与瀑布主体保留原比例并显示侧边装饰。沿用v100全部新图及能源Boss4姿态，独立存档，旧包保留。
+
+实际exe预览：[16:9](../verification-current/pc101-wide-final/stage1-16x9.png) · [16:10](../verification-current/pc101-wide-final/stage1-16x10.png)。8种窗口/锁定组合、7个其他关入口布局、比例偏好保存通过；切换比例时原生核心状态不变，exe新图/宽屏/GL0通过。269个源码及素材文件匹配，ZIP CRC通过，旧v100压缩包哈希未变。[布局检查](WIDESCREEN_ASPECT_CHECK.json) · [exe检查](PC_V101_WIDESCREEN_SMOKE.json) · [存包检查](PC_V101_ARCHIVE_CHECK.json)。
+
+此次为显示适配，不重开AI修改；此前普通入口及宽屏连续八关实战未验收的限制继续保留，不能用比例检查冒充通关。
+
 ## v100-PC当前检查
 
 手机按21:30要求暂停。用户否定的第1关r0-c2/c3原跨行稿未接入；裁到单行后重做一轮仍改变山/岛/水线，SSIM0.533/0.720，按要求保留原图。此前“原图/重做”左右对照不是相邻块拼接，已停止用它充当拼接证据。

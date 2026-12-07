@@ -1,0 +1,57 @@
+{
+  "scope": "Actual packaged PC aspect and resize check, public new-game start, frozen core. Not campaign clearance.",
+  "cases": [
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "width": 1280,
+        "height": 720
+      },
+      "display": "wide",
+      "branch": "horizontal-scene",
+      "newArt": true,
+      "bossTrial": true,
+      "gl": 0
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "frame": {
+        "width": 1280,
+        "height": 800
+      },
+      "display": "wide",
+      "branch": "horizontal-scene",
+      "newArt": true,
+      "bossTrial": true,
+      "gl": 0
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

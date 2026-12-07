@@ -1,6 +1,7 @@
 # v101-PC宽屏候选与未通过项
 最新：dist/ContraHD-PC-v101-Widescreen-Test/ContraHD.exe，自动16:9/16:10，设置可锁定比例；独立存档。
-显示适配8种窗口/锁定场景、其他7关入口布局和设置保存通过；正做exe核对及独立ZIP存包。
+存包：dist/ContraHD-PC-v101-Widescreen-Test-20261208.zip，约726MiB；CRC及269个文件匹配通过，旧v100包未变。
+显示适配8种窗口/锁定场景、其他7关入口布局和偏好保存通过；实际exe两比例默认宽屏/新图/GL0通过。
 PC入口：dist/ContraHD-PC-v100-NewArt-Test/ContraHD.exe；独立存档，旧v099保留。
 存包：dist/ContraHD-PC-v100-NewArt-Test-20261208.zip，约793MiB；1203条目CRC通过。
 最高优先21:30：只做PC，APK继续暂停；不推送、不打正式包。

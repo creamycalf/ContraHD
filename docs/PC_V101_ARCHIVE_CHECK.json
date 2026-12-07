@@ -1,0 +1,20 @@
+{
+  "status": "候选",
+  "entry": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v101-Widescreen-Test\\ContraHD.exe",
+  "archive": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v101-Widescreen-Test-20261208.zip",
+  "bytes": 760740977,
+  "sha256": "6c8b7f6b1e93b21af04c73d95d5619b78226f54824128550a404a7f73477ef8c",
+  "entries": 1202,
+  "crcPassed": true,
+  "sourceFilesMatched": 269,
+  "oldV100ArchiveUnchanged": true,
+  "defaultDisplay": "wide",
+  "aspects": [
+    "auto",
+    "16:9",
+    "16:10"
+  ],
+  "independentUserData": "ContraHD-PC-v101-Wide",
+  "androidBuilt": false,
+  "limitations": "Display/layout and local render checks only; previous public-entry and wide combat campaign limitations retained"
+}
