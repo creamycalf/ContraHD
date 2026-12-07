@@ -21,7 +21,7 @@
 | 3 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-3-contact.jpg) |
 | 4 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-4-contact.jpg) |
 | 5 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-5-contact.jpg) |
-| 6 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-6-contact.jpg) |
+| 6 | 整屏新画稿候选，Boss4姿态高清 | [原连续5图](../verification-current/pc100-seed-campaign/stage-6-contact.jpg) · [高清Boss补图](../verification-current/trial-energy-boss/energy-boss-0-5.png) |
 | 7 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-7-contact.jpg) |
 | 8 | 4块A新图，其余及Boss旧图 | [5图](../verification-current/pc100-seed-campaign/stage-8-contact.jpg) |
 
@@ -31,9 +31,11 @@
 
 第1/8关Boss局部近照已补：[Boss存在、连爆、破坏后及结尾](A100_BOSS_REVIEW.md)。第8关顶部额外查出天气雾光形成暗红方块，已移除大片雾光；[修复后同帧](../verification-current/a100-boss-inspect/stage-8-frame-3300.png)。尚未证明其他6关完整Boss状态。
 
-修复已同步v100-PC：244个脚本/样式/切片文件哈希一致，exe第1/8关入口新图默认开、GL0。[包核对](PC_V100_PACKAGE_CHECK.json)。普通99命入口另外真实触发一次死亡，99降98；已审看[死亡](../verification-current/pc100-death/death-observed-2416.png)、[翻转](../verification-current/pc100-death/after-24-2440.png)、[复生](../verification-current/pc100-death/after-120-2536.png)，未见回退像素画面。[7图记录](PUBLIC_DEATH_V100_CHECK.json)。仅第1关，非全部死亡场景。
+修复已同步v100-PC：267个脚本/样式/切片/角色素材文件哈希一致，exe第1/8关入口新图默认开、GL0。[包核对](PC_V100_PACKAGE_CHECK.json)。普通99命入口另外真实触发一次死亡，99降98；已审看[死亡](../verification-current/pc100-death/death-observed-2416.png)、[翻转](../verification-current/pc100-death/after-24-2440.png)、[复生](../verification-current/pc100-death/after-120-2536.png)，未见回退像素画面。[7图记录](PUBLIC_DEATH_V100_CHECK.json)。仅第1关，非全部死亡场景。
 
 其余六关Boss局部补查：[2](../verification-current/a100-other-boss/stage-2-contact.jpg) · [3](../verification-current/a100-other-boss/stage-3-contact.jpg) · [4](../verification-current/a100-other-boss/stage-4-contact.jpg) · [5](../verification-current/a100-other-boss/stage-5-contact.jpg) · [6](../verification-current/a100-other-boss/stage-6-contact.jpg) · [7](../verification-current/a100-other-boss/stage-7-contact.jpg)。每组5图为原生破坏前、进入连爆、连爆中及退出阶段，均已审看；未见火团方孔/笔直截断。部分“破坏前”已受损，不能冒充全Boss完好状态。第6关Boss仍显示低清旧图，下一项接入此前通过的4姿态；其他Boss不重画。[原生阶段记录](OTHER_BOSS_V100_CHECK.json)。
+
+后续修整：能源Boss四个高清姿态已随新版美术预览开启，不再要求单独勾角色候选。原生输入及自然等待观察到全部4姿态，开关组合/恢复原图像素/CPU状态只读/GL0通过。[新版开火姿态](../verification-current/trial-energy-boss/energy-boss-0-5.png) · [验证](TRIAL_ENERGY_BOSS_CHECK.json)。上面的连续战役和Boss旧图保留为修整前记录。
 
 ## v099测试版交付
 

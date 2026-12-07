@@ -71,7 +71,10 @@
  const init=proto.init;proto.init=async function(){await init.call(this);this.trialScenes=new TrialScenes(this);};
  const draw=proto.draw;proto.draw=function(...args){if(this.trialScenes?.enabled)this.trialScenes.apply(args[2]+1);return draw.apply(this,args);};
  const extras=proto.bindWholeExtras;proto.bindWholeExtras=function(ppu,s,boss,origin,art,...rest){if(extras)extras.call(this,ppu,s,boss,origin,art,...rest);this.trialScenes?.bind(s,boss,origin,art);};
- window.setNewArtTrial=enabled=>renderer.trialScenes?.set(enabled);
+ window.setNewArtTrial=enabled=>{
+  renderer.trialScenes?.set(enabled);
+  window.trialBossArtPending=Promise.resolve(window.setTrialBossArt?.(enabled)).catch(e=>{window.newArtTrialActorError=e.message;});
+ };
  // Start loading on the native stage change, while its intermission runs,
  // rather than waiting for the first visible gameplay background draw.
  window.prepareNewArtStage=stage=>{

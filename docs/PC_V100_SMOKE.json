@@ -5,13 +5,19 @@
       "stage": 1,
       "newArtReady": true,
       "gl": 0,
-      "firstFire": false
+      "firstFire": false,
+      "bossTrialEnabled": true,
+      "bossTrialPoses": 4,
+      "actorError": null
     },
     {
       "stage": 8,
       "newArtReady": true,
       "gl": 0,
-      "firstFire": false
+      "firstFire": false,
+      "bossTrialEnabled": true,
+      "bossTrialPoses": 4,
+      "actorError": null
     }
   ],
   "passed": true

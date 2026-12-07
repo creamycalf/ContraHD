@@ -8,6 +8,11 @@ for p in (R/'pc-app').iterdir():
   q=G/'pc-app'/p.name;checked.append(str(p.relative_to(R)))
   if not q.exists() or digest(p)!=digest(q):mismatch.append(str(p.relative_to(R)))
 manifest=json.loads((R/'art/new-art-trial/manifest.json').read_text(encoding='utf8'))
+actor_manifest=R/'art/actor-density-candidate/player-manifest.json'
+actor_files=[actor_manifest]+[(R/'pc-app'/item['image']).resolve() for item in json.loads(actor_manifest.read_text(encoding='utf8'))]
+for p in actor_files:
+ q=G/p.relative_to(R);checked.append(str(p.relative_to(R)))
+ if not q.exists() or digest(p)!=digest(q):mismatch.append(str(p.relative_to(R)))
 for s in manifest['stages']:
  for c in s['chunks']:
   p=R/'art/new-art-trial'/c['file'];q=G/'art/new-art-trial'/c['file'];checked.append(str(p.relative_to(R)))
