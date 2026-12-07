@@ -1,0 +1,52 @@
+{
+  "scope": "Archived stage6 prefix4320 followed by1200 normal idle controller frames; no enemy/HP writes",
+  "errors": [],
+  "result": {
+    "registered": [
+      {
+        "pool": "campaign",
+        "index": "energy-boss-0/0",
+        "density": 6.9423076923076925
+      },
+      {
+        "pool": "campaign",
+        "index": "energy-boss-0/1",
+        "density": 6.403846153846154
+      },
+      {
+        "pool": "campaign",
+        "index": "energy-boss-0/2",
+        "density": 6.586206896551724
+      },
+      {
+        "pool": "campaign",
+        "index": "energy-boss-0/5",
+        "density": 7.116666666666666
+      }
+    ],
+    "seen": {
+      "energy-boss-0/0": {
+        "frame": 4244,
+        "density": 6.9423076923076925
+      },
+      "energy-boss-0/2": {
+        "frame": 4294,
+        "density": 6.586206896551724
+      },
+      "energy-boss-0/1": {
+        "frame": 4426,
+        "density": 6.403846153846154
+      },
+      "energy-boss-0/5": {
+        "frame": 4707,
+        "density": 7.116666666666666
+      }
+    },
+    "restored": true,
+    "samePixels": true,
+    "readOnly": true,
+    "gl": 0
+  },
+  "unseenPoses": [],
+  "passed": true
+}

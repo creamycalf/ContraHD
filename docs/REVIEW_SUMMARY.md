@@ -43,9 +43,11 @@ v098试玩中第2～7关新美术默认开启，可切回原版，第1/8关回�
 
 ## 试玩后的能源Boss候选
 
-四姿态已补齐完整头盔与脚部，密度6.40～7.12；固定入口“高清角色姿态”开关可看。第6关旧输入拍到3种，双臂发射姿态仍待实战截图；开关恢复逐像素一致。此批未包含在v098中。
+四姿态已补齐完整头盔与脚部，密度6.40～7.12；固定入口“高清角色姿态”开关可看。第6关旧输入＋普通停留已拍到全部四种，双臂发射出现在原生4707帧；开关恢复逐像素一致，核心只读。此批未包含在v098中。
 
 [完整四姿态画稿](../art/actor-density-candidate/energy-boss-padded-batch.png) · [运行画面](../verification-current/energy-padded/energy-boss-0-1.png)
+
+[双臂发射实际画面](../verification-current/energy-padded-idle/energy-boss-0-5.png)
 
 ## 水流动态复核
 
