@@ -1,0 +1,134 @@
+{
+  "scope": "Existing fixed renderer, archived controller prefixes, isolated profile; not full campaign or phone hardware acceptance",
+  "stages": [
+    {
+      "stage": 1,
+      "frame": 3000,
+      "origin": {
+        "x": 2887,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 3600,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    },
+    {
+      "stage": 1,
+      "frame": 3200,
+      "origin": {
+        "x": 3072,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        1
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    },
+    {
+      "stage": 8,
+      "frame": 600,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        8
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 8,
+        "width": 3025,
+        "height": 1080,
+        "rects": 1
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 8,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    },
+    {
+      "stage": 8,
+      "frame": 1400,
+      "origin": {
+        "x": 521,
+        "y": 0
+      },
+      "newImageSelected": true,
+      "trialPaged": 1,
+      "loaded": [
+        8
+      ],
+      "failures": {},
+      "paging": {
+        "stage": 8,
+        "width": 3506,
+        "height": 2160,
+        "rects": 2
+      },
+      "glError": 0,
+      "firstFire": false,
+      "wideAudit": {
+        "stage": 8,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.5,
+        "foregroundDifferenceOnGPU": true,
+        "glError": 0
+      }
+    }
+  ],
+  "errors": []
+}

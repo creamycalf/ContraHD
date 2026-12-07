@@ -1,0 +1,324 @@
+{
+  "scope": "Targeted first3000 archived input frames per stage, separate seed entries, original aspect; pose mapping diagnostic, not another continuous campaign",
+  "stages": [
+    {
+      "stage": 1,
+      "samples": 606,
+      "groups": {
+        "0/v011-campaign/soldiers-fixed-0.png": {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "config": 0,
+          "samples": 282,
+          "poses": [
+            "soldiers-0/6",
+            "soldiers-0/7",
+            "soldiers-0/8",
+            "soldiers-0/10",
+            "soldiers-0/1",
+            "soldiers-0/14",
+            "soldiers-0/3",
+            "soldiers-0/9",
+            "soldiers-0/2"
+          ],
+          "movingSamples": 157,
+          "maximumMappedFootOffset": 0
+        },
+        "0/v032-combat/combat-0.png": {
+          "source": "v032-combat/combat-0.png",
+          "config": 0,
+          "samples": 324,
+          "poses": [
+            "combat-0/11",
+            "combat-0/12",
+            "combat-0/13",
+            "combat-0/8",
+            "combat-0/9"
+          ],
+          "movingSamples": 0,
+          "maximumMappedFootOffset": 0
+        }
+      },
+      "suspects": []
+    },
+    {
+      "stage": 2,
+      "samples": 486,
+      "groups": {
+        "1/v011-campaign/base-hall-clean-0.png": {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "config": 1,
+          "samples": 305,
+          "poses": [
+            "base-hall-0/3",
+            "base-hall-0/0",
+            "base-hall-0/1",
+            "base-hall-0/2"
+          ],
+          "movingSamples": 113,
+          "maximumMappedFootOffset": 0
+        },
+        "1/v032-combat/combat-0.png": {
+          "source": "v032-combat/combat-0.png",
+          "config": 1,
+          "samples": 181,
+          "poses": [
+            "base-combat-0/8",
+            "base-combat-0/9"
+          ],
+          "movingSamples": 0,
+          "maximumMappedFootOffset": 0
+        }
+      },
+      "suspects": []
+    },
+    {
+      "stage": 4,
+      "samples": 306,
+      "groups": {
+        "1/v011-campaign/base-hall-clean-0.png": {
+          "source": "v011-campaign/base-hall-clean-0.png",
+          "config": 1,
+          "samples": 111,
+          "poses": [
+            "base-hall-0/1",
+            "base-hall-0/2",
+            "base-hall-0/0",
+            "base-hall-0/3"
+          ],
+          "movingSamples": 43,
+          "maximumMappedFootOffset": 0
+        },
+        "1/v032-combat/combat-0.png": {
+          "source": "v032-combat/combat-0.png",
+          "config": 1,
+          "samples": 195,
+          "poses": [
+            "base-combat-0/8",
+            "base-combat-0/9"
+          ],
+          "movingSamples": 0,
+          "maximumMappedFootOffset": 0
+        }
+      },
+      "suspects": []
+    },
+    {
+      "stage": 5,
+      "samples": 337,
+      "groups": {
+        "5/v011-campaign/cold-heat-hazards.png": {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "config": 5,
+          "samples": 68,
+          "poses": [
+            "cold-heat-hazards/8",
+            "cold-heat-hazards/9"
+          ],
+          "movingSamples": 7,
+          "maximumMappedFootOffset": 0
+        },
+        "0/v032-combat/combat-0.png": {
+          "source": "v032-combat/combat-0.png",
+          "config": 0,
+          "samples": 155,
+          "poses": [
+            "combat-0/8",
+            "combat-0/9",
+            "combat-0/11",
+            "combat-0/12",
+            "combat-0/13"
+          ],
+          "movingSamples": 2,
+          "maximumMappedFootOffset": 0
+        },
+        "0/v011-campaign/soldiers-fixed-0.png": {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "config": 0,
+          "samples": 74,
+          "poses": [
+            "soldiers-0/6",
+            "soldiers-0/7",
+            "soldiers-0/11",
+            "soldiers-0/8",
+            "soldiers-0/10",
+            "soldiers-0/9"
+          ],
+          "movingSamples": 70,
+          "maximumMappedFootOffset": 0
+        },
+        "2/v011-campaign/waterfall-hazards-fixed-0.png": {
+          "source": "v011-campaign/waterfall-hazards-fixed-0.png",
+          "config": 2,
+          "samples": 24,
+          "poses": [
+            "waterfall-hazards-0/4"
+          ],
+          "movingSamples": 0,
+          "maximumMappedFootOffset": 0
+        },
+        "/v020-audit/missing-actors.png": {
+          "source": "v020-audit/missing-actors.png",
+          "samples": 16,
+          "poses": [
+            "v020/0",
+            "v020/1"
+          ],
+          "movingSamples": 0,
+          "maximumMappedFootOffset": 0
+        }
+      },
+      "suspects": []
+    },
+    {
+      "stage": 6,
+      "samples": 453,
+      "groups": {
+        "0/v011-campaign/soldiers-fixed-0.png": {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "config": 0,
+          "samples": 109,
+          "poses": [
+            "soldiers-0/2",
+            "soldiers-0/1",
+            "soldiers-0/6",
+            "soldiers-0/7",
+            "soldiers-0/8",
+            "soldiers-0/10",
+            "soldiers-0/9"
+          ],
+          "movingSamples": 70,
+          "maximumMappedFootOffset": 0
+        },
+        "0/v032-combat/combat-0.png": {
+          "source": "v032-combat/combat-0.png",
+          "config": 0,
+          "samples": 60,
+          "poses": [
+            "combat-0/11",
+            "combat-0/12",
+            "combat-0/13",
+            "combat-0/8",
+            "combat-0/9"
+          ],
+          "movingSamples": 1,
+          "maximumMappedFootOffset": 0
+        },
+        "/v020-audit/missing-actors.png": {
+          "source": "v020-audit/missing-actors.png",
+          "samples": 50,
+          "poses": [
+            "v020/0",
+            "v020/1"
+          ],
+          "movingSamples": 2,
+          "maximumMappedFootOffset": 0
+        },
+        "5/v011-campaign/cold-heat-hazards.png": {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "config": 5,
+          "samples": 234,
+          "poses": [
+            "cold-heat-hazards/8",
+            "cold-heat-hazards/9"
+          ],
+          "movingSamples": 33,
+          "maximumMappedFootOffset": 0
+        }
+      },
+      "suspects": []
+    },
+    {
+      "stage": 7,
+      "samples": 601,
+      "groups": {
+        "6/v011-campaign/campaign-details.png": {
+          "source": "v011-campaign/campaign-details.png",
+          "config": 6,
+          "samples": 112,
+          "poses": [
+            "campaign-details/6",
+            "campaign-details/7"
+          ],
+          "movingSamples": 52,
+          "maximumMappedFootOffset": 0
+        },
+        "0/v011-campaign/soldiers-fixed-0.png": {
+          "source": "v011-campaign/soldiers-fixed-0.png",
+          "config": 0,
+          "samples": 231,
+          "poses": [
+            "soldiers-0/6",
+            "soldiers-0/7",
+            "soldiers-0/8",
+            "soldiers-0/10",
+            "soldiers-0/9",
+            "soldiers-0/1",
+            "soldiers-0/11"
+          ],
+          "movingSamples": 182,
+          "maximumMappedFootOffset": 0
+        },
+        "5/v011-campaign/cold-heat-hazards.png": {
+          "source": "v011-campaign/cold-heat-hazards.png",
+          "config": 5,
+          "samples": 91,
+          "poses": [
+            "cold-heat-hazards/9",
+            "cold-heat-hazards/8"
+          ],
+          "movingSamples": 18,
+          "maximumMappedFootOffset": 0
+        },
+        "0/v032-combat/combat-0.png": {
+          "source": "v032-combat/combat-0.png",
+          "config": 0,
+          "samples": 167,
+          "poses": [
+            "combat-0/8",
+            "combat-0/9",
+            "combat-0/11",
+            "combat-0/12",
+            "combat-0/13"
+          ],
+          "movingSamples": 6,
+          "maximumMappedFootOffset": 0
+        }
+      },
+      "suspects": []
+    },
+    {
+      "stage": 8,
+      "samples": 138,
+      "groups": {
+        "0/v032-combat/combat-0.png": {
+          "source": "v032-combat/combat-0.png",
+          "config": 0,
+          "samples": 101,
+          "poses": [
+            "combat-0/8",
+            "combat-0/9",
+            "combat-0/11",
+            "combat-0/12",
+            "combat-0/13"
+          ],
+          "movingSamples": 3,
+          "maximumMappedFootOffset": 0
+        },
+        "7/v011-campaign/alien-creatures-0.png": {
+          "source": "v011-campaign/alien-creatures-0.png",
+          "config": 7,
+          "samples": 37,
+          "poses": [
+            "alien-creatures-0/0",
+            "alien-creatures-0/1",
+            "alien-creatures-0/2"
+          ],
+          "movingSamples": 16,
+          "maximumMappedFootOffset": 0
+        }
+      },
+      "suspects": []
+    }
+  ],
+  "errors": []
+}

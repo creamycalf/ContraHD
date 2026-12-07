@@ -1,0 +1,10 @@
+{
+  "status": "候选",
+  "path": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v100-NewArt-Test",
+  "entry": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v100-NewArt-Test\\ContraHD.exe",
+  "independentUserData": "ContraHD-NewArt-PC-v100",
+  "newArtDefault": true,
+  "stage1NewBlocks": 3,
+  "stage8NewBlocks": 4,
+  "androidBuilt": false
+}

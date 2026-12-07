@@ -16,6 +16,7 @@ main=main.replace(' if(artSmoke){\n'," if(campaignCheck){await require('./campai
 (shell/'main.cjs').write_text(main,encoding='utf8')
 shutil.copy2(R/'tools/pc-campaign-art-check.cjs',shell/'campaign-art-check.cjs')
 D=shell/'campaign-inputs';D.mkdir(exist_ok=True)
+shutil.copy2(R/'video/eight-speedrun-v074/source/clear1-seed.json',D/'initial-seed.json')
 for stage in range(1,9):
  p=R/f'video/eight-speedrun-v074/source/clear{stage}.json';r=json.loads(p.read_text(encoding='utf8'));(D/f'{stage}.json').write_text(json.dumps(dict(inputs=r['inputs'])),encoding='utf8')
 package=json.loads((shell/'package.json').read_text(encoding='utf8'));package['version']='0.100.0-art-test';(shell/'package.json').write_text(json.dumps(package,indent=2),encoding='utf8')

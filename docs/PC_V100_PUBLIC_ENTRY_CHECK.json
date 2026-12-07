@@ -1,0 +1,15 @@
+{
+  "scope": "Packaged PC, one public new campaign, archived controller inputs, no state restores or combat writes",
+  "initial": {
+    "stage": 1,
+    "lives": 99,
+    "frame": 663,
+    "active": true
+  },
+  "continuousCompleted": false,
+  "errors": [
+    "Error: Archived route did not advance public new campaign at stage 1; retain real failure, no state correction\n    at module.exports (F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v100-NewArt-Test\\resources\\app\\campaign-art-check.cjs:24:27)\n    at async F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v100-NewArt-Test\\resources\\app\\main.cjs:29:20"
+  ],
+  "finalLives": 93,
+  "deaths": 6
+}

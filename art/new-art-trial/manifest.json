@@ -7,7 +7,7 @@
       "width": 4320,
       "height": 4320,
       "source": "art/structure-redraw/stage-1/screens/stage-1-v100-preview.webp",
-      "sourceSHA256": "804a1699fc739052c6235561fb81fbb8dc85acf52c17d1db29ee2f7e4a51140f",
+      "sourceSHA256": "4676c6fc091c2887c81639b8c9c9609186d8cd21ad0266ae66b43aef475145a6",
       "chunks": [
         {
           "file": "stage-1/0-0.webp",
@@ -528,8 +528,8 @@
       "stage": 8,
       "width": 4802,
       "height": 3240,
-      "source": "art/structure-redraw/stage-8/screens/stage-8-aligned-preview.webp",
-      "sourceSHA256": "1b3eaba6a381d884624506d85674c31ea58bd77cf494c6dc181c231c29071be7",
+      "source": "art/structure-redraw/stage-8/screens/stage-8-v100-preview.webp",
+      "sourceSHA256": "e2eb9c070cdfa367e2714500d65634d6309042807510f32f9cc433f97ccc66eb",
       "chunks": [
         {
           "file": "stage-8/0-0.webp",

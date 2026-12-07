@@ -1,0 +1,430 @@
+{
+  "scope": "Packaged PC continuous rendering diagnostic: original archived initial stage1 seed once, then controller inputs through all stages, no later restores or combat writes. Separate from public new-campaign acceptance.",
+  "initial": {
+    "stage": 1,
+    "lives": 3,
+    "frame": 0,
+    "active": true
+  },
+  "initialSeedRestores": 1,
+  "continuousCompleted": true,
+  "stages": [
+    {
+      "stage": 1,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-1-frame-912.png",
+          "nativeStage": 1,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-1-frame-2052.png",
+          "nativeStage": 1,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-1-frame-3192.png",
+          "nativeStage": 1,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-1-frame-4012.png",
+          "nativeStage": 1,
+          "routine": 10,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-1-frame-4560.png",
+          "nativeStage": 2,
+          "routine": 0,
+          "mode": 5,
+          "newArtReady": false,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-2-frame-939.png",
+          "nativeStage": 2,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-2-frame-2112.png",
+          "nativeStage": 2,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-2-frame-3286.png",
+          "nativeStage": 2,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-2-frame-4131.png",
+          "nativeStage": 2,
+          "routine": 10,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-2-frame-4695.png",
+          "nativeStage": 3,
+          "routine": 0,
+          "mode": 5,
+          "newArtReady": false,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-3-frame-1097.png",
+          "nativeStage": 3,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-3-frame-2470.png",
+          "nativeStage": 3,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-3-frame-3842.png",
+          "nativeStage": 3,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-3-frame-4830.png",
+          "nativeStage": 3,
+          "routine": 10,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-3-frame-5489.png",
+          "nativeStage": 4,
+          "routine": 1,
+          "mode": 5,
+          "newArtReady": false,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-4-frame-1224.png",
+          "nativeStage": 4,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-4-frame-2754.png",
+          "nativeStage": 4,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-4-frame-4284.png",
+          "nativeStage": 4,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-4-frame-5385.png",
+          "nativeStage": 4,
+          "routine": 10,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-4-frame-6120.png",
+          "nativeStage": 5,
+          "routine": 0,
+          "mode": 5,
+          "newArtReady": false,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-5-frame-1628.png",
+          "nativeStage": 5,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-5-frame-3664.png",
+          "nativeStage": 5,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-5-frame-5700.png",
+          "nativeStage": 5,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-5-frame-7165.png",
+          "nativeStage": 5,
+          "routine": 9,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-5-frame-8143.png",
+          "nativeStage": 6,
+          "routine": 0,
+          "mode": 5,
+          "newArtReady": false,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-6-frame-1190.png",
+          "nativeStage": 6,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-6-frame-2678.png",
+          "nativeStage": 6,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-6-frame-4167.png",
+          "nativeStage": 6,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-6-frame-5238.png",
+          "nativeStage": 6,
+          "routine": 10,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-6-frame-5953.png",
+          "nativeStage": 7,
+          "routine": 0,
+          "mode": 5,
+          "newArtReady": false,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-7-frame-1322.png",
+          "nativeStage": 7,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-7-frame-2974.png",
+          "nativeStage": 7,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-7-frame-4627.png",
+          "nativeStage": 7,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-7-frame-5817.png",
+          "nativeStage": 7,
+          "routine": 10,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-7-frame-6611.png",
+          "nativeStage": 8,
+          "routine": 0,
+          "mode": 5,
+          "newArtReady": false,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "advanced": true,
+      "captures": [
+        {
+          "file": "stage-8-frame-1261.png",
+          "nativeStage": 8,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-8-frame-2837.png",
+          "nativeStage": 8,
+          "routine": 4,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-8-frame-4414.png",
+          "nativeStage": 8,
+          "routine": 9,
+          "mode": 5,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-8-frame-5549.png",
+          "nativeStage": 9,
+          "routine": 0,
+          "mode": 6,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        },
+        {
+          "file": "stage-8-frame-6306.png",
+          "nativeStage": 9,
+          "routine": 0,
+          "mode": 6,
+          "newArtReady": true,
+          "gl": 0,
+          "deaths": 0
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "publicCampaign": "Separate public-entry replay failed stage1; archived start differs, not accepted as public-entry clearance",
+  "notCovered": [
+    "human PC play",
+    "wide combat campaign",
+    "death animation (zero deaths)",
+    "all Boss hit/destruction frames",
+    "every walking enemy type"
+  ]
+}

@@ -6,7 +6,28 @@
 
 [第1行真实图集坐标合成：当前保留状态](../verification-current/a100-seams/stage1-row0-actual-retained.png) · [源坐标与重叠范围](../verification-current/a100-seams/stage1-row0-source-coordinates.png)
 
-第1行当前只有原已采用r0-c0为新图，其余保留旧图，未新增到v099包。剩余块、PC连续八关和v100-PC包尚未完成。
+第1行当前只有原已采用r0-c0为新图，其余保留旧图。v099旧包不变。v100-PC已另存：第1关3块、第8关4块A图；其余未通过的块及Boss区域保留原图。
+
+[v100-PC候选：运行ContraHD.exe](../dist/ContraHD-PC-v100-NewArt-Test/ContraHD.exe)，独立存档；手机暂停。
+
+2026-12-08：PC中第1/8关新增区域4个宽屏同帧采样均选中新图、分页开启、GL0。实际相邻整行：[第1关第3行](../verification-current/a100-seams/stage1-row2-accepted.png) · [第1关第4行](../verification-current/a100-seams/stage1-row3-accepted.png) · [第8关首行](../verification-current/a100-seams/stage8-row0-accepted.png)。
+
+**验收仍为候选。** 普通99命新战役套用旧输入在第1关失败（损失6命，未前进至第2关）；旧路线录制起点与普通入口不同。另一次使用旧路线最初的原生状态、仅初始化一次后连续输入，真实运行到第8关结尾，3命开局、0死亡、中途0次状态恢复。该项是PC连续渲染诊断，不是普通入口人工通关，也不是宽屏战斗通关。每关保存5图；切关时部分截图保持上一关高清画面，不能当本关Boss状态证据。[连续记录](PC_V100_CONTINUOUS_RENDER_CHECK.json) · [普通入口失败记录](PC_V100_PUBLIC_ENTRY_CHECK.json)。
+
+| 关 | 用图 | 连续PC捕获（每组5张） |
+|---|---|---|
+| 1 | 3块A新图，其余及Boss旧图 | [5图](../verification-current/pc100-seed-campaign/stage-1-contact.jpg) |
+| 2 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-2-contact.jpg) |
+| 3 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-3-contact.jpg) |
+| 4 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-4-contact.jpg) |
+| 5 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-5-contact.jpg) |
+| 6 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-6-contact.jpg) |
+| 7 | 整屏新画稿候选，Boss原状态素材 | [5图](../verification-current/pc100-seed-campaign/stage-7-contact.jpg) |
+| 8 | 4块A新图，其余及Boss旧图 | [5图](../verification-current/pc100-seed-campaign/stage-8-contact.jpg) |
+
+缩略图已逐组审看：采样内未见新接缝、黑矩形或切关原版像素；仍缺完整Boss三状态、死亡动画及全部步行敌人视觉验收，不能据此写“都没问题”。
+
+步行动作专项：第1/2/4/5/6/7/8关各前3000帧抽样，士兵9姿态、基地通道4姿态，映射脚底相对原生轮廓偏差0；自动规则未检出“移动超过12像素且连续32帧同姿态”的案例。仅覆盖抽样及映射，未代替全部敌人的逐帧视觉检查。[记录](WALKING_POSES_V100_CHECK.json)。
 
 ## v099测试版交付
 
