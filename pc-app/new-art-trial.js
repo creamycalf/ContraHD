@@ -72,12 +72,12 @@
  const init=proto.init;proto.init=async function(){await init.call(this);this.trialScenes=new TrialScenes(this);};
  const draw=proto.draw;proto.draw=function(...args){if(this.trialScenes?.enabled)this.trialScenes.apply(args[2]+1);return draw.apply(this,args);};
  const extras=proto.bindWholeExtras;proto.bindWholeExtras=function(ppu,s,boss,origin,art,...rest){if(extras)extras.call(this,ppu,s,boss,origin,art,...rest);this.trialScenes?.bind(s,boss,origin,art);};
- window.setNewArtTrial=enabled=>renderer.trialScenes.set(enabled);
+ window.setNewArtTrial=enabled=>renderer.trialScenes?.set(enabled);
  window.CONTRA_FIRST_FIRE_CANDIDATE=false;
  const installUI=()=>campaignReady059.then(()=>{
   const settings=campaign059.profile.settings,container=$('settings-menu').querySelector('.settings');
   for(const [id,label,checked,change]of [['new-art-trial','新版美术（试玩，可切回原版）',settings.newArtTrial??!!window.CONTRA_NEW_ART_TRIAL_DEFAULT,value=>{setNewArtTrial(value);settings.newArtTrial=value;}],['first-fire-candidate','首次开火距离（候选）',false,value=>{window.CONTRA_FIRST_FIRE_CANDIDATE=value;}]]){
-   const l=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.id=id;input.checked=checked;l.append(input,document.createTextNode(' '+label));container.append(l);input.onchange=()=>{change(input.checked);campaign059.persist(false);paint();};if(checked)Promise.resolve(window.hdReady).then(()=>change(true));
+   const l=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.id=id;input.checked=checked;l.append(input,document.createTextNode(' '+label));container.append(l);input.onchange=()=>{change(input.checked);campaign059.persist(false);paint();};if(checked){const ready=()=>{if(renderer.trialScenes)change(input.checked);else setTimeout(ready,100);};ready();}
   }
  });
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',installUI,{once:true});else installUI();
