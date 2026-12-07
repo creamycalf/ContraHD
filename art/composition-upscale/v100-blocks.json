@@ -31,13 +31,6 @@
       "installed": false
     },
     {
-      "stage": 1,
-      "tile": "r1-c0",
-      "status": "否定",
-      "phase": "first detail edit requested",
-      "reason": "First crop crossed packed rows; raw candidate retained but not installed. Must use row-only input for any further independent task."
-    },
-    {
       "stage": 8,
       "tile": "r2-c0",
       "status": "已安装",
@@ -48,6 +41,30 @@
       "tile": "r2-c2",
       "status": "已安装",
       "version": 99
+    },
+    {
+      "status": "否定",
+      "stage": 1,
+      "ssim": 0.8117743501132458,
+      "reason": "SSIM below0.85 in one row-only attempt; preserve original.",
+      "installed": false,
+      "tile": "r1-c0"
+    },
+    {
+      "status": "否定",
+      "stage": 1,
+      "ssim": 0.8769664031383873,
+      "reason": "SSIM0.876966 but the cropped island at the left edge was removed; main outline fails, preserve original.",
+      "installed": false,
+      "tile": "r1-c1"
+    },
+    {
+      "status": "否定",
+      "stage": 1,
+      "ssim": 0.6782459081215336,
+      "reason": "SSIM below0.85 in one row-only attempt; preserve original.",
+      "installed": false,
+      "tile": "r1-c2"
     }
   ],
   "phoneBuild": "Paused by21:30 user instruction; PC only"
