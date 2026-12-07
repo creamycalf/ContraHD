@@ -8,6 +8,8 @@ for file in (R/'pc-app').glob('*'):
  if file.is_file() and file.suffix in ['.js','.css']:shutil.copy2(file,T/'pc-app'/file.name)
 shutil.copytree(R/'art/new-art-trial',T/'art/new-art-trial',dirs_exist_ok=True)
 shutil.copytree(R/'art/v080-snow-scene',T/'art/v080-snow-scene',dirs_exist_ok=True)
+for folder in ['v084-whole-snow','v085-snow-refinement','actor-density-candidate']:
+ if (R/'art'/folder).exists():shutil.copytree(R/'art'/folder,T/'art'/folder,dirs_exist_ok=True)
 html=(R/'pc-app/preview.html').read_text(encoding='utf8')
 html=html.replace('<script src="boot-v063.js">','<script>window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;</script><script src="mobile-compat.js"></script><script src="compat-v076.js"></script><script src="boot-v063.js">')
 html=html.replace('</head>','<link rel="stylesheet" href="mobile-v076.css"></head>').replace('</body>','<script src="mobile-v076.js"></script></body>')

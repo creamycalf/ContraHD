@@ -1,0 +1,61 @@
+{
+  "scope": "Packaged mobile staging in isolated touch browser; not phone hardware acceptance",
+  "errors": [],
+  "missing": [],
+  "checks": [
+    {
+      "stage": 2,
+      "loaded": [
+        2
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0
+    },
+    {
+      "stage": 5,
+      "loaded": [
+        2,
+        5
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0
+    },
+    {
+      "stage": 6,
+      "loaded": [
+        2,
+        5,
+        6
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0
+    },
+    {
+      "stage": 7,
+      "loaded": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      },
+      "glError": 0
+    }
+  ],
+  "boot": {
+    "ready": true,
+    "defaultNew": true,
+    "firstFire": false,
+    "livesText": "3",
+    "controls": true
+  },
+  "passed": true
+}
