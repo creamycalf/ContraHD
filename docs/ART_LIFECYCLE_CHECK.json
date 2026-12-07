@@ -1,0 +1,546 @@
+{
+  "scope": "Four independent native controller sequences: stage1/5 stationary death attempts, stage2 room transitions, stage6 exit. No RAM position/life/HP injection; not a continuous eight-stage clear or phone acceptance.",
+  "cases": [
+    {
+      "spec": {
+        "stage": 1,
+        "prefix": 800,
+        "idle": 2400
+      },
+      "frames": 3200,
+      "events": [],
+      "playable": [
+        {
+          "stage": 1,
+          "frame": 1,
+          "newArtReady": false
+        }
+      ],
+      "roomViews": [
+        "[]"
+      ],
+      "shots": [
+        {
+          "frame": 1,
+          "kind": "room-view",
+          "stage": 1,
+          "routine": 4,
+          "lives": 2,
+          "views": [],
+          "file": "stage-1-frame-1-room-view.png"
+        }
+      ],
+      "final": {
+        "stage": 1,
+        "lives": 2,
+        "routine": 4
+      },
+      "gl": 0,
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      }
+    },
+    {
+      "spec": {
+        "stage": 5,
+        "prefix": 1200,
+        "idle": 2400
+      },
+      "frames": 3600,
+      "events": [
+        {
+          "frame": 1,
+          "lives": 4,
+          "stage": 5,
+          "routine": 1,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 671,
+          "lives": 4,
+          "stage": 5,
+          "routine": 2,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 673,
+          "lives": 4,
+          "stage": 5,
+          "routine": 3,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 721,
+          "lives": 4,
+          "stage": 5,
+          "routine": 4,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 1413,
+          "lives": 3,
+          "stage": 5,
+          "routine": 4,
+          "kind": "life-loss"
+        },
+        {
+          "frame": 2131,
+          "lives": 2,
+          "stage": 5,
+          "routine": 4,
+          "kind": "life-loss"
+        },
+        {
+          "frame": 3153,
+          "lives": 1,
+          "stage": 5,
+          "routine": 4,
+          "kind": "life-loss"
+        }
+      ],
+      "playable": [
+        {
+          "stage": 5,
+          "frame": 721,
+          "newArtReady": true
+        }
+      ],
+      "roomViews": [
+        "[]"
+      ],
+      "shots": [
+        {
+          "frame": 1,
+          "kind": "routine-change",
+          "stage": 5,
+          "routine": 1,
+          "lives": 4,
+          "views": [],
+          "file": "stage-5-frame-1-routine-change.png"
+        },
+        {
+          "frame": 671,
+          "kind": "routine-change",
+          "stage": 5,
+          "routine": 2,
+          "lives": 4,
+          "views": [],
+          "file": "stage-5-frame-671-routine-change.png"
+        },
+        {
+          "frame": 721,
+          "kind": "routine-change",
+          "stage": 5,
+          "routine": 4,
+          "lives": 4,
+          "views": [],
+          "file": "stage-5-frame-721-routine-change.png"
+        },
+        {
+          "frame": 1413,
+          "kind": "life-loss",
+          "stage": 5,
+          "routine": 4,
+          "lives": 3,
+          "views": [],
+          "file": "stage-5-frame-1413-life-loss.png"
+        },
+        {
+          "frame": 2131,
+          "kind": "life-loss",
+          "stage": 5,
+          "routine": 4,
+          "lives": 2,
+          "views": [],
+          "file": "stage-5-frame-2131-life-loss.png"
+        },
+        {
+          "frame": 3153,
+          "kind": "life-loss",
+          "stage": 5,
+          "routine": 4,
+          "lives": 1,
+          "views": [],
+          "file": "stage-5-frame-3153-life-loss.png"
+        }
+      ],
+      "final": {
+        "stage": 5,
+        "lives": 1,
+        "routine": 4
+      },
+      "gl": 0,
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      }
+    },
+    {
+      "spec": {
+        "stage": 2,
+        "prefix": 2400,
+        "idle": 0
+      },
+      "frames": 2400,
+      "events": [
+        {
+          "frame": 1,
+          "lives": 3,
+          "stage": 2,
+          "routine": 1,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 671,
+          "lives": 3,
+          "stage": 2,
+          "routine": 2,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 673,
+          "lives": 3,
+          "stage": 2,
+          "routine": 3,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 705,
+          "lives": 3,
+          "stage": 2,
+          "routine": 4,
+          "kind": "routine-change"
+        }
+      ],
+      "playable": [
+        {
+          "stage": 2,
+          "frame": 705,
+          "newArtReady": true
+        }
+      ],
+      "roomViews": [
+        "[]",
+        "[0]",
+        "[0,1]",
+        "[0,4]"
+      ],
+      "shots": [
+        {
+          "frame": 1,
+          "kind": "routine-change",
+          "stage": 2,
+          "routine": 1,
+          "lives": 3,
+          "views": [],
+          "file": "stage-2-frame-1-routine-change.png"
+        },
+        {
+          "frame": 671,
+          "kind": "routine-change",
+          "stage": 2,
+          "routine": 2,
+          "lives": 3,
+          "views": [],
+          "file": "stage-2-frame-671-routine-change.png"
+        },
+        {
+          "frame": 705,
+          "kind": "routine-change",
+          "stage": 2,
+          "routine": 4,
+          "lives": 3,
+          "views": [
+            0
+          ],
+          "file": "stage-2-frame-705-routine-change.png"
+        },
+        {
+          "frame": 1561,
+          "kind": "room-view",
+          "stage": 2,
+          "routine": 4,
+          "lives": 3,
+          "views": [
+            0,
+            1
+          ],
+          "file": "stage-2-frame-1561-room-view.png"
+        },
+        {
+          "frame": 1681,
+          "kind": "room-view",
+          "stage": 2,
+          "routine": 4,
+          "lives": 3,
+          "views": [
+            0
+          ],
+          "file": "stage-2-frame-1681-room-view.png"
+        },
+        {
+          "frame": 2041,
+          "kind": "room-view",
+          "stage": 2,
+          "routine": 4,
+          "lives": 3,
+          "views": [
+            0,
+            1
+          ],
+          "file": "stage-2-frame-2041-room-view.png"
+        },
+        {
+          "frame": 2161,
+          "kind": "room-view",
+          "stage": 2,
+          "routine": 4,
+          "lives": 3,
+          "views": [
+            0,
+            4
+          ],
+          "file": "stage-2-frame-2161-room-view.png"
+        }
+      ],
+      "final": {
+        "stage": 2,
+        "lives": 3,
+        "routine": 4
+      },
+      "gl": 0,
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      }
+    },
+    {
+      "spec": {
+        "stage": 6,
+        "prefix": 99999,
+        "idle": 0
+      },
+      "frames": 6853,
+      "events": [
+        {
+          "frame": 1,
+          "lives": 5,
+          "stage": 6,
+          "routine": 1,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 494,
+          "lives": 5,
+          "stage": 6,
+          "routine": 2,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 496,
+          "lives": 5,
+          "stage": 6,
+          "routine": 3,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 544,
+          "lives": 5,
+          "stage": 6,
+          "routine": 4,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 4506,
+          "lives": 6,
+          "stage": 6,
+          "routine": 4,
+          "kind": "life-gain"
+        },
+        {
+          "frame": 4508,
+          "lives": 6,
+          "stage": 6,
+          "routine": 8,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 4615,
+          "lives": 6,
+          "stage": 6,
+          "routine": 9,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 4923,
+          "lives": 6,
+          "stage": 6,
+          "routine": 10,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 5952,
+          "lives": 6,
+          "stage": 6,
+          "routine": 5,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 5953,
+          "lives": 6,
+          "stage": 7,
+          "routine": 0,
+          "kind": "stage-change"
+        },
+        {
+          "frame": 5954,
+          "lives": 6,
+          "stage": 7,
+          "routine": 1,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 6471,
+          "lives": 6,
+          "stage": 7,
+          "routine": 2,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 6473,
+          "lives": 6,
+          "stage": 7,
+          "routine": 3,
+          "kind": "routine-change"
+        },
+        {
+          "frame": 6521,
+          "lives": 6,
+          "stage": 7,
+          "routine": 4,
+          "kind": "routine-change"
+        }
+      ],
+      "playable": [
+        {
+          "stage": 6,
+          "frame": 544,
+          "newArtReady": true
+        },
+        {
+          "stage": 7,
+          "frame": 6521,
+          "newArtReady": true
+        }
+      ],
+      "roomViews": [
+        "[0,4]",
+        "[]"
+      ],
+      "shots": [
+        {
+          "frame": 1,
+          "kind": "routine-change",
+          "stage": 6,
+          "routine": 1,
+          "lives": 5,
+          "views": [
+            0,
+            4
+          ],
+          "file": "stage-6-frame-1-routine-change.png"
+        },
+        {
+          "frame": 494,
+          "kind": "routine-change",
+          "stage": 6,
+          "routine": 2,
+          "lives": 5,
+          "views": [
+            0,
+            4
+          ],
+          "file": "stage-6-frame-494-routine-change.png"
+        },
+        {
+          "frame": 544,
+          "kind": "routine-change",
+          "stage": 6,
+          "routine": 4,
+          "lives": 5,
+          "views": [],
+          "file": "stage-6-frame-544-routine-change.png"
+        },
+        {
+          "frame": 4506,
+          "kind": "life-gain",
+          "stage": 6,
+          "routine": 4,
+          "lives": 6,
+          "views": [],
+          "file": "stage-6-frame-4506-life-gain.png"
+        },
+        {
+          "frame": 4615,
+          "kind": "routine-change",
+          "stage": 6,
+          "routine": 9,
+          "lives": 6,
+          "views": [],
+          "file": "stage-6-frame-4615-routine-change.png"
+        },
+        {
+          "frame": 4923,
+          "kind": "routine-change",
+          "stage": 6,
+          "routine": 10,
+          "lives": 6,
+          "views": [],
+          "file": "stage-6-frame-4923-routine-change.png"
+        },
+        {
+          "frame": 5952,
+          "kind": "routine-change",
+          "stage": 6,
+          "routine": 5,
+          "lives": 6,
+          "views": [],
+          "file": "stage-6-frame-5952-routine-change.png"
+        },
+        {
+          "frame": 6471,
+          "kind": "routine-change",
+          "stage": 7,
+          "routine": 2,
+          "lives": 6,
+          "views": [],
+          "file": "stage-6-frame-6471-routine-change.png"
+        },
+        {
+          "frame": 6521,
+          "kind": "routine-change",
+          "stage": 7,
+          "routine": 4,
+          "lives": 6,
+          "views": [],
+          "file": "stage-6-frame-6521-routine-change.png"
+        }
+      ],
+      "final": {
+        "stage": 7,
+        "lives": 6,
+        "routine": 4
+      },
+      "gl": 0,
+      "failures": {
+        "1": "当前分页复测未通过，试玩保留原图"
+      }
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "deathCoverage": [
+    5
+  ],
+  "stageChangeCoverage": [
+    6
+  ]
+}

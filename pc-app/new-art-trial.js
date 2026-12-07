@@ -73,6 +73,11 @@
  const draw=proto.draw;proto.draw=function(...args){if(this.trialScenes?.enabled)this.trialScenes.apply(args[2]+1);return draw.apply(this,args);};
  const extras=proto.bindWholeExtras;proto.bindWholeExtras=function(ppu,s,boss,origin,art,...rest){if(extras)extras.call(this,ppu,s,boss,origin,art,...rest);this.trialScenes?.bind(s,boss,origin,art);};
  window.setNewArtTrial=enabled=>renderer.trialScenes?.set(enabled);
+ // Start loading on the native stage change, while its intermission runs,
+ // rather than waiting for the first visible gameplay background draw.
+ window.prepareNewArtStage=stage=>{
+  const trial=renderer.trialScenes;if(trial?.enabled&&stage!==1&&stage!==8)return trial.apply(stage);
+ };
  window.CONTRA_FIRST_FIRE_CANDIDATE=false;
  const installUI=()=>campaignReady059.then(()=>{
   const settings=campaign059.profile.settings,container=$('settings-menu').querySelector('.settings');
