@@ -80,9 +80,10 @@ class CorrectedCampaignRenderer extends DetailedCampaignRenderer {
   if(this.visualClock?.nes!==nes||input<this.visualClock.input)this.visualClock={nes,input,value:input};
   else{if(!nes.cpu.mem[0x25])this.visualClock.value+=input-this.visualClock.input;this.visualClock.input=input;}
   args[3]=this.presentationTime=this.visualClock.value;
+  this.jawOverlay106=null;
   const rendered=super.draw(...args),stage=args[2],surface=args[6];
   if(!this.reliefActive||!this.detailEnabled||stage!==7)return rendered;
-  this.compositeCanvas??=document.createElement('canvas');const c=this.compositeCanvas;c.width=1024;c.height=960;const x=c.getContext('2d');x.drawImage(rendered,0,0);
+  this.compositeCanvas??=document.createElement('canvas');const c=this.compositeCanvas;c.width=1024;c.height=960;const x=c.getContext('2d');if(!window.wideBackgroundOnly088)x.drawImage(rendered,0,0);
   if(stage===7)for(const cell of this.jawCells||[]){
    const art=this.jawFrames?.get(cell.id);if(!art)continue;x.save();x.beginPath();
    for(let yy=Math.max(0,cell.y);yy<Math.min(240,cell.y+32);yy++){let start=-1;for(let xx=Math.max(0,cell.x);xx<=Math.min(256,cell.x+32);xx++){
@@ -90,6 +91,7 @@ class CorrectedCampaignRenderer extends DetailedCampaignRenderer {
     if(on&&start<0)start=xx;if(!on&&start>=0){x.rect(start*4,yy*4,(xx-start)*4,4);start=-1;}
    }}x.clip();x.drawImage(art,cell.x*4,cell.y*4,128,128);x.restore();
   }
+  if(window.wideBackgroundOnly088){this.jawOverlay106=c;return rendered;}
   return c;
  }
  decorateWholeFragment(source){

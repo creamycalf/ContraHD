@@ -126,23 +126,20 @@ class FastCorrections048 extends DetailedCampaignRenderer {
    }
   }
   const dead=new Uint8Array(256*240),alive=new Uint8Array(256*240),expected=new Uint8Array(256*240);
-  if(hasBodyCorrection048(this,s,boss,origin))for(let y=24;y<240;y++)for(let x=0;x<256;x++){
-   const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;
-   if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
-   const src=this.sourceAt(s,origin.x+x,origin.y+y,boss);if(!src)continue;
-   const r=this.sourceRecords[src.map.recs[src.index]],policy=this.liveLayerConfigs.get(r?.config);if(!r)continue;
-   const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],k=(((src.yy-(src.map.height===240?16:0))%32)>>3)*4+((src.xx%32)>>3);
+  if(hasBodyCorrection048(this,s,boss,origin))for(const tile of this.wholeTileStates106){
+   const {src,id}=tile,r=this.sourceRecords[src.map.recs[src.index]],policy=this.liveLayerConfigs.get(r?.config);if(!r)continue;
+   const sx=Math.max(0,tile.x),sy=Math.max(0,tile.y),pal=ppu.bgAttrContext[sy*320+sx+32],k=(((src.yy-(src.map.height===240?16:0))%32)>>3)*4+((src.xx%32)>>3);
    const same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index]&&hashes[id]===r.hashes[k];
-   // The original drawing contains deliberate empty tiles within intact
-   // large bodies. Treat unchanged ones as part of the same body, even at a
-   // 32-pixel record edge. Truly changed blank erasers remain clean.
-   const fx=Math.floor(origin.x+x)-3072;
-   const body=(s.stage===1&&r.config===13&&fx>=0&&fx<256&&this.fortSilhouette?.[y*256+fx])||(s.stage===3&&r.config===14)||(s.stage===8&&(policy?.continuousIds.has(r.id)||r.id===105));
-   if(body&&same&&m[o+2]!==3&&m[o+2]!==6){m[o]=255;m[o+2]=5;coherent++;}
-   if(s.stage===1&&this.depthStats.enabled&&r.config===13&&policy?.continuousIds.has(r.id)){
-    expected[i]=1;const blank=ppu.ptTile[base+id].pix.every(v=>!v||policy.backgroundValues[pal]?.includes(v));
-    if(!same&&blank){dead[i]=1;m[o]=255;m[o+2]=0;cavity++;}
-    else if(m[o+2]===5)alive[i]=1;
+   const genericBody=s.stage===3&&r.config===14||s.stage===8&&(policy?.continuousIds.has(r.id)||r.id===105);
+   const fortress=s.stage===1&&r.config===13;
+   const damage=fortress&&this.depthStats.enabled&&policy?.continuousIds.has(r.id);
+   const blank=damage&&ppu.ptTile[base+id].pix.every(v=>!v||policy.backgroundValues[pal]?.includes(v));
+   for(let y=Math.max(24,tile.y);y<Math.min(240,tile.y+8);y++)for(let x=Math.max(0,tile.x);x<Math.min(256,tile.x+8);x++){
+    const i=y*256+x,o=i*4,owner=ppu.pixrendered[i]&255;
+    if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+    const fx=Math.floor(origin.x+x)-3072,body=genericBody||fortress&&fx>=0&&fx<256&&this.fortSilhouette?.[y*256+fx];
+    if(body&&same&&m[o+2]!==3&&m[o+2]!==6){m[o]=255;m[o+2]=5;coherent++;}
+    if(damage){expected[i]=1;if(!same&&blank){dead[i]=1;m[o]=255;m[o+2]=0;cavity++;}else if(m[o+2]===5)alive[i]=1;}
    }
   }
   if(cavity){
@@ -205,18 +202,19 @@ class FastErasure048 extends CorrectedCampaignRenderer {
   if(s.stage!==8||boss||!this.reliefActive)return;
   const base=ppu.f_bgPatternTable?256:0,m=this.worldMeta,groups=new Map(),hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),blankHash=this.hash(new Uint8Array(64));
   const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
-  for(let y=24;y<240;y+=1)for(let x=0;x<256;x+=1){
-   const src=this.sourceAt(s,origin.x+x,origin.y+y,false);if(!src)continue;
-   const r=this.sourceRecords[src.map.recs[src.index]],policy=this.liveLayerConfigs.get(r?.config);
+  for(const tile of this.wholeTileStates106){
+   const {src,id}=tile,r=this.sourceRecords[src.map.recs[src.index]],policy=this.liveLayerConfigs.get(r?.config);
    if(!policy?.continuousIds.has(r?.id))continue;
-   const key=Math.floor((origin.x+x)/32)+'/'+Math.floor((y-16)/32)+'/'+r.id;
-   let g=groups.get(key);if(!g){g={pixels:[],nativeForeground:0,erased:0,cx:Math.floor((origin.x+x)/32),cy:Math.floor((y-16)/32)};groups.set(key,g);}
-   const i=y*256+x,j=y*320+x+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];g.pixels.push(i);
-   const k=(((src.yy-16)%32)>>3)*4+((src.xx%32)>>3),uv=ppu.bgUVContext[j];
-   const expected=r.hashes[k]!==blankHash,actual=ppu.ptTile[base+id].pix[uv];
-   const same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index]&&hashes[id]===r.hashes[k];
-   if(expected&&actual&&same)g.nativeForeground++;
-   if(expected&&!same&&!actual)g.erased++;
+   const sx=Math.max(0,tile.x),sy=Math.max(24,tile.y);if(sy>=tile.y+8)continue;
+   const cx=Math.floor((origin.x+sx)/32),cy=Math.floor((sy-16)/32),key=cx+'/'+cy+'/'+r.id;
+   let g=groups.get(key);if(!g){g={pixels:[],nativeForeground:0,erased:0,cx,cy};groups.set(key,g);}
+   const pal=ppu.bgAttrContext[Math.max(0,tile.y)*320+sx+32],k=(((src.yy-16)%32)>>3)*4+((src.xx%32)>>3);
+   const expected=r.hashes[k]!==blankHash,same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index]&&hashes[id]===r.hashes[k],pattern=ppu.ptTile[base+id].pix;
+   for(let y=sy;y<Math.min(240,tile.y+8);y++)for(let x=sx;x<Math.min(256,tile.x+8);x++){
+    const i=y*256+x,j=y*320+x+32,actual=pattern[ppu.bgUVContext[j]];g.pixels.push(i);
+    if(expected&&actual&&same)g.nativeForeground++;
+    if(expected&&!same&&!actual)g.erased++;
+   }
   }
   const groupValues=[...groups.values()],nearCache=new Map();
   const nearby=(cx,cy)=>{const key=cx+'/'+cy;let n=nearCache.get(key);if(!n){n={live:false,erased:false};for(const g of groupValues)if(Math.abs(g.cx-cx)<=2&&Math.abs(g.cy-cy)<=2){n.live ||= !!g.nativeForeground;n.erased ||= !!g.erased;}nearCache.set(key,n);}return n;};

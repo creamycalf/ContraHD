@@ -185,6 +185,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   // are negative space within one painted surface, not square damage holes.
   // Fill unchanged neighbours only while a real foreground tile in that same
   // native cell survives. Erased cells and changed eraser tiles stay clean.
+  this.wholeTileStates106=tiles;
   const aliveBodies=new Set();for(const t of tiles)if(t.continuous&&t.occupied)aliveBodies.add(t.key);
   let masterPixels=0,dynamicPixels=0;
   for(const t of tiles){const {x,y,src,view,pal,id,policy,layered,surface}=t,r=this.sourceRecords[src.map.recs[src.index]],dynamic=!t.same&&!layered;let cat=0;
@@ -250,14 +251,24 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   for(const v of records){let slot=s.tiles.get(v.key);if(slot===undefined){slot=s.tiles.size;if(slot>=1024)throw Error('Flame atlas full');s.tiles.set(v.key,slot);}this.flameKeys.add(v.key);const x=slot%32*32,y=Math.floor(slot/32)*32;ax.fillStyle='#000';ax.fillRect(x,y,32,32);if(v.id>=20&&v.id<=25){const yy=v.id>=24?0:v.id>=22?96:224;ax.drawImage(vertical,v.id%2*32,yy,32,32,x,y,32,32);}else{const p=locations[v.id];ax.drawImage(horizontal,p[0],p[1],32,32,x,y,32,32);}const im=colors.createImageData(8,8);for(let i=0;i<64;i++){const c=v.palette[v.pal+v.pattern[i]];im.data[i*4]=c&255;im.data[i*4+1]=c>>8&255;im.data[i*4+2]=c>>16&255;im.data[i*4+3]=255;}colors.putImageData(im,slot%32*8,Math.floor(slot/32)*8);}
  }
  metadata(ppu,stage){
-  super.metadata(ppu,stage);
+  super.metadata(ppu,stage);if(this.wholeFBO)return;
   if([1,3].includes(stage)&&this.baseStateKeys){const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),s=this.stageAtlases[stage];for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.baseStateKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}}
   if(stage!==5||!this.flameKeys)return;const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),s=this.stageAtlases[5];
   for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.flameKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
  }
  auditedFireState(ppu,s,origin,hidden,hud,hashes){
-  let live=0;for(let y=16;y<240;y++)for(let x=0;x<256;x++){const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;const src=this.sourceAt(s,origin.x+x,y,false);if(!src)continue;const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=hashes[id]+'/'+pal;
-   if(this.flameKeys.has(key)){this.worldMeta[o]=255;this.worldMeta[o+2]=3;live++;}else if(id===src.map.ids[src.index]&&pal===src.map.pals[src.index])this.worldMeta[o]=255;
+  const flames=new Uint8Array(1024);for(let id=0;id<256;id++)for(let pal=0;pal<4;pal++)flames[id+pal*256]=this.flameKeys.has(hashes[id]+'/'+pal*4)?1:0;
+  let live=0;
+  for(let y=16;y<240;y++){
+   let src=null,lastCell=-1;
+   for(let x=0;x<256;x++){
+    const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;
+    if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+    const cell=(origin.x+x)>>3;if(cell!==lastCell){lastCell=cell;src=this.sourceAt(s,origin.x+x,y,false);}if(!src)continue;
+    const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];
+    if(flames[id+pal*64]){this.worldMeta[o]=255;this.worldMeta[o+2]=3;live++;}
+    else if(id===src.map.ids[src.index]&&pal===src.map.pals[src.index])this.worldMeta[o]=255;
+   }
   }this.fireStats={livePixels:live};
  }
 

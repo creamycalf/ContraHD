@@ -149,10 +149,12 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
   super.buildWholeState(ppu,s,boss,origin);
   if(!this.detailEnabled||!this.detailReady||!this.reliefActive||boss||![7,8].includes(s.stage))return;
   const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),m=this.worldMeta,hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
+  const eligibleTiles=new Uint8Array(1024),keys=s.stage===7?this.hangarFloorKeys:this.alienCapKeys;
+  for(let id=0;id<256;id++)for(let pal=0;pal<4;pal++)eligibleTiles[id+pal*256]=keys.has(hashes[id]+'/'+pal*4)?1:0;
   let restored=0;
   for(let y=24;y<240;y++)for(let x=0;x<256;x++){
-   const i=y*256+x,o=i*4,j=y*320+x+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=hashes[id]+'/'+pal;
-   const eligible=s.stage===7?this.hangarFloorKeys.has(key):this.alienCapKeys.has(key);if(!eligible)continue;
+   const i=y*256+x,o=i*4,j=y*320+x+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];
+   if(!eligibleTiles[id+pal*64])continue;
    const wx=origin.x+x,map=s.maps[Math.floor(wx/256)],index=(y>>3)*32+((wx&255)>>3);if(!map)continue;
    const r=this.sourceRecords[map.recs[index]];
    // Only the observed hangar floor transition and unchanged alien ground

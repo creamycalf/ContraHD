@@ -76,7 +76,12 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
  }
  findCells066(ppu,config,ids){
   const result=[],phase=ppu.bgUVContext[32*320+32]||0,px=phase&7,py=phase>>3,records=ids.map(id=>this.record066(config,id)).filter(Boolean);
-  for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8)for(const r of records)if(this.matches066(ppu,r,x,y)){result.push({config,id:r.id,x,y,w:32,h:32});break;}
+  for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8)for(const r of records){
+   // Reject by the first visible native tile before the full 16-tile check.
+   const k=(config===2&&[91,92].includes(r.id)?8:y<0?4:0)+(x<0?1:0),j=(y+(k>>2)*8)*320+x+(k%4)*8+32;
+   if(ppu.bgTileContext[j]!==r.tiles[k])continue;
+   if(this.matches066(ppu,r,x,y)){result.push({config,id:r.id,x,y,w:32,h:32});break;}
+  }
   return result;
  }
  decorateWholeFragment(source){
@@ -151,7 +156,8 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    this.stateStats066.truck=this.liveTruck066;this.stateStats066.truckNativeSlots=native;this.stateStats066.pipeSurface='original-metal-pipe';
   }
   if(s.stage===7){
-   for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx,j=y*320+xx+32;if(!protect(i)&&!ppu.ptTile[base+ppu.bgTileContext[j]].pix.some(v=>v)){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
+   const empty=new Uint8Array(256);for(let id=0;id<256;id++)empty[id]=ppu.ptTile[base+id].pix.some(v=>v)?0:1;
+   for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx,j=y*320+xx+32;if(!protect(i)&&empty[ppu.bgTileContext[j]]){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
    const cells=this.findCells066(ppu,6,[108,110,114,115]);for(const c of cells)clean(c.x,c.y,32,32);this.stateStats066.spikeRestorations=cells;
   }
   if(s.stage===8){
