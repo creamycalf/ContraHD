@@ -1,0 +1,243 @@
+{
+  "renderCommit": "ee7ad24",
+  "scope": "Actual PC executable, practice-menu starts,120 seconds per stage with ordinary controller inputs. CDP CPU sampling and PerformanceObserver long tasks; not campaign clearance.",
+  "surface": "Edge headless compositor, same PC resources; viewport1280x720, actual requestAnimationFrame loop, no synthetic ticking",
+  "cpuSampling": false,
+  "stageSeconds": 120,
+  "cases": [
+    {
+      "requestedStage": 1,
+      "endingStage": 1,
+      "elapsed": 120012,
+      "advanced": 7200,
+      "paint": {
+        "count": 7194,
+        "mean": 4.216221851244681,
+        "p95": 5.199999988079071,
+        "max": 20.100000023841858,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7193,
+        "mean": 16.666648130124855,
+        "p95": 17.69999998807907,
+        "max": 31.099999964237213,
+        "over33": 0,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 110.39999997615814,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    },
+    {
+      "requestedStage": 2,
+      "endingStage": 2,
+      "elapsed": 120006.89999997616,
+      "advanced": 7200,
+      "paint": {
+        "count": 7200,
+        "mean": 6.3878055560919975,
+        "p95": 6.700000047683716,
+        "max": 23.69999998807907,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7199,
+        "mean": 16.666981525206868,
+        "p95": 17.69999998807907,
+        "max": 27.80000001192093,
+        "over33": 0,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 116.89999997615814,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    },
+    {
+      "requestedStage": 3,
+      "endingStage": 3,
+      "elapsed": 120013.69999998808,
+      "advanced": 7200,
+      "paint": {
+        "count": 7199,
+        "mean": 4.162786498171105,
+        "p95": 4.399999976158142,
+        "max": 19.69999998807907,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7198,
+        "mean": 16.66932481244956,
+        "p95": 17.600000023841858,
+        "max": 39.5,
+        "over33": 2,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 122.60000002384186,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    },
+    {
+      "requestedStage": 4,
+      "endingStage": 4,
+      "elapsed": 120018.59999996424,
+      "advanced": 7201,
+      "paint": {
+        "count": 7201,
+        "mean": 6.722719066640666,
+        "p95": 7.300000011920929,
+        "max": 16,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7200,
+        "mean": 16.666999999996687,
+        "p95": 17.600000023841858,
+        "max": 28.399999976158142,
+        "over33": 0,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 129,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    },
+    {
+      "requestedStage": 5,
+      "endingStage": 5,
+      "elapsed": 120013.10000002384,
+      "advanced": 7200,
+      "paint": {
+        "count": 7195,
+        "mean": 5.876928422192553,
+        "p95": 6.899999976158142,
+        "max": 14.199999988079071,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7194,
+        "mean": 16.664220183482925,
+        "p95": 17.600000023841858,
+        "max": 35.09999996423721,
+        "over33": 2,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 126.10000002384186,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    },
+    {
+      "requestedStage": 6,
+      "endingStage": 6,
+      "elapsed": 120022.39999997616,
+      "advanced": 7201,
+      "paint": {
+        "count": 7201,
+        "mean": 5.378003055031905,
+        "p95": 5.899999976158142,
+        "max": 12.300000011920929,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7200,
+        "mean": 16.665986111106143,
+        "p95": 17.69999998807907,
+        "max": 27.30000001192093,
+        "over33": 0,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 117.69999998807907,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    },
+    {
+      "requestedStage": 7,
+      "endingStage": 7,
+      "elapsed": 120016,
+      "advanced": 7201,
+      "paint": {
+        "count": 7201,
+        "mean": 5.925315927712558,
+        "p95": 6.5,
+        "max": 21.400000035762787,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7200,
+        "mean": 16.66583333333333,
+        "p95": 17.599999964237213,
+        "max": 31.099999964237213,
+        "over33": 0,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 125.60000002384186,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    },
+    {
+      "requestedStage": 8,
+      "endingStage": 8,
+      "elapsed": 120020.5,
+      "advanced": 7201,
+      "paint": {
+        "count": 7200,
+        "mean": 6.246805555381709,
+        "p95": 6.699999988079071,
+        "max": 25,
+        "over33": 0,
+        "over100": 0
+      },
+      "presentationIntervals": {
+        "count": 7199,
+        "mean": 16.66912071120989,
+        "p95": 17.69999998807907,
+        "max": 28.400000035762787,
+        "over33": 0,
+        "over100": 0
+      },
+      "longTasksOver100": [],
+      "topFunctions": [],
+      "heartbeatMaxGap": 127.69999998807907,
+      "stalledSamples": 0,
+      "pausedSamples": 0,
+      "gl": 0,
+      "accepted": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
