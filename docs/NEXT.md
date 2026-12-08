@@ -1,4 +1,5 @@
 # v103-PC环境动效候选
+当前在做v104：机关邻格原像素与旧前景差分背景分割已修，自动比例改跟随设备；实际exe检查通过，回归/存包进行中。
 当前入口：dist/ContraHD-PC-v103-Environment-Test/ContraHD.exe。
 存包：dist/ContraHD-PC-v103-Environment-Test-20261208.zip；独立存档，旧v102/v101/v100保留。
 校验：1204条目CRC通过、271个文件匹配；旧v100/v101/v102压缩包哈希未变。

@@ -28,7 +28,22 @@ function paintIntermission063(play,hd,terrain){
  window.presentationFlowStats063={branch:ending?'ending':'intermission',held:!!cached,stage:level+1,frame,nativeRoutine:nes.cpu.mem[0x2c]};
  return true;
 }
-function paint(){if(!nes)return;$('lives-count').textContent=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';ctx.imageSmoothingEnabled=false;const play=gameplayPresentationActive(),hd=showHD&&hdAvailable(),terrain=materials&&hdAvailable();if(paintIntermission063(play,hd,terrain))return;if(play&&surface.lastKey!==frame){surface.update(nes);surface.lastKey=frame}ctx.drawImage(play&&(terrain||hd)?renderer.draw(raw,nes.ppu,level,clock,camera,effects,surface,terrain,hd):raw,0,0,1024,960);if(play){if(effects&&hdAvailable())particles.paint(ctx,level,clock,camera,nes,surface,renderer);if(hd){actors.surface=surface;actors.turrets(ctx,nes);actors.enemies(ctx,nes,frame);actors.player(ctx,nes);presentation.drawHUD(ctx,nes,actors)}}else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer)}
+function paint(){
+ if(!nes)return;
+ $('lives-count').textContent=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';ctx.imageSmoothingEnabled=false;
+ const foreground=window.nativeForeground088??=document.createElement('canvas');if(foreground.width!==1024){foreground.width=1024;foreground.height=960;}const fx=foreground.getContext('2d');fx.clearRect(0,0,1024,960);
+ const play=gameplayPresentationActive(),hd=showHD&&hdAvailable(),terrain=materials&&hdAvailable();if(paintIntermission063(play,hd,terrain))return;
+ if(play&&surface.lastKey!==frame){surface.update(nes);surface.lastKey=frame;}
+ ctx.drawImage(play&&(terrain||hd)?renderer.draw(raw,nes.ppu,level,clock,camera,effects,surface,terrain,hd):raw,0,0,1024,960);
+ if(play){
+  // Store explicit foreground alpha, never infer actors by differencing two
+  // opaque backgrounds (which can restore a whole old-width scene panel).
+  if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
+  if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);actors.player(fx,nes);presentation.drawHUD(fx,nes,actors);}
+  ctx.drawImage(foreground,0,0);
+  if(renderer.mechanismOverlay066&&terrain){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
+ }else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer);
+}
 function onFrame(buffer){lastFrameBuffer=buffer;if(skipPresentation048)return;for(let i=0;i<buffer.length;i++)words[i]=0xff000000|buffer[i];rx.putImageData(pixels,0,0)}
 function createCore(startLevel=0){surface.lastKey=null;nes=new jsnes.NES({emulateSound:true,sampleRate:audio.context?.sampleRate||48000,onFrame,onAudioSample:(l,r)=>{if(!booting&&!skipPresentation048)audio.sample(l,r)}});ContraJP.loadJapan(nes,rom);nes.ppu.hdEntitySet=()=>actors.hiddenEntities(nes,showHD&&hdAvailable());nes.ppu.hdSpriteIndices=()=>showHD&&hdAvailable()?presentation.hiddenIndices(nes):new Set();ContraJP.installRenderFilter(nes,()=>showHD&&hdAvailable()&&gameplayPresentationActive());if(startLevel>0){const original=nes.cpu.emulate.bind(nes.cpu);let applied=false;nes.cpu.emulate=function(){if(!applied&&this.REG_PC===0xcc41&&this.mem[0x2c]===0){this.mem[0x30]=startLevel;applied=true;}return original()}}}
 function updateLevel(){const current=nes.cpu.mem[0x30];if(current>=0&&current<8){level=current;if(lastLevel!==level){camera={x:0,y:0};lastX=nes.cpu.mem[0xfd];lastY=nes.cpu.mem[0xfc];lastLevel=level;window.prepareNewArtStage?.(level+1);$('level-name').textContent=`${String(level+1).padStart(2,'0')} / ${missions[level][0]}${practice?' · 练习':''}`;if(started&&!booting)toast(`第 ${level+1} 关 · ${missions[level][0]}`)}}const x=nes.cpu.mem[0xfd],y=nes.cpu.mem[0xfc],dx=(x-lastX+256)%256,dy=(lastY-y+256)%256;if(level===2){if(dy<8)camera.y-=dy}else if(dx<8)camera.x+=dx;lastX=x;lastY=y;}

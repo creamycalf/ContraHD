@@ -30,7 +30,7 @@
   if(overlayGPU)return overlayGPU;
   const compile=(type,src)=>{const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh;};
   const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 v;void main(){v=(p+1.)*.5;gl_Position=vec4(p,0.,1.);}'));
-  gl.attachShader(p,compile(gl.FRAGMENT_SHADER,'precision highp float;varying vec2 v;uniform sampler2D base,finalFrame;void main(){vec4 a=texture2D(base,v),b=texture2D(finalFrame,v);vec3 d=abs(a.rgb-b.rgb);gl_FragColor=max(d.r,max(d.g,d.b))>2./255.?b:vec4(0.);}'));
+  gl.attachShader(p,compile(gl.FRAGMENT_SHADER,'precision highp float;varying vec2 v;uniform sampler2D base,finalFrame;void main(){gl_FragColor=texture2D(finalFrame,v);}'));
   gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
   const priorBinding=gl.getParameter(gl.TEXTURE_BINDING_2D);const textures=[0,1].map(()=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);for(const name of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,name,gl.NEAREST);for(const name of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,name,gl.CLAMP_TO_EDGE);return t;});
   gl.bindTexture(gl.TEXTURE_2D,priorBinding);overlayGPU={program:p,position:gl.getAttribLocation(p,'p'),textures};return overlayGPU;
@@ -46,7 +46,7 @@
   const saved=saveGL(gl);
   try{
   const errors=[];const checkpoint=name=>{const e=gl.getError();if(e)errors.push({name,error:e});};checkpoint("before");const overlay=overlayProgram(gl);checkpoint("program");checkpoint("native-base-cached");
-  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,overlay.textures[1]);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,screen);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);checkpoint("upload");
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,overlay.textures[1]);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,window.nativeForeground088||screen);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);checkpoint("upload");
   const nw=Math.ceil(width);if(!metaCache||metaCache.length!==nw*240*4)metaCache=new Uint8Array(nw*240*4);const meta=metaCache;meta.fill(0);
   for(let y=0;y<240;y++)for(let px=0;px<nw;px++){
    const o=(y*nw+px)*4,nativeX=Math.floor(px+offset);meta[o]=255;
@@ -71,7 +71,7 @@
   const blending=gl.isEnabled(gl.BLEND);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.TRIANGLES,0,6);if(!blending)gl.disable(gl.BLEND);checkpoint("overlay");x.drawImage(renderer.canvas,0,0);
   gl.useProgram(p);
   gl.uniform1f(gl.getUniformLocation(p,'wideWidth083'),0);gl.viewport(0,0,1024,960);
-  audit('horizontal-scene',{sharedShader:true,visibleWidth:width,foregroundDifferenceOnGPU:true,errors,glError:gl.getError()});
+  audit('horizontal-scene',{sharedShader:true,visibleWidth:width,explicitForegroundAlpha:true,errors,glError:gl.getError()});
   }finally{restoreGL(gl,saved);}
  }
  const previous=paint;paint=function(){const r=previous();draw();return r;};window.drawWide083=draw;

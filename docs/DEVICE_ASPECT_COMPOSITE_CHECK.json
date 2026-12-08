@@ -1,0 +1,424 @@
+{
+  "scope": "Frozen actual1950-frame archived-input scene; device ratio geometry, paging, explicit foreground alpha, scenery palette regression. Not campaign clearance.",
+  "cases": [
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 1.7777777777777777,
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 1280,
+      "height": 720,
+      "file": "1280x720-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 1.6,
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 384,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 1280,
+      "height": 800,
+      "file": "1280x800-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 2.3703703703703702,
+        "wide": true,
+        "viewport": {
+          "width": 2560,
+          "height": 1080
+        },
+        "frame": {
+          "width": 2560,
+          "height": 1080
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 569,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 2560,
+      "height": 1080,
+      "file": "2560x1080-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 2.388888888888889,
+        "wide": true,
+        "viewport": {
+          "width": 3440,
+          "height": 1440
+        },
+        "frame": {
+          "width": 3440,
+          "height": 1440
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 573.25,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 3440,
+      "height": 1440,
+      "file": "3440x1440-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 3.5555555555555554,
+        "wide": true,
+        "viewport": {
+          "width": 3840,
+          "height": 1080
+        },
+        "frame": {
+          "width": 3840,
+          "height": 1080
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 853.25,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 3744,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 3840,
+      "height": 1080,
+      "file": "3840x1080-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 1.5,
+        "wide": true,
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "frame": {
+          "width": 1536,
+          "height": 1024
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 360,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 1536,
+      "height": 1024,
+      "file": "1536x1024-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 1.3333333333333333,
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 960
+        },
+        "frame": {
+          "width": 1280,
+          "height": 960
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 320,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 1280,
+      "height": 960,
+      "file": "1280x960-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "device",
+        "ratio": 0.5625,
+        "wide": true,
+        "viewport": {
+          "width": 720,
+          "height": 1280
+        },
+        "frame": {
+          "width": 720,
+          "height": 1280
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "narrow",
+        "sharedShader": false,
+        "fullWorldSimulation": false,
+        "errors": []
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 720,
+      "height": 1280,
+      "file": "720x1280-auto.png"
+    },
+    {
+      "layout": {
+        "requested": "16:9",
+        "resolved": "16:9",
+        "ratio": 1.7777777777777777,
+        "wide": true,
+        "viewport": {
+          "width": 2560,
+          "height": 1080
+        },
+        "frame": {
+          "width": 1920,
+          "height": 1080
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 426.75,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 2560,
+      "height": 1080,
+      "file": "2560x1080-16x9.png"
+    },
+    {
+      "layout": {
+        "requested": "16:10",
+        "resolved": "16:10",
+        "ratio": 1.6,
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1152,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "wide": {
+        "stage": 1,
+        "branch": "horizontal-scene",
+        "sharedShader": true,
+        "fullWorldSimulation": false,
+        "errors": [],
+        "visibleWidth": 384,
+        "explicitForegroundAlpha": true,
+        "glError": 0
+      },
+      "paging": {
+        "stage": 1,
+        "width": 2736,
+        "height": 2160,
+        "rects": 2
+      },
+      "opaque": 4212,
+      "clear": 967536,
+      "candidates": 1024,
+      "paletteRegression": 0,
+      "readOnly": true,
+      "gl": 0,
+      "width": 1280,
+      "height": 720,
+      "file": "1280x720-16x10.png"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

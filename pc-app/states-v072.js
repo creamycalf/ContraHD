@@ -180,9 +180,10 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   ctx.beginPath();for(let yy=Math.max(0,Math.floor(y));yy<Math.min(240,y+h);yy++){let start=-1;for(let xx=Math.max(0,Math.floor(x));xx<=Math.min(256,x+w);xx++){const on=xx<Math.min(256,x+w)&&this.worldMeta[(yy*256+xx)*4]===255;if(on&&start<0)start=xx;if(!on&&start>=0){ctx.rect(start*4,yy*4,(xx-start)*4,4);start=-1;}}}ctx.clip();
  }
  draw(...args){
+  this.mechanismOverlay066=null;
   const rendered=super.draw(...args);if(!this.statesReady066||!this.reliefActive||!args[7])return rendered;
   if(!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066&&!this.guardianDamage066?.length)return rendered;
-  this.frame066??=document.createElement('canvas');const c=this.frame066;if(c.width!==1024){c.width=1024;c.height=960;}const x=c.getContext('2d');x.clearRect(0,0,1024,960);x.drawImage(rendered,0,0);x.imageSmoothingEnabled=true;
+  this.frame066??=document.createElement('canvas');const c=this.frame066;if(c.width!==1024){c.width=1024;c.height=960;}const x=c.getContext('2d');x.clearRect(0,0,1024,960);x.imageSmoothingEnabled=true;
   const ppu=args[1],fade=Math.max(...ppu.imgPalette.map(c=>Math.max(c&255,c>>8&255,c>>16&255)))/255;
   for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
   const truck=this.liveTruck066;if(truck){
@@ -213,7 +214,8 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
     const r=this.record066(cell.config,cell.id);
     for(let q=0;q<4;q++){const pal=r.palette>>(q*2)&3,colors=ppu.imgPalette.slice(pal*4+1,pal*4+4),ref=r.colors.slice(pal*4+1,pal*4+4),peak=cs=>Math.max(0,...cs.map(c=>Math.max(c&255,c>>8&255,c>>16&255)));x.globalAlpha=Math.min(1,peak(colors)/Math.max(1,peak(ref)));x.drawImage(cell.image,q%2*64,(q>>1)*64,64,64,(cell.x+q%2*16)*4,(cell.y+(q>>1)*16)*4,64,64);}
    }else x.drawImage(cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
-  return c;
+  this.mechanismOverlay066=c;
+  const composed=this.composedFrame066??=document.createElement('canvas');composed.width=1024;composed.height=960;const cx=composed.getContext('2d');cx.drawImage(rendered,0,0);cx.drawImage(c,0,0);return composed;
  }
 }
 
