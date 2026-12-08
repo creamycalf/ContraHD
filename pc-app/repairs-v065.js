@@ -41,7 +41,7 @@ class CorrectedSceneRenderer065 extends IntegratedCampaignRenderer062 {
   if(!this.reliefActive)return;
   const m=this.worldMeta,base=ppu.f_bgPatternTable?256:0,hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
   const protectedAt=i=>{const o=ppu.pixrendered[i]&255;return o<65&&!hidden.has(ppu.entityOwners?.[o])&&!hud.has(o);};
-  if(s.stage===5&&this.snowMaterial065){
+  if(s.stage===5&&this.snowMaterial065&&!this.statesReady066){
    let water=0;const partPolicy=this.liveLayerConfigs.get(4),hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
    for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){
     const i=y*256+xx,o=i*4;if(protectedAt(i))continue;

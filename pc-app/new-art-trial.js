@@ -46,7 +46,8 @@
      r.guardianStates066=old.guardian.map(original=>{const c=document.createElement('canvas');c.width=a.width;c.height=a.height;const x=c.getContext('2d');x.drawImage(a.canvas,0,0);x.drawImage(original,0,0,original.width/3,original.height*320/896,0,0,c.width/3,c.height*320/896);return c;});
      s.image=r.guardianStates066[0];
     }else{s.image=a.canvas;s.trialAsset=a;if(stage===1){r.unifiedStageOne.image=a.canvas;r.previousStageOne.image=a.canvas;}if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
-    if(a.width<=4096&&a.height<=4096&&!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
+    const limit=window.CONTRA_PC_FULL_ATLAS?Math.min(r.gl.getParameter(r.gl.MAX_TEXTURE_SIZE),16384):4096;
+    if(a.width<=limit&&a.height<=limit&&a.width*a.height<=64000000&&!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
     r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};paint();
    }catch(e){this.failures[stage]=e.message;window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}finally{this.loading.delete(stage);}
   }

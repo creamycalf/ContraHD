@@ -71,7 +71,7 @@ class IntegratedCampaignRenderer062 extends CampaignPolishRenderer061 {
   source=source.slice(0,a)+`if(sceneRevision062>.5&&dreadLight061>.5&&sceneStage==8.){
     // A continuous material hue selects the rear web, instead of cutting the
     // grade at rectangular native collision/HUD cells. Warm flesh stays bright.
-    float safe=cat<3.?smoothstep(.025,.145,art.b-art.r):0.;
+    float safe=smoothstep(.025,.145,art.b-art.r);
     vec2 wp=origin+p;float lum=dot(art,vec3(.2126,.7152,.0722));
     float ridge=smoothstep(.12,.39,max(art.r,art.b)-art.g*.65);
     float wave=.5+.5*sin(wp.x*.031+wp.y*.019-time*1.35);

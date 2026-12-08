@@ -36,6 +36,7 @@ class FlowingWaterRenderer extends LivingCampaignRenderer {
   return source;
  }
  bindWholeExtras(...args){
+  if(!this.environmentActive)return super.bindWholeExtras(...args);
   const d=this.environmentData,codes=this.sourceSurface?.codes;
   // Protect the full two-native-pixel square around every solid edge,
   // including diagonal corners that the parent's Manhattan distance misses.
@@ -53,6 +54,7 @@ class FlowingWaterRenderer extends LivingCampaignRenderer {
  }
  buildWholeState(...args){
   super.buildWholeState(...args);
+  if(!this.environmentActive)return;
   const d=this.environmentData;let foamPixels=0;
   for(let y=0;y<240;y++)for(let x=0;x<256;x++){
    const o=(y*256+x)*4;d[o+1]=0;if(!d[o])continue;

@@ -5,7 +5,7 @@ R=Path(__file__).resolve().parents[1];old=R/'dist/ContraHD-PC-v104-Adaptive-Test
 shutil.copytree(old,P,dirs_exist_ok=True);shell=P/'resources/app';game=shell/'game'
 for p in (R/'pc-app').iterdir():
  if p.is_file() and p.suffix in ['.js','.css']:shutil.copy2(p,game/'pc-app'/p.name)
-html=(R/'pc-app/preview.html').read_text(encoding='utf8').replace('<script src="boot-v063.js">','<script>window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;window.CONTRA_WIDE_LAYOUT_DEFAULT=true;</script><script src="boot-v063.js">').replace('v0.93 · 宽屏开发测试版','v105 · 性能与连续画面测试版')
+html=(R/'pc-app/preview.html').read_text(encoding='utf8').replace('<script src="boot-v063.js">','<script>window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;window.CONTRA_WIDE_LAYOUT_DEFAULT=true;window.CONTRA_PC_FULL_ATLAS=true;</script><script src="boot-v063.js">').replace('v0.93 · 宽屏开发测试版','v105 · 性能与连续画面测试版')
 for name in ['index.html','preview.html']:(game/'pc-app'/name).write_text(html,encoding='utf8')
 main=(old/'resources/app/main.cjs').read_text(encoding='utf8').replace('ContraHD-PC-v104-Adaptive','ContraHD-PC-v105-Performance').replace('v104 自适应宽屏测试','v105 性能与连续画面测试')
 needle="app.commandLine.appendSwitch('autoplay-policy','no-user-gesture-required');"

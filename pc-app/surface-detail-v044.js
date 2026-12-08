@@ -153,11 +153,11 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
   for(let y=24;y<240;y++)for(let x=0;x<256;x++){
    const i=y*256+x,o=i*4,j=y*320+x+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=hashes[id]+'/'+pal;
    const eligible=s.stage===7?this.hangarFloorKeys.has(key):this.alienCapKeys.has(key);if(!eligible)continue;
-   const src=this.sourceAt(s,origin.x+x,origin.y+y,false);if(!src)continue;
-   const r=this.sourceRecords[src.map.recs[src.index]];
+   const wx=origin.x+x,map=s.maps[Math.floor(wx/256)],index=(y>>3)*32+((wx&255)>>3);if(!map)continue;
+   const r=this.sourceRecords[map.recs[index]];
    // Only the observed hangar floor transition and unchanged alien ground
    // caps are scenery. Never apply this to claws, mouths, eyes or erasers.
-   if(s.stage===7?!(r?.config===6&&r.id===17&&[80,81,82,157].includes(id)&&pal===0):!(r?.config===7&&[2,3,18,19].includes(id)&&pal===4&&id===src.map.ids[src.index]&&pal===src.map.pals[src.index]))continue;
+   if(s.stage===7?!(r?.config===6&&r.id===17&&[80,81,82,157].includes(id)&&pal===0):!(r?.config===7&&[2,3,18,19].includes(id)&&pal===4&&id===map.ids[index]&&pal===map.pals[index]))continue;
    const owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
    if(m[o]!==255||m[o+2]!==0){m[o]=255;m[o+2]=0;restored++;}
   }

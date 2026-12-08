@@ -52,11 +52,12 @@
   const errors=[];const checkpoint=name=>{if(!window.CONTRA_RENDER_DIAGNOSTICS)return;const e=gl.getError();if(e)errors.push({name,error:e});};checkpoint("before");  const nw=Math.ceil(width);if(!metaCache||metaCache.length!==nw*240*4)metaCache=new Uint8Array(nw*240*4);const meta=metaCache;meta.fill(0);const metaWords=new Uint32Array(meta.buffer),nativeWords=new Uint32Array(renderer.worldMeta.buffer);
   const firstCell=Math.floor(left/16),cellColumns=Math.ceil((left+nw)/16)-firstCell,fallback=new Uint8Array(cellColumns*15*2);
   for(let y=0;y<15;y++)for(let c=0;c<cellColumns;c++){const wx=(firstCell+c)*16,at=renderer.sourceAt(s,wx,y*16,false),o=(y*cellColumns+c)*2;if(at){fallback[o]=at.map.pals[at.index]/4;fallback[o+1]=renderer.wideWorld.terrain(level,wx,y*16)??0;}}
-  for(let y=0;y<240;y++)for(let px=0;px<nw;px++){
-   const o=(y*nw+px)*4,nativeX=Math.floor(px+offset);meta[o]=255;
-   if(nativeX>=0&&nativeX<256&&y>=16){metaWords[o>>2]=nativeWords[y*256+nativeX];}
-   else{const at=((y>>4)*cellColumns+Math.floor((left+px)/16)-firstCell)*2;meta[o+3]=fallback[at];if(fallback[at+1]===2)meta[o+2]=1;}
+  for(let cy=0;cy<15;cy++)for(let c=0;c<cellColumns;c++){
+   const at=(cy*cellColumns+c)*2,value=(fallback[at]<<24)|(fallback[at+1]===2?1<<16:0)|255,lo=Math.max(0,Math.ceil((firstCell+c)*16-left)),hi=Math.min(nw,Math.ceil((firstCell+c+1)*16-left));
+   for(let y=cy*16;y<(cy+1)*16;y++)metaWords.fill(value,y*nw+lo,y*nw+hi);
   }
+  const destination=Math.max(0,Math.ceil(-offset)),nativeStart=Math.max(0,Math.floor(destination+offset)),copyWidth=Math.max(0,Math.min(256-nativeStart,nw-destination));
+  for(let y=16;y<240;y++)metaWords.set(nativeWords.subarray(y*256+nativeStart,y*256+nativeStart+copyWidth),y*nw+destination);
   if(renderer.canvas.width!==w)renderer.canvas.width=w;
   const p=renderer.wholeProgram;gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,w,960);gl.useProgram(p);
   gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.enableVertexAttribArray(renderer.wholePosition);gl.vertexAttribPointer(renderer.wholePosition,2,gl.FLOAT,false,0,0);
