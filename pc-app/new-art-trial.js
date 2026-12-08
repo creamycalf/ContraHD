@@ -17,7 +17,7 @@
    return texture2D(painting,d.xy+clamp((at-s.xy)/max(s.zw,vec2(.000001)),vec2(0.),vec2(1.))*d.zw);
   }`;
  };
- const image=url=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(Error('候选图片加载失败'));i.src=url;});
+ const image=async url=>{const response=await fetch(url);if(!response.ok)throw Error('候选图片加载失败');return createImageBitmap(await response.blob());};
  const loadManifest=()=>fetch('../art/new-art-trial/manifest.json').then(r=>{if(!r.ok)throw Error('候选清单加载失败');return r.json();});
  class TrialScenes{
   constructor(renderer){this.r=renderer;this.enabled=false;this.assets=new Map();this.originals=new Map();this.loading=new Set();this.failures={};this.manifest=null;}

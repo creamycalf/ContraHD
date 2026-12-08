@@ -1,0 +1,42 @@
+{
+  "status": "候选；树冠光晕否定，不安装",
+  "specs": [
+    {
+      "key": "stage2_bulkhead",
+      "args": {
+        "referenced_image_paths": [
+          "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v106-development/references/stage2-bulkhead-reference.png"
+        ],
+        "transparent_background": false,
+        "prompt": "Precise outpainting edit for a2.5D HD action-game room. Reference layout is560x240: the existing central room is x152..407, including its outer steel frame. Fill only the empty left and right columns. Preserve the complete middle room exactly, including red door, blue floor, perspective, lighting, all trim geometry and current color. Extend the room's existing walls outward as substantial impassable base bulkheads: thick steel structural columns, heavy wall sections, integrated conduits, welded armored surfaces and doorway structural depth. Match the middle's blue-grey brushed-metal texture, material scale and brightness. The side structures must look naturally connected to the middle frame with no pasted borders, flat dark panels or straight color seams. No additional playable floor, no walkable ledges, no targets, no enemies, no open corridors in the sides. It must read as one naturally broad base room with solid walls at the original play boundary. Fill the complete21:9-wide image, no empty margins or text. Create refined high-resolution detail, preferably2520x1080, keeping the same560x240 composition."
+      }
+    },
+    {
+      "key": "stage4_bulkhead",
+      "args": {
+        "referenced_image_paths": [
+          "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v106-development/references/stage4-bulkhead-reference.png"
+        ],
+        "transparent_background": false,
+        "prompt": "Precise outpainting edit for a2.5D HD action-game base room. Existing middle x152..407 of a560x240 layout is invariant: preserve its green door, red floor, steel corridor walls, pipework frame, positions and perspective exactly. Fill ONLY the empty side columns with naturally connected, impassable thick base bulkheads: load-bearing steel columns, dense structural framing, integrated pipes and armored service panels. Continue the existing blue-steel piping and warm red reflected lighting, with the same brightness and detailed painted style as the middle. Avoid darkness that looks like a separate decorative board. No additional playable floor, no walkable steps, enemies, targets, open passageways or machinery that implies gameplay. The room should read as one coherent wide structural space with solid walls at the old play boundary. No visible straight collage seams, flat filler, grid wallpaper, labels, text or empty margins. Prefer2520x1080 output, same21:9-wide whole composition."
+      }
+    },
+    {
+      "key": "palm_crown_clean",
+      "args": {
+        "referenced_image_paths": [
+          "F:/aiworkspace/codexworkspace/rea/FCHD/ContraHD/ContraHD-Transfer-v076/project/art/v106-development/generated/palm-crown-a.png"
+        ],
+        "transparent_background": true,
+        "prompt": "Background-extraction edit. Keep the entire palm crown's frond shape and every tip exactly. REMOVE the broad green/yellow fog, glow, halo and all background color completely. Every pixel outside the real leaves and petioles must be actual alpha0, including all gaps between fronds. Solid leaf interiors should be opaque alpha255, with natural antialiasing only on the fine leaf edges. Absolutely no colored cloud, vignette, drop shadow, background plate or rectangular alpha gradient. Preserve the warm upper-left yellow-green highlights, dark olive leaves and cool teal leaf shadows themselves. Complete standalone crown with one petiole hub, no trunk and no crop. Deliver a clean genuinely transparent sprite, not a crown painted over translucent green."
+      }
+    },
+    {
+      "key": "waterfall_flow_b",
+      "args": {
+        "transparent_background": true,
+        "prompt": "New seamless game waterfall highlight effect strip, tall2:3 aspect. True transparent alpha0 background with NO fog plate, NO opaque colored water and NO gradient background. Sparse finely hand-painted white water threads and broken little foam filaments falling vertically. About80 percent genuinely transparent gaps; opaque material only on narrow threads with natural soft edges. Irregular strand lengths and thickness; no regular stripes. Both top and bottom tile seamlessly for continuous downward scrolling, no beginning or end to the fall.2.5D HD painted action-game style. No rocks, shoreline, pools, plants, text or glow cloud. This texture will add only brightness to an already-painted waterfall, so retain its underlying color and form."
+      }
+    }
+  ]
+}
