@@ -176,7 +176,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    // Heart arteries share two records with the small opening pods. Keep the
    // high-ID artery tiles coherent; low-ID pod poses still use the live atlas.
    const artery=r?.config===17&&[0x6a,0x6e].includes(r.id)&&(id>=128||id===0&&pal===12);
-   let matte=null,mx=0,my=0;const continuous=!!policy?.continuousIds.has(r.id)||artery,background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
+   let matte=null,mx=0,my=0;const continuous=(!!policy?.continuousIds.has(r.id)||artery)&&!(s.stage===6&&origin.x+sx>=3264),background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
    if(layered&&!surface&&!continuous){mx=x-(xx&31);my=y-((yy-(map.height===240?16:0))&31);const mk=r.config+'/'+mx+'/'+my;matte=mattes.get(mk);if(!matte){matte=this.nativeRecessMatte(ppu,mx,my,base,hashes,policy);mattes.set(mk,matte);}}
    if(continuous&&!this.layerReferencePalette)this.layerReferencePalette=r.colors;
    const t=pool[used++];t.x=x;t.y=y;t.src=src;t.key=key;t.view=view;t.pal=terrainPalette?map.pals[index]:pal;t.id=id;t.same=same;t.policy=policy;t.layered=layered;t.surface=surface;t.matte=matte;t.mx=mx;t.my=my;t.continuous=continuous;t.occupied=occupied;tiles.push(t);

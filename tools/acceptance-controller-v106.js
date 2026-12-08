@@ -128,3 +128,5 @@ window.makeAcceptanceDriver106=function(stage){
  return{plan,progress:()=>progress(nes.cpu.mem),foes:()=>foes(nes.cpu.mem),actualStateRestores:0,actualMemoryWrites:0};
 };
 
+
+

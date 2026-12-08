@@ -9,7 +9,7 @@ out.mkdir(exist_ok=True)
 sources = {
     1: 'v106-practice-input', 2: 'v106-base-stable-views',
     3: 'v106-stage3-native-fast', 4: 'v106-base-stable-views',
-    5: 'v106-stage5-complete-truck', 6: 'v106-stage6-manual-input',
+    5: 'v106-stage5-boss-complete', 6: 'v106-stage6-manual-input',
     7: 'v106-short-horizon-input', 8: 'v106-practice-input',
 }
 report = {'scope': 'Eight independent actual practice-menu starts with recorded controller inputs; not a continuous campaign. No live snapshot injection.', 'cases': [], 'errors': []}

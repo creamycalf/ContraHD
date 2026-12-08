@@ -12,13 +12,13 @@ class WorldBackground095 {
  }
  group(renderer,core,stage,bx,by,hashes){
   const model=core.worldTiles095,s=renderer.worldStages[stage],atlas=renderer.stageAtlases[stage],ppu=core.ppu,base=ppu.f_bgPatternTable?256:0,cells=[];
-  let signature='';
+  let signature='native-gate-alpha106:';
   for(let y=0;y<4;y++)for(let x=0;x<4;x++){
    const wx=bx+x*8,wy=by+y*8,src=renderer.sourceAt(s,wx,wy,false);if(!src){cells.push(null);continue;}
    const r=renderer.sourceRecords[src.map.recs[src.index]],policy=renderer.liveLayerConfigs.get(r.config),id=model.tiles.get(model.key(stage,wx/8,wy/8))??src.map.ids[src.index],pal=(model.palettes.get(model.key(stage,Math.floor(wx/16),Math.floor(wy/16)))??src.map.pals[src.index]/4)*4,key=hashes[base+id]+'/'+pal;
    const truck=stage===4?renderer.liveTruck066:null,truckWorldX=truck?(renderer.wholeStats.origin.x+truck.x):0,wholeVehicle=!!truck&&wx+8>truckWorldX&&wx<truckWorldX+96&&wy+8>truck.y&&wy<truck.y+68;
    const bg=policy?.backgroundValues[pal],foreground=!wholeVehicle&&!!policy&&!policy.surfaceKeys.has(key)&&(policy.ids.has(r.id)||policy.partKeys.has(key))&&ppu.ptTile[base+id].pix.some(v=>v&&!bg?.includes(v));
-   const same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index],cell={x,y,wx,wy,id,pal,key,foreground,same,source:r,continuous:!!policy?.continuousIds.has(r.id)};cells.push(cell);signature+='|'+id+':'+pal+':'+hashes[base+id]+':'+Number(foreground);
+   const same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index],cell={x,y,wx,wy,id,pal,key,foreground,same,source:r,continuous:!!policy?.continuousIds.has(r.id)&&!(s.stage===6&&wx>=3264)};cells.push(cell);signature+='|'+id+':'+pal+':'+hashes[base+id]+':'+Number(foreground);
    if(foreground||cell.continuous){const tint=this.tints;signature+=':'+ppu.imgPalette.slice(pal,pal+4).join(',')+':'+(tint?[tint.global,tint.fade[pal/4],...tint.palette[pal/4]].join(','):'');}
   }
   const cacheKey=stage+':'+bx+':'+by,cached=this.cache.get(cacheKey);if(cached?.signature===signature)return cached;
