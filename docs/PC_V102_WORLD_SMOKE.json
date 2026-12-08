@@ -1,0 +1,73 @@
+{
+  "scope": "Actual packaged PC, public new campaign and360 ordinary RIGHT/FIRE frames, then frozen-core two-aspect rendering. Not full campaign.",
+  "cases": [
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "branch": "horizontal-scene",
+      "newArt": true,
+      "worldRuntime": true,
+      "firstFirePermission": true,
+      "spawn": {
+        "calls": 366,
+        "early": 6,
+        "created": 6,
+        "blocked": 345,
+        "generationCalls": 366,
+        "generated": 0
+      },
+      "background": {
+        "groups": 1,
+        "missing": []
+      },
+      "gl": 0
+    },
+    {
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "branch": "horizontal-scene",
+      "newArt": true,
+      "worldRuntime": true,
+      "firstFirePermission": true,
+      "spawn": {
+        "calls": 366,
+        "early": 6,
+        "created": 6,
+        "blocked": 345,
+        "generationCalls": 366,
+        "generated": 0
+      },
+      "background": {
+        "groups": 1,
+        "missing": []
+      },
+      "gl": 0
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

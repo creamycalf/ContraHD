@@ -117,7 +117,11 @@
     // Recentring an in-window actor changes persistent ROM X fields as well
     // as edge decisions, even though its world position has not changed.
     const actorX=p.x+env.origin.x-(p.originX??env.origin.x),nativeX=actorX-env.origin.x;
-    call.ox=nativeX>=0&&nativeX<=255?env.origin.x:actorX-128;
+    // A wide actor approaching the old edge must be recentered BEFORE its
+    // next native move wraps an 8-bit X through 0 and enters the ROM cleanup.
+    // Original-width diagnostics retain the original representable frame.
+    const representable=env.view.width>256?nativeX>=32&&nativeX<=224:nativeX>=0&&nativeX<=255;
+    call.ox=representable?env.origin.x:actorX-128;
     m[0x33e+slot]=Math.round(actorX-call.ox)&255;m[0x30a+slot]=p.sprite;
     for(let i=0;i<2;i++){const x=m[0x334+i],worldX=env.origin.x+x,local=worldX-call.ox,masked=local<0||local>255,projected=Math.max(0,Math.min(255,Math.round(local)));call.players.push({slot:i,x,worldX,projected,masked,state:m[0x90+i]});m[0x334+i]=projected;}
     call.bullets=this.core.liveEnemies093.projectBullets(call.ox);this.stats.virtual++;

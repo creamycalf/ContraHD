@@ -1,5 +1,19 @@
 # 美术审看总览
 
+## v102-PC连续宽屏测试版
+
+[运行ContraHD.exe](../dist/ContraHD-PC-v102-World-Test/ContraHD.exe) · [独立测试ZIP](../dist/ContraHD-PC-v102-World-Test-20261208.zip)。自动16:9/16:10，设置可锁定，独立存档；旧v100/v101保留。
+
+本次修复共用视野边界：环境遮罩扩到完整宽度，机关在人物前景之前绘制，桥梁跨原256像素边缘保持完整；固定入口接上原生世界敌人生成/活动/退场路径。16:10使用自身活动宽度。另修固定枪世界坐标漂移，以及宽屏敌人在旧8位坐标边缘提前回绕的问题。原生动作、伤害、弹速、碰撞保持，首次开火启用原版距离许可。
+
+[五关实际画面总览](../verification-current/wide-continuity/review.jpg) · [修复前桥梁截断](../verification-current/a102/stage-1-frame-650-new.png) · [修复后同650帧桥梁](../verification-current/wide-continuity/stage1-16x9-650.png)。这些是原始路线输入的诊断采样，非全流程通关证明。
+
+验证：第1/5/6/7/8关两比例各1800帧，10组均无检出的旧边界异常退场、固定枪漂移或缺失机关/角色素材，绘制只读、GL0；八关原比例各600帧逐帧2KB RAM与原生核心一致。第7关1576帧退场经原生执行轨迹确认是死亡清理，保留记录。第1/7/8关真实中途存档恢复后120帧CPU及世界状态一致。实际exe普通新战役360帧后，两比例渲染/默认新图/活动路径检查通过。
+
+[连续性检查](WIDE_CONTINUITY_CHECK.json) · [恢复检查](WIDE_WORLD_RESUME_CHECK.json) · [实际exe检查](PC_V102_WORLD_SMOKE.json) · [存包检查](PC_V102_ARCHIVE_CHECK.json)。完整宽屏八关人工实战和首发路线覆盖仍未通过验收；旧3命输入首发仅覆盖3/6枪，不以启动、采样或99命诊断冒充通关。
+
+追加验证：[352项原生敌人执行坐标对照](WIDE_V102_NATIVE_ACTOR_CHECK.json)全部通过。ZIP为760730827字节、1203条目CRC通过，270个源码与素材文件一致，旧v100/v101压缩包哈希未变。
+
 ## v101-PC宽屏测试版
 
 [运行ContraHD.exe](../dist/ContraHD-PC-v101-Widescreen-Test/ContraHD.exe) · [独立测试ZIP，约726MiB](../dist/ContraHD-PC-v101-Widescreen-Test-20261208.zip)。同一版本自动适配16:9/16:10，设置→宽屏比例可手动锁定，F11全屏。横向关扩展视野，人物/地形等比；基地与瀑布主体保留原比例并显示侧边装饰。沿用v100全部新图及能源Boss4姿态，独立存档，旧包保留。

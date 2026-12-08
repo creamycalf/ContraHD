@@ -1,0 +1,34 @@
+{
+  "scope": "Native entry snapshots with recentered live-CPU execution. Native viewport isolates coordinate recentering from authorized wide-edge changes. Diagnostic coverage, not campaign completion.",
+  "wide": false,
+  "stages": [
+    {
+      "stage": 1,
+      "frames": 4560,
+      "fixtures": 67
+    },
+    {
+      "stage": 5,
+      "frames": 8143,
+      "fixtures": 86
+    },
+    {
+      "stage": 6,
+      "frames": 5953,
+      "fixtures": 54
+    },
+    {
+      "stage": 7,
+      "frames": 6611,
+      "fixtures": 86
+    },
+    {
+      "stage": 8,
+      "frames": 6306,
+      "fixtures": 59
+    }
+  ],
+  "cases": 352,
+  "failures": 0,
+  "passed": true
+}

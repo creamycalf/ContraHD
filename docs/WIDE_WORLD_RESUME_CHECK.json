@@ -1,0 +1,25 @@
+{
+  "scope": "Mid-run actual wide core snapshots restored into a new core; subsequent120 ordinary input frames compare CPU and world ownership/state, not campaign clearance",
+  "cases": [
+    {
+      "stage": 1,
+      "same": true,
+      "frames": 120,
+      "gl": 0
+    },
+    {
+      "stage": 7,
+      "same": true,
+      "frames": 120,
+      "gl": 0
+    },
+    {
+      "stage": 8,
+      "same": true,
+      "frames": 120,
+      "gl": 0
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "status": "候选",
+  "entry": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v102-World-Test\\ContraHD.exe",
+  "independentUserData": "ContraHD-PC-v102-World",
+  "aspects": [
+    "auto",
+    "16:9",
+    "16:10"
+  ],
+  "worldRuntime": true,
+  "firstFirePermission": true,
+  "androidBuilt": false
+}

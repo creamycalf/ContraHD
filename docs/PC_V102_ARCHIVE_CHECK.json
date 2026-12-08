@@ -1,0 +1,19 @@
+{
+  "status": "候选",
+  "entry": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v102-World-Test\\ContraHD.exe",
+  "archive": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v102-World-Test-20261208.zip",
+  "bytes": 760730827,
+  "sha256": "dd3f2fe1ed2b1602458d244437081f05db80216101bd143f9c0430806db0587d",
+  "entries": 1203,
+  "crcPassed": true,
+  "sourceFilesMatched": 270,
+  "oldV100AndV101ArchivesUnchanged": true,
+  "aspects": [
+    "auto",
+    "16:9",
+    "16:10"
+  ],
+  "independentUserData": "ContraHD-PC-v102-World",
+  "androidBuilt": false,
+  "limitations": "Five horizontal stages sampled1800 frames per aspect; native eight stages600-frame RAM parity. Not full wide campaign or complete first-fire route coverage."
+}

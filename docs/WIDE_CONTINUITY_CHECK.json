@@ -1,0 +1,3093 @@
+{
+  "scope": "Five horizontal stages, both aspects, actual original inputs; one authorized99-life initialization per diagnostic entry. Native-width RAM parity separately uses original lives. Not full campaign clearance.",
+  "wide": [
+    {
+      "stage": 1,
+      "aspect": "16:9",
+      "frames": 1800,
+      "earlyVisible": 1706,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1800,
+        "early": 16,
+        "created": 16,
+        "blocked": 771,
+        "generationCalls": 1800,
+        "generated": 7
+      },
+      "readOnly": true,
+      "viewWidth": 426.66666666666663,
+      "lives": 97,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 567,
+            "y": 0
+          },
+          "world": {
+            "drawn": 3,
+            "missing": [],
+            "active": 5,
+            "spawn": {
+              "calls": 650,
+              "early": 8,
+              "created": 8,
+              "blocked": 305,
+              "generationCalls": 650,
+              "generated": 4
+            },
+            "actors": {
+              "calls": 2469,
+              "virtual": 1368,
+              "children": 0,
+              "aims": 6,
+              "distances": 208,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 3,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage1-16x9-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 655,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 7,
+            "spawn": {
+              "calls": 750,
+              "early": 9,
+              "created": 9,
+              "blocked": 370,
+              "generationCalls": 750,
+              "generated": 4
+            },
+            "actors": {
+              "calls": 2942,
+              "virtual": 1648,
+              "children": 0,
+              "aims": 6,
+              "distances": 218,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage1-16x9-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 1102,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 9,
+            "spawn": {
+              "calls": 1200,
+              "early": 13,
+              "created": 13,
+              "blocked": 474,
+              "generationCalls": 1200,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 5529,
+              "virtual": 2590,
+              "children": 0,
+              "aims": 9,
+              "distances": 414,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage1-16x9-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 1341,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 4,
+            "spawn": {
+              "calls": 1800,
+              "early": 16,
+              "created": 16,
+              "blocked": 771,
+              "generationCalls": 1800,
+              "generated": 7
+            },
+            "actors": {
+              "calls": 8601,
+              "virtual": 4281,
+              "children": 1,
+              "aims": 13,
+              "distances": 420,
+              "worldCombatHits": 1
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage1-16x9-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 1,
+      "aspect": "16:10",
+      "frames": 1800,
+      "earlyVisible": 1172,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1800,
+        "early": 17,
+        "created": 17,
+        "blocked": 881,
+        "generationCalls": 1800,
+        "generated": 5
+      },
+      "readOnly": true,
+      "viewWidth": 384,
+      "lives": 98,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 567,
+            "y": 0
+          },
+          "world": {
+            "drawn": 2,
+            "missing": [],
+            "active": 4,
+            "spawn": {
+              "calls": 650,
+              "early": 8,
+              "created": 8,
+              "blocked": 347,
+              "generationCalls": 650,
+              "generated": 4
+            },
+            "actors": {
+              "calls": 2597,
+              "virtual": 1400,
+              "children": 0,
+              "aims": 6,
+              "distances": 167,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 3,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage1-16x10-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 655,
+            "y": 0
+          },
+          "world": {
+            "drawn": 2,
+            "missing": [],
+            "active": 7,
+            "spawn": {
+              "calls": 750,
+              "early": 8,
+              "created": 8,
+              "blocked": 380,
+              "generationCalls": 750,
+              "generated": 4
+            },
+            "actors": {
+              "calls": 3052,
+              "virtual": 1607,
+              "children": 1,
+              "aims": 6,
+              "distances": 167,
+              "worldCombatHits": 1
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage1-16x10-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 1102,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 9,
+            "spawn": {
+              "calls": 1200,
+              "early": 13,
+              "created": 13,
+              "blocked": 506,
+              "generationCalls": 1200,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 5716,
+              "virtual": 2573,
+              "children": 1,
+              "aims": 9,
+              "distances": 330,
+              "worldCombatHits": 1
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage1-16x10-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 1500,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 4,
+            "spawn": {
+              "calls": 1800,
+              "early": 17,
+              "created": 17,
+              "blocked": 881,
+              "generationCalls": 1800,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 8150,
+              "virtual": 3501,
+              "children": 1,
+              "aims": 9,
+              "distances": 331,
+              "worldCombatHits": 1
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage1-16x10-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 5,
+      "aspect": "16:9",
+      "frames": 1800,
+      "earlyVisible": 0,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1079,
+        "early": 7,
+        "created": 7,
+        "blocked": 536,
+        "generationCalls": 1079,
+        "generated": 0
+      },
+      "readOnly": true,
+      "viewWidth": 426.66666666666663,
+      "lives": 96,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 1500,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 4,
+            "spawn": {
+              "calls": 1800,
+              "early": 17,
+              "created": 17,
+              "blocked": 881,
+              "generationCalls": 1800,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 8150,
+              "virtual": 3501,
+              "children": 1,
+              "aims": 9,
+              "distances": 331,
+              "worldCombatHits": 1
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "gl": 0,
+          "file": "stage5-16x9-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 29,
+              "early": 3,
+              "created": 3,
+              "blocked": 26,
+              "generationCalls": 29,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 81,
+              "virtual": 81,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage5-16x9-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 216,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 479,
+              "early": 7,
+              "created": 7,
+              "blocked": 414,
+              "generationCalls": 479,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 3368,
+              "virtual": 1647,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage5-16x9-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 351,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1079,
+              "early": 7,
+              "created": 7,
+              "blocked": 536,
+              "generationCalls": 1079,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 9972,
+              "virtual": 4492,
+              "children": 8,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage5-16x9-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 5,
+      "aspect": "16:10",
+      "frames": 1800,
+      "earlyVisible": 0,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1079,
+        "early": 7,
+        "created": 7,
+        "blocked": 645,
+        "generationCalls": 1079,
+        "generated": 0
+      },
+      "readOnly": true,
+      "viewWidth": 384,
+      "lives": 96,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 351,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1079,
+              "early": 7,
+              "created": 7,
+              "blocked": 536,
+              "generationCalls": 1079,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 9972,
+              "virtual": 4492,
+              "children": 8,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "gl": 0,
+          "file": "stage5-16x10-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 29,
+              "early": 3,
+              "created": 3,
+              "blocked": 26,
+              "generationCalls": 29,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 81,
+              "virtual": 81,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage5-16x10-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 216,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 479,
+              "early": 6,
+              "created": 6,
+              "blocked": 434,
+              "generationCalls": 479,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 3236,
+              "virtual": 1515,
+              "children": 1,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage5-16x10-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 335,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 9,
+            "spawn": {
+              "calls": 1079,
+              "early": 7,
+              "created": 7,
+              "blocked": 645,
+              "generationCalls": 1079,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 9752,
+              "virtual": 4245,
+              "children": 7,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage5-16x10-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 6,
+      "aspect": "16:9",
+      "frames": 1800,
+      "earlyVisible": 1293,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1256,
+        "early": 5,
+        "created": 5,
+        "blocked": 1001,
+        "generationCalls": 1256,
+        "generated": 0
+      },
+      "readOnly": true,
+      "viewWidth": 426.66666666666663,
+      "lives": 98,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 24,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 106,
+              "early": 3,
+              "created": 3,
+              "blocked": 103,
+              "generationCalls": 106,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 228,
+              "virtual": 216,
+              "children": 0,
+              "aims": 0,
+              "distances": 3,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage6-16x9-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 57,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 4,
+            "spawn": {
+              "calls": 206,
+              "early": 4,
+              "created": 4,
+              "blocked": 115,
+              "generationCalls": 206,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 615,
+              "virtual": 411,
+              "children": 0,
+              "aims": 1,
+              "distances": 4,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage6-16x9-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 136,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 2,
+            "spawn": {
+              "calls": 656,
+              "early": 4,
+              "created": 4,
+              "blocked": 402,
+              "generationCalls": 656,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 1768,
+              "virtual": 1438,
+              "children": 0,
+              "aims": 9,
+              "distances": 12,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage6-16x9-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 200,
+            "y": 0
+          },
+          "world": {
+            "drawn": 2,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 1256,
+              "early": 5,
+              "created": 5,
+              "blocked": 1001,
+              "generationCalls": 1256,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 3074,
+              "virtual": 2744,
+              "children": 3,
+              "aims": 18,
+              "distances": 21,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage6-16x9-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 6,
+      "aspect": "16:10",
+      "frames": 1800,
+      "earlyVisible": 1032,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1256,
+        "early": 4,
+        "created": 4,
+        "blocked": 1221,
+        "generationCalls": 1256,
+        "generated": 0
+      },
+      "readOnly": true,
+      "viewWidth": 384,
+      "lives": 98,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 24,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 2,
+            "spawn": {
+              "calls": 106,
+              "early": 2,
+              "created": 2,
+              "blocked": 104,
+              "generationCalls": 106,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 209,
+              "virtual": 197,
+              "children": 0,
+              "aims": 0,
+              "distances": 3,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage6-16x10-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 57,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 206,
+              "early": 3,
+              "created": 3,
+              "blocked": 203,
+              "generationCalls": 206,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 486,
+              "virtual": 281,
+              "children": 0,
+              "aims": 0,
+              "distances": 3,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage6-16x10-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 136,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 2,
+            "spawn": {
+              "calls": 656,
+              "early": 4,
+              "created": 4,
+              "blocked": 621,
+              "generationCalls": 656,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 1467,
+              "virtual": 1133,
+              "children": 0,
+              "aims": 4,
+              "distances": 7,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage6-16x10-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 200,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 2,
+            "spawn": {
+              "calls": 1256,
+              "early": 4,
+              "created": 4,
+              "blocked": 1221,
+              "generationCalls": 1256,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 2667,
+              "virtual": 2333,
+              "children": 1,
+              "aims": 13,
+              "distances": 16,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage6-16x10-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 7,
+      "aspect": "16:9",
+      "frames": 1800,
+      "earlyVisible": 647,
+      "retirements": [
+        {
+          "frame": 1726,
+          "slot": 4,
+          "type": 5,
+          "x": 1151,
+          "y": 132,
+          "hp": 1,
+          "routine": 9,
+          "sprite": 58,
+          "collision": 131,
+          "pc": 59199,
+          "nativeX": 127,
+          "pending": {
+            "virtual": true,
+            "ox": 1024
+          },
+          "trace": [
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 255,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58046,
+              "a": 0,
+              "x": 255,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58048,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58758,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            }
+          ],
+          "view": {
+            "stage": 6,
+            "x": 915,
+            "y": 0,
+            "width": 426.66666666666663,
+            "height": 240,
+            "kind": "horizontal",
+            "requiresWorldExtension": false
+          },
+          "classification": "native-death-cleanup"
+        },
+        {
+          "frame": 1740,
+          "slot": 5,
+          "type": 5,
+          "x": 1151,
+          "y": 132,
+          "hp": 1,
+          "routine": 9,
+          "sprite": 58,
+          "collision": 131,
+          "pc": 59199,
+          "nativeX": 222,
+          "pending": {
+            "virtual": false
+          },
+          "trace": [
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 14,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 13,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 12,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 11,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 10,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 9,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 8,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 7,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 5,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 4,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 3,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 2,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 1,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57990,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 57993,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58043,
+              "a": 0,
+              "x": 0,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58044,
+              "a": 0,
+              "x": 255,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58046,
+              "a": 0,
+              "x": 255,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58048,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            },
+            {
+              "pc": 58758,
+              "a": 0,
+              "x": 6,
+              "y": 3,
+              "local": 126
+            }
+          ],
+          "view": {
+            "stage": 6,
+            "x": 929,
+            "y": 0,
+            "width": 426.66666666666663,
+            "height": 240,
+            "kind": "horizontal",
+            "requiresWorldExtension": false
+          },
+          "classification": "native-death-cleanup"
+        }
+      ],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1230,
+        "early": 33,
+        "created": 33,
+        "blocked": 896,
+        "generationCalls": 1230,
+        "generated": 6
+      },
+      "readOnly": true,
+      "viewWidth": 426.66666666666663,
+      "lives": 99,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 7,
+            "spawn": {
+              "calls": 82,
+              "early": 7,
+              "created": 7,
+              "blocked": 76,
+              "generationCalls": 82,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 548,
+              "virtual": 548,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 6,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 100,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 182,
+              "early": 10,
+              "created": 10,
+              "blocked": 117,
+              "generationCalls": 182,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 1457,
+              "virtual": 1441,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 5,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 540,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 11,
+            "spawn": {
+              "calls": 631,
+              "early": 19,
+              "created": 19,
+              "blocked": 495,
+              "generationCalls": 631,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 6850,
+              "virtual": 4213,
+              "children": 1,
+              "aims": 0,
+              "distances": 158,
+              "worldCombatHits": 1
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1200.png"
+        },
+        {
+          "frame": 1568,
+          "origin": {
+            "x": 777,
+            "y": 0
+          },
+          "world": {
+            "drawn": 3,
+            "missing": [],
+            "active": 12,
+            "spawn": {
+              "calls": 999,
+              "early": 22,
+              "created": 22,
+              "blocked": 753,
+              "generationCalls": 999,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 10839,
+              "virtual": 5942,
+              "children": 2,
+              "aims": 0,
+              "distances": 619,
+              "worldCombatHits": 9
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1568.png"
+        },
+        {
+          "frame": 1572,
+          "origin": {
+            "x": 781,
+            "y": 0
+          },
+          "world": {
+            "drawn": 3,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1003,
+              "early": 22,
+              "created": 22,
+              "blocked": 753,
+              "generationCalls": 1003,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 10883,
+              "virtual": 5978,
+              "children": 2,
+              "aims": 0,
+              "distances": 619,
+              "worldCombatHits": 9
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1572.png"
+        },
+        {
+          "frame": 1575,
+          "origin": {
+            "x": 784,
+            "y": 0
+          },
+          "world": {
+            "drawn": 4,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1006,
+              "early": 22,
+              "created": 22,
+              "blocked": 753,
+              "generationCalls": 1006,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 10913,
+              "virtual": 6002,
+              "children": 2,
+              "aims": 0,
+              "distances": 619,
+              "worldCombatHits": 9
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1575.png"
+        },
+        {
+          "frame": 1576,
+          "origin": {
+            "x": 785,
+            "y": 0
+          },
+          "world": {
+            "drawn": 4,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1007,
+              "early": 22,
+              "created": 22,
+              "blocked": 753,
+              "generationCalls": 1007,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 10923,
+              "virtual": 6010,
+              "children": 2,
+              "aims": 0,
+              "distances": 619,
+              "worldCombatHits": 9
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1576.png"
+        },
+        {
+          "frame": 1577,
+          "origin": {
+            "x": 786,
+            "y": 0
+          },
+          "world": {
+            "drawn": 4,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1008,
+              "early": 22,
+              "created": 22,
+              "blocked": 753,
+              "generationCalls": 1008,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 10933,
+              "virtual": 6018,
+              "children": 2,
+              "aims": 0,
+              "distances": 619,
+              "worldCombatHits": 9
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1577.png"
+        },
+        {
+          "frame": 1580,
+          "origin": {
+            "x": 789,
+            "y": 0
+          },
+          "world": {
+            "drawn": 4,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1011,
+              "early": 22,
+              "created": 22,
+              "blocked": 753,
+              "generationCalls": 1011,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 10963,
+              "virtual": 6039,
+              "children": 2,
+              "aims": 0,
+              "distances": 619,
+              "worldCombatHits": 9
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1580.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 987,
+            "y": 0
+          },
+          "world": {
+            "drawn": 3,
+            "missing": [],
+            "active": 14,
+            "spawn": {
+              "calls": 1230,
+              "early": 33,
+              "created": 33,
+              "blocked": 896,
+              "generationCalls": 1230,
+              "generated": 6
+            },
+            "actors": {
+              "calls": 13572,
+              "virtual": 7970,
+              "children": 4,
+              "aims": 0,
+              "distances": 781,
+              "worldCombatHits": 19
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 9,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage7-16x9-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 7,
+      "aspect": "16:10",
+      "frames": 1800,
+      "earlyVisible": 268,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1230,
+        "early": 30,
+        "created": 30,
+        "blocked": 766,
+        "generationCalls": 1230,
+        "generated": 5
+      },
+      "readOnly": true,
+      "viewWidth": 384,
+      "lives": 99,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 82,
+              "early": 3,
+              "created": 3,
+              "blocked": 79,
+              "generationCalls": 82,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 240,
+              "virtual": 240,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 4,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 100,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 9,
+            "spawn": {
+              "calls": 182,
+              "early": 9,
+              "created": 9,
+              "blocked": 128,
+              "generationCalls": 182,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 950,
+              "virtual": 934,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 5,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 539,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 12,
+            "spawn": {
+              "calls": 630,
+              "early": 19,
+              "created": 19,
+              "blocked": 528,
+              "generationCalls": 630,
+              "generated": 1
+            },
+            "actors": {
+              "calls": 6077,
+              "virtual": 3383,
+              "children": 1,
+              "aims": 0,
+              "distances": 77,
+              "worldCombatHits": 1
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1200.png"
+        },
+        {
+          "frame": 1568,
+          "origin": {
+            "x": 776,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 7,
+            "spawn": {
+              "calls": 998,
+              "early": 22,
+              "created": 22,
+              "blocked": 661,
+              "generationCalls": 998,
+              "generated": 2
+            },
+            "actors": {
+              "calls": 9563,
+              "virtual": 4745,
+              "children": 2,
+              "aims": 0,
+              "distances": 540,
+              "worldCombatHits": 8
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1568.png"
+        },
+        {
+          "frame": 1572,
+          "origin": {
+            "x": 780,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 7,
+            "spawn": {
+              "calls": 1002,
+              "early": 22,
+              "created": 22,
+              "blocked": 661,
+              "generationCalls": 1002,
+              "generated": 2
+            },
+            "actors": {
+              "calls": 9591,
+              "virtual": 4765,
+              "children": 2,
+              "aims": 0,
+              "distances": 540,
+              "worldCombatHits": 8
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1572.png"
+        },
+        {
+          "frame": 1575,
+          "origin": {
+            "x": 783,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 9,
+            "spawn": {
+              "calls": 1005,
+              "early": 22,
+              "created": 22,
+              "blocked": 661,
+              "generationCalls": 1005,
+              "generated": 2
+            },
+            "actors": {
+              "calls": 9614,
+              "virtual": 4780,
+              "children": 4,
+              "aims": 0,
+              "distances": 540,
+              "worldCombatHits": 8
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1575.png"
+        },
+        {
+          "frame": 1576,
+          "origin": {
+            "x": 784,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1006,
+              "early": 22,
+              "created": 22,
+              "blocked": 661,
+              "generationCalls": 1006,
+              "generated": 2
+            },
+            "actors": {
+              "calls": 9624,
+              "virtual": 4785,
+              "children": 5,
+              "aims": 0,
+              "distances": 540,
+              "worldCombatHits": 8
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1576.png"
+        },
+        {
+          "frame": 1577,
+          "origin": {
+            "x": 785,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1007,
+              "early": 22,
+              "created": 22,
+              "blocked": 661,
+              "generationCalls": 1007,
+              "generated": 2
+            },
+            "actors": {
+              "calls": 9635,
+              "virtual": 4790,
+              "children": 6,
+              "aims": 0,
+              "distances": 540,
+              "worldCombatHits": 8
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1577.png"
+        },
+        {
+          "frame": 1580,
+          "origin": {
+            "x": 788,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 10,
+            "spawn": {
+              "calls": 1010,
+              "early": 22,
+              "created": 22,
+              "blocked": 661,
+              "generationCalls": 1010,
+              "generated": 2
+            },
+            "actors": {
+              "calls": 9665,
+              "virtual": 4802,
+              "children": 6,
+              "aims": 0,
+              "distances": 540,
+              "worldCombatHits": 8
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 1,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1580.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 987,
+            "y": 0
+          },
+          "world": {
+            "drawn": 3,
+            "missing": [],
+            "active": 11,
+            "spawn": {
+              "calls": 1230,
+              "early": 30,
+              "created": 30,
+              "blocked": 766,
+              "generationCalls": 1230,
+              "generated": 5
+            },
+            "actors": {
+              "calls": 11373,
+              "virtual": 5893,
+              "children": 11,
+              "aims": 0,
+              "distances": 644,
+              "worldCombatHits": 28
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 7,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage7-16x10-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 8,
+      "aspect": "16:9",
+      "frames": 1800,
+      "earlyVisible": 0,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1208,
+        "early": 7,
+        "created": 7,
+        "blocked": 1107,
+        "generationCalls": 1208,
+        "generated": 0
+      },
+      "readOnly": true,
+      "viewWidth": 426.66666666666663,
+      "lives": 97,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 2,
+            "spawn": {
+              "calls": 58,
+              "early": 2,
+              "created": 2,
+              "blocked": 57,
+              "generationCalls": 58,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 114,
+              "virtual": 24,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage8-16x9-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 75,
+            "y": 0
+          },
+          "world": {
+            "drawn": 1,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 158,
+              "early": 3,
+              "created": 3,
+              "blocked": 141,
+              "generationCalls": 158,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 336,
+              "virtual": 46,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage8-16x9-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 377,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 5,
+            "spawn": {
+              "calls": 608,
+              "early": 7,
+              "created": 7,
+              "blocked": 507,
+              "generationCalls": 608,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 2557,
+              "virtual": 874,
+              "children": 1,
+              "aims": 14,
+              "distances": 0,
+              "worldCombatHits": 3
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 16,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage8-16x9-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 488,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 3,
+            "spawn": {
+              "calls": 1208,
+              "early": 7,
+              "created": 7,
+              "blocked": 1107,
+              "generationCalls": 1208,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 4308,
+              "virtual": 1489,
+              "children": 1,
+              "aims": 16,
+              "distances": 0,
+              "worldCombatHits": 3
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 426.75,
+          "gl": 0,
+          "file": "stage8-16x9-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    },
+    {
+      "stage": 8,
+      "aspect": "16:10",
+      "frames": 1800,
+      "earlyVisible": 0,
+      "retirements": [],
+      "fixedGunMotion": [],
+      "spawn": {
+        "calls": 1208,
+        "early": 7,
+        "created": 7,
+        "blocked": 1107,
+        "generationCalls": 1208,
+        "generated": 0
+      },
+      "readOnly": true,
+      "viewWidth": 384,
+      "lives": 99,
+      "shots": [
+        {
+          "frame": 650,
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 2,
+            "spawn": {
+              "calls": 58,
+              "early": 2,
+              "created": 2,
+              "blocked": 57,
+              "generationCalls": 58,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 114,
+              "virtual": 24,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage8-16x10-650.png"
+        },
+        {
+          "frame": 750,
+          "origin": {
+            "x": 75,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 2,
+            "spawn": {
+              "calls": 158,
+              "early": 2,
+              "created": 2,
+              "blocked": 157,
+              "generationCalls": 158,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 314,
+              "virtual": 24,
+              "children": 0,
+              "aims": 0,
+              "distances": 0,
+              "worldCombatHits": 0
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 0,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage8-16x10-750.png"
+        },
+        {
+          "frame": 1200,
+          "origin": {
+            "x": 488,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 4,
+            "spawn": {
+              "calls": 608,
+              "early": 7,
+              "created": 7,
+              "blocked": 507,
+              "generationCalls": 608,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 2171,
+              "virtual": 844,
+              "children": 1,
+              "aims": 9,
+              "distances": 0,
+              "worldCombatHits": 2
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage8-16x10-1200.png"
+        },
+        {
+          "frame": 1800,
+          "origin": {
+            "x": 488,
+            "y": 0
+          },
+          "world": {
+            "drawn": 0,
+            "missing": [],
+            "active": 4,
+            "spawn": {
+              "calls": 1208,
+              "early": 7,
+              "created": 7,
+              "blocked": 1107,
+              "generationCalls": 1208,
+              "generated": 0
+            },
+            "actors": {
+              "calls": 4112,
+              "virtual": 943,
+              "children": 1,
+              "aims": 14,
+              "distances": 0,
+              "worldCombatHits": 2
+            },
+            "fullWorldSimulation": false
+          },
+          "background": {
+            "groups": 2,
+            "missing": []
+          },
+          "visibleWidth": 384,
+          "gl": 0,
+          "file": "stage8-16x10-1800.png"
+        }
+      ],
+      "unexpectedRetirements": []
+    }
+  ],
+  "native": [
+    {
+      "stage": 1,
+      "frames": 600,
+      "firstDifference": null
+    },
+    {
+      "stage": 2,
+      "frames": 600,
+      "firstDifference": null
+    },
+    {
+      "stage": 3,
+      "frames": 600,
+      "firstDifference": null
+    },
+    {
+      "stage": 4,
+      "frames": 600,
+      "firstDifference": null
+    },
+    {
+      "stage": 5,
+      "frames": 600,
+      "firstDifference": null
+    },
+    {
+      "stage": 6,
+      "frames": 600,
+      "firstDifference": null
+    },
+    {
+      "stage": 7,
+      "frames": 600,
+      "firstDifference": null
+    },
+    {
+      "stage": 8,
+      "frames": 600,
+      "firstDifference": null
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
