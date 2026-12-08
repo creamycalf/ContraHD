@@ -60,29 +60,29 @@ window.makeAcceptanceDriver106=function(stage){
    }
    if(w&&standing){
     const snapshot=nes.toJSON(),life=m[0x32],searchStart=performance.now();let chosen=null;
-    search:for(const delay of (stage===6?[0,16,32,64,96,128,160,192,224,256,320,384,448,512]:[0,8,24,48]))for(const dx of (stage===6?[0]:[0,-3,3,-6,6,-10,10]))for(const mode of [0,1,2]){
+    const rejected=[];search:for(const delay of (stage===6?[0,16,32,64,96,128,160,192,224,256,320,384,448,512]:[0,8,24,48]))for(const dx of (stage===6?[0]:[0,-3,3,-6,6,-10,10]))for(const mode of (stage===6?[0,1,3,2]:[0,1,2])){
      if(performance.now()-searchStart>(stage===6?10000:4000))break search;restore(snapshot);const inputs=[];let dead=false,launched=false;
      const advance=h=>{inputs.push(h);step(forecast,h);const q=forecast.cpu.mem;if(q[0x32]<life||q[0x90]===2||q[0x38])dead=true;};
      for(let k=0;k<delay;k++)advance((f+k)%2===0?[1,5]:[5]);
      const takeoff=stage===3?Math.max(8,Math.min(248,w.x+dx)):w.x+dx;
-     for(let k=0;k<Math.min(300,Math.abs(position(forecast.cpu.mem)-takeoff)+12)&&!dead;k++){
+     for(let k=0,limit=Math.min(300,Math.abs(position(forecast.cpu.mem)-takeoff)+12);k<limit&&!dead;k++){
       const q=forecast.cpu.mem;if(ground(q)&&Math.abs(position(q)-takeoff)<=(stage===6?0:1)){launched=true;break;}
       const h=(f+inputs.length)%2===0?[1,4]:[4];if(position(q)<takeoff-(stage===6?0:1))h.push(7);else if(position(q)>takeoff+(stage===6?0:1))h.push(6);advance(h);
      }
-     if(!launched||dead)continue;
+     if(!launched||dead){if(stage===6&&rejected.length<8)rejected.push({delay,dx,mode,reason:"alignment",x:position(forecast.cpu.mem),y:forecast.cpu.mem[0x31a],dead,launched});continue;}
      for(let k=0;k<Math.max(100,w.inputs.length+16)&&!dead;k++){
       const q=forecast.cpu.mem;let h=(w.inputs[k]||[4]).filter(b=>b!==1);
-      if(mode){h=h.filter(b=>b!==6&&b!==7);const tx=mode===2&&k<9?(stage===3?Math.min(240,takeoff+10):takeoff+10):w.tx;if(position(q)<tx-1)h.push(7);else if(position(q)>tx+1)h.push(6);if(k===0&&!h.includes(0))h.push(0);}
+      if(mode){h=h.filter(b=>b!==6&&b!==7);const tx=mode===3?takeoff:mode===2&&k<9?(stage===3?Math.min(240,takeoff+10):takeoff+10):w.tx;if(position(q)<tx-1)h.push(7);else if(position(q)>tx+1)h.push(6);if(k===0&&!h.includes(0))h.push(0);}
       if((f+inputs.length)%2===0)h.push(1);advance(h);
       if(k>8&&ground(forecast.cpu.mem)){
        const pp=progress(forecast.cpu.mem),sameHeight=Math.abs(w.tp-w.p)<=4;
        if(pp>=w.tp-3&&(!sameHeight||Math.abs(position(forecast.cpu.mem)-w.tx)<12)&&(stage===3||Math.abs(forecast.cpu.mem[0x31a]-w.ty)<8)){for(let t=0;t<3;t++)advance([]);if(!dead&&ground(forecast.cpu.mem)){chosen={inputs,delay,dx,mode,progress:pp};break search;}}
-       break;
+       if(stage===6&&rejected.length<8)rejected.push({delay,dx,mode,reason:"landing",x:position(forecast.cpu.mem),y:forecast.cpu.mem[0x31a],want:w});break;
       }
      }
     }
     if(chosen){verticalAir=true;return{count:chosen.inputs.length,buttons:k=>chosen.inputs[k],method:'separate full-jump forecast from observed footing',forecast:{advanced:chosen.progress-p,c:{delay:chosen.delay,dx:chosen.dx,mode:chosen.mode}}};}
-    return{count:12,buttons:k=>stage===3?((f+k)%2===0?[1,5]:[5]):((f+k)%2===0?[1]:[]),method:'wait for safe native jump window'};
+    return{count:12,buttons:k=>stage===3?((f+k)%2===0?[1,5]:[5]):((f+k)%2===0?[1]:[]),method:'wait for safe native jump window',forecast:{c:{w, rejected}}};
    }
    if(w)return{count:1,buttons:k=>{const h=f%2===0?[1,4]:[4];if(position(m)<w.tx-1)h.push(7);else if(position(m)>w.tx+1)h.push(6);return h;},method:'native airborne target feedback'};
 
