@@ -32,15 +32,18 @@ function paint(){
  if(!nes)return;
  $('lives-count').textContent=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';ctx.imageSmoothingEnabled=false;
  const foreground=window.nativeForeground088??=document.createElement('canvas');if(foreground.width!==1024){foreground.width=1024;foreground.height=960;}const fx=foreground.getContext('2d');fx.clearRect(0,0,1024,960);
- const play=gameplayPresentationActive(),hd=showHD&&hdAvailable(),terrain=materials&&hdAvailable();if(paintIntermission063(play,hd,terrain))return;
+ const play=gameplayPresentationActive(),hd=showHD&&hdAvailable(),terrain=materials&&hdAvailable(),layout=window.widescreenLayoutAudit;
+ window.wideBackgroundOnly088=!!(play&&terrain&&document.body.dataset.display==='wide'&&renderer.worldStages?.[level]?.kind==='horizontal'&&layout&&layout.frame.width/layout.frame.height>4/3+.001);
+ if(paintIntermission063(play,hd,terrain))return;
  if(play&&surface.lastKey!==frame){surface.update(nes);surface.lastKey=frame;}
- ctx.drawImage(play&&(terrain||hd)?renderer.draw(raw,nes.ppu,level,clock,camera,effects,surface,terrain,hd):raw,0,0,1024,960);
+ const background=play&&(terrain||hd)?renderer.draw(raw,nes.ppu,level,clock,camera,effects,surface,terrain,hd):raw;
+ if(!window.wideBackgroundOnly088)ctx.drawImage(background,0,0,1024,960);
  if(play){
   // Store explicit foreground alpha, never infer actors by differencing two
   // opaque backgrounds (which can restore a whole old-width scene panel).
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
   if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);actors.player(fx,nes);presentation.drawHUD(fx,nes,actors);}
-  ctx.drawImage(foreground,0,0);
+  if(!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
   if(renderer.mechanismOverlay066&&terrain){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
  }else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer);
 }

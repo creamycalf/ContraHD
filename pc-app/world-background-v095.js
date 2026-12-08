@@ -2,6 +2,14 @@
  * is the only state clock; this class is a read-only renderer. */
 class WorldBackground095 {
  constructor(){this.cache=new Map();this.atlasCache=new WeakMap();this.stage=-1;}
+ prime(renderer){
+  for(const atlas of renderer.stageAtlases){
+   const art=atlas.tileArt.getContext('2d').getImageData(0,0,atlas.tileArt.width,atlas.tileArt.height).data,colors=atlas.tileColors.getContext('2d').getImageData(0,0,atlas.tileColors.width,atlas.tileColors.height).data,cache=new Map();
+   for(const slot of new Set(atlas.tiles.values())){const a=new Uint8ClampedArray(4096),c=new Uint8ClampedArray(256);for(let y=0;y<32;y++){const i=((Math.floor(slot/32)*32+y)*atlas.tileArt.width+slot%32*32)*4;a.set(art.subarray(i,i+128),y*128);}for(let y=0;y<8;y++){const i=((Math.floor(slot/32)*8+y)*atlas.tileColors.width+slot%32*8)*4;c.set(colors.subarray(i,i+32),y*32);}cache.set(slot,{art:a,colors:c});}
+   this.atlasCache.set(atlas,cache);
+  }
+  this.primed=true;
+ }
  group(renderer,core,stage,bx,by,hashes){
   const model=core.worldTiles095,s=renderer.worldStages[stage],atlas=renderer.stageAtlases[stage],ppu=core.ppu,base=ppu.f_bgPatternTable?256:0,cells=[];
   let signature=ppu.imgPalette.join(',')+'|'+(this.tintSignature||'');
@@ -39,7 +47,7 @@ class WorldBackground095 {
  }
  draw(ctx,renderer,core,view,origin){
   const stage=core.cpu.mem[0x30],model=core.worldTiles095;if(this.stage!==stage){this.cache.clear();this.stage=stage;}
-  const gl=renderer.gl,program=renderer.wholeProgram,uniform=name=>gl.getUniform(program,gl.getUniformLocation(program,name));this.tints={global:uniform('globalFade'),fade:uniform('paletteFade'),palette:[0,1,2,3].map(i=>uniform('layerTint'+i))};this.tintSignature=JSON.stringify(this.tints);
+  const gl=renderer.gl,program=renderer.wholeProgram,uniform=name=>gl.getUniform(program,gl.getUniformLocation(program,name));this.tints=renderer.sceneTintState095||{global:uniform('globalFade'),fade:uniform('paletteFade'),palette:[0,1,2,3].map(i=>uniform('layerTint'+i))};this.tintSignature=JSON.stringify(this.tints);
   const groups=new Set(),hashes=actors.tileHashes(core.ppu),audit={groups:0,missing:[]};
   for(let x=Math.floor(view.x/32)*32;x<view.x+view.width;x+=32)for(let y=16;y<240;y+=32)groups.add(Math.floor(x/32)+':'+Math.floor((y-16)/32));
   const left=Math.max(0,Math.min(ctx.canvas.width,(origin.x-view.x+8)*4)),right=Math.max(0,Math.min(ctx.canvas.width,(origin.x+248-view.x)*4));ctx.save();ctx.beginPath();ctx.rect(0,0,left,960);ctx.rect(right,0,ctx.canvas.width-right,960);ctx.clip();

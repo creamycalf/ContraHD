@@ -1,7 +1,7 @@
 /* One world-space environment field across the entire viewport. */
 window.CONTRA_WORLD_CONTINUITY_DEFAULT=true;
 window.buildWideEnvironment083=(renderer,s,origin,left,width,meta)=>{
- const n=width*240,env=new Uint8Array(n*4),solid=new Uint8Array(n),water=new Uint8Array(n),tops=new Uint16Array(width);tops.fill(240);
+ const n=width*240,env=new Uint8Array(n*4);if(!renderer.environmentActive&&s.stage!==8)return env;const solid=new Uint8Array(n),water=new Uint8Array(n),tops=new Uint16Array(width);tops.fill(240);
  // Terrain is constant within native16px collision cells. Query each once,
  // rather than allocating world-map keys for every displayed native pixel.
  const first=Math.floor(left/16),cols=Math.ceil((left+width)/16)-first,codes=new Uint8Array(cols*15);

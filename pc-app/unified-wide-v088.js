@@ -4,10 +4,7 @@
   const gl=this.gl;
   if(this instanceof SceneRenderer083){gl.viewport(0,0,1024,960);gl.useProgram(this.wholeProgram);gl.uniform1f(gl.getUniformLocation(this.wholeProgram,'wideWidth083'),0);}
   const result=original.apply(this,args);
-  if(this instanceof SceneRenderer083&&result===this.canvas&&document.body.dataset.display==='wide'){
-   const saved=saveGL(gl);
-   try{const overlay=overlayProgram(gl);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,overlay.textures[0]);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.copyTexImage2D(gl.TEXTURE_2D,0,gl.RGB,0,0,1024,960,0);this.nativeBaseReady086=true;}finally{restoreGL(gl,saved);}
-  }
+  if(window.wideBackgroundOnly088)return result;
   if(!(this instanceof SceneRenderer083)||result!==this.canvas||this.canvas.width===1024)return result;
   const c=this.nativeCrop083??=document.createElement('canvas');c.width=1024;c.height=960;c.getContext('2d').drawImage(this.canvas,0,0,1024,960,0,0,1024,960);return c;
  };

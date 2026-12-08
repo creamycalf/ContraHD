@@ -1,5 +1,6 @@
 (()=>{
  const create=createCore,restore=ContraJP.restoreState,background=new WorldBackground095();
+ const init=SceneRenderer088.prototype.init;SceneRenderer088.prototype.init=async function(){await init.call(this);background.prime(this);};
  createCore=function(...args){
   const result=create(...args),core=nes,base=core.worldActors094.context;
   const context=()=>{const env=base();if(!env)return null;const stage=core.cpu.mem[0x30],view=env.view;return {...env,view,terrain:(x,y)=>y<0||y>=224?0:renderer.wideWorld.terrain(stage,x,y)??0};};

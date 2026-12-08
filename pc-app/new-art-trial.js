@@ -22,6 +22,7 @@
  class TrialScenes{
   constructor(renderer){this.r=renderer;this.enabled=false;this.assets=new Map();this.originals=new Map();this.loading=new Set();this.failures={};this.manifest=null;}
   async load(stage){
+   if([1,8].includes(stage))return {stage,uniformOriginal:true,full:true};
    if(this.assets.has(stage))return this.assets.get(stage);
    const promise=(async()=>{
     const manifest=await(this.manifest??=loadManifest()),entry=manifest.stages.find(s=>s.stage===stage);if(!entry)throw Error('缺少关卡画稿');
@@ -35,6 +36,7 @@
    for(const c of asset.chunks){const x=Math.max(box[0],c.box[0]),y=Math.max(box[1],c.box[1]),right=Math.min(box[2],c.box[2]),bottom=Math.min(box[3],c.box[3]);if(right<=x||bottom<=y)continue;context.drawImage(c.image,x-c.box[0],y-c.box[1],right-x,bottom-y,dx+x-box[0],dy+y-box[1],right-x,bottom-y);}
   }
   async apply(stage){
+   if([1,8].includes(stage)){window.uniformOriginalArtStages=[1,8];return;}
    const r=this.r,s=r.worldStages[stage-1];if(this.originals.has(stage)||this.loading.has(stage)||this.failures[stage])return;this.loading.add(stage);
    try{
     const a=await this.load(stage);if(!this.enabled)return;

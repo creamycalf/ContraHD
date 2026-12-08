@@ -145,7 +145,7 @@ class LivingCampaignRenderer extends CampaignReliefRenderer {
  buildWholeState(ppu,s,boss,origin){
   super.buildWholeState(ppu,s,boss,origin);
   const N=256*240,meta=this.worldMeta,codes=this.sourceSurface?.codes,tops=this.sourceSurface?.tops,data=this.environmentData;
-  data.fill(0);this.environmentActive=!!(this.atmosphereEnabled&&this.terrainEnabled&&[1,3,5].includes(s.stage)&&!boss);
+  data.fill(0);this.environmentActive=!!(this.atmosphereEnabled&&this.terrainEnabled&&[5].includes(s.stage)&&!boss);
   if(!this.environmentActive){this.atmosphereStats={stage:s.stage,motion:false,far:false,waterPixels:0,foliagePixels:0,farCandidatePixels:0};return;}
   const solid=new Uint8Array(N),water=new Uint8Array(N);let hasWater=false;
   for(let i=0;i<N;i++){
