@@ -1,4 +1,5 @@
 # v101-PC宽屏候选与未通过项
+用户新增：所有关卡场景遮罩/敌人突然出现消失，立即处理共用状态遮罩及真实活动边界，CARD-WIDE-CONTINUITY。
 最新：dist/ContraHD-PC-v101-Widescreen-Test/ContraHD.exe，自动16:9/16:10，设置可锁定比例；独立存档。
 存包：dist/ContraHD-PC-v101-Widescreen-Test-20261208.zip，约726MiB；CRC及269个文件匹配通过，旧v100包未变。
 显示适配8种窗口/锁定场景、其他7关入口布局和偏好保存通过；实际exe两比例默认宽屏/新图/GL0通过。
