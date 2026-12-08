@@ -62,6 +62,10 @@
     this.core.liveEnemies093.restoreBullets(t.bullets);
     for(const slot of t.children){this.adopt(slot,(t.childOrigins?.[slot]??t.ox)+m[0x33e+slot],m[0x324+slot]);this.stats.children++;}
    }else{p.x=t.origin.x+t.startX+signed(m[0x33e+p.slot],t.startX);p.y=m[0x324+p.slot];}
+   // Rotating/red guns are fixed map objects. The ROM subtracts scroll while
+   // projecting their local X; that bookkeeping must never move their world
+   // anchor when the wide coordinate frame changes mid-pass.
+   if(t.view.width>256&&[4,7].includes(p.type)&&Number.isFinite(t.startWorldX))p.x=t.startWorldX;
    if(!m[0x4b8+p.slot]){this.slots.delete(p.slot);return;}
    p.type=m[0x528+p.slot];p.sprite=m[0x30a+p.slot];p.attr=m[0x358+p.slot];p.originX=t.origin.x;
    if(t.virtual&&(p.x<t.view.x-32||p.x>=t.view.x+t.view.width+32)){m[0x4b8+p.slot]=0;m[0x30a+p.slot]=0;this.slots.delete(p.slot);return;}
@@ -107,7 +111,7 @@
    // Claim their real slot at its first native pass, before any AI runs.
    const p=this.slots.get(slot)||this.adopt(slot,env.origin.x+m[0x33e+slot],m[0x324+slot]);if(!p)return;
    const local=p.x-env.origin.x,virtual=p.detached||local<32||local>224;
-   const call={...env,p,virtual,startX:m[0x33e+slot],scroll:m[0x68],players:[],bullets:[],children:new Set(),aim:null,collision:null};
+   const call={...env,p,virtual,startX:m[0x33e+slot],startWorldX:p.x,scroll:m[0x68],players:[],bullets:[],children:new Set(),aim:null,collision:null};
    if(virtual){
     // Keep the native coordinate frame while it can represent the actor.
     // Recentring an in-window actor changes persistent ROM X fields as well
@@ -129,6 +133,7 @@
    let pending=null;if(s.pending){const t=s.pending,virtual=t.virtual;
     if(!slots.has(t.slot)||typeof virtual!=='boolean'||![t.origin?.x,t.origin?.y,t.view?.x,t.view?.y,t.view?.width,t.view?.height].every(finite)||t.view.width<=0||t.view.height<=0||!byte(t.startX)||!byte(t.scroll)||virtual&&!finite(t.ox)||!Array.isArray(t.children)||t.children.length>15||t.children.some(v=>!slot(v)||v===t.slot)||new Set(t.children).size!==t.children.length||!Array.isArray(t.players)||t.players.length!==(virtual?2:0)||new Set(t.players.map(p=>p.slot)).size!==t.players.length||t.players.some(p=>!integer(p.slot,1)||![p.x,p.projected,p.state].every(byte)||!finite(p.worldX)||typeof p.masked!=='boolean')||!Array.isArray(t.bullets)||t.bullets.length!==(virtual?16:0)||new Set(t.bullets.map(p=>p.slot)).size!==t.bullets.length||t.bullets.some(p=>!slot(p.slot)||!byte(p.x)||!byte(p.sprite)))throw Error('Invalid pending world actor');
     if(t.aim&&(!returnPC(t.aim.returnPC)||!byte(t.aim.x)||!byte(t.aim.y))||t.collision&&!returnPC(t.collision.returnPC)||t.aimPlayer!==undefined&&t.aimPlayer!==null&&!integer(t.aimPlayer,1)||t.lastQuery&&![t.lastQuery.wx,t.lastQuery.wy].every(finite)||t.childOrigins&&(typeof t.childOrigins!=='object'||Array.isArray(t.childOrigins)||Object.keys(t.childOrigins).some(k=>!/^\d+$/.test(k)||!t.children.includes(+k)||!finite(t.childOrigins[k]))))throw Error('Invalid pending world actor helper');
+    if(t.startWorldX!==undefined&&!finite(t.startWorldX))throw Error('Invalid fixed world anchor');
     const saved=JSON.parse(JSON.stringify(t));pending={...saved,p:slots.get(t.slot),children:new Set(saved.children),terrain:(x,y)=>this.context().terrain(x,y)};
    }
    const firstFire=new Map();
