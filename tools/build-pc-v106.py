@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import datetime
 import json,shutil,hashlib,zipfile
 R=Path(__file__).resolve().parents[1]
-def read(name): return json.loads((R/name).read_text(encoding='utf8-sig'))
+def read(name): return json.loads((R/name).read_text(encoding='utf-8-sig'))
 perf=read('docs/PERF_V106_FINAL.json');assert perf['passed'] and len(perf['cases'])==8 and perf['stageSeconds']==120
 practice=read('verification-current/v106-acceptance-final/report.json');assert practice['passed'] and len(practice['cases'])==8
 visual=read('docs/V106_VISUAL_REVIEW.json');assert visual['passed'] and len(visual['cases'])==48

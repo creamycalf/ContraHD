@@ -1,0 +1,5122 @@
+{
+  "passed": true,
+  "compared": 1056,
+  "files": [
+    {
+      "file": "pc-app/actor-density.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/actors.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/atmosphere-v041.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/audio.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/boot-phases-v059.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/boot-v059.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/boot-v060.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/boot-v061.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/boot-v062.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/boot-v063.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-actors-v011.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-actors-v018.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-actors-v020.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-atmosphere-v043.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-materials-v011.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-presentation-v018.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-presentation-v020.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v059.css",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v059.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v060.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v061.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v062.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v063.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v064-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v065-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v066-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v067-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v068-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v069-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v070-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v071-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v072-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-v073-test99.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-whole-v018.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-whole-v019.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/campaign-whole-v020.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/combat-actors-v012.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/combat-shapes-v039.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/combat-soft-v038.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/controls-core-v073.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/controls-ui-v073.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/controls-v073.css",
+      "matches": true
+    },
+    {
+      "file": "pc-app/corrections-v045.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/depth-preview-v037.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/distant-scenery-v026.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/distant-scenery-v027.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/distant-scenery-v029.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/ending-v048.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/ending-v077.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/environment-restore.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/environment-v025.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/faithful-renderer.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/fast-assets-v047.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/flow-v048.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/flow-v049.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/flow-v050.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/flow-v055.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/flow-v056.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/flow-v057.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/flow-v058.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/foliage-preview-v061.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/foliage-sample.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/foliage-world.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-atmosphere-v041.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-atmosphere-v043.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-combat-v039.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-corrections-v045.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-depth-v037.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-loading-v047.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v048.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v049.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v050.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v055.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v056.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v057.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v058.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v059.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v060.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v061.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v062.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v063.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v065.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v066.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v067.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v068.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v070.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v071.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v072.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v073.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v075.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v079.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v080.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v083.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v084.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v086.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-modern-v088.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-refinements-v046.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-scene-v040.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-surfaces-v044.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-unified-v038.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game-waterfall-v042.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/game.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/interface-v077.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/live-enemies-v093.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/live-projectiles-v092.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/live-world-v092.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/live-world-v093.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/loading-v047.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/materials-v010.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/materials.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/mechanical-v071.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/mobile-worklet.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/modern-v048.css",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v048.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v049.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v050.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v055.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v056.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v057.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v058.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/music-v060.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/native-actors.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/native-enemy-v090.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/native-projectile-v089.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/native-tiles-v095.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/new-art-trial.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/particles.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/performance-v048.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/practice-ready-v031.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/projectile-range.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/projectile-world-v089.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/projection-sides.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/qa-actions-v007.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/qa-actions-v008.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/qa-actions.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/qa-complete-v010.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/qa-faithful-v009.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/qa-stage1-v013.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/refinements-v046.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/repairs-v065.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/rig.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/rock-material.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/runtime-assets.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/runtime-fast-v046.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/scene-fixes-v061.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/scene-integration-v062.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/scene-materials-v040.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/snow-hd-v079.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/snow-mask.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/snow-scene-v080.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/stage1-actors-v013.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/stage1-continuity-v015.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/stage1-materials-v013.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/stage1-presentation-v014.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/stage1-surface-v016.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/stage7-redraw.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/startup-ui-v025.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/states-v066.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/states-v067.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/states-v068.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/states-v070.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/states-v072.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/style.css",
+      "matches": true
+    },
+    {
+      "file": "pc-app/surface-detail-v044.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/unified-preview-v038.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/unified-shader-v083.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/unified-wide-v083.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/unified-wide-v086.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/unified-wide-v088.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/viewport-v077.css",
+      "matches": true
+    },
+    {
+      "file": "pc-app/visual-v075.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/waterfall-v042.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/whole-snow-v084.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/whole-snow-v086.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/wide-continuity.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/wide-play-v081.css",
+      "matches": true
+    },
+    {
+      "file": "pc-app/wide-play-v081.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/widescreen-layout.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/widescreen-preview-v078.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-actors-v094.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-background-v095.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-display-v096.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-renderer-v088.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-runtime-v094.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-runtime-v095.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-runtime-v096.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-space-v088.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-spawn-v094.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world-tiles-v095.js",
+      "matches": true
+    },
+    {
+      "file": "pc-app/world.js",
+      "matches": true
+    },
+    {
+      "file": "art/actor-density-candidate/all-plan-1080p.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/all-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-0-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-1-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-2-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-3-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-4-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-5-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-6-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-7-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-8-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/base-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-0-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-1-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-10-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-11-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-12-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-13-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-14-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-15-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-16-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-17-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-18-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-19-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-2-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-20-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-21-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-22-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-23-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-24-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-25-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-26-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-27-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-28-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-29-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-3-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-30-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-31-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-4-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-4-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-5-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-6-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-7-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-8-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-9-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/enemy-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-batch-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-batch-round1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-batch-round2-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-batch-round2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-padded-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-padded-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-padded-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-padded-5.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-padded-batch.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-padded-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/energy-boss-padded-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-0-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-1-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-2-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-3-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-4-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-candidates.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-gate.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-round1-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-round1-review.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-round1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-5-round2-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-6-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-7-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-8-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/player-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/priority-reuse.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/actor-density-candidate/provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/left-complete-frond.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/left-crown-v1-cut.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/left-crown.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/right-crown.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/scene-300-source.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/scene-300-static.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/scene-650-source.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/scene-650-static.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/scene-950-source.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/scene-950-static.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/stage-1-allowed-mask-v1-cut.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/stage-1-allowed-mask.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/stage-1-backing-v1-cut.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/stage-1-backing.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/stage-1-clean-plate-generated.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/environment-sample/stage-1-static.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v005-campaign/campaign-design-v005.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v009-faithful/enemy-source-poses-v009.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v009-faithful/jungle-source-redraw-v009.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v009-faithful/player-source-poses-v009.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/fixed-guns.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/forest.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/mountains.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/player-final-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/player-ground-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/player-special-fixed-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/player-terminal.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/player-water-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/structures-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/structures-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/terrain-extra.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/terrain.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/wall-guns.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/water.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/alien-creatures-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-10.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-11.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-4.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-5.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-6.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-7.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-8.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/animated-tiles-9.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/base-hall-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/base-hall-clean-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/base1-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/base2-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-1-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-1-boss-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-2-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-2-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-2-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-2-boss-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-3-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-3-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-3-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-3-boss-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-4-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-4-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-4-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-4-boss-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-5-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-5-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-5-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-6-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-6-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-6-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-6-boss-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-7-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-7-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-8-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-8-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-8-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/bg-stage-8-boss-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/campaign-details.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/cold-heat-hazards.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/energy-boss-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/mechanism-supplement-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/soldiers-fixed-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/waterfall-hazards-fixed-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/weapons-effects-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/weapons-effects-fixed-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v012-combat/combat-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v012-combat/combat-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/forest.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/mountains.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/native-18.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/terrain-extra.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/terrain.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/water.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v014-presentation/life-medal.svg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v014-presentation/stage1-clear-portrait.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v015-continuity/fixed-guns.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v015-continuity/forest.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v015-continuity/grass.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v015-continuity/mountain.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v015-continuity/rock.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v015-continuity/wall-guns.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v016-scene/grass-rock.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/alignment-report.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/base-mechanisms-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/base-mechanisms.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/base-player-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/base-player.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/campaign.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/generation-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/ledge-registration.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/production-manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/review.html",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/selected-originals.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/source-topology.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-1-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-1-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-1-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-2-boss-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-2-boss-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-2-boss.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-2-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-2-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-2-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-3-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-3-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-3-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-4-boss-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-4-boss-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-4-boss.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-4-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-4-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-4-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-5-correction-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-5-first-pass.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-5-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-5-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-5-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-6-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-6-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-6-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-7-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-7-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-7-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-8-master-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-8-master-uv.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/stage-8-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v019-hangar/production-manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v019-hangar/review.html",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v019-hangar/stage-7-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/clear-portrait.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/energy-flame.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/falling-enemy.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/missing-actors.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/production-manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/review-index.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/review.html",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v032-combat/actor-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v032-combat/clean-plate-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v032-combat/combat-0.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v032-combat/production-manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": true
+    },
+    {
+      "file": "art/v032-combat/prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v032-combat/stage-1-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/actor-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/combat-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/layers.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/production-manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/prompts.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/selected-originals.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-1-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-2-boss-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-2-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-3-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-4-boss-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-4-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-5-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-6-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-7-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/stage-8-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v035-audit/actor-aliases.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v035-audit/base-states.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v035-audit/frames.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v035-audit/native-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v035-audit/production-manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v035-audit/prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v038-unified/damage-production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v038-unified/originals.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v038-unified/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v038-unified/stage-1-clean.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v038-unified/stage-1-destroyed.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v038-unified/stage-1-master.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v041-atmosphere/originals.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v041-atmosphere/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v041-atmosphere/snow-production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v041-atmosphere/stage-1-distant.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v041-atmosphere/stage-5-distant.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v044-surfaces/material-detail-atlas.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v044-surfaces/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v045-corrections/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v045-corrections/prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v045-corrections/stage-3-material-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-guardian/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-guardian/prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-guardian/stage-3-guardian-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-runtime/00-background-pages.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-runtime/01-animated-tile-pages.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-runtime/02-background-records.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-runtime/03-animated-tile-records.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-runtime/04-base-patches.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-runtime/05-animated-tile-records.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v046-runtime/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/atlas-state.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-1.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-10.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-11.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-12.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-13.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-14.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-15.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-16.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-17.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-18.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-19.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-2.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-20.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-21.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-22.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-23.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-24.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-25.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-26.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-27.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-28.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-29.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-3.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-30.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-31.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-32.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-4.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-5.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-6.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-7.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-8.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/canvas-9.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v047-runtime/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-ending/ending-atlas-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-ending/ending-local-patches-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-ending/patch-prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-ending/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-ending/prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-1.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-2.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-3.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-4.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-5.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-6.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-7.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/entry-8.json.gz",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-entries/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-1-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-2-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-3-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-4-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-5-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-6-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-7-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/stage-8-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-music/第一关-电子摇滚试听.mp3",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/atlas-state.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-1.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-10.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-11.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-12.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-13.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-14.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-15.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-16.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-17.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-18.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-19.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-2.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-20.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-21.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-22.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-23.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-24.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-25.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-26.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-27.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-28.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-29.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-3.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-30.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-31.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-32.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-4.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-5.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-6.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-7.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-8.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/canvas-9.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v048-runtime/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-1-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-2-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-3-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-4-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-5-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-6-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-7-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/stage-8-symphonic-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v049-music/第一关-热血交响摇滚试听.mp3",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/GeneralUser-GS-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-1-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-2-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-3-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-4-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-5-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-6-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-7-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/stage-8-guitar-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v050-music/第一关-热血吉他摇滚试听.mp3",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/amp-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/BigRustyDrums-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/Cabinet-IR-SOURCE.md",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/Chameleon-GPL-3-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/Emilyguitar-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-1-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-1.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-2-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-2.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-3-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-3.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-4-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-4.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-5-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-5.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-6-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-6.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-7-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-7.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-8-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/stage-8.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v055-music/第一关-正式摇滚版试听-v055.mp3",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/amp-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/BigRustyDrums-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/Cabinet-IR-SOURCE.md",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/Chameleon-GPL-3-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/Emilyguitar-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-1-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-1.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-2-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-2.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-3-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-3.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-4-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-4.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-5-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-5.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-6-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-6.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-7-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-7.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-8-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v056-music/stage-8.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/amp-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/BigRustyDrums-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/Cabinet-IR-SOURCE.md",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/Chameleon-GPL-3-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/Emilyguitar-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-1-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-1.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-2-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-2.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-3-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-3.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-4-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-4.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-5-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-5.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-6-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-6.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-7-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-7.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-8-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v057-music/stage-8.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/amp-provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/base-boss.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/base-boss.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/Bass-GeneralUser-GS-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/BigRustyDrums-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/Cabinet-IR-SOURCE.md",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/Chameleon-GPL-3-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/Emilyguitar-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/ending.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/ending.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/failure.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/failure.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/final-victory.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/final-victory.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-1-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-1.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-2-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-2.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-3-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-3.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-4-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-4.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-5-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-5.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-6-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-6.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-7-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-7.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-8-driven-rock.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/stage-8.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/title-fanfare.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/title-fanfare.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/title-original.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/title-original.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/title.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/title.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/victory.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v058-music/victory.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v059-ui/boot-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v060-music/BigRustyDrums-CC0-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v060-music/GeneralUser-GS-LICENSE.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v060-music/manifest.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": true
+    },
+    {
+      "file": "art/v060-music/title.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v060-music/title.ogg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v060-ui/boot-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v061-ui/boot-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v062-ui/boot-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v063-ui/boot-plan.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/guardian-atlas-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/ice-material-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/prompts.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/robot-sheet-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/snow-geometry.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/stage-5-floor.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/stage-5-materials.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/stage-5-native-clean.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v065-repair/stage-5-native-far.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/arteries-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/guardian-cave-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/guardian-half-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/guardian-open-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/heart-poses-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/production.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/prompts.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/snow-geometry.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/snow-material-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/stage-5-floor.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/stage-5-materials.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/stage-5-native-clean.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/stage-5-native-far.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/truck-body-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v066-states/truck-complete.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v067-snow/landform-matches.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v067-snow/restoration.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v067-snow/snow-geometry.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v067-snow/stage-5-floor.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v067-snow/stage-5-materials.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v067-snow/stage-5-native-clean.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v067-snow/stage-5-native-far.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v068-repair/geometry.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v068-repair/stage-5-floor.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v068-repair/stage-5-materials.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v068-repair/stage-5-native-clean.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v068-repair/stage-5-native-far.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v077-app-icon/contrahd.ico",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v077-app-icon/icon-1024.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v077-app-icon/provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": true
+    },
+    {
+      "file": "art/v077-app-icon/source.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/conifer-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/geometry.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/integration-report.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/mountains-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/prompt.txt",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/provenance.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/stage-5-floor.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/stage-5-materials.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/stage-5-native-clean-2x.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/stage-5-native-clean.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/stage-5-native-far-2x.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v080-snow-scene/stage-5-native-far.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v084-whole-snow/geometry.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v084-whole-snow/mother-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v084-whole-snow/packing-report.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v084-whole-snow/stage-5-floor.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v084-whole-snow/stage-5-materials.bin",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v084-whole-snow/stage-5-whole.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/generation-v087.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-00.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-01.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-02.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-03.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-04.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-05.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-06.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-07.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-08.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-09.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guide-10.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/guides-review.jpg",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-00.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-01.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-02.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-03.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-04.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-05.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-06.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-07.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-08.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-09.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refined-10.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/refinement-audit-v087.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v085-snow-refinement/regions.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/0-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/2048-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/4096-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/4096-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-1/4096-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-2/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-2/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-2/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-2/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-3/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-3/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-3/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-3/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-4/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-4/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-4/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-4/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/0-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/0-6144.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/2048-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/2048-6144.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/4096-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/4096-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/4096-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-5/4096-6144.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/0-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/2048-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/4096-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/4096-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-6/4096-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/0-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/2048-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/4096-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/4096-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-7/4096-4096.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-8/0-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-8/0-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-8/2048-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-8/2048-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-8/4096-0.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/new-art-trial/stage-8/4096-2048.webp",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v001/accepted/title-menu-v001.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v009-faithful/reference/enemy-pose-map.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v009-faithful/reference/player-pose-map.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v009-faithful/reference/stage1-opening-original.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v009-faithful/reference/stage1-tiles.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/reference/actor-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/reference/block-pages.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v010-complete/reference/blocks.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/reference/actor-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/reference/animated-tile-pages.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/reference/animated-tile-records.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/reference/background-pages.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v011-campaign/reference/background-records.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v012-combat/reference/actor-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/reference/actor-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/reference/foliage-variants.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v013-stage1/reference/player-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v014-presentation/reference/cinematic-glyphs.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v014-presentation/reference/cinematic-states.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v014-presentation/reference/hud-signature.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/actor-sheets.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/base-patches-source.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/base-patches.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/base-player-records.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/base-player-source.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/campaign-layout.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/combat-aliases.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/decoder-equivalence.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/entry-alignment.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/snow-signature.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-1-complete-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-1-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-2-boss-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-2-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-3-complete-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-3-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-4-boss-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-4-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-5-complete-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-5-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-6-complete-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-6-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-7-complete-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-7-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-8-complete-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v018-worlds/reference/stage-8-layout.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/actor-records.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/energy-flame-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/energy-flame-screen.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/energy-flame-source.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/falling-enemy-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/falling-enemy-reference.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/flame-tiles.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/missing-poses-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/missing-sources.json",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/small-bullet.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/soldier-horizontal.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v020-audit/reference/soldier-upward.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-1-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-2-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-3-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-4-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-5-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-6-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-7-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v033-campaign/reference/stage-8-native-cells.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v106-development/generated/stage2-bulkhead.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v106-development/generated/stage3-canyon-native.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "art/v106-development/generated/stage4-bulkhead.png",
+      "matches": true,
+      "retainedV104PackagingMetadata": false
+    },
+    {
+      "file": "playtest/jp-core.js",
+      "matches": true
+    }
+  ],
+  "oldArchives": [
+    {
+      "file": "ContraHD-PC-v100-NewArt-Test-20261208.zip",
+      "sha256": "fb47342d5e5bd31fb89719d20c16ebac163eda8ef3a38375083e62e9dac865c8",
+      "unchanged": true
+    },
+    {
+      "file": "ContraHD-PC-v101-Widescreen-Test-20261208.zip",
+      "sha256": "6c8b7f6b1e93b21af04c73d95d5619b78226f54824128550a404a7f73477ef8c",
+      "unchanged": true
+    },
+    {
+      "file": "ContraHD-PC-v102-World-Test-20261208.zip",
+      "sha256": "dd3f2fe1ed2b1602458d244437081f05db80216101bd143f9c0430806db0587d",
+      "unchanged": true
+    },
+    {
+      "file": "ContraHD-PC-v103-Environment-Test-20261208.zip",
+      "sha256": "f324907ab28a6d6841ea25f0a85312e49bc37c1c3421d77ee1c892603eb71816",
+      "unchanged": true
+    },
+    {
+      "file": "ContraHD-PC-v104-Adaptive-Test-20261208.zip",
+      "sha256": "a8bd11d4700cf9c1ad6b86293c7b8fbb47b2a3a5e19c043dc3f1125450d9f1a1",
+      "unchanged": true
+    }
+  ]
+}

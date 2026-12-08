@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": {
+    "practice": true,
+    "visual": true,
+    "performance": true,
+    "videos": true,
+    "exe": true,
+    "source": true,
+    "crc": true,
+    "bossDefeated": true,
+    "saveLoad": true
+  },
+  "staticEnvironmentFallback": true,
+  "package": "dist/ContraHD-PC-v106-Release",
+  "archive": "dist/ContraHD-PC-v106-Release-20261209.zip"
+}

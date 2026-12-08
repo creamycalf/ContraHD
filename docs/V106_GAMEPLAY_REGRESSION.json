@@ -1,0 +1,49 @@
+{
+  "scope": "Native paired diagnostics plus real practice-menu gameplay; renderer diagnostics are not called continuous campaign clearance.",
+  "collision": {
+    "passed": true,
+    "evidence": "tools/check-world-space-v088.cjs / prior npm run check:world: six scrolling stages,180 points each, zero mismatch"
+  },
+  "enemyAppearance": {
+    "passed": true,
+    "evidence": "prior npm run check:enemy-world:180 cases,2160 paired combat steps; eight native enemy routes unchanged"
+  },
+  "weapons": {
+    "passed": true,
+    "evidence": "prior npm run check:live: five weapons,300 cases,3600 paired native steps; range100 cases"
+  },
+  "deathRespawn": {
+    "passed": true,
+    "source": "verification-current/v106-stage5-complete-truck/report.json",
+    "deathFrame": 1014,
+    "laterActiveNativeMark": {
+      "frame": 1120,
+      "advanced": 24,
+      "nativeStage": 5,
+      "screen": 1,
+      "x": 48,
+      "y": 34,
+      "progress": 311,
+      "state": 1,
+      "bossReached": false,
+      "remaining": 98,
+      "over": 0,
+      "plan": "wait native transition",
+      "forecast": null
+    }
+  },
+  "bossDefeat": {
+    "passed": true,
+    "source": "verification-current/v106-save-boss/report.json"
+  },
+  "saveLoad": {
+    "passed": true,
+    "source": "verification-current/v106-save-boss/report.json",
+    "criticalFieldsMatched": 11
+  },
+  "aspect": {
+    "passed": true,
+    "source": "docs/DEVICE_ASPECT_COMPOSITE_CHECK.json",
+    "configurations": 10
+  }
+}

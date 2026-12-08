@@ -15,7 +15,7 @@ sources = {
 report = {'scope': 'Eight independent actual practice-menu starts with recorded controller inputs; not a continuous campaign. No live snapshot injection.', 'cases': [], 'errors': []}
 for stage, folder in sources.items():
     src = V / folder
-    data = json.loads((src / 'report.json').read_text(encoding='utf8-sig'))
+    data = json.loads((src / 'report.json').read_text(encoding='utf-8-sig'))
     row = next(x for x in data['cases'] if x['stage'] == stage)
     row = json.loads(json.dumps(row))
     row['sourceEvidence'] = folder

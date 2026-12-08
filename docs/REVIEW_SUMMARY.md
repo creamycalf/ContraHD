@@ -1,10 +1,16 @@
-# v106候选验收清单（未交付）
-2026-12-09 按任务文件2026-12-08 18:45要求统一收尾；详见DELIVERY_v106.md、PERF_v104.md。
-- [x] A 八关各120秒通过：>33ms为0/0/2/0/2/0/0/0，无>100ms，无暂停/停帧，全部GL0；PERF_V106_FINAL.json、PERF_v104.md。最终第5关去旧水膜及卡车完整宽屏绘制后，八关正在重新测量。
-- [ ] B 八关无蒙版色差/图块感：第1/8关统一原画稿；第8关同开局/同输入795帧前后对照、CPU RAM一致且GL0，蓝矩形去除；verification-current/v106-blue-square/before.png、after.png。第1/2/3/4/5/7/8各六图已自审；第6关仍缺。
-- [ ] C 第2/4关舱壁、第3关峡谷：整幅素材已接入候选，16:9/16:10/21:9截图见verification-current/v106-sides；中央原画不变。
-- [ ] D 树冠刚性摆动、文件水遮罩与水纹：新动态未接入，采用任务允许的静态原画回退；树冠两轮光晕素材已拒绝，旧扭曲/噪声膜停用；10秒原尺寸和局部视频已录。
-- [ ] E 八关练习到Boss、48张游戏图、3类10秒视频及玩法/存档回归。
+# v106-Release可交付PC版
+
+2026-12-09：[运行exe](../dist/ContraHD-PC-v106-Release/ContraHD.exe) · [完整ZIP](../dist/ContraHD-PC-v106-Release-20261209.zip) · [交付验收](DELIVERY_v106.md)。旧包和玩家档保留，APK暂停，不推送。
+
+- [x] A 八关各120秒：呈现>33ms为1/1/2/0/1/0/0/0，无>100ms、暂停、停帧，GL0；最终第6关门体补丁另补120秒也通过。
+- [x] B 48张游戏图逐张自审：第1/8关整关原画稿，不混零散A图；第8关蓝矩形、第5关卡车蓝底、第6关门周围旧底已修。第6关保留整幅门体和内腔，不用碎片拼门。
+- [x] C 第2/4关厚墙舱壁、第3关整段峡谷已接入，三种比例检查通过；中央原版活动范围不改。
+- [x] D 按任务允许的回退执行：新树冠/河流/瀑布动态未做，保持静态原画；不装光晕、扭曲或噪声膜。三类原尺寸/局部视频均10秒；第2/4关原生电网保留。
+- [x] E 八关真实练习菜单按键到Boss，实际状态恢复0；碰撞/敌人/五武器/死生回归、第2关Boss击破、自身存读档通过；自动比例和手动16:9/16:10保留。
+
+[48图索引及SHA](V106_VISUAL_REVIEW.json) · [八关路线记录](../verification-current/v106-acceptance-final/report.json) · [玩法回归](V106_GAMEPLAY_REGRESSION.json) · [最终性能](PERF_V106_FINAL.json) · [实际exe16处](../verification-current/v106-exe/report.json) · [存包CRC/SHA](PC_V106_ARCHIVE_CHECK.json)。这些是八关独立选关验收，不宣称连续八关通关。
+
+第8关蓝块[修前](../verification-current/v106-blue-square/before.png)/[修后](../verification-current/v106-blue-square/after.png)；第5关卡车及第6关门体最终图见交付文档逐关索引。
 
 # 美术审看总览
 

@@ -1,0 +1,638 @@
+{
+  "scope": "Manual image review of actual-menu practice frames, three positions per stage at16:9 and21:9. No pause-menu screenshots; native character blink/death frames remain legitimate gameplay. Gate-only final fix changes stage6 end; earlier/middle frames are unchanged.",
+  "criteria": [
+    "No rectangular background/color overlays",
+    "No mixed partial A artwork in stages1/8",
+    "Whole truck and gate retain their silhouettes",
+    "Stage2/4 bulkheads and stage3 canyon fill the sides"
+  ],
+  "passed": true,
+  "cases": [
+    {
+      "stage": 1,
+      "file": "verification-current/v106-acceptance-final/stage1-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "38065a6198c3ea419541707c749d7a08e31ad5c391dc6075cb75fcf7dca9c4ab",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "file": "verification-current/v106-acceptance-final/stage1-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "5d4ddd2ffc96d6814100a30d9b7ec9e8df0fb6f531b6260971d97b8ffc619e27",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "file": "verification-current/v106-acceptance-final/stage1-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "de7a4ff5d78184776e5763a14bae44bc0ce398e18c583cb9ae06a9f1d6d09f6a",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "file": "verification-current/v106-acceptance-final/stage1-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "0c12a5274af5bd512140200f6ea28a5a307f445240f9f25e49e7fbed7fba37fe",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "file": "verification-current/v106-acceptance-final/stage1-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "7a2530eda1f13204a1c810fdef22ea1e949d586c905e65a0fa0fcb3eab0b341a",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 1,
+      "file": "verification-current/v106-acceptance-final/stage1-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "848d919491f2ce966e4e79535e061caefcf13792c24cbb533778cb1d894ada30",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "file": "verification-current/v106-acceptance-final/stage2-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "12f284da0b325a8f8d4d0441c0a3ff7b0e46e26e656c0c7089fb4b88e151b94b",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "file": "verification-current/v106-acceptance-final/stage2-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "cf926364d187d27b6919aa350ce11b8a846352d818af66a6d7f0750e22e2902a",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "file": "verification-current/v106-acceptance-final/stage2-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "fb26b60596d8d9fa6493e0329d2ccb2f9b54ab5c175655f119757ec88c1adf26",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "file": "verification-current/v106-acceptance-final/stage2-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "90fca9ae4a1a5fe00539945ff500e18d23ccbd269775c4d72adaf62fd4ed2b42",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "file": "verification-current/v106-acceptance-final/stage2-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "722da5277af2ca6e0c4e9c1429551942497b041867c229b1151183cb3100fbff",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 2,
+      "file": "verification-current/v106-acceptance-final/stage2-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "e76928c980f9aeec9a5ef784cadf9799d673f66a9deb6c02997e293b79235a8f",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "file": "verification-current/v106-acceptance-final/stage3-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "55710f8f839f18122a5eda1f4407875806cfcf3a5d6f2e2215b195eaebb3e0fe",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "file": "verification-current/v106-acceptance-final/stage3-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "b6de737f97f5013ed91a75bbdac34af2d19a0a41cc35d6cf594d2c280d9fbcbe",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "file": "verification-current/v106-acceptance-final/stage3-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "04a0444d72687881da1b952daf88b53f034e78eebdcf9394c0a8529d5da61775",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "file": "verification-current/v106-acceptance-final/stage3-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "b5663f7a7bbe326eacee6b30ba2a0ba59076d3095a9fdb3b095754f9a64fc7b1",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "file": "verification-current/v106-acceptance-final/stage3-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "0f815f65f5d904b27b0d10eb899ce21db385cbf510652a082802c8dd3c77b781",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 3,
+      "file": "verification-current/v106-acceptance-final/stage3-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "ab24f4b6e20a535eba24dd0f573b6e8b40db3b85384c045792dbf435184257ba",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "file": "verification-current/v106-acceptance-final/stage4-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "6b5b88084e18bdf40a7c2227ae4479a0ba215b26208a12c093469da08faf108c",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "file": "verification-current/v106-acceptance-final/stage4-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "f0f3046980ef5969059fd0aff05482a6dfb23b04209766694497ca9695525a7b",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "file": "verification-current/v106-acceptance-final/stage4-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "f53fe5f285eaf9bfe50978a44c22bd096d216388054d0343327e8922aa83b608",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "file": "verification-current/v106-acceptance-final/stage4-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "86d3f99aa15ef07a4b7932a4cd1e0c1cf682607e040a076f2ee315b921e380dc",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "file": "verification-current/v106-acceptance-final/stage4-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "b3b318526c19256c12f08e5963cf52a1eef71075e8726e9af1ff49d6457e9df3",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 4,
+      "file": "verification-current/v106-acceptance-final/stage4-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "fc2eb0e239586fdc56f706eb2a6bbbc72381c94de40e842031befec10424084f",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "file": "verification-current/v106-acceptance-final/stage5-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "f8ff9e2d557baae92424bebe34dd64cdddd0465d599ca3bb3d2c4372798d1f1b",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "file": "verification-current/v106-acceptance-final/stage5-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "49f79bbd48c2a72b274da6526cfd5bb595cb7c34071d73919e6c98a988ed3018",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "file": "verification-current/v106-acceptance-final/stage5-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "0432c707831d52ee230d1112d36ad20f40602564029528a62a5aab0f3e4d1057",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "file": "verification-current/v106-acceptance-final/stage5-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "15820f505320a91a4b2f68bba4ec9ac64840f7691c73c12b4739198284a2621c",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "file": "verification-current/v106-acceptance-final/stage5-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "708d112dd3952ee6ce70a1e5422a281e178e7516db04a825d69e61b23193a6b0",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 5,
+      "file": "verification-current/v106-acceptance-final/stage5-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "80efdfc9ecc5d47463aaffb911c5f7affa8e0d8335ad2017d4f07571a77d8733",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "file": "verification-current/v106-acceptance-final/stage6-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "1980093e0437aa67c774686d99b229468712057909787259a9b63724dfb1c0ac",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "file": "verification-current/v106-acceptance-final/stage6-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "e5f0f9b94bbbd999fafe0fb511471890c85c85d83717dc500b3d72b4a48eccc4",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "file": "verification-current/v106-acceptance-final/stage6-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "source": "Recorded earlier in this own button movie; gate-only fix is outside this view.",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "0828f7df23fea852192e43b77163be6ef15150c4c9cbd395a73d798c32979c0b",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "file": "verification-current/v106-acceptance-final/stage6-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "source": "Recorded earlier in this own button movie; gate-only fix is outside this view.",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "321dceea197ae3043b8923aee93ddb5308766a7df6ad6c6381bf0a5117ba1e85",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "file": "verification-current/v106-acceptance-final/stage6-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "b61fbf829e129b58c3716dca26bc7a8a01cc21192d1a534c1d5adb88419e0c9b",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 6,
+      "file": "verification-current/v106-acceptance-final/stage6-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "34b4ba958cd919097c6a516769ea3ef32d2adb7bd501b13f0b87a4fc84a83277",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "file": "verification-current/v106-acceptance-final/stage7-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "493fbdee142b8916c450f31f196e3ae153fa5d3fe3e568684815c6379a6097ca",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "file": "verification-current/v106-acceptance-final/stage7-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "428320b793b04037002cd7f0b5349590c055ad0c98e35cb791da00065518e33b",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "file": "verification-current/v106-acceptance-final/stage7-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "9d3079847c6116344fd65a7280636937fa44b457828003ddc86d948dd2ed0214",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "file": "verification-current/v106-acceptance-final/stage7-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "459c92e49f8ab7727b50134ab01d52970e3a9c66e090ce9052daed710cdf8441",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "file": "verification-current/v106-acceptance-final/stage7-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "24aed4b4c69ed7712b2e0d5cf6c52c81fa0b890c008c4a24d3fc8ec6b4e9ea9b",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 7,
+      "file": "verification-current/v106-acceptance-final/stage7-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "59fa28cd18e92423c57e3bd11d7db48de5a558d06831c0637596ff5e0c05f22e",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "file": "verification-current/v106-acceptance-final/stage8-early-16x9.png",
+      "aspect": "16x9",
+      "label": "early",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "23849d98a1dca1ec62f2b53c9f759c5e4140bd03f2d10a4c7dc5767283542a5c",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "file": "verification-current/v106-acceptance-final/stage8-early-21x9.png",
+      "aspect": "21x9",
+      "label": "early",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "3d3ac904cd35969bd91c94268277825e6fc21317b70a6ea556c86a829b98a91a",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "file": "verification-current/v106-acceptance-final/stage8-middle-16x9.png",
+      "aspect": "16x9",
+      "label": "middle",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "9c24b5e0c69bd2d030cf7ed0d922a6a11a6359c84e03b4d2110762becc246d3e",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "file": "verification-current/v106-acceptance-final/stage8-middle-21x9.png",
+      "aspect": "21x9",
+      "label": "middle",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "af3adaa6f0d4290ba18a8991f8c1efb91db79ce1c58d75eec8d779e4194321a8",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "file": "verification-current/v106-acceptance-final/stage8-boss-16x9.png",
+      "aspect": "16x9",
+      "label": "boss",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "572d4859973c88e46e4348bd2f80afbb08c569c734e0a075c086f876eb802d17",
+      "reviewed": true,
+      "passed": true
+    },
+    {
+      "stage": 8,
+      "file": "verification-current/v106-acceptance-final/stage8-boss-21x9.png",
+      "aspect": "21x9",
+      "label": "boss",
+      "pixels": [
+        1680,
+        720
+      ],
+      "sha256": "7549fb118ec3c7767d97be899380f9eeb28e541b1321598beb8a0419c9a820d5",
+      "reviewed": true,
+      "passed": true
+    }
+  ]
+}

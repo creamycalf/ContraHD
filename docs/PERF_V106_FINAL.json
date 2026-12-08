@@ -151,27 +151,27 @@
     {
       "requestedStage": 6,
       "endingStage": 6,
-      "elapsed": 120022.90000003576,
-      "advanced": 7201,
+      "elapsed": 120012.89999997616,
+      "advanced": 7200,
       "paint": {
-        "count": 7200,
-        "mean": 5.521541666852103,
-        "p95": 6,
-        "max": 12.699999988079071,
+        "count": 7195,
+        "mean": 5.025976373123742,
+        "p95": 5.5,
+        "max": 21.69999998807907,
         "over33": 0,
         "over100": 0
       },
       "presentationIntervals": {
-        "count": 7199,
-        "mean": 16.66889845812415,
+        "count": 7194,
+        "mean": 16.666861273279977,
         "p95": 17.600000023841858,
-        "max": 29.900000035762787,
+        "max": 28.599999964237213,
         "over33": 0,
         "over100": 0
       },
       "longTasksOver100": [],
       "topFunctions": [],
-      "heartbeatMaxGap": 129.19999998807907,
+      "heartbeatMaxGap": 124.19999998807907,
       "stalledSamples": 0,
       "pausedSamples": 0,
       "gl": 0,
@@ -364,6 +364,10 @@
   "passed": true,
   "surface": "Edge headless compositor, same PC resources; viewport1280x720, actual requestAnimationFrame loop, no synthetic ticking",
   "version": "v106",
-  "renderCommit": "dab5f00",
-  "rawEvidence": "verification-current/perf-v106-release-final/report.json"
+  "renderCommit": "0bb353a",
+  "rawEvidence": [
+    "verification-current/perf-v106-release-final/report.json",
+    "verification-current/perf-v106-gate-silhouette-final/report.json"
+  ],
+  "note": "Gate silhouette change is conditional on stage6/worldX>=3264; stage6 repeated120 seconds after it, seven other stage code paths unchanged."
 }

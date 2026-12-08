@@ -97,3 +97,5 @@ verification-current/perf-v106-light-eight 保留八关各120秒、无持续CPU�
 |8|6.472|0|28.0|是|
 
 原始逐帧时间线、截图及报告：verification-current/perf-v106-release-final；最终摘要：PERF_V106_FINAL.json。旧失败轮次原样保留。
+
+第6关出口门外轮廓修复后，以0bb353a单独补测120秒：绘制均值5.026ms，呈现>33ms为0，最长28.6ms；无>100ms、暂停、停帧，GL0。其余七关代码路径未变，沿用上一轮结果；最终八关汇总见PERF_V106_FINAL.json。
