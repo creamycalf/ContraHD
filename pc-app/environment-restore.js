@@ -37,7 +37,7 @@
    const i=y*256+x,o=i*4,nativeY=origin.y+y,wy=Math.floor(nativeY/240)*256+nativeY%240,col=Math.max(0,Math.min(pack.columns-1,Math.floor(wy/pack.core))),sx=col*256+x,sy=wy-col*pack.core+pack.overlap;
    const j=(Math.max(0,Math.min(analysis.height-1,Math.floor(sy)))*analysis.width+sx)*4,p=analysis.pixels,r=p[j],g=p[j+1],b=p[j+2];
    const wet=Math.max(0,Math.min(1,(b-r-4)/18))*Math.max(0,Math.min(1,(b-g*.85-3)/12));
-   let protectedEdge=y<16||m[o]!==255||m[o+2]>=3;
+   let protectedEdge=m[o]!==255||m[o+2]>=3;
    for(let dy=-2;dy<=2&&!protectedEdge;dy++)for(let dx=-2;dx<=2;dx++){const xx=x+dx,yy=y+dy;if(xx>=0&&xx<256&&yy>=0&&yy<240&&[1,3].includes(codes?.[yy*256+xx])){protectedEdge=true;break;}}
    a[o]=protectedEdge?0:Math.round(wet*255);a[o+1]=0;if(a[o])this.restoredEnvironmentStats.waterPixels++;
   }

@@ -1,0 +1,231 @@
+{
+  "scope": "Actual packaged PC public new campaign plus authenticated stage-entry ordinary-input diagnostics; both ratios. Not campaign clearance.",
+  "cases": [
+    {
+      "stage": 1,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 1,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 1,
+        "foliage": true,
+        "waterPixels": 0
+      },
+      "gl": 0
+    },
+    {
+      "stage": 1,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 1,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 1,
+        "foliage": true,
+        "waterPixels": 0
+      },
+      "gl": 0
+    },
+    {
+      "stage": 2,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 2,
+        "segments": 36,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 2,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "gl": 0
+    },
+    {
+      "stage": 2,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 2,
+        "segments": 36,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 2,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "gl": 0
+    },
+    {
+      "stage": 4,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 4,
+        "segments": 36,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 4,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "gl": 0
+    },
+    {
+      "stage": 4,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 4,
+        "segments": 36,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 4,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "gl": 0
+    },
+    {
+      "stage": 3,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:9",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "frame": {
+          "width": 1280,
+          "height": 720
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 3,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 3,
+        "foliage": false,
+        "waterPixels": 36084
+      },
+      "gl": 0
+    },
+    {
+      "stage": 3,
+      "layout": {
+        "requested": "auto",
+        "resolved": "16:10",
+        "wide": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "frame": {
+          "width": 1280,
+          "height": 800
+        },
+        "nativeScaleUniform": true
+      },
+      "grid": {
+        "stage": 3,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 3,
+        "foliage": false,
+        "waterPixels": 36084
+      },
+      "gl": 0
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

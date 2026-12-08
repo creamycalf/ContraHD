@@ -1,0 +1,509 @@
+{
+  "scope": "Actual archived ordinary input prefixes, current new art, frozen-core rendering and native CHR grid on/off. Not campaign clearance.",
+  "cases": [
+    {
+      "stage": 1,
+      "frame": 650,
+      "origin": {
+        "x": 567,
+        "y": 0
+      },
+      "grid": {
+        "stage": 1,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 1,
+        "foliage": true,
+        "waterPixels": 0
+      },
+      "changed": 114289,
+      "leafChanged": 40210,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 1,
+            "branch": "horizontal-scene",
+            "sharedShader": true,
+            "fullWorldSimulation": false,
+            "errors": [],
+            "visibleWidth": 426.75,
+            "foregroundDifferenceOnGPU": true,
+            "glError": 0
+          },
+          "file": "stage1-650-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 1,
+            "branch": "horizontal-scene",
+            "sharedShader": true,
+            "fullWorldSimulation": false,
+            "errors": [],
+            "visibleWidth": 384,
+            "foregroundDifferenceOnGPU": true,
+            "glError": 0
+          },
+          "file": "stage1-650-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "frame": 1400,
+      "origin": {
+        "x": 1302,
+        "y": 0
+      },
+      "grid": {
+        "stage": 1,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 1,
+        "foliage": true,
+        "waterPixels": 0
+      },
+      "changed": 156587,
+      "leafChanged": 81832,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 1,
+            "branch": "horizontal-scene",
+            "sharedShader": true,
+            "fullWorldSimulation": false,
+            "errors": [],
+            "visibleWidth": 426.75,
+            "foregroundDifferenceOnGPU": true,
+            "glError": 0
+          },
+          "file": "stage1-1400-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 1,
+            "branch": "horizontal-scene",
+            "sharedShader": true,
+            "fullWorldSimulation": false,
+            "errors": [],
+            "visibleWidth": 384,
+            "foregroundDifferenceOnGPU": true,
+            "glError": 0
+          },
+          "file": "stage1-1400-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "frame": 850,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "grid": {
+        "stage": 2,
+        "segments": 36,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 2,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "changed": 356353,
+      "leafChanged": 75082,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 2,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage2-850-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 2,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage2-850-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "frame": 1500,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "grid": {
+        "stage": 2,
+        "segments": 36,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 2,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "changed": 355934,
+      "leafChanged": 75054,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 2,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage2-1500-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 2,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage2-1500-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "frame": 1000,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "grid": {
+        "stage": 4,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 4,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "changed": 36326,
+      "leafChanged": 7750,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 4,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage4-1000-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 4,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage4-1000-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "frame": 1200,
+      "origin": {
+        "x": 0,
+        "y": 0
+      },
+      "grid": {
+        "stage": 4,
+        "segments": 36,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 4,
+        "foliage": false,
+        "waterPixels": 0
+      },
+      "changed": 34556,
+      "leafChanged": 7753,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 4,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage4-1200-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 4,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage4-1200-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "frame": 800,
+      "origin": {
+        "x": 0,
+        "y": 1920
+      },
+      "grid": {
+        "stage": 3,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 3,
+        "foliage": false,
+        "waterPixels": 2827
+      },
+      "changed": 44773,
+      "leafChanged": 0,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-800-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-800-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "frame": 1372,
+      "origin": {
+        "x": 0,
+        "y": 1423
+      },
+      "grid": {
+        "stage": 3,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 3,
+        "foliage": false,
+        "waterPixels": 20695
+      },
+      "changed": 329442,
+      "leafChanged": 0,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-1372-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-1372-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "frame": 2000,
+      "origin": {
+        "x": 0,
+        "y": 876
+      },
+      "grid": {
+        "stage": 3,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 3,
+        "foliage": false,
+        "waterPixels": 36084
+      },
+      "changed": 574159,
+      "leafChanged": 0,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-2000-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-2000-16x10.png"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "frame": 2650,
+      "origin": {
+        "x": 0,
+        "y": 540
+      },
+      "grid": {
+        "stage": 3,
+        "segments": 0,
+        "nativeCHR": true
+      },
+      "environment": {
+        "stage": 3,
+        "foliage": false,
+        "waterPixels": 33003
+      },
+      "changed": 507220,
+      "leafChanged": 0,
+      "freezeDiff": 0,
+      "disabledDiff": 0,
+      "protectedMask": 0,
+      "readOnly": true,
+      "gl": 0,
+      "images": [
+        {
+          "aspect": "16:9",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-2650-16x9.png"
+        },
+        {
+          "aspect": "16:10",
+          "audit": {
+            "stage": 3,
+            "branch": "unsupported-projection",
+            "sharedShader": false,
+            "fullWorldSimulation": false,
+            "errors": []
+          },
+          "file": "stage3-2650-16x10.png"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

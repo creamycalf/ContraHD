@@ -1,5 +1,24 @@
 # 美术审看总览
 
+## v103-PC树叶、电网与瀑布
+
+[运行ContraHD.exe](../dist/ContraHD-PC-v103-Environment-Test/ContraHD.exe) · [独立PC测试ZIP](../dist/ContraHD-PC-v103-Environment-Test-20261208.zip)。支持16:9/16:10，独立存档；旧v102/v101/v100包保留，手机版继续暂停。
+
+第1关恢复当前画稿叶片的局部摆动，不启用先前有切口的树冠贴片；第2、4关按原生CHR恢复电网，原生断电时不显示；第3关水流遮罩按当前画稿水色生成，修正240行原生页到256行画稿页的坐标转换，覆盖顶部水体，保护落脚边缘与机关，降低水膜不透明度以保留画稿细节。暂停冻结，伤害与碰撞不变。
+
+| 项目 | 16:9采样 | 16:10采样 |
+|---|---|---|
+| 第1关树叶 | [画面](../verification-current/environment-restored/stage1-1400-16x9.png) | [画面](../verification-current/environment-restored/stage1-1400-16x10.png) |
+| 第2关电网 | [通电](../verification-current/environment-restored/stage2-850-16x9.png) | [通电](../verification-current/environment-restored/stage2-850-16x10.png) |
+| 第4关电网 | [通电](../verification-current/environment-restored/stage4-1200-16x9.png) | [通电](../verification-current/environment-restored/stage4-1200-16x10.png) |
+| 第3关瀑布 | [中段](../verification-current/environment-restored/stage3-2000-16x9.png) | [中段](../verification-current/environment-restored/stage3-2000-16x10.png) |
+
+[动效检查](ENVIRONMENT_RESTORE_CHECK.json)：10处原生输入采样，树叶两处有局部变化；电网通电时36段、原生断电采样0段；瀑布四个高度均有动效，受保护落脚带内水流遮罩0。相同时间重复绘制、关闭动效的时间变化均无像素差，绘制前后核心状态一致、GL0。静态截图仅显示构图，不能作为动效证明，像素时序检查见报告。
+
+[实际exe检查](PC_V103_ENVIRONMENT_SMOKE.json)：普通新战役及3个真实关卡初始状态的原生输入诊断，四关两比例共8处通过；[存包检查](PC_V103_ARCHIVE_CHECK.json)。这些是呈现修复采样，不代表连续八关实战验收，v102已知实战/首发覆盖限制仍保留。
+
+ZIP为760748072字节，1204条目CRC通过，271个源码与素材文件匹配，旧v100/v101/v102压缩包哈希未变。
+
 ## v102-PC连续宽屏测试版
 
 [运行ContraHD.exe](../dist/ContraHD-PC-v102-World-Test/ContraHD.exe) · [独立测试ZIP](../dist/ContraHD-PC-v102-World-Test-20261208.zip)。自动16:9/16:10，设置可锁定，独立存档；旧v100/v101保留。

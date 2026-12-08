@@ -1,0 +1,19 @@
+{
+  "status": "候选",
+  "entry": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v103-Environment-Test\\ContraHD.exe",
+  "archive": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v103-Environment-Test-20261208.zip",
+  "bytes": 760748072,
+  "sha256": "f324907ab28a6d6841ea25f0a85312e49bc37c1c3421d77ee1c892603eb71816",
+  "entries": 1204,
+  "crcPassed": true,
+  "sourceFilesMatched": 271,
+  "oldV100AndV101AndV102ArchivesUnchanged": true,
+  "aspects": [
+    "auto",
+    "16:9",
+    "16:10"
+  ],
+  "independentUserData": "ContraHD-PC-v103-Environment",
+  "androidBuilt": false,
+  "limitations": "Ten frozen-core environment samples plus actual packaged PC eight ratio/stage checks. Not full campaign clearance."
+}
