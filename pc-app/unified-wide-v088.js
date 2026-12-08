@@ -2,6 +2,7 @@
  const original=WholeCampaignRenderer.prototype.draw;
  WholeCampaignRenderer.prototype.draw=function(...args){
   const gl=this.gl;
+  if(!window.wideBackgroundOnly088&&(this.canvas.width!==1024||this.canvas.height!==960)){this.canvas.width=1024;this.canvas.height=960;}
   if(this instanceof SceneRenderer083){gl.viewport(0,0,1024,960);gl.useProgram(this.wholeProgram);gl.uniform1f(gl.getUniformLocation(this.wholeProgram,'wideWidth083'),0);}
   const result=original.apply(this,args);
   if(window.wideBackgroundOnly088)return result;
@@ -14,7 +15,7 @@
  output.style.zIndex='1';output.style.background='transparent';
  // Export the visible compositor layers only when explicitly requested.
  // Gameplay never reads the whole GL frame back into the2D foreground.
- const nativeExport=output.toDataURL.bind(output);output.toDataURL=function(...args){if(backdrop.hidden)return nativeExport(...args);const c=document.createElement('canvas');c.width=output.width;c.height=output.height;const cx=c.getContext('2d');cx.drawImage(backdrop,0,0);cx.drawImage(output,0,0);return c.toDataURL(...args);};
+ const nativeExport=output.toDataURL.bind(output);output.toDataURL=function(...args){if(backdrop.hidden)return nativeExport(...args);const c=document.createElement('canvas');c.width=output.width;c.height=output.height;const cx=c.getContext('2d');cx.drawImage(backdrop,0,0,output.width,output.height);cx.drawImage(output,0,0);return c.toDataURL(...args);};
  let overlayGPU,metaCache;
  const texturesToSave=8;
  function saveGL(gl){
@@ -58,8 +59,12 @@
   }
   const destination=Math.max(0,Math.ceil(-offset)),nativeStart=Math.max(0,Math.floor(destination+offset)),copyWidth=Math.max(0,Math.min(256-nativeStart,nw-destination));
   for(let y=16;y<240;y++)metaWords.set(nativeWords.subarray(y*256+nativeStart,y*256+nativeStart+copyWidth),y*nw+destination);
-  if(renderer.canvas.width!==w)renderer.canvas.width=w;
-  const p=renderer.wholeProgram;gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,w,960);gl.useProgram(p);
+  // Rasterize the background at actual display pixels instead of rendering
+  // a 960px-tall surface only to shrink it to720px. Foreground coordinates and
+  // original60Hz simulation stay unchanged; high-DPI retains up to native4x.
+  const displayHeight=Math.min(960,Math.max(240,Math.round((screen.parentElement.clientHeight||innerHeight)*(devicePixelRatio||1)))),displayWidth=Math.round(w*displayHeight/960);
+  if(renderer.canvas.width!==displayWidth)renderer.canvas.width=displayWidth;if(renderer.canvas.height!==displayHeight)renderer.canvas.height=displayHeight;
+  const p=renderer.wholeProgram;gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,displayWidth,displayHeight);gl.useProgram(p);
   gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.enableVertexAttribArray(renderer.wholePosition);gl.vertexAttribPointer(renderer.wholePosition,2,gl.FLOAT,false,0,0);
   for(let i=0;i<7;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,renderer.wholeTextures[i]);}
   gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,nw,240,0,gl.RGBA,gl.UNSIGNED_BYTE,meta);

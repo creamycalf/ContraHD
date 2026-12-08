@@ -1,13 +1,13 @@
 const fs=require('fs'),path=require('path'),{chromium}=require('playwright'),{createDevServer}=require('./serve-dev.cjs');const R=path.resolve(__dirname,'..'),Q=path.join(R,'verification-current/v106-practice-input');fs.mkdirSync(Q,{recursive:true});
 const stages=(process.argv.find(x=>x.startsWith('--stages='))?.split('=')[1]||'2,4,1,3,5,6,7,8').split(',').map(Number);
 (async()=>{const s=createDevServer();await new Promise(r=>s.listen(0,'127.0.0.1',r));const b=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});const report={scope:'Actual practice-menu stage selection and live-core controller buttons. Forecast snapshots restored only into a disposable native planner, never the live core. Not a continuous campaign.',cases:(fs.existsSync(path.join(Q,'report.json'))?JSON.parse(fs.readFileSync(path.join(Q,'report.json'))).cases:[]).filter(x=>!stages.includes(x.stage)),errors:[]};try{
- const p=await b.newPage({viewport:{width:1280,height:720}});p.on('pageerror',e=>report.errors.push(String(e)));await p.addInitScript(()=>{window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;window.CONTRA_WIDE_LAYOUT_DEFAULT=true;window.CONTRA_PC_FULL_ATLAS=true;});await p.goto(`http://127.0.0.1:${s.address().port}/pc-app/preview.html`);await p.waitForFunction(()=>window.campaign059?.ready&&renderAssetsReady,null,{timeout:180000});await p.addScriptTag({path:path.join(R,'tools/acceptance-controller-v106.js')});
+ const p=await b.newPage({viewport:{width:1280,height:720}});p.on('pageerror',e=>report.errors.push(String(e)));await p.addInitScript(()=>{window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;window.CONTRA_WIDE_LAYOUT_DEFAULT=true;window.CONTRA_PC_FULL_ATLAS=true;});await p.goto(`http://127.0.0.1:${s.address().port}/pc-app/preview.html`);await p.waitForFunction(()=>window.campaign059?.ready&&renderAssetsReady,null,{timeout:180000});await p.addScriptTag({path:path.join(R,'tools/acceptance-controller-v106.js')});await p.evaluate(j=>window.acceptJumpReference106=j,JSON.parse(fs.readFileSync(path.join(Q,'stage3-reference-jumps.json'))).jumps);
  for(const stage of stages){
   await p.evaluate(()=>{verifying=true;campaign059.home();});await p.click('#practice');await p.locator('#stage-grid .mission').nth(stage-1).click();await p.click('#launch-run');await p.waitForFunction(stage=>!booting&&started&&nes.cpu.mem[0x30]===stage-1,stage,{timeout:180000});
   await p.evaluate(stage=>{paused=true;window.acceptDriver106=makeAcceptanceDriver106(stage);window.acceptMovie106=[];window.acceptObserved106={deaths:[],respawns:[],weapons:[],actualStateRestores:0};const core=nes,restore=core.cpu.fromJSON.bind(core.cpu);core.cpu.fromJSON=function(...args){acceptObserved106.actualStateRestores++;return restore(...args);};},stage);
   const row={stage,menuStarted:true,shots:[],marks:[],bossReached:false,completed:false};let early=false,middle=false,boss=false,lastState=1,firstProgress=null,maxProgress=-Infinity,stagnant=0;
   const shot=async label=>{for(const [aspect,width,height]of [['16x9',1280,720],['21x9',1680,720]]){await p.setViewportSize({width,height});await p.evaluate(()=>paint());const file=`stage${stage}-${label}-${aspect}.png`;await p.screenshot({path:path.join(Q,file)});row.shots.push({file,aspect,label});}await p.setViewportSize({width:1280,height:720});};
-  for(let batch=0;batch<650;batch++){
+  for(let batch=0;batch<18000;batch++){
    const mark=await p.evaluate(({stage,lastState})=>{
     const plan=acceptDriver106.plan(frame),m=nes.cpu.mem,initialFrame=frame;let bossReached=false,state=lastState;deferFramePaint=true;
     try{for(let k=0;k<plan.count;k++){
@@ -24,7 +24,7 @@ const stages=(process.argv.find(x=>x.startsWith('--stages='))?.split('=')[1]||'2
    if(mark.nativeStage!==stage){row.completed=true;break;}
    if(row.bossReached&&stage!==2)break;
    if(mark.progress>maxProgress+2){maxProgress=mark.progress;stagnant=0;}else stagnant+=mark.advanced;
-   if(stagnant>1500||mark.over){row.blocked={reason:mark.over?'native game over':'no spatial progress for1500 native frames',mark};break;}
+   if(stagnant>1500&&!row.bossReached||mark.over||mark.frame>25000){row.blocked={reason:mark.over?'native game over':'no spatial progress for1500 native frames',mark};break;}
    if(batch%10===0)console.log(JSON.stringify({stage,batch,frame:mark.frame,progress:mark.progress,boss:row.bossReached,lives:mark.remaining}));
   }
   row.observed=await p.evaluate(()=>acceptObserved106);fs.writeFileSync(path.join(Q,`stage${stage}-inputs.json`),JSON.stringify(await p.evaluate(()=>acceptMovie106)));row.accepted=row.bossReached&&row.shots.length===6&&row.observed.actualStateRestores===0;report.cases.push(row);fs.writeFileSync(path.join(Q,'report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify({stage,boss:row.bossReached,completed:row.completed,shots:row.shots.length,blocked:row.blocked,observed:row.observed}));
