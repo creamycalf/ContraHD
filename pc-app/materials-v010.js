@@ -1,7 +1,7 @@
 /* Exact original JP 4x4 tile recipes choose HD art, including background guns.
  * Nametables, CHR, scroll, collision and CPU state are never changed. */
 class MaterialRenderer {
- constructor(){this.canvas=document.createElement('canvas');this.canvas.width=1024;this.canvas.height=960;this.gl=this.canvas.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true});this.meta=new Uint8Array(256*240*4);this.ready=false;this.samples=[];this.blocksDrawn=[]}
+ constructor(){this.canvas=document.createElement('canvas');this.canvas.width=1024;this.canvas.height=960;this.gl=this.canvas.getContext('webgl',{alpha:true,antialias:false,preserveDrawingBuffer:true});this.meta=new Uint8Array(256*240*4);this.ready=false;this.samples=[];this.blocksDrawn=[]}
  async load(src){const im=new Image();im.src=src;await im.decode();return im}
  async init(){
   if(!this.gl)return;const gl=this.gl,base='../art/v010-complete/';

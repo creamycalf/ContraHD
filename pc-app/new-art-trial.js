@@ -80,10 +80,10 @@
  window.prepareNewArtStage=stage=>{
   const trial=renderer.trialScenes;if(trial?.enabled)return trial.apply(stage);
  };
- window.CONTRA_FIRST_FIRE_CANDIDATE=false;
+ window.CONTRA_FIRST_FIRE_CANDIDATE=!!window.CONTRA_WORLD_CONTINUITY_DEFAULT;
  const installUI=()=>campaignReady059.then(()=>{
   const settings=campaign059.profile.settings,container=$('settings-menu').querySelector('.settings');
-  for(const [id,label,checked,change]of [['new-art-trial','新版美术（试玩，可切回原版）',settings.newArtTrial??!!window.CONTRA_NEW_ART_TRIAL_DEFAULT,value=>{setNewArtTrial(value);settings.newArtTrial=value;}],['first-fire-candidate','首次开火距离（候选）',false,value=>{window.CONTRA_FIRST_FIRE_CANDIDATE=value;}]]){
+  for(const [id,label,checked,change]of [['new-art-trial','新版美术（试玩，可切回原版）',settings.newArtTrial??!!window.CONTRA_NEW_ART_TRIAL_DEFAULT,value=>{setNewArtTrial(value);settings.newArtTrial=value;}],['first-fire-candidate','首次开火距离（候选）',!!window.CONTRA_FIRST_FIRE_CANDIDATE,value=>{window.CONTRA_FIRST_FIRE_CANDIDATE=value;}]]){
    const l=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.id=id;input.checked=checked;l.append(input,document.createTextNode(' '+label));container.append(l);input.onchange=()=>{change(input.checked);campaign059.persist(false);paint();};if(checked){const ready=()=>{if(renderer.trialScenes)change(input.checked);else setTimeout(ready,100);};ready();}
   }
  });

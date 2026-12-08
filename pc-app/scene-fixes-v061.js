@@ -36,7 +36,7 @@ class CampaignPolishRenderer061 extends RefinedCampaignRenderer {
   const gl=this.gl,p=this.wholeProgram;
   gl.uniform1f(gl.getUniformLocation(p,'scenePolish061'),this.polishEnabled?1:0);
   gl.uniform1f(gl.getUniformLocation(p,'dreadLight061'),this.polishEnabled&&effects&&this.weatherEnabled&&this.cinematicEnabled?1:0);
-  if(s.stage===5&&this.polishEnabled){
+  if([1,5].includes(s.stage)&&this.polishEnabled){
    // One continuous authored snow scene. Never reveal a second vista through
    // 8/32px native palette cells; that creates black / mountain checkerboards.
    gl.uniform1f(gl.getUniformLocation(p,'farScene'),0);

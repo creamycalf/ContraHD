@@ -2,7 +2,7 @@
  const create=createCore,restore=ContraJP.restoreState,background=new WorldBackground095();
  createCore=function(...args){
   const result=create(...args),core=nes,base=core.worldActors094.context;
-  const context=()=>{const env=base();if(!env)return null;const stage=core.cpu.mem[0x30],view=env.view.kind==='horizontal'&&env.view.width<240*16/9?renderer.wideWorld.viewport(stage,env.origin,16/9):env.view;return {...env,view,terrain:(x,y)=>y<0||y>=224?0:renderer.wideWorld.terrain(stage,x,y)??0};};
+  const context=()=>{const env=base();if(!env)return null;const stage=core.cpu.mem[0x30],view=env.view;return {...env,view,terrain:(x,y)=>y<0||y>=224?0:renderer.wideWorld.terrain(stage,x,y)??0};};
   core.liveProjectiles092.context=context;core.liveEnemies093.context=()=>core.worldActors094.pending?.virtual?null:context();core.worldActors094.context=context;core.worldSpawn094.context=context;
   core.worldTiles095=new WorldTiles095(core,new NativeTiles095(jsnes,rom,ContraJP.loadJapan),renderer.wideWorld,context);return result;
  };

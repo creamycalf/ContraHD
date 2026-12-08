@@ -18,11 +18,11 @@
   const active=gl.getParameter(gl.ACTIVE_TEXTURE),textures=[];
   for(let i=0;i<texturesToSave;i++){gl.activeTexture(gl.TEXTURE0+i);textures.push(gl.getParameter(gl.TEXTURE_BINDING_2D));}
   gl.activeTexture(active);
-  return {active,textures,program:gl.getParameter(gl.CURRENT_PROGRAM),buffer:gl.getParameter(gl.ARRAY_BUFFER_BINDING),framebuffer:gl.getParameter(gl.FRAMEBUFFER_BINDING),viewport:gl.getParameter(gl.VIEWPORT),flip:gl.getParameter(gl.UNPACK_FLIP_Y_WEBGL),blend:gl.isEnabled(gl.BLEND),srcRGB:gl.getParameter(gl.BLEND_SRC_RGB),dstRGB:gl.getParameter(gl.BLEND_DST_RGB),srcAlpha:gl.getParameter(gl.BLEND_SRC_ALPHA),dstAlpha:gl.getParameter(gl.BLEND_DST_ALPHA)};
+  return {active,textures,program:gl.getParameter(gl.CURRENT_PROGRAM),buffer:gl.getParameter(gl.ARRAY_BUFFER_BINDING),framebuffer:gl.getParameter(gl.FRAMEBUFFER_BINDING),viewport:gl.getParameter(gl.VIEWPORT),clearColor:gl.getParameter(gl.COLOR_CLEAR_VALUE),flip:gl.getParameter(gl.UNPACK_FLIP_Y_WEBGL),blend:gl.isEnabled(gl.BLEND),srcRGB:gl.getParameter(gl.BLEND_SRC_RGB),dstRGB:gl.getParameter(gl.BLEND_DST_RGB),srcAlpha:gl.getParameter(gl.BLEND_SRC_ALPHA),dstAlpha:gl.getParameter(gl.BLEND_DST_ALPHA)};
  }
  function restoreGL(gl,s){
   for(let i=0;i<s.textures.length;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,s.textures[i]);}
-  gl.activeTexture(s.active);gl.useProgram(s.program);gl.bindBuffer(gl.ARRAY_BUFFER,s.buffer);gl.bindFramebuffer(gl.FRAMEBUFFER,s.framebuffer);gl.viewport(...s.viewport);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,s.flip);gl.blendFuncSeparate(s.srcRGB,s.dstRGB,s.srcAlpha,s.dstAlpha);s.blend?gl.enable(gl.BLEND):gl.disable(gl.BLEND);
+  gl.activeTexture(s.active);gl.useProgram(s.program);gl.bindBuffer(gl.ARRAY_BUFFER,s.buffer);gl.bindFramebuffer(gl.FRAMEBUFFER,s.framebuffer);gl.viewport(...s.viewport);gl.clearColor(...s.clearColor);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,s.flip);gl.blendFuncSeparate(s.srcRGB,s.dstRGB,s.srcAlpha,s.dstAlpha);s.blend?gl.enable(gl.BLEND):gl.disable(gl.BLEND);
  }
  function audit(branch,extra={}){window.wideAudit083={stage:level+1,branch,sharedShader:false,fullWorldSimulation:false,errors:[],...extra};}
 
@@ -58,8 +58,14 @@
   gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.enableVertexAttribArray(renderer.wholePosition);gl.vertexAttribPointer(renderer.wholePosition,2,gl.FLOAT,false,0,0);
   for(let i=0;i<7;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,renderer.wholeTextures[i]);}
   gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,nw,240,0,gl.RGBA,gl.UNSIGNED_BYTE,meta);
+  const environment=window.buildWideEnvironment083?.(renderer,s,origin,left,nw,meta);
+  if(environment){gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,nw,240,0,gl.RGBA,gl.UNSIGNED_BYTE,environment);}
   gl.uniform1f(gl.getUniformLocation(p,'wideWidth083'),width);gl.uniform1f(gl.getUniformLocation(p,'wideOffset083'),offset);
   gl.drawArrays(gl.TRIANGLES,0,6);checkpoint("scene");
+  // Commit one continuous wide scene, then source-selected full mechanism
+  // cells, then transparent actors/effects. No opaque native-width card.
+  x.drawImage(renderer.canvas,0,0);audit('horizontal-scene',{sharedShader:true,visibleWidth:width});window.beforeWorldOverlay095?.();
+  gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
   gl.useProgram(overlay.program);gl.viewport(Math.round(-offset*4),0,1024,960);gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.enableVertexAttribArray(overlay.position);gl.vertexAttribPointer(overlay.position,2,gl.FLOAT,false,0,0);
   overlay.textures.forEach((t,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform1i(gl.getUniformLocation(overlay.program,i?'finalFrame':'base'),i);});
   const blending=gl.isEnabled(gl.BLEND);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.TRIANGLES,0,6);if(!blending)gl.disable(gl.BLEND);checkpoint("overlay");x.drawImage(renderer.canvas,0,0);
@@ -68,7 +74,7 @@
   audit('horizontal-scene',{sharedShader:true,visibleWidth:width,foregroundDifferenceOnGPU:true,errors,glError:gl.getError()});
   }finally{restoreGL(gl,saved);}
  }
- const previous=paint;paint=function(){const r=previous();draw();window.beforeWorldOverlay095?.();return r;};window.drawWide083=draw;
+ const previous=paint;paint=function(){const r=previous();draw();return r;};window.drawWide083=draw;
  campaignReady059.then(()=>{const select=$('display-fit');select.innerHTML='<option value="wide">宽屏视野</option><option value="original">完整原比例</option>';select.value=campaign059.profile.settings.displayFit==='original'?'original':'wide';document.body.dataset.display=select.value;select.onchange=()=>{document.body.dataset.display=select.value;campaign059.profile.settings.displayFit=select.value;campaign059.persist(false);paint();};});
  window.addEventListener('resize',()=>paint());
 })();

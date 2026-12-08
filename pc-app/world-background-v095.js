@@ -42,8 +42,8 @@ class WorldBackground095 {
   const gl=renderer.gl,program=renderer.wholeProgram,uniform=name=>gl.getUniform(program,gl.getUniformLocation(program,name));this.tints={global:uniform('globalFade'),fade:uniform('paletteFade'),palette:[0,1,2,3].map(i=>uniform('layerTint'+i))};this.tintSignature=JSON.stringify(this.tints);
   const groups=new Set(),hashes=actors.tileHashes(core.ppu),audit={groups:0,missing:[]};
   for(let x=Math.floor(view.x/32)*32;x<view.x+view.width;x+=32)for(let y=16;y<240;y+=32)groups.add(Math.floor(x/32)+':'+Math.floor((y-16)/32));
-  const left=Math.max(0,Math.min(ctx.canvas.width,(origin.x-view.x)*4)),right=Math.max(0,Math.min(ctx.canvas.width,(origin.x+256-view.x)*4));ctx.save();ctx.beginPath();ctx.rect(0,0,left,960);ctx.rect(right,0,ctx.canvas.width-right,960);ctx.clip();
-  for(const key of groups){const [gx,gy]=key.split(':').map(Number),bx=gx*32,by=gy*32+16;if(bx>=origin.x&&bx+32<=origin.x+256)continue;const group=this.group(renderer,core,stage,bx,by,hashes);audit.missing.push(...group.missing);if(group.canvas){ctx.drawImage(group.canvas,(bx-view.x)*4,(by-view.y)*4);audit.groups++;}}
+  const left=Math.max(0,Math.min(ctx.canvas.width,(origin.x-view.x+8)*4)),right=Math.max(0,Math.min(ctx.canvas.width,(origin.x+248-view.x)*4));ctx.save();ctx.beginPath();ctx.rect(0,0,left,960);ctx.rect(right,0,ctx.canvas.width-right,960);ctx.clip();
+  for(const key of groups){const [gx,gy]=key.split(':').map(Number),bx=gx*32,by=gy*32+16;if(bx>=origin.x+8&&bx+32<=origin.x+248)continue;const group=this.group(renderer,core,stage,bx,by,hashes);audit.missing.push(...group.missing);if(group.canvas){ctx.drawImage(group.canvas,(bx-view.x)*4,(by-view.y)*4);audit.groups++;}}
   ctx.restore();return audit;
  }
 }
