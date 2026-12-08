@@ -8,10 +8,10 @@
   source=source.replace(fixed,`vec2 livingAt(vec2 at,vec2 low,vec2 high,float original){
    if(environmentMotion<.5||original>.5||sceneStage!=1.)return at;
    vec2 world=origin+uv*vec2(256.,240.);
-   float crown=smoothstep(24.,38.,world.y)*(1.-smoothstep(108.,132.,world.y));
+   float crown=environmentMask().b;
    vec3 c=trialPainting(at).rgb;
-   float leaf=smoothstep(.015,.10,c.g-max(c.r*.90,c.b))*crown*environmentMask().a;
-   vec2 wind=vec2(sin(time*2.1+world.x*.035),sin(time*1.7+world.x*.025)*.32)*1.7;
+   float leaf=smoothstep(.015,.10,c.g-max(c.r*.90,c.b))*crown;
+   vec2 wind=vec2(sin(time*1.7+world.x*.012),sin(time*1.3+world.x*.012)*.20)*2.2;
    vec2 moved=clamp(at+wind*leaf/referenceSize,(low+.15)/referenceSize,(high-.15)/referenceSize);
    vec3 d=trialPainting(moved).rgb;
    // Both samples must remain within leaves: no sky/trunk/rock pixels dragged
@@ -27,6 +27,7 @@
  proto.buildWholeState=function(ppu,s,boss,origin){
   build.call(this,ppu,s,boss,origin);
   this.restoredEnvironmentStats={stage:s.stage,foliage:s.stage===1,waterPixels:0};
+  if(s.stage===1&&!boss){const a=this.environmentData,tops=this.sourceSurface?.tops;for(let y=0;y<240;y++)for(let x=0;x<256;x++)a[(y*256+x)*4+2]=Math.round(Math.max(0,Math.min(1,((tops?.[x]??240)-y-18)/10))*Math.max(0,Math.min(1,(y-2)/6))*255);}
   if(s.stage!==3||boss||origin.y<240||!this.environmentActive)return;
   this.waterPaintingCache??=new WeakMap();let analysis=this.waterPaintingCache.get(s.image);
   if(!analysis){const c=document.createElement('canvas');[c.width,c.height]=s.reference_dimensions;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(s.image,0,0,c.width,c.height);analysis={width:c.width,height:c.height,pixels:x.getImageData(0,0,c.width,c.height).data};this.waterPaintingCache.set(s.image,analysis);}

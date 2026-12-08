@@ -1,0 +1,190 @@
+{
+  "scope": "Public new campaign,12 seconds real animation loop with ordinary RIGHT/FIRE/JUMP. Headless browser timing is comparative, not device FPS acceptance.",
+  "elapsed": 12128.800000011921,
+  "advanced": 635,
+  "samples": [
+    {
+      "ms": 693.8000000119209,
+      "frame": 678,
+      "x": 0,
+      "paused": false
+    },
+    {
+      "ms": 1176.1000000238419,
+      "frame": 703,
+      "x": 0,
+      "paused": false
+    },
+    {
+      "ms": 1672.699999988079,
+      "frame": 728,
+      "x": 0,
+      "paused": false
+    },
+    {
+      "ms": 2173.800000011921,
+      "frame": 753,
+      "x": 14,
+      "paused": false
+    },
+    {
+      "ms": 2634.100000023842,
+      "frame": 778,
+      "x": 39,
+      "paused": false
+    },
+    {
+      "ms": 3099.400000035763,
+      "frame": 803,
+      "x": 45,
+      "paused": false
+    },
+    {
+      "ms": 3555,
+      "frame": 828,
+      "x": 45,
+      "paused": false
+    },
+    {
+      "ms": 4101.100000023842,
+      "frame": 858,
+      "x": 45,
+      "paused": false
+    },
+    {
+      "ms": 4637,
+      "frame": 888,
+      "x": 45,
+      "paused": false
+    },
+    {
+      "ms": 5134.600000023842,
+      "frame": 913,
+      "x": 45,
+      "paused": false
+    },
+    {
+      "ms": 5600.400000035763,
+      "frame": 938,
+      "x": 45,
+      "paused": false
+    },
+    {
+      "ms": 6138.5,
+      "frame": 968,
+      "x": 45,
+      "paused": false
+    },
+    {
+      "ms": 6614.800000011921,
+      "frame": 993,
+      "x": 64,
+      "paused": false
+    },
+    {
+      "ms": 7099.900000035763,
+      "frame": 1018,
+      "x": 89,
+      "paused": false
+    },
+    {
+      "ms": 7641.300000011921,
+      "frame": 1048,
+      "x": 119,
+      "paused": false
+    },
+    {
+      "ms": 8033.600000023842,
+      "frame": 1068,
+      "x": 138,
+      "paused": false
+    },
+    {
+      "ms": 8642.199999988079,
+      "frame": 1103,
+      "x": 173,
+      "paused": false
+    },
+    {
+      "ms": 9079.900000035763,
+      "frame": 1123,
+      "x": 193,
+      "paused": false
+    },
+    {
+      "ms": 9531.400000035763,
+      "frame": 1148,
+      "x": 218,
+      "paused": false
+    },
+    {
+      "ms": 10156.300000011921,
+      "frame": 1183,
+      "x": 252,
+      "paused": false
+    },
+    {
+      "ms": 10605.699999988079,
+      "frame": 1208,
+      "x": 277,
+      "paused": false
+    },
+    {
+      "ms": 11145.300000011921,
+      "frame": 1238,
+      "x": 306,
+      "paused": false
+    },
+    {
+      "ms": 11678.5,
+      "frame": 1268,
+      "x": 336,
+      "paused": false
+    },
+    {
+      "ms": 12128.199999988079,
+      "frame": 1293,
+      "x": 360,
+      "paused": false
+    }
+  ],
+  "summary": {
+    "frame": {
+      "calls": 635,
+      "total": 2925.9999999403954,
+      "median": 4.600000023841858,
+      "p95": 5.5,
+      "max": 15.199999988079071
+    },
+    "buildWholeState": {
+      "calls": 127,
+      "total": 1000.3000001311302,
+      "median": 7.5,
+      "p95": 10.899999976158142,
+      "max": 36.80000001192093
+    },
+    "bind": {
+      "calls": 127,
+      "total": 96.80000001192093,
+      "median": 0,
+      "p95": 0.20000004768371582,
+      "max": 83
+    },
+    "paint": {
+      "calls": 127,
+      "total": 8942.49999988079,
+      "median": 68.19999998807907,
+      "p95": 82.39999997615814,
+      "max": 193.60000002384186
+    }
+  },
+  "stage": 1,
+  "paging": {
+    "stage": 1,
+    "width": 3888,
+    "height": 2160,
+    "rects": 2
+  },
+  "gl": 0,
+  "errors": []
+}
