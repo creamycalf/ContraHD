@@ -1,0 +1,19 @@
+{
+  "status": "候选",
+  "entry": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v104-Adaptive-Test\\ContraHD.exe",
+  "archive": "F:\\aiworkspace\\codexworkspace\\rea\\FCHD\\ContraHD\\ContraHD-Transfer-v076\\project\\dist\\ContraHD-PC-v104-Adaptive-Test-20261208.zip",
+  "bytes": 760741474,
+  "sha256": "a8bd11d4700cf9c1ad6b86293c7b8fbb47b2a3a5e19c043dc3f1125450d9f1a1",
+  "entries": 1204,
+  "crcPassed": true,
+  "sourceFilesMatched": 271,
+  "oldV100ThroughV103ArchivesUnchanged": true,
+  "aspects": [
+    "device-auto",
+    "16:9",
+    "16:10"
+  ],
+  "independentUserData": "ContraHD-PC-v104-Adaptive",
+  "androidBuilt": false,
+  "limitations": "Device-aspect geometry and explicit foreground alpha, five horizontal stage samples and native RAM parity. Not full campaign clearance."
+}

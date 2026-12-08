@@ -1,5 +1,25 @@
 # 美术审看总览
 
+## v104-PC自适应宽屏与贴图分割修复
+
+[运行ContraHD.exe](../dist/ContraHD-PC-v104-Adaptive-Test/ContraHD.exe) · [独立PC测试ZIP](../dist/ContraHD-PC-v104-Adaptive-Test-20261208.zip)。独立存档，旧v100～v103保留，手机继续暂停。
+
+### 机关残片与画面分割
+
+机关属性更新会影响相邻地形调色板；静态邻格ID/CHR未变时继续显示画稿，修复枪上下原版像素块。连续背景单独绘制，机关、人物、特效、HUD导出明确透明前景，替换旧背景差分叠加，修复背景竖向分割。原生伤害/碰撞/AI/动作时序不改，树叶、电网、瀑布保留。
+
+[1950帧机关周围修复后](../verification-current/device-aspect/1280x720-auto.png) · [2250帧背景分割修复后](../verification-current/wide-composite/2250-normal.png)。实际原生输入1200～3300帧15个画面逐段检查；1950帧1024个受属性影响的静态邻格无原像素回退。透明前景采样967536像素完全透明、4212像素完全不透明，避免重叠整张旧背景。
+
+### 按设备实际比例适配
+
+“自动”现在跟随实际可用区域比例，保留手动16:9/16:10。人物/地形等比，宽屏增加视野；窄屏居中保留原画面，基地/瀑布主体仍原比例。画稿分页预取随视野宽度扩大。
+
+[超宽屏采样](../verification-current/device-aspect/3840x1080-auto.png) · [3:2采样](../verification-current/device-aspect/1536x1024-auto.png) · [竖屏采样](../verification-current/device-aspect/720x1280-auto.png)。10个窗口/锁定组合通过，包括16:9、16:10、21:9附近、32:9、3:2、4:3、9:16；调整比例前后核心状态一致，GL0。[比例与分层检查](DEVICE_ASPECT_COMPOSITE_CHECK.json)。
+
+回归：[五横向关两比例各1800帧、八关原比例各600帧RAM对照](WIDE_V104_CONTINUITY_CHECK.json)通过，未检出旧边界异常退场/固定枪漂移；[树叶/电网/瀑布10处动效检查](ENVIRONMENT_V104_CHECK.json)通过，暂停/关闭动效/落脚保护/只读均通过；[实际exe四关两比例8处检查](PC_V104_ADAPTIVE_SMOKE.json)通过。[存包检查](PC_V104_ARCHIVE_CHECK.json)。仍非完整宽屏八关连续实战验收，既有首发全覆盖/完好Boss状态限制保留。
+
+ZIP为760741474字节，1204条目CRC通过，271个源码与素材文件匹配，旧v100～v103压缩包哈希未变。
+
 ## v103-PC树叶、电网与瀑布
 
 [运行ContraHD.exe](../dist/ContraHD-PC-v103-Environment-Test/ContraHD.exe) · [独立PC测试ZIP](../dist/ContraHD-PC-v103-Environment-Test-20261208.zip)。支持16:9/16:10，独立存档；旧v102/v101/v100包保留，手机版继续暂停。
