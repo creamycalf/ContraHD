@@ -6,6 +6,7 @@ const stages=(process.argv.find(x=>x.startsWith('--stages='))?.split('=')[1]||'2
   await p.addScriptTag({path:path.join(R,'tools/acceptance-controller-v106.js')});
   await p.evaluate(()=>{verifying=true;campaign059.home();});await p.click('#practice');await p.locator('#stage-grid .mission').nth(stage-1).click();await p.click('#launch-run');await p.waitForFunction(stage=>!booting&&started&&nes.cpu.mem[0x30]===stage-1,stage,{timeout:180000});
   await p.evaluate(stage=>{paused=true;window.acceptDriver106=makeAcceptanceDriver106(stage);window.acceptMovie106=[];window.acceptObserved106={deaths:[],respawns:[],weapons:[],actualStateRestores:0};const core=nes,restore=core.cpu.fromJSON.bind(core.cpu);core.cpu.fromJSON=function(...args){acceptObserved106.actualStateRestores++;return restore(...args);};},stage);
+  if(stage===6){await p.evaluate(t=>window.acceptJumpReference6=t,JSON.parse(fs.readFileSync(path.join(R,'verification-current/v106-practice-input/stage6-reference-jumps.json'))).jumps);await p.evaluate(t=>window.acceptReference6=t,JSON.parse(fs.readFileSync(path.join(R,'verification-current/v106-practice-input/stage6-reference-trace.json'))).trace.filter(x=>x.a0===0&&x.a4===0&&x.c6===0));}
   const row={stage,menuStarted:true,shots:[],marks:[],bossReached:false,completed:false};let early=false,middle=false,boss=false,lastState=1,firstProgress=null,maxProgress=-Infinity,stagnant=0,startFrame=null,middlePending=null,bossPending=null;
   const shot=async label=>{
    if(stage===5&&label==='middle'&&process.env.CONTRA_DUMP_LAYERS==='1'){

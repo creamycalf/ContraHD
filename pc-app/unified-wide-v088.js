@@ -75,6 +75,7 @@
   // Commit one continuous wide scene, then source-selected full mechanism
   // cells, then transparent actors/effects. No opaque native-width card.
   audit('horizontal-scene',{sharedShader:true,visibleWidth:width});window.beforeWorldOverlay095?.();
+  if(renderer.mechanismWorldView106&&renderer.mechanismOverlay066)x.drawImage(renderer.mechanismOverlay066,0,0);
   x.drawImage(window.nativeForeground088,-offset*4,0);
   gl.useProgram(p);
   gl.uniform1f(gl.getUniformLocation(p,'wideWidth083'),0);gl.viewport(0,0,1024,960);

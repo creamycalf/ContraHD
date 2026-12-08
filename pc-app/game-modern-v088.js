@@ -44,7 +44,7 @@ function paint(){
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
   if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);actors.player(fx,nes);presentation.drawHUD(fx,nes,actors);}
   if(!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
-  if(renderer.mechanismOverlay066&&terrain){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
+  if(renderer.mechanismOverlay066&&terrain&&!renderer.mechanismWorldView106){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
   if(renderer.jawOverlay106&&terrain&&window.wideBackgroundOnly088){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.jawOverlay106,0,0);fx.globalCompositeOperation='source-over';}
  }else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer);
 }

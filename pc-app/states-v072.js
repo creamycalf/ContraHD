@@ -145,7 +145,8 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const real=ppu.nes.ppu===ppu;
    const candidates=native.length?native:real?[]:anchors.filter(a=>[2560,3584].some(wx=>Math.abs(origin.x+a.x-wx)<=2)).map(a=>({x:a.x,y:a.y,source:'complete-chr'}));
    for(const a of candidates){
-    const {x,y}=a;if(this.liveTruck066||x>=256||x+96<=0)continue;
+    const {x,y}=a,viewWidth=window.wideBackgroundOnly088?Math.max(256,240*(document.querySelector('.stage-frame').clientWidth/document.querySelector('.stage-frame').clientHeight)):256;
+    if(this.liveTruck066||x>=viewWidth||x+96<=Math.min(0,s.dimensions[0]-viewWidth-origin.x))continue;
     let angle=a.aim===10?Math.PI/4:a.aim===11?Math.PI/8:0;
     if(this.matches066(ppu,this.record066(4,100),x,y))angle=Math.PI/4;else if(this.matches066(ppu,this.record066(4,99),x,y))angle=Math.PI/8;else if(this.matches066(ppu,this.record066(4,96),x,y))angle=0;
     const wheels=this.findCells066(ppu,4,[97,98,101,102]).filter(c=>c.x>=x&&c.x<x+96&&c.y>=y+24&&c.y<y+64),destroyed=[];
@@ -186,14 +187,19 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   ctx.beginPath();for(let yy=Math.max(0,Math.floor(y));yy<Math.min(240,y+h);yy++){let start=-1;for(let xx=Math.max(0,Math.floor(x));xx<=Math.min(256,x+w);xx++){const on=xx<Math.min(256,x+w)&&this.worldMeta[(yy*256+xx)*4]===255;if(on&&start<0)start=xx;if(!on&&start>=0){ctx.rect(start*4,yy*4,(xx-start)*4,4);start=-1;}}}ctx.clip();
  }
  draw(...args){
-  this.mechanismOverlay066=null;
+  this.mechanismOverlay066=null;this.mechanismWorldView106=null;
   const rendered=super.draw(...args);if(!this.statesReady066||!this.reliefActive||!args[7])return rendered;
   if(!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066&&!this.guardianDamage066?.length)return rendered;
-  this.frame066??=document.createElement('canvas');const c=this.frame066;if(c.width!==1024){c.width=1024;c.height=960;}const x=c.getContext('2d');x.clearRect(0,0,1024,960);x.imageSmoothingEnabled=true;
+  this.frame066??=document.createElement('canvas');const c=this.frame066;
+  const worldLayer=!!(window.wideBackgroundOnly088&&args[2]===4),viewWidth=worldLayer?Math.round(960*document.querySelector('.stage-frame').clientWidth/document.querySelector('.stage-frame').clientHeight):1024;
+  const originX=this.wholeStats.origin.x,left=worldLayer?Math.max(0,Math.min(originX,this.worldStages[4].dimensions[0]-viewWidth/4)):originX,pad=originX-left;
+  if(c.width!==viewWidth||c.height!==960){c.width=viewWidth;c.height=960;}
+  const x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.translate(pad*4,0);x.imageSmoothingEnabled=true;
+  if(worldLayer)this.mechanismWorldView106={left,width:viewWidth/4,pad,stage:5};
   const ppu=args[1],fade=Math.max(...ppu.imgPalette.map(c=>Math.max(c&255,c>>8&255,c>>16&255)))/255;
   for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
   const truck=this.liveTruck066;if(truck){
-   x.save();this.clipBackground066(x,truck.x,truck.y,96,68);x.beginPath();x.rect(truck.x*4,truck.y*4,384,272);for(const q of truck.destroyed)x.rect((truck.x+q%3*32)*4,(truck.y+Math.floor(q/3)*32)*4,128,128);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.truckBody066,truck.x*4,truck.y*4,384,272);
+   x.save();if(!worldLayer)this.clipBackground066(x,truck.x,truck.y,96,68);x.beginPath();x.rect(truck.x*4,truck.y*4,384,272);for(const q of truck.destroyed)x.rect((truck.x+q%3*32)*4,(truck.y+Math.floor(q/3)*32)*4,128,128);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.truckBody066,truck.x*4,truck.y*4,384,272);
    for(const [index,w]of this.truckWheels068.entries()){
     const cell=truck.wheels.find(c=>index===0?[97,101].includes(c.id):[98,102].includes(c.id));
     const phase=cell&&[101,102].includes(cell.id)?1:0;
