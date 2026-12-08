@@ -1,12 +1,12 @@
 /* Acceptance driver only. It writes buttons on the live core. Forecast state
  * is restored exclusively into a separate, disposable native NES instance. */
 window.makeAcceptanceDriver106=function(stage){
- const forecast=new jsnes.NES({emulateSound:true,sampleRate:audio.context?.sampleRate||48000,onFrame(){},onAudioSample(){}});ContraJP.loadJapan(forecast,rom);
+ const forecast=new jsnes.NES({emulateSound:true,sampleRate:audio.context?.sampleRate||48000,onFrame(){},onAudioSample(){}});ContraJP.loadJapan(forecast,rom);forecast.ppu.renderBgScanline=Object.getPrototypeOf(forecast.ppu).renderBgScanline;
  const ground=m=>m[0x90]===1&&!(m[0xa0]&1)&&!m[0xa4]&&!m[0xc6],progress=m=>stage===3?m[0x64]*240+m[0x65]+208-m[0x31a]:m[0x64]*256+m[0x65]+m[0x334];
  const foes=m=>Array.from({length:16},(_,i)=>({i,t:m[0x528+i],r:m[0x4b8+i],x:m[0x33e+i],y:m[0x324+i],hp:m[0x578+i],anchor:m[0x5b8+i],trueHP:m[0x5e8+i]})).filter(x=>x.r&&x.r<6);
  const step=(core,h)=>{for(let b=0;b<8;b++)h.includes(b)?core.buttonDown(1,b):core.buttonUp(1,b);core.frame();};
  const restore=state=>{const s=structuredClone(state);forecast.cpu.fromJSON(s.cpu);forecast.mmap.fromJSON(s.mmap);forecast.ppu.fromJSON(s.ppu);forecast.papu.fromJSON(s.papu);for(const p of [1,2])forecast.controllers[p].fromJSON(s.controllers[p]);forecast.crashed=false;};
- let lastTarget=-1,lastScreen=-1,armsSeen=false,verticalIndex=0,verticalAir=false;
+ let lastTarget=-1,lastScreen=-1,armsSeen=false,verticalIndex=0,verticalAir=false,verticalJumpHold=0,verticalFlightFrame=0,observedProgress=-Infinity,staleControlFrames=0,observedFrame=0,escapeCount=0;
  const base=(m,f)=>{
   const h=f%2===0?[1]:[],e=foes(m),boss=!!(m[0x40]&128);let tx=128,duck=false;
   if(m[0x2c]!==4)return m[0x25]?[3]:[];
@@ -25,6 +25,7 @@ window.makeAcceptanceDriver106=function(stage){
  const policy=(m,f,k,c)=>{
   if(m[0x2c]!==4)return m[0x25]?[3]:[];
   const h=f%2===0?[1]:[];
+  if(c.drop&&k<3)return h.concat(5,0);
   const direction=c.retreat?(k<c.retreat?6:7):c.direction;if(direction)h.push(direction);
   if(c.aim)h.push(c.aim);
   if(c.drop&&k<3)h.push(5,0);
@@ -41,7 +42,40 @@ window.makeAcceptanceDriver106=function(stage){
     while(w&&w.tp<p-8){verticalIndex++;w=refs[verticalIndex];}
     verticalAir=false;
    }else if(m[0x90]===1)verticalAir=true;
-   if(w)return{count:1,buttons:k=>{const h=f%2===0?[1]:[],q=nes.cpu.mem,air=!ground(q),tx=air?w.tx:w.x;h.push(4);if(q[0x334]<tx-1)h.push(7);else if(q[0x334]>tx+1)h.push(6);if(!air&&Math.abs(q[0x334]-w.x)<=1)h.push(0);return h;},method:'grounded reference geometry feedback'};
+   if(w&&standing){
+    const snapshot=nes.toJSON(),life=m[0x32],searchStart=performance.now();let chosen=null;
+    search:for(const delay of [0,8,24,48])for(const dx of [0,-3,3,-6,6,-10,10])for(const mode of [0,1,2]){
+     if(performance.now()-searchStart>4000)break search;restore(snapshot);const inputs=[];let dead=false,launched=false;
+     const advance=h=>{inputs.push(h);step(forecast,h);const q=forecast.cpu.mem;if(q[0x32]<life||q[0x90]===2||q[0x38])dead=true;};
+     for(let k=0;k<delay;k++)advance((f+k)%2===0?[1,5]:[5]);
+     const takeoff=Math.max(8,Math.min(248,w.x+dx));
+     for(let k=0;k<150&&!dead;k++){
+      const q=forecast.cpu.mem;if(ground(q)&&Math.abs(q[0x334]-takeoff)<=1){launched=true;break;}
+      const h=(f+inputs.length)%2===0?[1,4]:[4];if(q[0x334]<takeoff-1)h.push(7);else if(q[0x334]>takeoff+1)h.push(6);advance(h);
+     }
+     if(!launched||dead)continue;
+     for(let k=0;k<100&&!dead;k++){
+      const q=forecast.cpu.mem;let h=(w.inputs[k]||[4]).filter(b=>b!==1);
+      if(mode){h=h.filter(b=>b!==6&&b!==7);const tx=mode===2&&k<9?Math.min(240,takeoff+10):w.tx;if(q[0x334]<tx-1)h.push(7);else if(q[0x334]>tx+1)h.push(6);if(k===0&&!h.includes(0))h.push(0);}
+      if((f+inputs.length)%2===0)h.push(1);advance(h);
+      if(k>8&&ground(forecast.cpu.mem)){
+       const pp=progress(forecast.cpu.mem),sameHeight=Math.abs(w.tp-w.p)<=4;
+       if(pp>=w.tp-3&&(!sameHeight||Math.abs(forecast.cpu.mem[0x334]-w.tx)<12)){for(let t=0;t<3;t++)advance([]);if(!dead&&ground(forecast.cpu.mem)){chosen={inputs,delay,dx,mode,progress:pp};break search;}}
+       break;
+      }
+     }
+    }
+    if(chosen){verticalAir=true;return{count:chosen.inputs.length,buttons:k=>chosen.inputs[k],method:'separate full-jump forecast from observed footing',forecast:{advanced:chosen.progress-p,c:{delay:chosen.delay,dx:chosen.dx,mode:chosen.mode}}};}
+    return{count:12,buttons:k=>(f+k)%2===0?[1,5]:[5],method:'wait for safe native jump window'};
+   }
+   if(w)return{count:1,buttons:k=>{const h=f%2===0?[1,4]:[4];if(m[0x334]<w.tx-1)h.push(7);else if(m[0x334]>w.tx+1)h.push(6);return h;},method:'native airborne target feedback'};
+
+  }
+  const currentProgress=progress(m),dt=observedFrame?f-observedFrame:0;observedFrame=f;
+  if(currentProgress>observedProgress+2){observedProgress=currentProgress;staleControlFrames=0;}else staleControlFrames+=dt;
+  if(stage===6&&staleControlFrames>=500&&ground(m)){
+   const retreat=[72,96,128][escapeCount++%3];staleControlFrames=0;observedProgress=currentProgress-retreat;
+   return{count:retreat+72,buttons:k=>{const h=(f+k)%2===0?[1]:[];h.push(k<retreat?6:7);if(k>=retreat&&ground(nes.cpu.mem)&&(f+k)%2===0)h.push(0);return h;},method:'real backward ledge escape, then forward jump'};
   }
   if([2,4].includes(stage))return{count:24,buttons:k=>base(nes.cpu.mem,f+k),method:'native target feedback'};
   if(m[0x90]!==1||m[0x2c]!==4)return{count:24,buttons:k=>f%2?[1]:[],method:'wait native transition'};
@@ -55,23 +89,23 @@ window.makeAcceptanceDriver106=function(stage){
   if(stage!==3)for(const aim of [0,4,5])candidates.push({direction:7,jump:-1,aim,autoJump:true});
   let best=null;
   for(const c of candidates){
-   restore(state);let dead=false,steps=0;
-   for(;steps<96;steps++){step(forecast,policy(forecast.cpu.mem,f+steps,steps,c));const q=forecast.cpu.mem;if(q[0x90]===2||q[0x32]<life||q[0x38]){dead=true;break;}if(q[0x30]!==stage-1)break;if(stage===3&&steps>12&&ground(q)&&progress(q)>start+12)break;}
-   const q=forecast.cpu.mem,after=foes(q),damage=before.reduce((s,t)=>s+(t.hp>0&&t.hp<200?t.hp-(after.find(x=>x.i===t.i&&x.t===t.t)?.hp||0):0),0),advanced=progress(q)-start;
-   const score=(q[0x30]!==stage-1?1e8:0)+(dead?-1e6:0)+advanced*(stage===3?8:5)+damage*12+(stage===3&&ground(q)?40:0)-(c.jump>=0?.2:0)-(c.direction===6&&stage!==3?4:0);
+   restore(state);let dead=false,steps=0,prefix=start;
+   for(;steps<96;steps++){step(forecast,policy(forecast.cpu.mem,f+steps,steps,c));const q=forecast.cpu.mem;if(steps===15)prefix=progress(q);if(q[0x90]===2||q[0x32]<life||q[0x38]){dead=true;break;}if(q[0x30]!==stage-1)break;if(stage===3&&steps>12&&ground(q)&&progress(q)>start+12)break;}
+   const q=forecast.cpu.mem,after=foes(q),damage=before.reduce((s,t)=>s+(t.hp>0&&t.hp<200?t.hp-(after.find(x=>x.i===t.i&&x.t===t.t)?.hp||0):0),0),advanced=(dead&&steps>40?prefix:progress(q))-start;
+   const score=(q[0x30]!==stage-1?1e8:0)+(dead?(steps>40?-10:-1e6):0)+advanced*(stage===3?8:5)+damage*12+(stage===3&&ground(q)?40:0)-(c.jump>=0?.2:0)-(c.direction===6&&stage!==3?4:0);
    if(!best||score>best.score)best={c,score,dead,advanced,steps};
    if(!dead&&advanced>85&&damage>=0&&c.aim===0&&c.jump<0)break;
   }
   if(stage!==3&&ground(m)&&best.advanced<5){
    // A low ceiling may require a real backward takeoff, not more wall pushing.
    for(const retreat of [8,16,24,32,48])for(const aim of [0,4]){
-    const c={direction:7,retreat,jump:retreat,aim};restore(state);let dead=false,steps=0;
-    for(;steps<176;steps++){step(forecast,policy(forecast.cpu.mem,f+steps,steps,c));const q=forecast.cpu.mem;if(q[0x90]===2||q[0x32]<life||q[0x38]){dead=true;break;}if(q[0x30]!==stage-1)break;}
+    const c={direction:7,retreat,jump:retreat,aim};restore(state);let dead=false,steps=0,prefix=start;
+    for(;steps<176;steps++){step(forecast,policy(forecast.cpu.mem,f+steps,steps,c));const q=forecast.cpu.mem;if(steps===15)prefix=progress(q);if(q[0x90]===2||q[0x32]<life||q[0x38]){dead=true;break;}if(q[0x30]!==stage-1)break;}
     const advanced=progress(forecast.cpu.mem)-start,score=(dead?-1e6:0)+advanced*5;
     if(!dead&&score>best.score)best={c,score,dead,advanced,steps};
    }
   }
-  return{count:Math.max(16,Math.min(56,best.c.jump<0?32:best.c.jump+3)),buttons:k=>policy(nes.cpu.mem,f+k,k,best.c),method:'separate native forecast',forecast:best};
+  return{count:best.dead?12:Math.max(16,Math.min(56,best.c.jump<0?32:best.c.jump+3)),buttons:k=>policy(nes.cpu.mem,f+k,k,best.c),method:'separate native forecast',forecast:best};
  }
  return{plan,progress:()=>progress(nes.cpu.mem),foes:()=>foes(nes.cpu.mem),actualStateRestores:0,actualMemoryWrites:0};
 };

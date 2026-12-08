@@ -90,7 +90,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   return source.replace('   gl_FragColor=vec4(art,1.);',`if(sceneStage==5.){
     if(cat==3.){vec3 under=texture2D(painting,primaryAt).rgb*globalFade;float a=smoothstep(.018,.075,max(base.r,max(base.g,base.b)));art=mix(under,base,a);}
     if(cat==0.)art=texture2D(painting,primaryAt).rgb*globalFade;
-    if(cat==1.){vec2 f=fract((origin+p)/vec2(192.,64.)+vec2(-time*.045,time*.014)*effects);f.x*=mix(1.,.5,detailPacked);art=texture2D(originalPainting,f).rgb*vec3(.57,.82,.94)*globalFade;}
+    if(cat==1.)art=texture2D(painting,primaryAt).rgb*globalFade;
    }
    gl_FragColor=vec4(art,1.);`);
  }

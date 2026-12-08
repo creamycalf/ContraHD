@@ -25,13 +25,9 @@
         "errors": [],
         "visibleWidth": 426.75,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -67,13 +63,9 @@
         "errors": [],
         "visibleWidth": 384,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -109,13 +101,9 @@
         "errors": [],
         "visibleWidth": 569,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -151,13 +139,9 @@
         "errors": [],
         "visibleWidth": 573.25,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -193,13 +177,9 @@
         "errors": [],
         "visibleWidth": 853.25,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 3744,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -235,13 +215,9 @@
         "errors": [],
         "visibleWidth": 360,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -277,13 +253,9 @@
         "errors": [],
         "visibleWidth": 320,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -317,12 +289,6 @@
         "sharedShader": false,
         "fullWorldSimulation": false,
         "errors": []
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
       },
       "opaque": 4212,
       "clear": 967536,
@@ -358,13 +324,9 @@
         "errors": [],
         "visibleWidth": 426.75,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
@@ -400,13 +362,9 @@
         "errors": [],
         "visibleWidth": 384,
         "explicitForegroundAlpha": true,
-        "glError": 0
-      },
-      "paging": {
-        "stage": 1,
-        "width": 2736,
-        "height": 2160,
-        "rects": 2
+        "compositorLayers": true,
+        "foregroundUpload": false,
+        "glError": null
       },
       "opaque": 4212,
       "clear": 967536,
