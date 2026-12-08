@@ -109,7 +109,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    }
    this.stateStats066.guardian.destroyedCells=this.guardianDamage066.map(({id,x,y})=>({id,x,y}));
   }else if(s.stage===3){
-   for(let y=0;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx;if(protect(i))continue;const src=this.sourceAt(s,xx,origin.y+y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config===2&&![7,8,9].includes(r.id)&&m[i*4+2]>=3){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
+   for(let y=0;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx;if(protect(i))continue;const r=this.sourceRecordAt(s,xx,origin.y+y,false);if(r?.config===2&&![7,8,9].includes(r.id)&&m[i*4+2]>=3){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
    for(const cell of this.findCells066(ppu,2,[...this.waterfallMachines068.keys()])){clean(cell.x,cell.y,32,32);this.liveOverlays066.push({...cell,image:this.waterfallMachines068.get(cell.id)});}
    this.stateStats066.waterfallMachines=this.liveOverlays066.map(({image,...c})=>c);
   }
@@ -117,7 +117,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const mem=ppu.nes.cpu.mem,policy=this.liveLayerConfigs.get(15),hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
    for(let y=16;y<240;y++)for(let x=0;x<256;x++){
     const i=y*256+x,o=i*4;if(protect(i))continue;
-    const wx=Math.max(0,Math.min(5375,Math.floor(origin.x+x))),kind=this.snowMaterial066[y*5376+wx],j=y*320+x+32,id=ppu.bgTileContext[j],src=this.sourceAt(s,wx,y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];
+    const wx=Math.max(0,Math.min(5375,Math.floor(origin.x+x))),kind=this.snowMaterial066[y*5376+wx],j=y*320+x+32,id=ppu.bgTileContext[j],r=this.sourceRecordAt(s,wx,y,false);
     // Only the final UFO arena uses the generic native live-part atlas.
     // Vehicle tiles can share hashes with other parts; never scatter its old
     // spike fragments back over the pipe when a complete pose match changes.

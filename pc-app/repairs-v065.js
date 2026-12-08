@@ -69,7 +69,7 @@ class CorrectedSceneRenderer065 extends IntegratedCampaignRenderer062 {
   }
   if(s.stage===3){
    for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){
-    const i=y*256+xx;if(protectedAt(i))continue;const src=this.sourceAt(s,xx,origin.y+y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config!==2||this.liveLayerConfigs.get(2)?.ids.has(r.id))continue;
+    const i=y*256+xx;if(protectedAt(i))continue;const r=this.sourceRecordAt(s,xx,origin.y+y,false);if(r?.config!==2||this.liveLayerConfigs.get(2)?.ids.has(r.id))continue;
     // Static vertical terrain and its native CHR water frames share one fixed
     // painting. A palette/CHR animation must not flash a raw 8px tile through it.
     const o=i*4;m[o]=255;if(m[o+2]>=3)m[o+2]=0;
@@ -87,7 +87,7 @@ class CorrectedSceneRenderer065 extends IntegratedCampaignRenderer062 {
   if(s.stage===8){
    for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){
     const i=y*256+xx,o=i*4;if(m[o]!==255||![3,4].includes(m[o+2]))continue;
-    const src=this.sourceAt(s,origin.x+xx,y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];
+    const r=this.sourceRecordAt(s,origin.x+xx,y,false);
     if(r?.config===7&&[60,61,63,64,65,73].includes(r.id))m[o+1]=202;
    }
   }

@@ -9,6 +9,12 @@
   const c=this.nativeCrop083??=document.createElement('canvas');c.width=1024;c.height=960;c.getContext('2d').drawImage(this.canvas,0,0,1024,960,0,0,1024,960);return c;
  };
  const output=document.createElement('canvas');output.id='wide-screen';screen.after(output);const x=output.getContext('2d');
+ const backdrop=renderer.canvas;backdrop.id='wide-background';backdrop.hidden=true;backdrop.setAttribute('aria-hidden','true');
+ Object.assign(backdrop.style,{position:'absolute',inset:'0',width:'100%',height:'100%',maxWidth:'none',pointerEvents:'none',objectFit:'contain',zIndex:'0'});screen.before(backdrop);
+ output.style.zIndex='1';output.style.background='transparent';
+ // Export the visible compositor layers only when explicitly requested.
+ // Gameplay never reads the whole GL frame back into the2D foreground.
+ const nativeExport=output.toDataURL.bind(output);output.toDataURL=function(...args){if(backdrop.hidden)return nativeExport(...args);const c=document.createElement('canvas');c.width=output.width;c.height=output.height;const cx=c.getContext('2d');cx.drawImage(backdrop,0,0);cx.drawImage(output,0,0);return c.toDataURL(...args);};
  let overlayGPU,metaCache;
  const texturesToSave=8;
  function saveGL(gl){
@@ -27,28 +33,29 @@
   if(overlayGPU)return overlayGPU;
   const compile=(type,src)=>{const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh;};
   const p=gl.createProgram();gl.attachShader(p,compile(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 v;void main(){v=(p+1.)*.5;gl_Position=vec4(p,0.,1.);}'));
-  gl.attachShader(p,compile(gl.FRAGMENT_SHADER,'precision highp float;varying vec2 v;uniform sampler2D base,finalFrame;void main(){gl_FragColor=texture2D(finalFrame,v);}'));
+  gl.attachShader(p,compile(gl.FRAGMENT_SHADER,'precision highp float;varying vec2 v;uniform sampler2D base,finalFrame;void main(){vec4 c=texture2D(finalFrame,v);gl_FragColor=vec4(c.rgb*c.a,c.a);}'));
   gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
   const priorBinding=gl.getParameter(gl.TEXTURE_BINDING_2D);const textures=[0,1].map(()=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);for(const name of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,name,gl.NEAREST);for(const name of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,name,gl.CLAMP_TO_EDGE);return t;});
   gl.bindTexture(gl.TEXTURE_2D,priorBinding);overlayGPU={program:p,position:gl.getAttribLocation(p,'p'),textures};return overlayGPU;
  }
  function draw(){
   window.projectionSidesAudit=null;const mode=document.body.dataset.display;
-  if(mode!=='wide'){audit('original');output.hidden=true;screen.style.opacity='1';screen.style.objectFit='contain';return;}
+  if(mode!=='wide'){audit('original');output.hidden=true;backdrop.hidden=true;screen.style.opacity='1';screen.style.objectFit='contain';return;}
   const w=Math.max(1,Math.round(960*(screen.parentElement.clientWidth||innerWidth)/(screen.parentElement.clientHeight||innerHeight)));if(output.width!==w){output.width=w;output.height=960;}
-  output.hidden=false;screen.style.opacity='0';x.fillStyle='#030913';x.fillRect(0,0,w,960);
+  output.hidden=false;screen.style.opacity='0';x.clearRect(0,0,w,960);
   const s=renderer.worldStages?.[level];
-  if(!nes||!gameplayPresentationActive()||s?.kind!=='horizontal'||w<=1024||!materials||!showHD){audit(!nes?'no-session':!gameplayPresentationActive()?'transition':s?.kind!=='horizontal'?'unsupported-projection':w<=1024?'narrow':'hd-disabled');if(nes&&gameplayPresentationActive()&&s?.kind!=='horizontal')window.drawProjectionSides?.(x,w,960,level);const scale=Math.min(w/1024,1);x.drawImage(screen,(w-1024*scale)/2,(960-960*scale)/2,1024*scale,960*scale);return;}
+  if(!nes||!gameplayPresentationActive()||s?.kind!=='horizontal'||w<=1024||!materials||!showHD){backdrop.hidden=true;x.fillStyle='#030913';x.fillRect(0,0,w,960);audit(!nes?'no-session':!gameplayPresentationActive()?'transition':s?.kind!=='horizontal'?'unsupported-projection':w<=1024?'narrow':'hd-disabled');if(nes&&gameplayPresentationActive()&&s?.kind!=='horizontal')window.drawProjectionSides?.(x,w,960,level);const scale=Math.min(w/1024,1);x.drawImage(screen,(w-1024*scale)/2,(960-960*scale)/2,1024*scale,960*scale);return;}
+  backdrop.hidden=false;
   const gl=renderer.gl,origin=renderer.getOrigin(s,nes.ppu),width=w/4,left=Math.max(0,Math.min(origin.x,s.dimensions[0]-width)),offset=left-origin.x;
-  const saved=saveGL(gl);
+  const saved=null;
   try{
-  const errors=[];const checkpoint=name=>{const e=gl.getError();if(e)errors.push({name,error:e});};checkpoint("before");const overlay=overlayProgram(gl);checkpoint("program");checkpoint("native-base-cached");
-  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,overlay.textures[1]);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,window.nativeForeground088||screen);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);checkpoint("upload");
-  const nw=Math.ceil(width);if(!metaCache||metaCache.length!==nw*240*4)metaCache=new Uint8Array(nw*240*4);const meta=metaCache;meta.fill(0);
+  const errors=[];const checkpoint=name=>{if(!window.CONTRA_RENDER_DIAGNOSTICS)return;const e=gl.getError();if(e)errors.push({name,error:e});};checkpoint("before");  const nw=Math.ceil(width);if(!metaCache||metaCache.length!==nw*240*4)metaCache=new Uint8Array(nw*240*4);const meta=metaCache;meta.fill(0);const metaWords=new Uint32Array(meta.buffer),nativeWords=new Uint32Array(renderer.worldMeta.buffer);
+  const firstCell=Math.floor(left/16),cellColumns=Math.ceil((left+nw)/16)-firstCell,fallback=new Uint8Array(cellColumns*15*2);
+  for(let y=0;y<15;y++)for(let c=0;c<cellColumns;c++){const wx=(firstCell+c)*16,at=renderer.sourceAt(s,wx,y*16,false),o=(y*cellColumns+c)*2;if(at){fallback[o]=at.map.pals[at.index]/4;fallback[o+1]=renderer.wideWorld.terrain(level,wx,y*16)??0;}}
   for(let y=0;y<240;y++)for(let px=0;px<nw;px++){
    const o=(y*nw+px)*4,nativeX=Math.floor(px+offset);meta[o]=255;
-   if(nativeX>=0&&nativeX<256&&y>=16){const k=(y*256+nativeX)*4;meta.set(renderer.worldMeta.subarray(k,k+4),o);}
-   else{const at=renderer.sourceAt(s,left+px,y,false);if(at){meta[o+3]=at.map.pals[at.index]/4;const code=renderer.wideWorld?.terrain(level,left+px,y);if(code===2)meta[o+2]=1;}}
+   if(nativeX>=0&&nativeX<256&&y>=16){metaWords[o>>2]=nativeWords[y*256+nativeX];}
+   else{const at=((y>>4)*cellColumns+Math.floor((left+px)/16)-firstCell)*2;meta[o+3]=fallback[at];if(fallback[at+1]===2)meta[o+2]=1;}
   }
   if(renderer.canvas.width!==w)renderer.canvas.width=w;
   const p=renderer.wholeProgram;gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,w,960);gl.useProgram(p);
@@ -61,15 +68,12 @@
   gl.drawArrays(gl.TRIANGLES,0,6);checkpoint("scene");
   // Commit one continuous wide scene, then source-selected full mechanism
   // cells, then transparent actors/effects. No opaque native-width card.
-  x.drawImage(renderer.canvas,0,0);audit('horizontal-scene',{sharedShader:true,visibleWidth:width});window.beforeWorldOverlay095?.();
-  gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
-  gl.useProgram(overlay.program);gl.viewport(Math.round(-offset*4),0,1024,960);gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.enableVertexAttribArray(overlay.position);gl.vertexAttribPointer(overlay.position,2,gl.FLOAT,false,0,0);
-  overlay.textures.forEach((t,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform1i(gl.getUniformLocation(overlay.program,i?'finalFrame':'base'),i);});
-  const blending=gl.isEnabled(gl.BLEND);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.TRIANGLES,0,6);if(!blending)gl.disable(gl.BLEND);checkpoint("overlay");x.drawImage(renderer.canvas,0,0);
+  audit('horizontal-scene',{sharedShader:true,visibleWidth:width});window.beforeWorldOverlay095?.();
+  x.drawImage(window.nativeForeground088,-offset*4,0);
   gl.useProgram(p);
   gl.uniform1f(gl.getUniformLocation(p,'wideWidth083'),0);gl.viewport(0,0,1024,960);
-  audit('horizontal-scene',{sharedShader:true,visibleWidth:width,explicitForegroundAlpha:true,errors,glError:gl.getError()});
-  }finally{restoreGL(gl,saved);}
+  audit('horizontal-scene',{sharedShader:true,visibleWidth:width,explicitForegroundAlpha:true,compositorLayers:true,foregroundUpload:false,errors,glError:window.CONTRA_RENDER_DIAGNOSTICS?gl.getError():null});
+  }finally{if(saved)restoreGL(gl,saved);else{gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.useProgram(renderer.wholeProgram);gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.viewport(0,0,1024,960);gl.activeTexture(gl.TEXTURE0);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.disable(gl.BLEND);}}
  }
  const previous=paint;paint=function(){const r=previous();draw();return r;};window.drawWide083=draw;
  campaignReady059.then(()=>{const select=$('display-fit');select.innerHTML='<option value="wide">宽屏视野</option><option value="original">完整原比例</option>';select.value=campaign059.profile.settings.displayFit==='original'?'original':'wide';document.body.dataset.display=select.value;select.onchange=()=>{document.body.dataset.display=select.value;campaign059.profile.settings.displayFit=select.value;campaign059.persist(false);paint();};});

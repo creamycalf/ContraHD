@@ -121,6 +121,15 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   else{const page=Math.floor(x/256);map=s.maps[page];xx=x-page*256;yy=y;}
   if(!map||xx<0||xx>=256||yy<0||yy>=map.height)return null;const index=(yy>>3)*32+(xx>>3);return {map,index,xx,yy};
  }
+ sourceRecordAt(s,x,y,boss,view=0){
+  let map,xx,yy;
+  if(boss){map=s.boss.map;xx=x;yy=y;}
+  else if(s.kind==='rooms'){map=s.maps.find((_,i)=>s.screens[i].view===view);xx=x;yy=y+8;}
+  else if(s.kind==='vertical'){const page=Math.floor(y/240);map=s.maps[s.screen_count-1-page];xx=x;yy=y-page*240;}
+  else{const page=Math.floor(x/256);map=s.maps[page];xx=x-page*256;yy=y;}
+  if(!map||xx<0||xx>=256||yy<0||yy>=map.height)return null;
+  return this.sourceRecords[map.recs[(yy>>3)*32+(xx>>3)]];
+ }
  getOrigin(s,ppu){
   // The adapter skips scanlines above cntFV; row zero can retain last frame's
   // metadata during upward scrolling. Read a stable interior scanline.

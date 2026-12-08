@@ -18,7 +18,7 @@ class SceneRenderer075 extends StateSceneRenderer072 {
   const base=ppu.f_bgPatternTable?256:0,blank=this.hash(new Uint8Array(64)),hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();let removed=0,live=0;
   const hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),damaged=new Map();
   for(let y=16;y<176;y++)for(let x=0;x<256;x++){
-   const src=this.sourceAt(s,origin.x+x,y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config!==6||![80,59,58].includes(r.id))continue;
+   const r=this.sourceRecordAt(s,origin.x+x,y,false);if(r?.config!==6||![80,59,58].includes(r.id))continue;
    const i=y*256+x,owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
    const wx=origin.x+x,bx=Math.floor(wx/32)*32-origin.x,by=16+Math.floor((y-16)/32)*32,key=bx+'/'+by;
    if(!damaged.has(key))damaged.set(key,!this.matches066(ppu,this.record066(6,r.id),bx,by));
