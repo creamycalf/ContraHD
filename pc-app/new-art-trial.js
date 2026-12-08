@@ -53,7 +53,7 @@
   bind(s,boss,origin,art){
    const r=this.r,gl=r.gl,p=r.wholeProgram,u=n=>gl.getUniformLocation(p,n),a=s.trialAsset;
    if(!this.enabled||boss||!a||art.image!==a.canvas||a.full){gl.uniform1f(u('trialPaged'),0);return;}
-   const ref=art.registration.reference,pack=s.packing,scaleX=a.width/ref[0],scaleY=a.height/ref[1],anchor=Math.floor(origin.x/64)*64,low=anchor-288,high=anchor+608,rects=[];
+   const ref=art.registration.reference,pack=s.packing,scaleX=a.width/ref[0],scaleY=a.height/ref[1],anchor=Math.floor(origin.x/64)*64,low=anchor-288,high=anchor+Math.max(608,Math.ceil((document.querySelector('.stage-frame').clientWidth/document.querySelector('.stage-frame').clientHeight*240+128)/64)*64),rects=[];
    for(let row=0;row<pack.rows;row++){
     const left=Math.max(0,low-row*pack.core+pack.overlap),right=Math.min(pack.width,high-row*pack.core+pack.overlap);if(right<=left)continue;
     rects.push([Math.floor(left*scaleX),Math.round(row*240*scaleY),Math.ceil(right*scaleX),Math.round((row+1)*240*scaleY)]);

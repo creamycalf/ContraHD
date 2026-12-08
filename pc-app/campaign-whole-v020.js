@@ -147,6 +147,12 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
     const k=((yy- (map.height===240?16:0))%32>>3)*4+(xx%32>>3);if(k>=0&&k<16&&hashes[id]!==r.hashes[k])same=false;
    }
    const policy=r&&this.liveLayerConfigs.get(r.config),tileKey=hashes[id]+'/'+pal;
+   // A mechanism attribute update also recolors adjacent unchanged scenery.
+   // Keep that scenery on the registered painting instead of revealing raw
+   // native tiles above/below a cannon. Actual CHR/ID edits remain live.
+   const sourceK=(((yy-(map.height===240?16:0))%32)>>3)*4+((xx%32)>>3);
+   const terrainPalette=s.kind==='horizontal'&&r&&id===map.ids[index]&&pal!==map.pals[index]&&hashes[id]===r.hashes[sourceK]&&!policy?.ids.has(r.id)&&!policy?.partKeys.has(tileKey);
+   if(terrainPalette)same=true;
    // Water tiles also occur under the collapsing bridge/cannon records. They
    // are scenery, even when their animation hash is absent from the initial
    // surface set. Do not composite their legacy atlas as a machine part.
@@ -164,7 +170,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    let matte=null,mx=0,my=0;const continuous=!!policy?.continuousIds.has(r.id)||artery,background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
    if(layered&&!surface&&!continuous){mx=x-(xx&31);my=y-((yy-(map.height===240?16:0))&31);const mk=r.config+'/'+mx+'/'+my;matte=mattes.get(mk);if(!matte){matte=this.nativeRecessMatte(ppu,mx,my,base,hashes,policy);mattes.set(mk,matte);}}
    if(continuous&&!this.layerReferencePalette)this.layerReferencePalette=r.colors;
-   tiles.push({x,y,src,key,view,pal,id,same,policy,layered,surface,matte,mx,my,continuous,occupied});
+   tiles.push({x,y,src,key,view,pal:terrainPalette?map.pals[index]:pal,id,same,policy,layered,surface,matte,mx,my,continuous,occupied});
   }
   // A native 32px body cell contains intentional zero/background tiles. They
   // are negative space within one painted surface, not square damage holes.
