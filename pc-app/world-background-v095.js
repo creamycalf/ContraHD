@@ -1,3 +1,19 @@
+/* A source-derived outer silhouette keeps the complete HD gate and its enclosed
+ * recesses. Only the old exterior backdrop is removed; native states stay live. */
+function prepareStage6Gate106(renderer,colors){
+ if(renderer.stage6GateMask106)return;
+ const stage=renderer.worldStages[5],atlas=renderer.stageAtlases[5],left=3264,top=48,w=64,h=160,ink=new Uint8Array(w*h);
+ for(let y=0;y<h;y+=8)for(let x=0;x<w;x+=8){
+  const src=renderer.sourceAt(stage,left+x,top+y,false);if(!src)continue;
+  const r=renderer.sourceRecords[src.map.recs[src.index]],k=(((src.yy-16)%32)>>3)*4+((src.xx%32)>>3),pal=src.map.pals[src.index],slot=atlas.tiles.get(r.hashes[k]+'/'+pal),pixels=colors?.get(slot)?.colors,bg=r.colors[pal];if(!pixels)continue;
+  for(let py=0;py<8;py++)for(let px=0;px<8;px++){const i=(py*8+px)*4;let d=0;for(let c=0;c<3;c++)d+=Math.abs(pixels[i+c]-((bg>>(c*8))&255));ink[(y+py)*w+x+px]=d>12?1:0;}
+ }
+ const outside=new Uint8Array(w*h),queue=[],add=i=>{if(i>=0&&i<w*h&&!ink[i]&&!outside[i]){outside[i]=1;queue.push(i);}};
+ for(let x=0;x<w;x++){add(x);add((h-1)*w+x);}for(let y=0;y<h;y++){add(y*w);add(y*w+w-1);}
+ for(let n=0;n<queue.length;n++){const i=queue[n],x=i%w;if(x)add(i-1);if(x<w-1)add(i+1);add(i-w);add(i+w);}
+ const mask=new Uint8Array(w*h);for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(!outside[y*w+x])for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const a=x+dx,b=y+dy;if(a>=0&&a<w&&b>=0&&b<h)mask[b*w+a]=1;}
+ renderer.stage6GateMask106={left,top,w,h,mask,at(x,y){x=Math.floor(x)-left;y=Math.floor(y)-top;return x>=0&&x<w&&y>=0&&y<h?mask[y*w+x]:0;}};
+}
 /* Source-selected HD nametable cells in the extra viewport. The native writer
  * is the only state clock; this class is a read-only renderer. */
 class WorldBackground095 {
@@ -8,17 +24,17 @@ class WorldBackground095 {
    for(const slot of new Set(atlas.tiles.values())){const a=new Uint8ClampedArray(4096),c=new Uint8ClampedArray(256);for(let y=0;y<32;y++){const i=((Math.floor(slot/32)*32+y)*atlas.tileArt.width+slot%32*32)*4;a.set(art.subarray(i,i+128),y*128);}for(let y=0;y<8;y++){const i=((Math.floor(slot/32)*8+y)*atlas.tileColors.width+slot%32*8)*4;c.set(colors.subarray(i,i+32),y*32);}cache.set(slot,{art:a,colors:c});}
    this.atlasCache.set(atlas,cache);
   }
-  this.primed=true;
+  prepareStage6Gate106(renderer,this.atlasCache.get(renderer.stageAtlases[5]));this.primed=true;
  }
  group(renderer,core,stage,bx,by,hashes){
   const model=core.worldTiles095,s=renderer.worldStages[stage],atlas=renderer.stageAtlases[stage],ppu=core.ppu,base=ppu.f_bgPatternTable?256:0,cells=[];
-  let signature='native-gate-alpha106:';
+  let signature='whole-gate-silhouette106:';
   for(let y=0;y<4;y++)for(let x=0;x<4;x++){
    const wx=bx+x*8,wy=by+y*8,src=renderer.sourceAt(s,wx,wy,false);if(!src){cells.push(null);continue;}
    const r=renderer.sourceRecords[src.map.recs[src.index]],policy=renderer.liveLayerConfigs.get(r.config),id=model.tiles.get(model.key(stage,wx/8,wy/8))??src.map.ids[src.index],pal=(model.palettes.get(model.key(stage,Math.floor(wx/16),Math.floor(wy/16)))??src.map.pals[src.index]/4)*4,key=hashes[base+id]+'/'+pal;
    const truck=stage===4?renderer.liveTruck066:null,truckWorldX=truck?(renderer.wholeStats.origin.x+truck.x):0,wholeVehicle=!!truck&&wx+8>truckWorldX&&wx<truckWorldX+96&&wy+8>truck.y&&wy<truck.y+68;
    const bg=policy?.backgroundValues[pal],foreground=!wholeVehicle&&!!policy&&!policy.surfaceKeys.has(key)&&(policy.ids.has(r.id)||policy.partKeys.has(key))&&ppu.ptTile[base+id].pix.some(v=>v&&!bg?.includes(v));
-   const same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index],cell={x,y,wx,wy,id,pal,key,foreground,same,source:r,continuous:!!policy?.continuousIds.has(r.id)&&!(s.stage===6&&wx>=3264)};cells.push(cell);signature+='|'+id+':'+pal+':'+hashes[base+id]+':'+Number(foreground);
+   const same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index],cell={x,y,wx,wy,id,pal,key,foreground,same,source:r,continuous:!!policy?.continuousIds.has(r.id)};cells.push(cell);signature+='|'+id+':'+pal+':'+hashes[base+id]+':'+Number(foreground);
    if(foreground||cell.continuous){const tint=this.tints;signature+=':'+ppu.imgPalette.slice(pal,pal+4).join(',')+':'+(tint?[tint.global,tint.fade[pal/4],...tint.palette[pal/4]].join(','):'');}
   }
   const cacheKey=stage+':'+bx+':'+by,cached=this.cache.get(cacheKey);if(cached?.signature===signature)return cached;
@@ -27,7 +43,7 @@ class WorldBackground095 {
   if(cells.some(c=>c?.foreground&&c.continuous)){
    const pack=s.packing,row=Math.max(0,Math.min(pack.rows-1,Math.floor(bx/pack.core))),reference=s.reference_dimensions,image=s.originalImage,sx=(bx-row*pack.core+pack.overlap)*image.width/reference[0],sy=(row*240+by)*image.height/reference[1];cx.drawImage(image,sx,sy,32*image.width/reference[0],32*image.height/reference[1],0,0,128,128);
    const pixels=cx.getImageData(0,0,128,128),tints=this.tints;
-   for(let y=0;y<128;y++)for(let x=0;x<128;x++){const cell=cells[(y>>5)*4+(x>>5)],at=(y*128+x)*4;if(!cell?.continuous||!cell.same&&!cell.foreground){pixels.data[at+3]=0;continue;}if(tints){const pal=cell.pal/4,fade=Math.min(tints.global,tints.fade[pal]);for(let ch=0;ch<3;ch++)pixels.data[at+ch]=Math.min(255,pixels.data[at+ch]*tints.palette[pal][ch]*fade);}}
+   for(let y=0;y<128;y++)for(let x=0;x<128;x++){const cell=cells[(y>>5)*4+(x>>5)],at=(y*128+x)*4;if(!cell?.continuous||!cell.same&&!cell.foreground||(stage===5&&bx+x/4>=3264&&renderer.stage6GateMask106&&!renderer.stage6GateMask106.at(bx+x/4,by+y/4))){pixels.data[at+3]=0;continue;}if(tints){const pal=cell.pal/4,fade=Math.min(tints.global,tints.fade[pal]);for(let ch=0;ch<3;ch++)pixels.data[at+ch]=Math.min(255,pixels.data[at+ch]*tints.palette[pal][ch]*fade);}}
    cx.putImageData(pixels,0,0);const result={canvas,signature,missing};this.cache.set(cacheKey,result);return result;
   }
   let artCache=this.atlasCache.get(atlas);if(!artCache){artCache=new Map();this.atlasCache.set(atlas,artCache);}

@@ -176,7 +176,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    // Heart arteries share two records with the small opening pods. Keep the
    // high-ID artery tiles coherent; low-ID pod poses still use the live atlas.
    const artery=r?.config===17&&[0x6a,0x6e].includes(r.id)&&(id>=128||id===0&&pal===12);
-   let matte=null,mx=0,my=0;const continuous=(!!policy?.continuousIds.has(r.id)||artery)&&!(s.stage===6&&origin.x+sx>=3264),background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
+   let matte=null,mx=0,my=0;const continuous=!!policy?.continuousIds.has(r.id)||artery,background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
    if(layered&&!surface&&!continuous){mx=x-(xx&31);my=y-((yy-(map.height===240?16:0))&31);const mk=r.config+'/'+mx+'/'+my;matte=mattes.get(mk);if(!matte){matte=this.nativeRecessMatte(ppu,mx,my,base,hashes,policy);mattes.set(mk,matte);}}
    if(continuous&&!this.layerReferencePalette)this.layerReferencePalette=r.colors;
    const t=pool[used++];t.x=x;t.y=y;t.src=src;t.key=key;t.view=view;t.pal=terrainPalette?map.pals[index]:pal;t.id=id;t.same=same;t.policy=policy;t.layered=layered;t.surface=surface;t.matte=matte;t.mx=mx;t.my=my;t.continuous=continuous;t.occupied=occupied;tiles.push(t);
@@ -202,6 +202,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
     // Compose the complete current mechanism cell. A source-pixel recolor
     // mask would turn its smooth metal back into a native pixel outline.
     if([2,4].includes(s.stage)&&this.baseStateKeys?.has(hashes[id]+'/'+pal)&&!protectedSprite&&!topVoid){pixels[o]=255;cat=6;const slot=this.stageAtlases[s.stage-1].tiles.get(hashes[id]+'/'+pal),j=yy*320+xx+32,uv=ppu.bgUVContext[j];this.meta[o]=slot%255+1;this.meta[o+1]=uv&7;this.meta[o+2]=uv>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
+    if(s.stage===6&&origin.x+xx>=3264&&cat===5&&this.stage6GateMask106&&!this.stage6GateMask106.at(origin.x+xx,yy))cat=0;
     pixels[o+1]=view;pixels[o+2]=cat;pixels[o+3]=pal/4;
    }
   }
