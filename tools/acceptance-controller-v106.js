@@ -48,10 +48,10 @@ window.makeAcceptanceDriver106=function(stage){
     while(w&&w.tp<p-8&&(stage===3||Math.abs(m[0x31a]-w.ty)<8)){verticalIndex++;w=refs[verticalIndex];}
     verticalAir=false;
    }else if(m[0x90]===1)verticalAir=true;
-   if(stage===6&&w&&standing&&Math.abs(position(m)-w.x)>8){
+   if(stage===6&&w&&standing&&Math.abs(position(m)-w.x)>0){
     const state=nes.toJSON(),life=m[0x32],direction=position(m)<w.x?7:6,distance=Math.abs(position(m)-w.x),before=foes(m);let choice=null;
     for(const mode of ['walk','duck','wait']){
-     restore(state);let dead=false,inputs=[];const count=mode==='walk'?Math.min(24,Math.floor(distance-4)):24;
+     restore(state);let dead=false,inputs=[];const count=mode==='walk'?Math.min(24,Math.floor(distance)):24;
      for(let k=0;k<count;k++){const h=(f+k)%2===0?[1]:[];if(mode==='walk')h.push(direction);if(mode==='duck')h.push(5);inputs.push(h);step(forecast,h);if(forecast.cpu.mem[0x32]<life||forecast.cpu.mem[0x90]===2){dead=true;break;}}
      const q=forecast.cpu.mem,after=foes(q),damage=before.filter(t=>[1,5,6,14,19].includes(t.t)&&t.hp>0&&t.hp<200).reduce((v,t)=>v+t.hp-(after.find(a=>a.i===t.i&&a.t===t.t)?.hp||0),0),score=(dead?-1e6:0)+(distance-Math.abs(progress(q)-w.x))*10+damage*20;
      if(!choice||score>choice.score)choice={score,inputs};
@@ -82,7 +82,7 @@ window.makeAcceptanceDriver106=function(stage){
      }
     }
     if(chosen){verticalAir=true;return{count:chosen.inputs.length,buttons:k=>chosen.inputs[k],method:'separate full-jump forecast from observed footing',forecast:{advanced:chosen.progress-p,c:{delay:chosen.delay,dx:chosen.dx,mode:chosen.mode}}};}
-    return{count:12,buttons:k=>stage===3?((f+k)%2===0?[1,5]:[5]):((f+k)%2===0?[1]:[]),method:'wait for safe native jump window',forecast:{c:{w, rejected}}};
+    return{count:12,buttons:k=>(f+k)%2===0?[1,5]:[5],method:'wait for safe native jump window',forecast:{c:{w, rejected}}};
    }
    if(w)return{count:1,buttons:k=>{const h=f%2===0?[1,4]:[4];if(position(m)<w.tx-1)h.push(7);else if(position(m)>w.tx+1)h.push(6);return h;},method:'native airborne target feedback'};
 

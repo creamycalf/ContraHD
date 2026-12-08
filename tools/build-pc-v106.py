@@ -5,7 +5,7 @@ import json,shutil,hashlib,zipfile
 R=Path(__file__).resolve().parents[1]
 def read(name): return json.loads((R/name).read_text(encoding='utf8-sig'))
 perf=read('docs/PERF_V106_FINAL.json');assert perf['passed'] and len(perf['cases'])==8 and perf['stageSeconds']==120
-practice=read('verification-current/v106-practice-input/report.json');assert practice['passed'] and len(practice['cases'])==8
+practice=read('verification-current/v106-acceptance-final/report.json');assert practice['passed'] and len(practice['cases'])==8
 visual=read('docs/V106_VISUAL_REVIEW.json');assert visual['passed'] and len(visual['cases'])==48
 regression=read('verification-current/v106-save-boss/report.json');assert regression['bossDefeated'] and regression['saveLoadPassed']
 video=read('video/v106-environment/report.json');assert video['passed']
