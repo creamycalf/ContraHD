@@ -37,10 +37,12 @@ class CampaignMaterialRenderer extends MaterialRenderer {
    const s=this.stageAtlases[stage],tile=ppu.bgTileContext,attr=ppu.bgAttrContext,uv=ppu.bgUVContext;
    if(!s||!tile)return;
    const base=ppu.f_bgPatternTable?256:0,lut=this.liveTileLut106||(this.liveTileLut106=new Int16Array(1024));
+   const previous=this.liveTileHashes106||(this.liveTileHashes106=new Uint32Array(256)),changed=this.liveTileStage106!==stage||this.liveTileCount106!==s.tiles.size;
    for(let id=0;id<256;id++){
-    const hash=this.hash(ppu.ptTile[base+id].pix);
+    const hash=this.hash(ppu.ptTile[base+id].pix);if(!changed&&previous[id]===hash)continue;previous[id]=hash;
     for(let pal=0;pal<4;pal++)lut[id+pal*256]=s.tiles.get(hash+'/'+pal*4)??-1;
    }
+   this.liveTileStage106=stage;this.liveTileCount106=s.tiles.size;
    const words=new Uint32Array(this.meta.buffer,this.meta.byteOffset,256*240);
    let count=0;
    for(let y=0;y<240;y++)for(let x=0;x<256;x++){

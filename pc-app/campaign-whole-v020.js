@@ -113,13 +113,13 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   for(let i=0;i<7;i++){const t=gl.createTexture();this.wholeTextures.push(t);gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,i===1||i===5?gl.NEAREST:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.uniform1i(gl.getUniformLocation(program,['baseImage','stateMap','painting','registration','originalPainting','baseStateMeta','baseStateAtlas'][i]),i);}
   gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[0]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1024,960,0,gl.RGBA,gl.UNSIGNED_BYTE,null);this.wholeFBO=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,this.wholeFBO);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,this.wholeTextures[0],0);if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Whole campaign framebuffer unavailable');gl.bindFramebuffer(gl.FRAMEBUFFER,null);
  }
- sourceAt(s,x,y,boss,view=0){
+ sourceAt(s,x,y,boss,view=0,out=null){
   let map,xx,yy;
   if(boss){map=s.boss.map;xx=x;yy=y;}
   else if(s.kind==='rooms'){map=s.maps.find((_,i)=>s.screens[i].view===view);xx=x;yy=y+8;}
   else if(s.kind==='vertical'){const page=Math.floor(y/240);map=s.maps[s.screen_count-1-page];xx=x;yy=y-page*240;}
   else{const page=Math.floor(x/256);map=s.maps[page];xx=x-page*256;yy=y;}
-  if(!map||xx<0||xx>=256||yy<0||yy>=map.height)return null;const index=(yy>>3)*32+(xx>>3);return {map,index,xx,yy};
+  if(!map||xx<0||xx>=256||yy<0||yy>=map.height)return null;const index=(yy>>3)*32+(xx>>3);if(out){out.map=map;out.index=index;out.xx=xx;out.yy=yy;return out;}return {map,index,xx,yy};
  }
  sourceRecordAt(s,x,y,boss,view=0){
   let map,xx,yy;
@@ -138,7 +138,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   if(s.kind==='rooms')return{x:0,y:0};const approx=m[0x64]*256+m[0x65],x=approx-mod(approx-(phase&7),8);return{x:Math.max(0,Math.min(s.dimensions[0]-256,x)),y:0};
  }
  buildWholeState(ppu,s,boss,origin){
-  const pixels=this.worldMeta;pixels.fill(0);const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set(),dirty=new Set(),tiles=[],views=[];
+  const pixels=this.worldMeta;pixels.fill(0);const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set(),dirty=new Set(),tiles=[],views=[];const pool=this.wholeTilePool106||(this.wholeTilePool106=[]);let used=0;
   const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
   if(s.kind==='rooms'&&!boss){
    const unique=s.screens.filter((p,i,a)=>a.findIndex(q=>q.view===p.view)===i);
@@ -147,8 +147,8 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   let matches=0,total=0,liveTiles=0,restoredTiles=0;const mattes=new Map();this.layerReferencePalette=null;
   // Sample at native tile origins, including partially visible scroll edges.
   const phase=ppu.bgUVContext[32*320+32],px=phase&7,py=phase>>3;
-  for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){const sx=Math.max(0,x),sy=Math.max(0,y),view=views[Math.min(31,sx>>3)]||0,src=this.sourceAt(s,origin.x+sx,origin.y+sy,boss,view);if(!src)continue;
-   const {map,index,xx,yy}=src,r=this.sourceRecords[map.recs[index]],j=sy*320+sx+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=boss||s.kind==='rooms'?((yy-16)>>5)+':'+(xx>>5):s.kind==='vertical'?Math.floor((origin.y+sy)/240)+':'+(yy>>5)+':'+(xx>>5):Math.floor((origin.x+sx)/256)+':'+((yy-16)>>5)+':'+(xx>>5);
+  for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){const sx=Math.max(0,x),sy=Math.max(0,y),view=views[Math.min(31,sx>>3)]||0,src=this.sourceAt(s,origin.x+sx,origin.y+sy,boss,view,(pool[used]??={src:{}}).src);if(!src)continue;
+   const {map,index,xx,yy}=src,r=this.sourceRecords[map.recs[index]],j=sy*320+sx+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=boss||s.kind==='rooms'?((yy-16)>>5)*32+(xx>>5):s.kind==='vertical'?Math.floor((origin.y+sy)/240)*1024+(yy>>5)*32+(xx>>5):Math.floor((origin.x+sx)/256)*1024+((yy-16)>>5)*32+(xx>>5);
    const rasterValid=sy>=py;let same=!rasterValid||id===map.ids[index]&&pal===map.pals[index];
    // CHR animation in vegetation/water is environmental, while machine CHR
    // changes select the original animated/damaged HD mechanism states.
@@ -179,7 +179,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    let matte=null,mx=0,my=0;const continuous=!!policy?.continuousIds.has(r.id)||artery,background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
    if(layered&&!surface&&!continuous){mx=x-(xx&31);my=y-((yy-(map.height===240?16:0))&31);const mk=r.config+'/'+mx+'/'+my;matte=mattes.get(mk);if(!matte){matte=this.nativeRecessMatte(ppu,mx,my,base,hashes,policy);mattes.set(mk,matte);}}
    if(continuous&&!this.layerReferencePalette)this.layerReferencePalette=r.colors;
-   tiles.push({x,y,src,key,view,pal:terrainPalette?map.pals[index]:pal,id,same,policy,layered,surface,matte,mx,my,continuous,occupied});
+   const t=pool[used++];t.x=x;t.y=y;t.src=src;t.key=key;t.view=view;t.pal=terrainPalette?map.pals[index]:pal;t.id=id;t.same=same;t.policy=policy;t.layered=layered;t.surface=surface;t.matte=matte;t.mx=mx;t.my=my;t.continuous=continuous;t.occupied=occupied;tiles.push(t);
   }
   // A native 32px body cell contains intentional zero/background tiles. They
   // are negative space within one painted surface, not square damage holes.

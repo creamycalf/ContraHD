@@ -20,8 +20,8 @@ class ActorPresenter {
   if(completePlatform){ctx.beginPath();if(ppu.f_spVisibility===1)for(let y=Math.max(0,p.y);y<Math.min(240,p.bottom);y++)if(p.parts.some(s=>y>=s.y&&y<s.y+(ppu.f_spriteSize?16:8)))ctx.rect(p.x*4,y*4,p.w*4,4);ctx.clip();return;}
   // Keep the original 8-sprites-per-scanline selection and sprite visibility.
   // A complete HD figure must not reappear where the hardware dropped a part.
-  const parts=new Set(p.parts.map(s=>[s.y-1,s.tile,s.attr,s.x].join('/'))),ram=ppu.scanlineSecondaryOAM;ctx.beginPath();
-  if(ppu.f_spVisibility===1)for(let y=Math.max(0,p.y);y<Math.min(240,p.bottom);y++){const selected=[];for(let i=0;i<ppu.scanlineSpriteCount[y];i++){const o=y*32+i*4;if(parts.has([ram[o],ram[o+1],ram[o+2],ram[o+3]].join('/')))selected.push(ram[o+3]);}const expected=p.parts.filter(s=>y>=s.y&&y<s.y+(ppu.f_spriteSize?16:8)).length;if(expected&&selected.length===expected)ctx.rect(p.x*4,y*4,p.w*4,4);else for(const x of selected)ctx.rect(x*4,y*4,32,4)}ctx.clip();
+  const parts=new Set(p.parts.map(s=>(s.y-1)|s.tile<<8|s.attr<<16|s.x<<24)),ram=ppu.scanlineSecondaryOAM;ctx.beginPath();
+  if(ppu.f_spVisibility===1)for(let y=Math.max(0,p.y);y<Math.min(240,p.bottom);y++){const selected=[];for(let i=0;i<ppu.scanlineSpriteCount[y];i++){const o=y*32+i*4;if(parts.has(ram[o]|ram[o+1]<<8|ram[o+2]<<16|ram[o+3]<<24))selected.push(ram[o+3]);}const expected=p.parts.filter(s=>y>=s.y&&y<s.y+(ppu.f_spriteSize?16:8)).length;if(expected&&selected.length===expected)ctx.rect(p.x*4,y*4,p.w*4,4);else for(const x of selected)ctx.rect(x*4,y*4,32,4)}ctx.clip();
  }
  player(ctx,nes){
   const p=ContraJP.getPlayer(nes.ppu),s=this.resolve(nes,p);

@@ -125,11 +125,11 @@
       const ram=this.scanlineSecondaryOAM, saved=[];
       const hide=new Set(),entities=this.hdEntitySet?this.hdEntitySet():new Set([0]),a=this.spriteMem;
       const indices=this.hdSpriteIndices?this.hdSpriteIndices():new Set();
-      for(let i=0;i<64;i++)if(entities.has(this.entityOwners?.[i])||indices.has(i)){const o=i*4;hide.add(`${a[o]},${a[o+1]},${a[o+2]},${a[o+3]}`)}
+      for(let i=0;i<64;i++)if(entities.has(this.entityOwners?.[i])||indices.has(i)){const o=i*4;hide.add(a[o]|a[o+1]<<8|a[o+2]<<16|a[o+3]<<24)}
       for(let scan=Math.max(0,start);scan<Math.min(240,start+count);scan++) {
         for(let i=0;i<this.scanlineSpriteCount[scan];i++) {
           const o=scan*32+i*4;
-          if(hide.has(`${ram[o]},${ram[o+1]},${ram[o+2]},${ram[o+3]}`)) {saved.push([o,ram[o]]);ram[o]=255;}
+          if(hide.has(ram[o]|ram[o+1]<<8|ram[o+2]<<16|ram[o+3]<<24)) {saved.push([o,ram[o]]);ram[o]=255;}
         }
       }
       try {return original.call(this,start,count,priority);}
