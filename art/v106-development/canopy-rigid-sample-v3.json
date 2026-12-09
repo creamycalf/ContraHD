@@ -1,0 +1,98 @@
+{
+  "status": "否定",
+  "runtimeEnabled": false,
+  "worldOrigin": [
+    1302,
+    0
+  ],
+  "nativeScale": 4,
+  "static": "../art/environment-sample/stage-1-static.png",
+  "backing": "../art/v106-development/generated/canopy-backing-v2.png",
+  "crown": "../art/v106-development/generated/palm-crown-alpha-v3.png",
+  "allowedRect": [
+    240,
+    64,
+    1024,
+    316
+  ],
+  "crowns": [
+    {
+      "pivot": [
+        420,
+        180
+      ],
+      "width": 300,
+      "period": 3.8,
+      "phase": 0,
+      "flip": false
+    },
+    {
+      "pivot": [
+        540,
+        190
+      ],
+      "width": 260,
+      "period": 4.6,
+      "phase": 1.2,
+      "flip": true
+    },
+    {
+      "pivot": [
+        665,
+        210
+      ],
+      "width": 230,
+      "period": 5.1,
+      "phase": 2.3,
+      "flip": false
+    },
+    {
+      "pivot": [
+        770,
+        175
+      ],
+      "width": 280,
+      "period": 4.1,
+      "phase": 3.2,
+      "flip": true
+    },
+    {
+      "pivot": [
+        825,
+        235
+      ],
+      "width": 190,
+      "period": 5.7,
+      "phase": 4.3,
+      "flip": false
+    },
+    {
+      "pivot": [
+        1019,
+        160
+      ],
+      "width": 300,
+      "period": 4.8,
+      "phase": 5.1,
+      "flip": true
+    }
+  ],
+  "maxTipNativePixels": 2,
+  "notes": "One-screen isolated composition only, not installed; one texture reused, variation set and placement need review. No gameplay or collision change.",
+  "selfReview": "Rigid-motion/ground protection passed, but crown sharpness/yellow tone differs from original backdrop. Not runtime accepted.",
+  "proof": "verification-current/seven-canopy-sample/report.json",
+  "videos": [
+    "video/seven-canopy-sample/canopy-full-10s.mp4",
+    "video/seven-canopy-sample/canopy-zoom-10s.mp4"
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "backing": "generated/canopy-backing-v2.png",
+    "prompt": "Remove only upper foreground palm crowns in x240..1024/y60..260; keep exact original framing, trunks, platform and rocks. Night sky and distant foliage fill the removed silhouettes. Preserve lower two thirds; no new foreground leaves."
+  },
+  "styleReview": "叠图后仍呈重复扇形小树，与原画宽阔不规则掌叶形状及尺度不协调。技术边界保护通过不代表美术认可；不安装。停止继续调同一生成树冠，后续改原画整冠提取路线。",
+  "generator": "内置image_gen",
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-a0006a5d-d04f-4c89-9bc7-e29c46f3c3cd.png",
+  "prompt": "Edit existing palm-crown-alpha-v2 with stage-1-static painting as style reference. Preserve connected complete crown, geometry, approximate pivot(756,626), same framing; true alpha outside leaves. Match cool dark teal shadows, broad simple painterly fronds, restrained yellow-green edge lighting; reduce lime-yellow saturation, crisp vein detail and metallic silver highlights. No trunk, ground, environment, glow, aura or haze. Complete rigid sprite for rotation.",
+  "sampleReport": "verification-current/seven-canopy-sample-v3-20261209/report.json"
+}
