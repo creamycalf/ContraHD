@@ -70,7 +70,12 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const xx=x+k%4*8,yy=y+(k>>2)*8;if(xx<0||xx>=256||yy<0||yy>=240)continue;const j=yy*320+xx+32,id=ppu.bgTileContext[j];samples++;
    if(id!==r.tiles[k])return false;
    // Palette-index flashes can change colours without changing the silhouette.
-   if(this.binaryHashes066[id]!==r.binary[k])return false;
+   let binary=this.binaryHashes066[id];
+   if(binary===undefined){
+    binary=2166136261;for(const value of ppu.ptTile[base+id].pix)binary=Math.imul(binary^(value?1:0),16777619)>>>0;
+    this.binaryHashes066[id]=binary;
+   }
+   if(binary!==r.binary[k])return false;
   }
   return samples>=4;
  }
@@ -97,7 +102,10 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
  buildWholeState(ppu,s,boss,origin){
   super.buildWholeState(ppu,s,boss,origin);if(!this.statesReady066||!this.reliefActive)return;
   const base=ppu.f_bgPatternTable?256:0,m=this.worldMeta,hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
-  this.binaryHashes066=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix.map(v=>v?1:0)));
+  // Only exact mechanism matching consumes binary hashes. Most stages never
+  // request one; avoid allocating 256 temporary pixel arrays every frame.
+  // Reset once per build so bank changes and native damage stay immediate.
+  this.binaryHashes066=[];
   const protect=i=>{const owner=ppu.pixrendered[i]&255;return owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);};
   const clean=(x,y,w,h)=>{for(let yy=Math.max(s.stage===3?0:16,Math.ceil(y));yy<Math.min(240,y+h);yy++)for(let xx=Math.max(0,Math.ceil(x));xx<Math.min(256,x+w);xx++){const i=yy*256+xx;if(protect(i))continue;m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}};
   this.stateStats066={stage:s.stage,originalStateOnly:true,wholeSurfaces:true};

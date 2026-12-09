@@ -18,3 +18,5 @@ exe工具已去掉640×360/0.5缩放，改请求分辨率、zoom1并断言innerW
 2026-12-09 19:07 缩小为元数据CHR哈希复用（campaign-materials、corrections）后，八关79个原生路线采样的meta/worldMeta/environmentData均与逐次重算完全一致，绘制未改core。仅只读显示诊断，不算实战或性能通过。证据seven-metadata-hash-parity。
 
 2026-12-09 19:27 fb1cedd元数据CHR复用后1080p拉伸第4关120秒：绘制均值9.726ms、无>33ms绘制，呈现21次>33ms、最长77.8ms，无>100ms/停帧；仍失败。证据seven-perf-stretch-1080-metadata-hash。不能用绘制时间代替呈现间隔。
+
+2026-12-09 19:35 状态匹配二值哈希改为按实际查询图块计算，避免每帧256个pix.map临时数组；79个八关原生采样与旧版急切生成/匹配算法的meta/worldMeta/environmentData全部逐字节相同，原生core不变。证据seven-lazy-binary-parity；只读渲染诊断，不是性能通过。下一步独立内部exe1080p复测，所有七项仍未过。
