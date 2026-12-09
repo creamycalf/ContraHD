@@ -90,7 +90,14 @@ function toJSON(obj) {
     const value = obj[prop];
     // Typed arrays must be converted to plain arrays for JSON.stringify,
     // which otherwise serializes them as objects ({0: v, 1: v, ...}).
-    state[prop] = ArrayBuffer.isView(value) ? Array.from(value) : value;
+    if (ArrayBuffer.isView(value)) {
+      // Save-path only: Array.from's typed-array iterator adds a long pause
+      // when CPU/PPU frame buffers are captured after a death. Preserve the
+      // same ordinary numeric arrays with a bounded indexed copy instead.
+      const copy = new Array(value.length || 0);
+      for (let j = 0; j < copy.length; j++) copy[j] = value[j];
+      state[prop] = copy;
+    } else state[prop] = value;
   }
   return state;
 }

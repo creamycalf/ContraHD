@@ -4,7 +4,7 @@ import hashlib, json
 
 def runtime_hash(root):
     h=hashlib.sha256()
-    files=sorted([*(root/'pc-app').glob('*.js'),*(root/'pc-app').glob('*.css'),root/'pc-app/preview.html',root/'playtest/jp-core.js'])
+    files=sorted([*(root/'pc-app').glob('*.js'),*(root/'pc-app').glob('*.css'),root/'pc-app/preview.html',root/'playtest/jp-core.js',root/'playtest/vendor/jsnes.js'])
     for p in files:
         h.update(p.relative_to(root).as_posix().encode());h.update(p.read_bytes())
     return h.hexdigest()

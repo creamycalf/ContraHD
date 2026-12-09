@@ -15,6 +15,7 @@ for p in (R/'pc-app').iterdir():
     if p.is_file() and p.suffix in ['.js','.css']:
         shutil.copy2(p,game/'pc-app'/p.name)
 shutil.copy2(R/'playtest/jp-core.js',game/'playtest/jp-core.js')
+shutil.copy2(R/'playtest/vendor/jsnes.js',game/'playtest/vendor/jsnes.js')
 html=(R/'pc-app/preview.html').read_text(encoding='utf8')
 html=html.replace('<script src="boot-v063.js">','<script>window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;window.CONTRA_WIDE_LAYOUT_DEFAULT=true;window.CONTRA_PC_FULL_ATLAS=true;</script><script src="boot-v063.js">')
 for file in ['index.html','preview.html']:
