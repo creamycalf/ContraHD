@@ -1,3 +1,10 @@
+# 七项修订继续，尚未达到交付门槛
+
+第1关天空顶部重复树叶条已定位：原生HUD首16行没有场景记录，被错误送入旧活动图块图集。横向关改为连续原画，HUD仍独立绘制；第1/5/6/7/8关均从真实练习菜单进入，同帧修前/修后GPU背景、最终画面见[五关总览](../verification-current/seven-hud-sky-menu/contact.jpg)及[只读/GL检查](../verification-current/seven-hud-sky-menu/report.json)。该局部通过，不等于全部色差或八关通过。
+
+河流/瀑布126组隔离模块检查：三模式、全地图不同裁窗，文件遮罩外绘制0、相同冻结相位差异0，有水处相位变化可见。读取画布固定软件读回，避免反复getImageData触发GPU转CPU造成低alpha舍入差异；不是全关实战或自动美术认可。见[报告](../verification-current/seven-water-boundaries/report.json)。[河流10秒](../video/seven-river-full-mask-sample/stage1-tree-river-10s.mp4)、[局部](../video/seven-river-full-mask-sample/stage1-river-zoom-10s.mp4)及[瀑布10秒](../video/seven-waterfall-full-mask-sample/stage3-waterfall-10s.mp4)、[局部](../video/seven-waterfall-full-mask-sample/stage3-waterfall-zoom-10s.mp4)均是开场候选样片，树冠仍未安装，动态整项未过。
+
+性能仍失败：fb1cedd小范围哈希复用后，1080p拉伸第4关120秒，绘制均值9.726ms且无>33ms绘制，但呈现21次>33ms，最长77.8ms。没有新Release。接下来检查每帧无效二值哈希生成、实际exe分辨率及呈现停顿。
 # 树冠刚性摆动一屏样片（尚未接入）
 
 [原尺寸10秒](../video/seven-canopy-sample/canopy-full-10s.mp4) · [局部10秒](../video/seven-canopy-sample/canopy-zoom-10s.mp4) · [静态构图](../verification-current/seven-canopy-sample/phase-0.png) · [边界保护检查](../verification-current/seven-canopy-sample/report.json)。调用者提供帧相位的离线美术样片，不是实战或已安装证明。

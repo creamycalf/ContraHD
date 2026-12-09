@@ -206,6 +206,15 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
     pixels[o+1]=view;pixels[o+2]=cat;pixels[o+3]=pal/4;
    }
   }
+  // The native HUD's first sixteen rows have no source records. Sending them
+  // through the live-tile atlas repeats unrelated vegetation across the sky.
+  // HD HUD is a separate foreground pass: continue the registered painting
+  // here, while retaining any genuinely visible native sprite pixels.
+  if(s.kind==='horizontal'&&!boss)for(let i=0;i<256*16;i++){
+   const owner=ppu.pixrendered[i]&255;
+   if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+   const o=i*4;pixels[o]=255;pixels[o+1]=0;pixels[o+2]=0;pixels[o+3]=0;
+  }
   if(s.stage===6)this.auditedFireState(ppu,s,origin,hidden,hud,hashes);
   if(s.stage===7)this.hangarState(ppu,s,origin,hidden,hud,hashes);
   this.layerStats={stage:s.stage,liveTiles,restoredTiles};this.wholeStats={stage:s.stage,boss,origin,masterPixels,dynamicPixels,dirtyBlocks:dirty.size,sourceMatches:matches,sourceSamples:total,views:[...new Set(views)]};
