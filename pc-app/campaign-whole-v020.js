@@ -139,6 +139,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
  }
  buildWholeState(ppu,s,boss,origin){
   const pixels=this.worldMeta;pixels.fill(0);const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set(),dirty=new Set(),tiles=[],views=[];const pool=this.wholeTilePool106||(this.wholeTilePool106=[]);let used=0;
+  const protectedOwners106=this.protectedOwners106??=new Uint8Array(256);protectedOwners106.fill(0);for(let owner=0;owner<65;owner++)protectedOwners106[owner]=!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner)?1:0;
   const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256);
   if(s.kind==='rooms'&&!boss){
    const unique=s.screens.filter((p,i,a)=>a.findIndex(q=>q.view===p.view)===i);
@@ -190,7 +191,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   let masterPixels=0,dynamicPixels=0;
   for(const t of tiles){const {x,y,src,view,pal,id,policy,layered,surface}=t,r=this.sourceRecords[src.map.recs[src.index]],dynamic=!t.same&&!layered;let cat=0;
    const code=this.sourceSurface?.codes;
-   for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;const i=yy*256+xx,o=i*4,owner=ppu.pixrendered[i]&255,protectedSprite=owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);
+   for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;const i=yy*256+xx,o=i*4,owner=ppu.pixrendered[i]&255,protectedSprite=!!protectedOwners106[owner];
     const topVoid=!boss&&s.kind!=='vertical'&&s.kind!=='rooms'&&yy<16;
     if(!dynamic&&!protectedSprite&&!topVoid){pixels[o]=255;masterPixels++;}else dynamicPixels++;
     if(r&&pal===12&&(code?.[i]===2||s.stage===3&&r.config===2))cat=1;else if([1,3].includes(s.stage)&&pal===0&&r)cat=2;else cat=0;
