@@ -38,13 +38,13 @@ function paint(){
  if(play&&surface.lastKey!==frame){surface.update(nes);surface.lastKey=frame;}
  const background=play&&(terrain||hd)?renderer.draw(raw,nes.ppu,level,clock,camera,effects,surface,terrain,hd):raw;
  window.sceneBackground106=background;
- if(!window.wideBackgroundOnly088)ctx.drawImage(background,0,0,1024,960);
+ if(document.body.dataset.display!=='stretch'&&!window.wideBackgroundOnly088)ctx.drawImage(background,0,0,1024,960);
  if(play){
   // Store explicit foreground alpha, never infer actors by differencing two
   // opaque backgrounds (which can restore a whole old-width scene panel).
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
   if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);actors.player(fx,nes);presentation.drawHUD(fx,nes,actors);}
-  if(!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
+  if(document.body.dataset.display!=='stretch'&&!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
   if(document.body.dataset.display!=='stretch'&&renderer.mechanismOverlay066&&terrain&&!renderer.mechanismWorldView106){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
   if(renderer.jawOverlay106&&terrain&&window.wideBackgroundOnly088){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.jawOverlay106,0,0);fx.globalCompositeOperation='source-over';}
  }else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer);

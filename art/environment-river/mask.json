@@ -1,0 +1,31 @@
+{
+  "stage": 1,
+  "worldBox": [
+    0,
+    0,
+    832,
+    240
+  ],
+  "polygons": [
+    [
+      [
+        0,
+        234
+      ],
+      [
+        832,
+        234
+      ],
+      [
+        832,
+        240
+      ],
+      [
+        0,
+        240
+      ]
+    ]
+  ],
+  "scope": "Manual water-only bottom strip sample, no color inference. Candidate, not entire river coverage.",
+  "protected": "Last6 native rows only; expand only after painting review."
+}
