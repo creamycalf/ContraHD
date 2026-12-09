@@ -1,0 +1,14 @@
+const fs=require('fs'),path=require('path'),{chromium}=require('playwright'),{createDevServer}=require('./serve-dev.cjs');
+const R=path.resolve(__dirname,'..'),Q=path.join(R,'verification-current',process.env.CONTRA_SHOT_FOLDER||('seven-player-shot-menu-'+Date.now()));
+(async()=>{fs.mkdirSync(Q,{recursive:true});const server=createDevServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});const report={scope:'Actual practice menu, ordinary held fire until a displayed native player shot exists; default weapon only. Frozen game screenshot without pause menu. Not all-weapon, full-route or hitbox acceptance.',cases:[],errors:[]};try{
+ const p=await browser.newPage({viewport:{width:1280,height:720}});p.on('pageerror',e=>report.errors.push(e.message));await p.addInitScript(()=>{CONTRA_NEW_ART_TRIAL_DEFAULT=true;CONTRA_WIDE_LAYOUT_DEFAULT=true;CONTRA_PC_FULL_ATLAS=true;});await p.goto(`http://127.0.0.1:${server.address().port}/pc-app/preview.html`);await p.waitForFunction(()=>campaign059?.ready&&renderAssetsReady,null,{timeout:180000});await p.evaluate(()=>{verifying=true;});
+ for(let stage=1;stage<=8;stage++){
+  await p.evaluate(()=>campaign059.home());await p.click('#practice');await p.locator('#stage-grid .mission').nth(stage-1).click();await p.click('#launch-run');await p.waitForFunction(()=>started&&!booting);
+  await p.evaluate(()=>{document.body.dataset.display='stretch';setWidescreenAspect('auto',false);window.playerShotEntryFrame106=frame;paused=false;});
+  await p.keyboard.down('z');
+  await p.waitForFunction(()=>{if(frame<playerShotEntryFrame106+120||!gameplayPresentationActive()||!window.projectileVisibilityAudit?.count||!Array.from({length:8},(_,i)=>ContraJP.getEntity(nes.ppu,i+2)).some(Boolean))return false;paused=true;return true;},null,{timeout:15000});
+  const row=await p.evaluate(()=>{paused=true;const before=JSON.stringify(nes.toJSON());paint();return {stage:level+1,frame,shots:projectileVisibilityAudit,entities:Array.from({length:8},(_,i)=>ContraJP.getEntity(nes.ppu,i+2)).filter(Boolean).map(p=>({entity:p.entity,x:p.x,y:p.y,w:p.w,h:p.h})),readOnly:before===JSON.stringify(nes.toJSON()),gl:renderer.gl.getError()};});
+  await p.keyboard.up('z');row.file=`stage${stage}-default-shot.png`;await p.screenshot({path:path.join(Q,row.file)});report.cases.push(row);console.log(JSON.stringify(row));
+ }
+ report.passed=report.cases.length===8&&report.errors.length===0&&report.cases.every(x=>x.shots.count>0&&x.readOnly&&!x.gl);
+}catch(e){report.errors.push(String(e.stack||e));report.passed=false;}finally{fs.writeFileSync(path.join(Q,'report.json'),JSON.stringify(report,null,2));await browser.close();server.close();}console.log(JSON.stringify({passed:report.passed,errors:report.errors}));})().catch(e=>{console.error(e);process.exitCode=1;});
