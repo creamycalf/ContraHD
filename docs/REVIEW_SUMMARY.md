@@ -1,3 +1,10 @@
+# 关底深绿矩形：零通道调色修正
+
+实际元数据确认该区为整幅原画前景（cat5），不是旧图块回退；当前/参考NES调色板的蓝色都为0，旧归一化却输出蓝色系数0，把整块高清森林的蓝色清掉。已改为“参考通道无能量时保持中性1”，不改原生调色板、AI、碰撞或破坏时序。
+
+[同帧修前](../verification-current/seven-palette-channels/intact-3211-before.png) · [修后](../verification-current/seven-palette-channels/intact-3211-after.png) · [自然损伤后](../verification-current/seven-palette-channels/damaged-3391-after.png) · [CPU一致/只读检查](../verification-current/seven-palette-channels/report.json) · [真实练习菜单修后](../verification-current/seven-fortress-zero-channel/fortress-current.png)。这处深绿竖条已消除；其余三处用户位置和全8关仍须自审，不把局部修复当作色差整项通过。
+
+第2/4关已从实际练习菜单按键到关底，各补16:9/21:9三处图及真实飞弹，见seven-live-base-current；第3关在进度1788的安全跳跃窗口停滞，已按无进展规则停止该路线并继续5/7/6。未出Release。
 # 原画树冠第一段已接入候选（七项仍未全过）
 
 [实际运行10秒原尺寸](../video/seven-live-canopy-v4/canopy-full-10s.mp4) · [局部放大10秒](../video/seven-live-canopy-v4/canopy-zoom-10s-r2.mp4) · [三模式检查](../verification-current/seven-live-canopy-r2/report-corrected.json)。从真实练习菜单用记录按键到第一段树林，零实战恢复；随后实际运行660原生帧，GL0、未暂停。视频均10.000秒。
