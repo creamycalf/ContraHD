@@ -3,7 +3,7 @@
  * packed beside the full painting so the WebGL 1 eight-sampler limit remains.
  * These are relief approximations, not a replacement for actual 3D geometry. */
 class DetailedCampaignRenderer extends CinematicCampaignRenderer {
- constructor(){super();this.detailEnabled=true;this.detailReady=false;this.detailPackCache=new WeakMap();}
+ constructor(){super();this.detailEnabled=false;this.detailReady=false;this.detailPackCache=new WeakMap();}
  async init(){
   await super.init();if(!this.gl)return;
   this.hangarFloorKeys=new Set();this.alienCapKeys=new Set();
@@ -28,7 +28,7 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
    this.detailReady=true;
   }catch(error){this.detailError=String(error);}
   const control=document.getElementById('surface-detail');
-  if(control){control.checked=this.detailReady;control.disabled=!this.detailReady;control.addEventListener('change',()=>{this.detailEnabled=control.checked;});}
+  if(control){control.checked=false;control.disabled=!this.detailReady;control.addEventListener('change',()=>{this.detailEnabled=control.checked;});}
  }
  decorateWholeFragment(source){
   source=super.decorateWholeFragment(source);

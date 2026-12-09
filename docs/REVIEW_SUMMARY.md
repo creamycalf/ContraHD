@@ -1,3 +1,11 @@
+# 五星修订候选样片（七项未过，禁止Release）
+
+- 人物整块锚点＋兼容绘制路径已修，八关48同帧图重拍；仍需逐关脚底/命中/部件自审。
+- [雪地六位置前后对照](../verification-current/seven-snow-edge/report.json)：真实菜单、相同按键，核心状态相同；采样士兵完整，尚未精确复现用户切半帧，不算第3项全过。
+- [首屏左瀑布原尺寸10秒](../video/seven-waterfall-sample/stage3-waterfall-10s.mp4) · [局部10秒](../video/seven-waterfall-sample/stage3-waterfall-zoom-10s.mp4) · [遮罩叠图](../verification-current/canopy-alpha-review/water-mask-overlay.jpg)。只是首处文件遮罩＋双速水流＋落点白沫候选，全关/水雾尚缺。
+- [完整树冠实际透明叠图](../verification-current/canopy-alpha-review/canopy-on-night.jpg)：内置image_gen生成与去背景编辑，保存art/v106-development/generated/palm-crown-alpha-v2.png，提示及审查见art/v106-development/canopy-alpha-review.json；尚未安装或录摆动样片。
+- 性能1080p拉伸第4关120秒仍失败，26次>33ms、最长88.6ms；三模式/两分辨率/八关矩阵及exe十分钟未过，不能交付。
+
 # 五星七项：当前禁止Release
 
 2026-12-09 以任务末尾五星和补第7项为准，七项均未自验收通过。旧包早于这轮反馈，不计可交付。本轮交付必须完成三种动态，不能再用静态回退通过；性能必须三模式×两档分辨率×八关各120秒，并通过内部exe十分钟内存/显存检查。门槛见SEVEN_GATES.json；打包程序已拒绝用历史报告放行。
