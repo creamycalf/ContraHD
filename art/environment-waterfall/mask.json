@@ -1,0 +1,57 @@
+{
+  "status": "候选",
+  "stage": 3,
+  "worldSize": [
+    256,
+    2160
+  ],
+  "polygons": [
+    [
+      [
+        0,
+        2034
+      ],
+      [
+        8,
+        2038
+      ],
+      [
+        14,
+        2054
+      ],
+      [
+        18,
+        2075
+      ],
+      [
+        22,
+        2097
+      ],
+      [
+        29,
+        2106
+      ],
+      [
+        40,
+        2110
+      ],
+      [
+        40,
+        2114
+      ],
+      [
+        0,
+        2114
+      ]
+    ]
+  ],
+  "source": "art/v106-development/references/stage3-full-native-reference.png",
+  "scope": "First screen left waterfall only; full-stage coverage unfinished.",
+  "groundProtection": "End before y2116 platform; mask ends y2114.",
+  "texture": "art/v106-development/generated/waterfall-flow-b.png",
+  "foam": [
+    16,
+    2110
+  ],
+  "noColorGuess": true
+}
