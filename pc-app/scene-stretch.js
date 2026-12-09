@@ -4,17 +4,18 @@
  let cachedProjection=null,lastStyle=null;
  const projection=()=>{if(cachedProjection)return cachedProjection;const box=screen.parentElement,k=Math.max(1,Math.min(960*box.clientWidth/box.clientHeight/1024,(16/9)*960/1024*1.15));return {k,w:Math.round(960*box.clientWidth/box.clientHeight)};};
  const canvas=document.createElement('canvas');canvas.id='stretch-screen';screen.after(canvas);Object.assign(canvas.style,{position:'absolute',inset:'0',width:'100%',height:'100%',objectFit:'contain',pointerEvents:'none',zIndex:'2'});canvas.hidden=true;
- let mapping=false;
- function wrap(object,name){const prior=object[name];if(!prior)return;object[name]=function(context,...args){if(!active())return prior.call(this,context,...args);const before=mapping,draw=context.drawImage;mapping=true;context.drawImage=function(image,...a){const {k,w}=projection(),m=this.getTransform();let dx,dy,dw,dh;if(a.length===8)[,,,,dx,dy,dw,dh]=a;else if(a.length===4)[dx,dy,dw,dh]=a;else{[dx,dy]=a;dw=image.width;dh=image.height;}const cx=m.a*(dx+dw/2)+m.c*(dy+dh/2)+m.e;this.save();this.setTransform(m.a,m.b,m.c,m.d,m.e+(w-1024)/2+(k-1)*(cx-512),m.f);try{return draw.call(this,image,...a);}finally{this.restore();}};try{return prior.call(this,context,...args);}finally{mapping=before;context.drawImage=draw;}};}
+ let mapping=false,frameAnchored=0;
+ function wrap(object,name){const prior=object[name];if(!prior)return;object[name]=function(context,...args){if(!active())return prior.call(this,context,...args);const before=mapping,draw=context.drawImage;mapping=true;context.drawImage=function(image,...a){if(frameAnchored)return draw.call(this,image,...a);const {k,w}=projection(),m=this.getTransform();let dx,dy,dw,dh;if(a.length===8)[,,,,dx,dy,dw,dh]=a;else if(a.length===4)[dx,dy,dw,dh]=a;else{[dx,dy]=a;dw=image.width;dh=image.height;}const cx=m.a*(dx+dw/2)+m.c*(dy+dh/2)+m.e;this.save();this.setTransform(m.a,m.b,m.c,m.d,m.e+(w-1024)/2+(k-1)*(cx-512),m.f);try{return draw.call(this,image,...a);}finally{this.restore();}};try{return prior.call(this,context,...args);}finally{mapping=before;context.drawImage=draw;}};}
  // One translation per complete source frame, including recoil pieces.
  // Mapping each drawImage center independently separates arms/legs/weapon parts.
  const actorFrame=actors.drawCampaignFrame;
  actors.drawCampaignFrame=function(context,core,p,s){
   if(!active())return actorFrame.call(this,context,core,p,s);
   const {k,w}=projection(),center=((s.x??p.x)+(s.w??p.w)/2)*4,prior=mapping;
-  context.save();context.translate((w-1024)/2+(k-1)*(center-512),0);mapping=true;
-  try{return actorFrame.call(this,context,core,p,s);}finally{mapping=prior;context.restore();}
+  context.save();context.translate((w-1024)/2+(k-1)*(center-512),0);mapping=true;frameAnchored++;
+  try{return actorFrame.call(this,context,core,p,s);}finally{frameAnchored--;mapping=prior;context.restore();}
  };
+ for(const name of ['player','enemies','turrets'])wrap(actors,name);
  wrap(particles,'paint');
  const clip=actors.clipRaster;actors.clipRaster=function(...args){if(active()&&mapping)return;return clip.apply(this,args);};
  // Background mechanisms stretch with the scene. HUD remains ordinary size.
