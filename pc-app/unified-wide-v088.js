@@ -41,6 +41,7 @@
  }
  function draw(){
   window.projectionSidesAudit=null;const mode=document.body.dataset.display;
+  if(mode==='stretch'){audit('scene-stretch-native-background');if(!output.hidden)output.hidden=true;if(backdrop.hidden)backdrop.hidden=false;if(screen.style.opacity!=='0')screen.style.opacity='0';return;}
   if(mode!=='wide'){audit('original');output.hidden=true;backdrop.hidden=true;screen.style.opacity='1';screen.style.objectFit='contain';return;}
   const w=Math.max(1,Math.round(960*(screen.parentElement.clientWidth||innerWidth)/(screen.parentElement.clientHeight||innerHeight)));if(output.width!==w){output.width=w;output.height=960;}
   output.hidden=false;screen.style.opacity='0';x.clearRect(0,0,w,960);
