@@ -1,3 +1,10 @@
+# 原画树冠第一段已接入候选（七项仍未全过）
+
+[实际运行10秒原尺寸](../video/seven-live-canopy-v4/canopy-full-10s.mp4) · [局部放大10秒](../video/seven-live-canopy-v4/canopy-zoom-10s-r2.mp4) · [三模式检查](../verification-current/seven-live-canopy-r2/report-corrected.json)。从真实练习菜单用记录按键到第一段树林，零实战恢复；随后实际运行660原生帧，GL0、未暂停。视频均10.000秒。
+
+使用内置image_gen从原画提取原有整冠组，保存为art/v106-development/generated/palm-original-crowns-alpha-v4.png；底板与树冠放在人物后面，整组刚性转动，4.8秒周期、叶尖上限2原生像素。三模式暂停/相位重画/人物层不变检查通过；草地、岩石不做UV取样位移。提示与原始生成路径见art/v106-development/canopy-rigid-sample-v4.json。
+
+**目前仅覆盖世界x1362～1558的第一段高树冠**，不算整关树冠或动态整项通过。其它树林、河流/瀑布全程视觉检查和最终48格性能还要继续。内部exe资源清单与运行指纹现在包含动效PNG/JSON，防止只更新代码却漏带动效，或更换素材后沿用旧性能证据。
 # 机械部件保持原形的候选修复
 
 雪地车体（车身/轮子/炮管同锚点）、UFO组合、异形心脏及其附件、32px活动机关，已改为原尺寸整组平移；背景仍拉伸。透明层左右各补128原生像素空间，避免先在256窗口裁半再映射到画面中间；拉伸分支同时取消不用的GPU→2D整幅回读。

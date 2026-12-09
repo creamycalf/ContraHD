@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import datetime
 import json,shutil,hashlib,zipfile
 R=Path(__file__).resolve().parents[1]
-from release_seven_gates import validate
+from release_seven_gates import validate,copy_effect_assets
 validate(R) # New user gates take precedence over historical v106 reports.
 def read(name): return json.loads((R/name).read_text(encoding='utf-8-sig'))
 perf=read('docs/PERF_V106_FINAL.json');assert perf['passed'] and len(perf['cases'])==8 and perf['stageSeconds']==120
@@ -17,6 +17,7 @@ for p in (R/'pc-app').iterdir():
  if p.is_file() and p.suffix in ['.js','.css']:shutil.copy2(p,game/'pc-app'/p.name)
 shutil.copy2(R/'playtest/jp-core.js',game/'playtest/jp-core.js')
 shutil.copy2(R/'playtest/vendor/jsnes.js',game/'playtest/vendor/jsnes.js')
+copy_effect_assets(R,game)
 for name in ['stage2-bulkhead.png','stage3-canyon-native.png','stage4-bulkhead.png']:
  target=game/'art/v106-development/generated'/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(R/'art/v106-development/generated'/name,target)
 html=(R/'pc-app/preview.html').read_text(encoding='utf8').replace('<script src="boot-v063.js">','<script>window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;window.CONTRA_WIDE_LAYOUT_DEFAULT=true;window.CONTRA_PC_FULL_ATLAS=true;</script><script src="boot-v063.js">').replace('v0.93 · 宽屏开发测试版','v106 · Release')

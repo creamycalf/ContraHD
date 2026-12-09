@@ -1,10 +1,24 @@
 """User's seven mandatory gates supersede historical release evidence."""
 from pathlib import Path
-import hashlib, json
+import hashlib, json, shutil
+
+def effect_files(root):
+    paths=json.loads((root/'art/environment-current-assets.json').read_text(encoding='utf8'))['files']
+    for name in paths:
+        p=root/name
+        if not name.startswith('art/') or not p.resolve().is_relative_to(root.resolve()) or not p.is_file():
+            raise SystemExit('Missing/invalid current effect resource: '+name)
+    return [root/name for name in paths]
+
+def copy_effect_assets(root, game):
+    for p in [root/'art/environment-current-assets.json',*effect_files(root)]:
+        target=game/p.relative_to(root)
+        target.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(p,target)
 
 def runtime_hash(root):
     h=hashlib.sha256()
-    files=sorted([*(root/'pc-app').glob('*.js'),*(root/'pc-app').glob('*.css'),root/'pc-app/preview.html',root/'playtest/jp-core.js',root/'playtest/vendor/jsnes.js'])
+    files=sorted([*(root/'pc-app').glob('*.js'),*(root/'pc-app').glob('*.css'),root/'pc-app/preview.html',root/'playtest/jp-core.js',root/'playtest/vendor/jsnes.js',root/'art/environment-current-assets.json',*effect_files(root)])
     for p in files:
         h.update(p.relative_to(root).as_posix().encode());h.update(p.read_bytes())
     return h.hexdigest()

@@ -2,7 +2,7 @@
 from pathlib import Path
 from datetime import datetime
 import hashlib,json,shutil
-from release_seven_gates import runtime_hash
+from release_seven_gates import runtime_hash,copy_effect_assets
 
 R=Path(__file__).resolve().parents[1]
 source=R/'dist/ContraHD-PC-v106-Release'
@@ -20,12 +20,7 @@ html=(R/'pc-app/preview.html').read_text(encoding='utf8')
 html=html.replace('<script src="boot-v063.js">','<script>window.CONTRA_NEW_ART_TRIAL_DEFAULT=true;window.CONTRA_WIDE_LAYOUT_DEFAULT=true;window.CONTRA_PC_FULL_ATLAS=true;</script><script src="boot-v063.js">')
 for file in ['index.html','preview.html']:
     (game/'pc-app'/file).write_text(html,encoding='utf8')
-for folder in ['environment-river','environment-waterfall']:
-    shutil.copytree(R/'art'/folder,game/'art'/folder,dirs_exist_ok=True)
-for file in ['river-highlights.png','waterfall-flow-b.png']:
-    target=game/'art/v106-development/generated'/file
-    target.parent.mkdir(parents=True,exist_ok=True)
-    shutil.copy2(R/'art/v106-development/generated'/file,target)
+copy_effect_assets(R,game)
 main=(shell/'main.cjs').read_text(encoding='utf8').replace('ContraHD-PC-v106-Release',name).replace('v106 Release','v107 Seven Internal Test')
 (shell/'main.cjs').write_text(main,encoding='utf8')
 shutil.copy2(R/'tools/pc-performance-measure.cjs',shell/'widescreen-smoke.cjs')

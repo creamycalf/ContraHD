@@ -1,0 +1,14 @@
+{
+  "scope": "Current river, waterfall and original crown presentation resources; not acceptance status",
+  "files": [
+    "art/environment-river/stage1-source-water-mask.png",
+    "art/environment-river/shore-nodes.json",
+    "art/v106-development/generated/river-highlights.png",
+    "art/environment-waterfall/stage3-source-water-mask.png",
+    "art/environment-waterfall/foam-nodes.json",
+    "art/v106-development/generated/waterfall-flow-b.png",
+    "art/v106-development/canopy-rigid-sample-v4.json",
+    "art/v106-development/generated/canopy-backing-v2.png",
+    "art/v106-development/generated/palm-original-crowns-alpha-v4.png"
+  ]
+}

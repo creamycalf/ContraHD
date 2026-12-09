@@ -1,0 +1,47 @@
+{
+  "status": "候选",
+  "runtimeEnabled": true,
+  "worldOrigin": [
+    1302,
+    0
+  ],
+  "nativeScale": 4,
+  "static": "../art/environment-sample/stage-1-static.png",
+  "backing": "../art/v106-development/generated/canopy-backing-v2.png",
+  "crown": "../art/v106-development/generated/palm-original-crowns-alpha-v4.png",
+  "allowedRect": [
+    240,
+    64,
+    1024,
+    316
+  ],
+  "crowns": [],
+  "maxTipNativePixels": 2,
+  "notes": "One-screen isolated composition only, not installed; one texture reused, variation set and placement need review. No gameplay or collision change.",
+  "selfReview": "Rigid-motion/ground protection passed, but crown sharpness/yellow tone differs from original backdrop. Not runtime accepted.",
+  "proof": "verification-current/seven-canopy-sample/report.json",
+  "videos": [
+    "video/seven-canopy-sample/canopy-full-10s.mp4",
+    "video/seven-canopy-sample/canopy-zoom-10s.mp4"
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "backing": "generated/canopy-backing-v2.png",
+    "prompt": "Remove only upper foreground palm crowns in x240..1024/y60..260; keep exact original framing, trunks, platform and rocks. Night sky and distant foliage fill the removed silhouettes. Preserve lower two thirds; no new foreground leaves."
+  },
+  "cluster": {
+    "pivot": [
+      620,
+      288
+    ],
+    "period": 4.8,
+    "phase": 0,
+    "width": 1024,
+    "height": 960,
+    "radius": 462
+  },
+  "generator": "内置image_gen",
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-2a65739f-0432-427c-8945-389bd37487db.png",
+  "prompt": "Faithful alpha extraction of original upper-right tall palm crowns from stage-1-static.png. Preserve original shapes/colors/brushwork and canvas coordinates, no repaint or new crowns. Remove trunks, background, rocks, grass, water. Retain overlapping foreground crowns as one connected rigid canopy group; genuine transparency in gaps, no halo. Original 1024x960 framing.",
+  "styleReview": "原画整冠提取一屏叠图较匹配；正在实际菜单运行检查边界、暂停及人物遮挡，不算全关树冠覆盖。"
+}
