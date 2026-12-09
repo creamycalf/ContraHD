@@ -1,0 +1,10 @@
+{
+  "status": "候选",
+  "tool": "built-in image_gen",
+  "source": "generated/palm-crown-alpha-v2.png",
+  "reference": "verification-current/stage1-end-sample/current-source.png",
+  "prompt": "Background extraction edit only. Preserve every physical palm leaflet, stem, color, shape and sharp texture exactly. DELETE black background and diffuse glow; transparent RGBA, alpha zero between leaflets, one-pixel antialiasing, no redesign or relighting.",
+  "qa": "Alpha checked on night-blue composite; outside glow RGB is mostly alpha0. Shape/style/placement/rigid-motion coverage not yet accepted.",
+  "preview": "verification-current/canopy-alpha-review/canopy-on-night.jpg",
+  "runtimeInstalled": false
+}

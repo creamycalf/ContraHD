@@ -2,10 +2,13 @@
  const original=WholeCampaignRenderer.prototype.draw;
  WholeCampaignRenderer.prototype.draw=function(...args){
   const gl=this.gl;
-  if(!window.wideBackgroundOnly088&&(this.canvas.width!==1024||this.canvas.height!==960)){this.canvas.width=1024;this.canvas.height=960;}
+  const stretch=document.body.dataset.display==='stretch',box=screen.parentElement,ratio=(box.clientWidth||1280)/(box.clientHeight||720),rasterHeight=Math.max(240,Math.round((box.clientHeight||720)*(devicePixelRatio||1))),rasterWidth=Math.round(Math.min(ratio,(16/9)*1.15)*rasterHeight);
+  this.stretchRaster106=stretch?{width:rasterWidth,height:rasterHeight}:null;
+  if(stretch&&(this.canvas.width!==rasterWidth||this.canvas.height!==rasterHeight)){this.canvas.width=rasterWidth;this.canvas.height=rasterHeight;}
+  if(!stretch&&!window.wideBackgroundOnly088&&(this.canvas.width!==1024||this.canvas.height!==960)){this.canvas.width=1024;this.canvas.height=960;}
   if(this instanceof SceneRenderer083){gl.viewport(0,0,1024,960);gl.useProgram(this.wholeProgram);gl.uniform1f(gl.getUniformLocation(this.wholeProgram,'wideWidth083'),0);}
   const result=original.apply(this,args);
-  if(window.wideBackgroundOnly088)return result;
+  if(window.wideBackgroundOnly088||stretch)return result;
   if(!(this instanceof SceneRenderer083)||result!==this.canvas||this.canvas.width===1024)return result;
   const c=this.nativeCrop083??=document.createElement('canvas');c.width=1024;c.height=960;c.getContext('2d').drawImage(this.canvas,0,0,1024,960,0,0,1024,960);return c;
  };

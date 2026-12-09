@@ -294,7 +294,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   const fades=[0,1,2,3].map(i=>Math.min(1,peak(ppu.imgPalette.slice(i*4,i*4+4))/Math.max(1,peak(ref.colors.slice(i*4,i*4+4)))));this.sceneTintState095={global:peak(ppu.imgPalette)/255,fade:fades,palette:[]};gl.uniform4f(u('paletteFade'),...fades);gl.uniform1f(u('globalFade'),peak(ppu.imgPalette)/255);
   const reference=this.layerReferencePalette||ref.colors;
   for(let i=0;i<4;i++){const a=reference.slice(i*4+1,i*4+4),b=ppu.imgPalette.slice(i*4+1,i*4+4),normal=Math.max(.001,peak(b)/Math.max(1,peak(a))),scale=[0,8,16].map(shift=>{const sum=cs=>cs.reduce((v,c)=>v+(c>>shift&255),0);return Math.max(0,Math.min(4,sum(b)/Math.max(1,sum(a)*normal)));});this.sceneTintState095.palette[i]=scale;gl.uniform3f(u('layerTint'+i),...scale);}
-  if(!window.wideBackgroundOnly088)gl.drawArrays(gl.TRIANGLES,0,6);return this.canvas;
+  if(!window.wideBackgroundOnly088){if(this.stretchRaster106)gl.viewport(0,0,this.stretchRaster106.width,this.stretchRaster106.height);gl.drawArrays(gl.TRIANGLES,0,6);}return this.canvas;
  }
  captureBase(){const gl=this.gl,data=new Uint8Array(1024*960*4);gl.bindFramebuffer(gl.FRAMEBUFFER,this.wholeFBO);gl.readPixels(0,0,1024,960,gl.RGBA,gl.UNSIGNED_BYTE,data);gl.bindFramebuffer(gl.FRAMEBUFFER,null);const c=document.createElement('canvas');c.width=1024;c.height=960;const cx=c.getContext('2d'),im=cx.createImageData(1024,960);for(let y=0;y<960;y++)im.data.set(data.subarray((959-y)*4096,(960-y)*4096),y*4096);cx.putImageData(im,0,0);return c;}
 }

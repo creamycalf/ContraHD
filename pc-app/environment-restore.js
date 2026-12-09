@@ -16,7 +16,7 @@
  proto.draw=function(...args){
   const background=draw.apply(this,args),ppu=args[1],s=this.worldStages?.[args[2]];
   this.baseGridStretch106=null;this.baseGridStats={stage:(args[2]||0)+1,segments:0,nativeCHR:true};
-  if(!s||![2,4].includes(s.stage)||this.wholeStats?.boss||background.width!==1024||background.height!==960||!args[7])return background;
+  if(!s||![2,4].includes(s.stage)||this.wholeStats?.boss||(document.body.dataset.display!=='stretch'&&(background.width!==1024||background.height!==960))||!args[7])return background;
   const base=ppu.f_bgPatternTable?256:0,paths=[];
   for(let y=120;y<176;y+=8)for(let x=32;x<224;x+=8){
    const j=y*320+x+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];
