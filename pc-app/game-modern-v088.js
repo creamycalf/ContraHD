@@ -31,7 +31,8 @@ function paintIntermission063(play,hd,terrain){
 function paint(){
  if(!nes)return;
  const livesText=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';if($('lives-count').textContent!==livesText)$('lives-count').textContent=livesText;ctx.imageSmoothingEnabled=false;
- const foreground=window.nativeForeground088??=document.createElement('canvas');const foregroundWidth=document.body.dataset.display==='stretch'?Math.round(960*screen.parentElement.clientWidth/screen.parentElement.clientHeight):1024;if(foreground.width!==foregroundWidth){foreground.width=foregroundWidth;foreground.height=960;}const fx=foreground.getContext('2d');fx.clearRect(0,0,foreground.width,960);
+ const foreground=window.nativeForeground088??=document.createElement('canvas');const ratio106=screen.parentElement.clientWidth/screen.parentElement.clientHeight,wholeActors106=document.body.dataset.display==='wide'&&renderer.worldStages?.[level]?.kind==='horizontal'&&ratio106>4/3+.001;window.nativeActorPadding106=wholeActors106?256:0;const foregroundWidth=document.body.dataset.display==='stretch'?Math.round(960*ratio106):wholeActors106?Math.ceil(960*ratio106)+512:1024;if(foreground.width!==foregroundWidth){foreground.width=foregroundWidth;foreground.height=960;}const fx=foreground.getContext('2d');fx.setTransform(1,0,0,1,0,0);fx.clearRect(0,0,foreground.width,960);
+ if(window.nativeActorPadding106)fx.translate(window.nativeActorPadding106,0);
  const play=gameplayPresentationActive(),hd=showHD&&hdAvailable(),terrain=materials&&hdAvailable(),layout=window.widescreenLayoutAudit;
  window.wideBackgroundOnly088=!!(play&&terrain&&document.body.dataset.display==='wide'&&renderer.worldStages?.[level]?.kind==='horizontal'&&layout&&layout.frame.width/layout.frame.height>4/3+.001);
  if(paintIntermission063(play,hd,terrain))return;

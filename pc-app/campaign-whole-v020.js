@@ -139,7 +139,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
  }
  buildWholeState(ppu,s,boss,origin){
   const pixels=this.worldMeta;pixels.fill(0);const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set(),dirty=new Set(),tiles=[],views=[];const pool=this.wholeTilePool106||(this.wholeTilePool106=[]);let used=0;
-  const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
+  const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256);
   if(s.kind==='rooms'&&!boss){
    const unique=s.screens.filter((p,i,a)=>a.findIndex(q=>q.view===p.view)===i);
    for(let col=0;col<32;col++){let best=0,score=-1;for(const page of unique){const map=s.maps[page.index];let n=0;for(let y=24;y<224;y+=16){const src=((y+8)>>3)*32+col,j=y*320+col*8+32;if(map.ids[src]===ppu.bgTileContext[j]&&map.pals[src]===ppu.bgAttrContext[j])n++;}if(n>score){score=n;best=page.view;}}views[col]=best;}
@@ -253,8 +253,8 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
  }
  metadata(ppu,stage){
   super.metadata(ppu,stage);if(this.wholeFBO)return;
-  if([1,3].includes(stage)&&this.baseStateKeys){const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),s=this.stageAtlases[stage];for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.baseStateKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}}
-  if(stage!==5||!this.flameKeys)return;const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),s=this.stageAtlases[5];
+  if([1,3].includes(stage)&&this.baseStateKeys){const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256),s=this.stageAtlases[stage];for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.baseStateKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}}
+  if(stage!==5||!this.flameKeys)return;const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256),s=this.stageAtlases[5];
   for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.flameKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
  }
  auditedFireState(ppu,s,origin,hidden,hud,hashes){
