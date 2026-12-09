@@ -195,19 +195,21 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   ctx.beginPath();for(let yy=Math.max(0,Math.floor(y));yy<Math.min(240,y+h);yy++){let start=-1;for(let xx=Math.max(0,Math.floor(x));xx<=Math.min(256,x+w);xx++){const on=xx<Math.min(256,x+w)&&this.worldMeta[(yy*256+xx)*4]===255;if(on&&start<0)start=xx;if(!on&&start>=0){ctx.rect(start*4,yy*4,(xx-start)*4,4);start=-1;}}}ctx.clip();
  }
  draw(...args){
-  this.mechanismOverlay066=null;this.mechanismWorldView106=null;
+  this.mechanismOverlay066=null;this.mechanismWorldView106=null;this.mechanismGroups106=[];this.mechanismNativePadding106=0;
   const rendered=super.draw(...args);if(!this.statesReady066||!this.reliefActive||!args[7])return rendered;
   if(!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066&&!this.guardianDamage066?.length)return rendered;
   this.frame066??=document.createElement('canvas');const c=this.frame066;
-  const worldLayer=!!(window.wideBackgroundOnly088&&args[2]===4),viewWidth=worldLayer?Math.round(960*document.querySelector('.stage-frame').clientWidth/document.querySelector('.stage-frame').clientHeight):1024;
+  const stretchLayer=document.body.dataset.display==='stretch',stretchPad=stretchLayer?512:0;
+  this.mechanismNativePadding106=stretchPad;
+  const worldLayer=!!(window.wideBackgroundOnly088&&args[2]===4),viewWidth=worldLayer?Math.round(960*document.querySelector('.stage-frame').clientWidth/document.querySelector('.stage-frame').clientHeight):1024+stretchPad*2;
   const originX=this.wholeStats.origin.x,left=worldLayer?Math.max(0,Math.min(originX,this.worldStages[4].dimensions[0]-viewWidth/4)):originX,pad=originX-left;
   if(c.width!==viewWidth||c.height!==960){c.width=viewWidth;c.height=960;}
-  const x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.translate(pad*4,0);x.imageSmoothingEnabled=true;
+  const x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.translate(pad*4+stretchPad,0);x.imageSmoothingEnabled=true;
   if(worldLayer)this.mechanismWorldView106={left,width:viewWidth/4,pad,stage:5};
   const ppu=args[1],fade=Math.max(...ppu.imgPalette.map(c=>Math.max(c&255,c>>8&255,c>>16&255)))/255;
   for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
   const truck=this.liveTruck066;if(truck){
-   x.save();if(!worldLayer)this.clipBackground066(x,truck.x,truck.y,96,68);x.beginPath();x.rect(truck.x*4,truck.y*4,384,272);for(const q of truck.destroyed)x.rect((truck.x+q%3*32)*4,(truck.y+Math.floor(q/3)*32)*4,128,128);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.truckBody066,truck.x*4,truck.y*4,384,272);
+   x.save();if(!worldLayer&&!stretchLayer)this.clipBackground066(x,truck.x,truck.y,96,68);x.beginPath();x.rect(truck.x*4,truck.y*4,384,272);for(const q of truck.destroyed)x.rect((truck.x+q%3*32)*4,(truck.y+Math.floor(q/3)*32)*4,128,128);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.truckBody066,truck.x*4,truck.y*4,384,272);
    for(const [index,w]of this.truckWheels068.entries()){
     const cell=truck.wheels.find(c=>index===0?[97,101].includes(c.id):[98,102].includes(c.id));
     const phase=cell&&[101,102].includes(cell.id)?1:0;
@@ -220,22 +222,30 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const metal=x.createLinearGradient(0,-9,0,9);metal.addColorStop(0,'#e3e5df');metal.addColorStop(.20,'#61707b');metal.addColorStop(.45,'#a9b6bb');metal.addColorStop(.63,'#222c34');metal.addColorStop(1,'#788791');x.fillStyle=metal;x.fillRect(0,-8,96,16);x.fillStyle='#232a2c';x.fillRect(90,-9,8,18);x.strokeStyle='#b8c4c7';x.lineWidth=2;x.strokeRect(88,-9,10,18);x.restore();
   }
   const heart=this.heart066;if(heart){
-   if(heart.quadrants.some(n=>n===0||n===1)){x.save();this.clipBackground066(x,heart.x-32,48,96,160);/* Keep the vascular attachment underneath transparent spawner pixels. A native mouth update must never punch a 32px rectangular hole through the roots. */x.globalAlpha=fade;x.drawImage(this.heartArteries066,(heart.x-32)*4,48*4);x.restore();}
+   if(heart.quadrants.some(n=>n===0||n===1)){x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,48,96,160);/* Keep the vascular attachment underneath transparent spawner pixels. A native mouth update must never punch a 32px rectangular hole through the roots. */x.globalAlpha=fade;x.drawImage(this.heartArteries066,(heart.x-32)*4,48*4);x.restore();}
    const sheet=this.heartSheet066,sw=sheet.width/2,sh=sheet.height/2;
    // Commit each native pulse as one complete pose, including the single
    // VRAM update frame where only its upper half has arrived. Native erased
    // quadrants still disappear at their original individual update frames.
-   for(let q=0;q<4;q++){const state=heart.quadrants[q];if(state<0||state===2)continue;const dx=heart.x+q%2*32,dy=heart.y+(q>>1)*32;x.save();this.clipBackground066(x,dx,dy,32,32);x.globalAlpha=fade;x.drawImage(sheet,heart.pose*sw+q%2*sw/2,(q>>1)*sh/2,sw/2,sh/2,dx*4,dy*4,128,128);x.restore();}
+   for(let q=0;q<4;q++){const state=heart.quadrants[q];if(state<0||state===2)continue;const dx=heart.x+q%2*32,dy=heart.y+(q>>1)*32;x.save();if(!stretchLayer)this.clipBackground066(x,dx,dy,32,32);x.globalAlpha=fade;x.drawImage(sheet,heart.pose*sw+q%2*sw/2,(q>>1)*sh/2,sw/2,sh/2,dx*4,dy*4,128,128);x.restore();}
   }
-  for(const cell of this.liveOverlays066||[]){if(!cell.image)continue;x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;
+  for(const cell of this.liveOverlays066||[]){if(!cell.image)continue;x.save();if(!stretchLayer)this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;
    if(cell.nativeFade070){
     // Native palette banks 2/3 fade the hull and thrusters independently;
     // global scenery brightness must not keep a vanished Boss visible.
     const r=this.record066(cell.config,cell.id);
     for(let q=0;q<4;q++){const pal=r.palette>>(q*2)&3,colors=ppu.imgPalette.slice(pal*4+1,pal*4+4),ref=r.colors.slice(pal*4+1,pal*4+4),peak=cs=>Math.max(0,...cs.map(c=>Math.max(c&255,c>>8&255,c>>16&255)));x.globalAlpha=Math.min(1,peak(colors)/Math.max(1,peak(ref)));x.drawImage(cell.image,q%2*64,(q>>1)*64,64,64,(cell.x+q%2*16)*4,(cell.y+(q>>1)*16)*4,64,64);}
    }else x.drawImage(cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
+  // The stretch compositor moves complete mechanisms around one anchor.
+  // These rectangles are transparent foreground artwork, not terrain.
+  const groups=this.mechanismGroups106;
+  if(truck)groups.push({kind:'truck',x:truck.x,y:truck.y,w:96,h:68,anchor:truck.x+48});
+  if(heart)groups.push({kind:'heart',x:heart.x-32,y:48,w:96,h:160,anchor:heart.x+32});
+  const ufo=(this.liveOverlays066||[]).filter(cell=>cell.image&&cell.nativeFade070);
+  if(ufo.length){const l=Math.min(...ufo.map(c=>c.x)),t=Math.min(...ufo.map(c=>c.y)),r=Math.max(...ufo.map(c=>c.x+32)),b=Math.max(...ufo.map(c=>c.y+32));groups.push({kind:'ufo',x:l,y:t,w:r-l,h:b-t,anchor:this.worldStages[4].dimensions[0]-128-originX});}
+  for(const cell of this.liveOverlays066||[])if(cell.image&&!cell.nativeFade070)groups.push({kind:'native-mechanism',x:cell.x,y:cell.y,w:32,h:32,anchor:cell.x+16});
   this.mechanismOverlay066=c;
-  if(window.wideBackgroundOnly088)return rendered;
+  if(window.wideBackgroundOnly088||stretchLayer)return rendered;
   const composed=this.composedFrame066??=document.createElement('canvas');composed.width=1024;composed.height=960;const cx=composed.getContext('2d');cx.drawImage(rendered,0,0);cx.drawImage(c,0,0);return composed;
  }
 }

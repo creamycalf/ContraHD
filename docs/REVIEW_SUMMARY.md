@@ -1,3 +1,8 @@
+# 机械部件保持原形的候选修复
+
+雪地车体（车身/轮子/炮管同锚点）、UFO组合、异形心脏及其附件、32px活动机关，已改为原尺寸整组平移；背景仍拉伸。透明层左右各补128原生像素空间，避免先在256窗口裁半再映射到画面中间；拉伸分支同时取消不用的GPU→2D整幅回读。
+
+[15个几何边缘用例和15个原生路线显示采样](../verification-current/seven-mechanism-projection/report.json)通过尺寸/只读/GL检查，[车体与心脏局部图](../verification-current/seven-mechanism-projection/contact.jpg)已自审。UFO本次选中状态处于原生淡出，完整可见姿态仍需补拍；未作为八关脚底/命中/电网或用户雪地截图4同位置验收。
 # 七项修订继续，尚未达到交付门槛
 
 第1关天空顶部重复树叶条已定位：原生HUD首16行没有场景记录，被错误送入旧活动图块图集。横向关改为连续原画，HUD仍独立绘制；第1/5/6/7/8关均从真实练习菜单进入，同帧修前/修后GPU背景、最终画面见[五关总览](../verification-current/seven-hud-sky-menu/contact.jpg)及[只读/GL检查](../verification-current/seven-hud-sky-menu/report.json)。该局部通过，不等于全部色差或八关通过。
