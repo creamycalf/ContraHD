@@ -3,6 +3,8 @@ from pathlib import Path
 from datetime import datetime
 import json,shutil,hashlib,zipfile
 R=Path(__file__).resolve().parents[1]
+from release_seven_gates import validate
+validate(R) # New user gates take precedence over historical v106 reports.
 def read(name): return json.loads((R/name).read_text(encoding='utf-8-sig'))
 perf=read('docs/PERF_V106_FINAL.json');assert perf['passed'] and len(perf['cases'])==8 and perf['stageSeconds']==120
 practice=read('verification-current/v106-acceptance-final/report.json');assert practice['passed'] and len(practice['cases'])==8

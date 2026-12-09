@@ -1,0 +1,84 @@
+{
+  "instruction": "2026-12-09 五星及补第7项",
+  "releaseAllowed": false,
+  "gates": [
+    {
+      "id": 1,
+      "name": "全八关高清场景拉伸",
+      "passed": false,
+      "evidence": []
+    },
+    {
+      "id": 2,
+      "name": "人物及可动部件原比例与对齐",
+      "passed": false,
+      "evidence": []
+    },
+    {
+      "id": 3,
+      "name": "精灵完整与出现连续",
+      "passed": false,
+      "evidence": []
+    },
+    {
+      "id": 4,
+      "name": "八关子弹可见度",
+      "passed": false,
+      "evidence": []
+    },
+    {
+      "id": 5,
+      "name": "树冠河流瀑布三项动态",
+      "passed": false,
+      "evidence": []
+    },
+    {
+      "id": 6,
+      "name": "用户四位置及八关色差",
+      "passed": false,
+      "evidence": []
+    },
+    {
+      "id": 7,
+      "name": "三模式两分辨率性能及exe十分钟",
+      "passed": false,
+      "evidence": []
+    }
+  ],
+  "performance": {
+    "modes": [
+      "stretch",
+      "wide",
+      "original"
+    ],
+    "resolutions": [
+      [
+        1280,
+        720
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "secondsPerCase": 120,
+    "maxIntervalsOver33": 3,
+    "maxIntervalsOver100": 0,
+    "packagedExeMinutes": 10
+  },
+  "notes": [
+    "旧v106-Release早于本轮反馈，不计作本轮交付",
+    "树冠、河流、瀑布不再允许整体静态回退过门槛",
+    "新素材/子弹/动态接入后必须重测；证据绑定源码哈希"
+  ]
+}
