@@ -6,7 +6,7 @@
  function fit(){
   const parent=frameElement.parentElement,width=parent.clientWidth,height=parent.clientHeight;
   if(!width||!height)return;
-  const wide=document.body.dataset.display==='wide';
+  const wide=['wide','stretch'].includes(document.body.dataset.display);
   const resolved=requested==='auto'?'device':requested;
   const ratio=resolved==='device'?width/height:resolved==='16:9'?16/9:16/10;
   const fittedWidth=wide?Math.min(width,height*ratio):width,fittedHeight=wide?fittedWidth/ratio:height;

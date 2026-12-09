@@ -1,3 +1,26 @@
+# 2026-12-09 四星顺序：拉伸样片，修订未交付
+
+新增用户反馈仍未验收，下面旧Release记录仅作历史，不能代表本轮已过。
+
+全八关三选一已接候选：默认场景拉伸，保留真宽屏、原比例；人物形状不拉伸，横向映射位置，背景最大拉伸限制及外侧渐暗已接。48张同帧两比例比较、脚本错误0、GL0、绘制不改核心状态。仍需脚底/命中/所有特效和运动专项自审，不能把此检查称为完整验收。
+
+|关|16:9 原比例 / 拉伸 / 真宽屏|21:9 原比例 / 拉伸 / 真宽屏|
+|---|---|---|
+|1|[原比例](../verification-current/scene-stretch/stage1-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage1-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage1-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage1-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage1-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage1-21x9-wide.png)|
+|2|[原比例](../verification-current/scene-stretch/stage2-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage2-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage2-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage2-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage2-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage2-21x9-wide.png)|
+|3|[原比例](../verification-current/scene-stretch/stage3-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage3-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage3-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage3-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage3-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage3-21x9-wide.png)|
+|4|[原比例](../verification-current/scene-stretch/stage4-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage4-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage4-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage4-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage4-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage4-21x9-wide.png)|
+|5|[原比例](../verification-current/scene-stretch/stage5-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage5-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage5-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage5-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage5-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage5-21x9-wide.png)|
+|6|[原比例](../verification-current/scene-stretch/stage6-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage6-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage6-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage6-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage6-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage6-21x9-wide.png)|
+|7|[原比例](../verification-current/scene-stretch/stage7-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage7-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage7-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage7-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage7-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage7-21x9-wide.png)|
+|8|[原比例](../verification-current/scene-stretch/stage8-16x9-original.png) · [拉伸](../verification-current/scene-stretch/stage8-16x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage8-16x9-wide.png)|[原比例](../verification-current/scene-stretch/stage8-21x9-original.png) · [拉伸](../verification-current/scene-stretch/stage8-21x9-stretch.png) · [真宽屏](../verification-current/scene-stretch/stage8-21x9-wide.png)|
+
+[第1关拉伸20秒](../video/scene-stretch-comparison/stage1-stretch-20s.mp4) · [第1关真宽屏20秒](../video/scene-stretch-comparison/stage1-wide-20s.mp4) · [第5关拉伸20秒](../video/scene-stretch-comparison/stage5-stretch-20s.mp4) · [第5关真宽屏20秒](../video/scene-stretch-comparison/stage5-wide-20s.mp4)。实际原生时钟和普通按键、分别开局，非完全同步录像；人物/跳跃/卷轴的观感供比较。
+
+第1关关底第一轮原画部件拼接已自审否决（重复墙板、底部接缝），未接入，继续只做该关一屏。精灵裁切/消失、桥水分界、关底色块、子弹可见度、至少一项合格动态及修后性能仍在队列，尚未通过。
+
+---
+
 # v106-Release可交付PC版
 
 2026-12-09：[运行exe](../dist/ContraHD-PC-v106-Release/ContraHD.exe) · [完整ZIP](../dist/ContraHD-PC-v106-Release-20261209.zip) · [交付验收](DELIVERY_v106.md)。旧包和玩家档保留，APK暂停，不推送。

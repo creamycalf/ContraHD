@@ -31,12 +31,13 @@ function paintIntermission063(play,hd,terrain){
 function paint(){
  if(!nes)return;
  const livesText=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';if($('lives-count').textContent!==livesText)$('lives-count').textContent=livesText;ctx.imageSmoothingEnabled=false;
- const foreground=window.nativeForeground088??=document.createElement('canvas');if(foreground.width!==1024){foreground.width=1024;foreground.height=960;}const fx=foreground.getContext('2d');fx.clearRect(0,0,1024,960);
+ const foreground=window.nativeForeground088??=document.createElement('canvas');const foregroundWidth=document.body.dataset.display==='stretch'?Math.round(960*screen.parentElement.clientWidth/screen.parentElement.clientHeight):1024;if(foreground.width!==foregroundWidth){foreground.width=foregroundWidth;foreground.height=960;}const fx=foreground.getContext('2d');fx.clearRect(0,0,foreground.width,960);
  const play=gameplayPresentationActive(),hd=showHD&&hdAvailable(),terrain=materials&&hdAvailable(),layout=window.widescreenLayoutAudit;
  window.wideBackgroundOnly088=!!(play&&terrain&&document.body.dataset.display==='wide'&&renderer.worldStages?.[level]?.kind==='horizontal'&&layout&&layout.frame.width/layout.frame.height>4/3+.001);
  if(paintIntermission063(play,hd,terrain))return;
  if(play&&surface.lastKey!==frame){surface.update(nes);surface.lastKey=frame;}
  const background=play&&(terrain||hd)?renderer.draw(raw,nes.ppu,level,clock,camera,effects,surface,terrain,hd):raw;
+ window.sceneBackground106=background;
  if(!window.wideBackgroundOnly088)ctx.drawImage(background,0,0,1024,960);
  if(play){
   // Store explicit foreground alpha, never infer actors by differencing two
@@ -44,7 +45,7 @@ function paint(){
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
   if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);actors.player(fx,nes);presentation.drawHUD(fx,nes,actors);}
   if(!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
-  if(renderer.mechanismOverlay066&&terrain&&!renderer.mechanismWorldView106){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
+  if(document.body.dataset.display!=='stretch'&&renderer.mechanismOverlay066&&terrain&&!renderer.mechanismWorldView106){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
   if(renderer.jawOverlay106&&terrain&&window.wideBackgroundOnly088){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.jawOverlay106,0,0);fx.globalCompositeOperation='source-over';}
  }else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer);
 }
