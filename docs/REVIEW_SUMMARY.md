@@ -1,3 +1,9 @@
+# 第1关关底：原画部件延伸方向草稿（未接入）
+
+只做第1关一屏，使用当前v038关底原画墙板同比例拼接，草地到原边界结束，外侧是封闭墙；仍是背景草稿，尚未达到同帧实机验收，重复墙板及细节需继续改，不能据此称补图完成。
+
+[16:9延伸草稿](../verification-current/stage1-end-sample/extension-v2-16x9.png) · [同背景拉伸](../verification-current/stage1-end-sample/stretch-v2-16x9.png) · [21:9延伸草稿](../verification-current/stage1-end-sample/extension-v2-21x9.png) · [同背景拉伸](../verification-current/stage1-end-sample/stretch-v2-21x9.png)。原始生成稿及否决首轮保留。
+
 # 2026-12-09 四星顺序：拉伸样片，修订未交付
 
 新增用户反馈仍未验收，下面旧Release记录仅作历史，不能代表本轮已过。
