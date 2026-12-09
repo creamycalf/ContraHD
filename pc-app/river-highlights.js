@@ -1,10 +1,16 @@
-/* Small reviewed-area candidate. File mask, no image displacement/color tests. */
+/* River candidate: file mask, scrolling highlight art, sparkles and shore foam. */
 (()=>{
- const mask=new Image();mask.src='../art/environment-river/stage1-water-mask.png';
- const tile=document.createElement('canvas');tile.width=832;tile.height=240;const c=tile.getContext('2d');let key=-1;
- const previous=paint;paint=function(){const result=previous();if(!nes||level!==0||!effects||!gameplayPresentationActive()||!mask.complete||!mask.naturalWidth)return result;
+ const mask=new Image(),ripples=new Image();mask.src='../art/environment-river/stage1-source-water-mask.png';ripples.src='../art/v106-development/generated/river-highlights.png';let shores=[];
+ (window.environmentResources106??=[]).push(Promise.all([mask.decode(),ripples.decode(),fetch('../art/environment-river/shore-nodes.json').then(r=>r.json()).then(j=>shores=j.segments)]).catch(e=>{window.riverHighlightsError=String(e);}));
+ const tile=document.createElement('canvas');tile.height=240;const c=tile.getContext('2d');let lastKey='';
+ const previous=paint;paint=function(){const result=previous();if(!nes||level!==0||!effects||!gameplayPresentationActive()||!mask.complete||!mask.naturalWidth||!ripples.complete||!ripples.naturalWidth)return result;
  const origin=renderer.getOrigin(renderer.worldStages[0],nes.ppu),mode=document.body.dataset.display,out=mode==='stretch'?$('stretch-screen'):mode==='wide'?$('wide-screen'):screen;if(!out||out.hidden)return result;
- const phase=Math.floor(clock*12);if(key!==phase){key=phase;c.clearRect(0,0,832,240);c.lineCap='round';for(let n=0;n<72;n++){const x=(n*79+phase*.22)%832,y=234.7+(n*13%43)/10,a=.12+.34*(.5+.5*Math.sin(phase*.18+n*2));c.strokeStyle=`rgba(201,238,255,${a})`;c.lineWidth=.4;c.beginPath();c.moveTo(x,y);c.lineTo(x+1.6+n%5,y);c.stroke();}c.globalCompositeOperation='destination-in';c.drawImage(mask,0,0);c.globalCompositeOperation='source-over';}
- const x=out.getContext('2d'),w=out.width,wide=mode==='wide'&&w>1024,view=wide?renderer.wideWorld.viewport(0,origin,w/960):{x:origin.x,width:256};const lo=Math.max(0,view.x),hi=Math.min(832,view.x+view.width);if(hi<=lo)return result;
- const k=mode==='stretch'?window.sceneStretchAudit?.k||1:1,offset=mode==='stretch'?(w-1024*k)/2:0;x.save();x.globalCompositeOperation='screen';x.drawImage(tile,lo,234,hi-lo,6,offset+(lo-view.x)*4*k,936,(hi-lo)*4*k,24);x.restore();window.riverHighlightsAudit={sourceMask:'stage1-water-mask.png',worldRange:[0,832],nativeRows:[234,240],phase,displacement:0};return result;};
+ const w=out.width,wide=mode==='wide'&&w>1024,view=wide?renderer.wideWorld.viewport(0,origin,w/960):{x:origin.x,width:256},nativeWidth=Math.ceil(view.width),phase=Math.floor(clock*30),key=view.x+':'+nativeWidth+':'+phase;
+ if(lastKey!==key){lastKey=key;if(tile.width!==nativeWidth)tile.width=nativeWidth;c.clearRect(0,0,nativeWidth,240);c.globalAlpha=.13;const shift=(clock*3)%160;
+  for(let yy=190;yy<240;yy+=15)for(let xx=-160+shift;xx<nativeWidth;xx+=160)c.drawImage(ripples,0,0,ripples.width,ripples.height,xx,yy,160,24);
+  c.globalAlpha=1;for(let n=0;n<220;n++){const wx=n*79%3328,xx=wx-view.x;if(xx< -5||xx>nativeWidth+5)continue;const y=203+n*13%35,a=Math.pow(Math.max(0,Math.sin(clock*1.3+n*2.19)),10)*.42;c.fillStyle=`rgba(237,250,255,${a})`;c.fillRect(xx,y,1.5,.35);}
+  for(const r of shores){const lo=Math.max(0,r.x-view.x),hi=Math.min(nativeWidth,r.right-view.x);if(hi<=lo)continue;c.strokeStyle=`rgba(220,244,255,${.12+.06*Math.sin(clock*2+r.x)})`;c.lineWidth=.45;c.beginPath();for(let xx=lo;xx<=hi;xx+=2){const y=r.y+1.8+Math.sin(xx*.12+clock*1.4)*.55;if(xx===lo)c.moveTo(xx,y);else c.lineTo(xx,y);}c.stroke();}
+  c.globalCompositeOperation='destination-in';c.drawImage(mask,view.x,0,view.width,240,0,0,nativeWidth,240);c.globalCompositeOperation='source-over';
+ }
+ const x=out.getContext('2d'),k=mode==='stretch'?window.sceneStretchAudit?.k||1:1,offset=mode==='stretch'?(w-1024*k)/2:0;x.save();x.globalCompositeOperation='screen';x.drawImage(tile,offset,0,view.width*4*k,960);x.restore();window.riverHighlightsAudit={sourceMask:'stage1-source-water-mask.png',worldRange:[0,3328],shoreSegments:shores.length,phase,displacement:0,status:'candidate'};return result;};
 })();

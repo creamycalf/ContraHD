@@ -70,6 +70,7 @@ async function begin(startLevel=0,isPractice=false){if(booting)return;booting=tr
 await window.prepareNewArtStage?.(startLevel+1);
 while(renderer.trialScenes?.loading.has(startLevel+1))await sleep(0);
 await window.projectionSceneryReady106;
+await Promise.all(window.environmentResources106||[]);
 for(let warm=0;warm<3;warm++){paint();await new Promise(requestAnimationFrame);}
 booting=false;audio.clear();menu(false);tick();toast(`第 ${level+1} 关 · ${missions[level][0]}`);$('loading').textContent='已就绪'}catch(error){booting=false;menu(true);$('loading').textContent=error.message;throw error}finally{document.querySelectorAll('.menu-actions button,.mission').forEach(b=>b.disabled=false)}}
 function setKey(code,down){if(down)keys.add(code);else keys.delete(code);if(!nes||bindings[code]===undefined)return;const button=bindings[code],held=Object.keys(bindings).some(k=>bindings[k]===button&&keys.has(k));held?nes.buttonDown(1,button):nes.buttonUp(1,button)}

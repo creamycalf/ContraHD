@@ -1,0 +1,57 @@
+{
+  "status": "候选",
+  "source": "Native config2 palette12 IDs192..252 plus two reviewed water-only polygons; no RGB classification",
+  "manualPatches": [
+    {
+      "page": 3,
+      "points": [
+        [
+          222,
+          75
+        ],
+        [
+          256,
+          73
+        ],
+        [
+          256,
+          98
+        ],
+        [
+          222,
+          98
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "points": [
+        [
+          64,
+          126
+        ],
+        [
+          173,
+          126
+        ],
+        [
+          190,
+          140
+        ],
+        [
+          190,
+          146
+        ],
+        [
+          64,
+          146
+        ]
+      ]
+    }
+  ],
+  "erosionNativePixels": 2,
+  "featherInsideNativePixels": 3,
+  "foamNodes": 30,
+  "manualReviewPassed": false,
+  "runtimeScans": false
+}

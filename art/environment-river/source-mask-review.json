@@ -1,0 +1,13 @@
+{
+  "status": "候选",
+  "source": "Native16px water collision code2, extended below final water row; no RGB classification",
+  "size": [
+    3328,
+    240
+  ],
+  "erosion": 2,
+  "featherInside": 3,
+  "shoreSegments": 8,
+  "manualReviewPassed": false,
+  "runtimeScans": false
+}
