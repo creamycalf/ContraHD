@@ -1,0 +1,93 @@
+{
+  "status": "候选",
+  "runtimeEnabled": false,
+  "worldOrigin": [
+    1302,
+    0
+  ],
+  "nativeScale": 4,
+  "static": "../art/environment-sample/stage-1-static.png",
+  "backing": "../art/v106-development/generated/canopy-backing-v2.png",
+  "crown": "../art/v106-development/generated/palm-crown-alpha-v2.png",
+  "allowedRect": [
+    240,
+    64,
+    1024,
+    316
+  ],
+  "crowns": [
+    {
+      "pivot": [
+        420,
+        180
+      ],
+      "width": 300,
+      "period": 3.8,
+      "phase": 0,
+      "flip": false
+    },
+    {
+      "pivot": [
+        540,
+        190
+      ],
+      "width": 260,
+      "period": 4.6,
+      "phase": 1.2,
+      "flip": true
+    },
+    {
+      "pivot": [
+        665,
+        210
+      ],
+      "width": 230,
+      "period": 5.1,
+      "phase": 2.3,
+      "flip": false
+    },
+    {
+      "pivot": [
+        770,
+        175
+      ],
+      "width": 280,
+      "period": 4.1,
+      "phase": 3.2,
+      "flip": true
+    },
+    {
+      "pivot": [
+        825,
+        235
+      ],
+      "width": 190,
+      "period": 5.7,
+      "phase": 4.3,
+      "flip": false
+    },
+    {
+      "pivot": [
+        1019,
+        160
+      ],
+      "width": 300,
+      "period": 4.8,
+      "phase": 5.1,
+      "flip": true
+    }
+  ],
+  "maxTipNativePixels": 2,
+  "notes": "One-screen isolated composition only, not installed; one texture reused, variation set and placement need review. No gameplay or collision change.",
+  "selfReview": "Rigid-motion/ground protection passed, but crown sharpness/yellow tone differs from original backdrop. Not runtime accepted.",
+  "proof": "verification-current/seven-canopy-sample/report.json",
+  "videos": [
+    "video/seven-canopy-sample/canopy-full-10s.mp4",
+    "video/seven-canopy-sample/canopy-zoom-10s.mp4"
+  ],
+  "generation": {
+    "tool": "built-in image_gen",
+    "backing": "generated/canopy-backing-v2.png",
+    "prompt": "Remove only upper foreground palm crowns in x240..1024/y60..260; keep exact original framing, trunks, platform and rocks. Night sky and distant foliage fill the removed silhouettes. Preserve lower two thirds; no new foreground leaves."
+  }
+}

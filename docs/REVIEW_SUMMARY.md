@@ -1,3 +1,9 @@
+# 树冠刚性摆动一屏样片（尚未接入）
+
+[原尺寸10秒](../video/seven-canopy-sample/canopy-full-10s.mp4) · [局部10秒](../video/seven-canopy-sample/canopy-zoom-10s.mp4) · [静态构图](../verification-current/seven-canopy-sample/phase-0.png) · [边界保护检查](../verification-current/seven-canopy-sample/report.json)。调用者提供帧相位的离线美术样片，不是实战或已安装证明。
+
+完整透明树冠整块旋转，周期3.8～5.7秒、叶尖上限2原生像素；相同相位重绘一致，变化未越出允许背景区，平台/岩石区变化0。自审仍有锐度和偏黄色差，保持候选，未接游戏、未过七项门槛。新底图及树冠由内置image_gen生成，保留原稿，路径及最终提示见art/v106-development/canopy-rigid-sample.json与canopy-alpha-review.json。
+
 # 五星修订候选样片（七项未过，禁止Release）
 
 - 人物整块锚点＋兼容绘制路径已修，八关48同帧图重拍；仍需逐关脚底/命中/部件自审。
