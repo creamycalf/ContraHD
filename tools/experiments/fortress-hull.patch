@@ -1,0 +1,103 @@
+diff --git a/art/environment-current-assets.json b/art/environment-current-assets.json
+index 42277af..798d4a7 100644
+--- a/art/environment-current-assets.json
++++ b/art/environment-current-assets.json
+@@ -9,6 +9,7 @@
+     "art/v106-development/generated/waterfall-flow-b.png",
+     "art/v106-development/canopy-rigid-sample-v4.json",
+     "art/v106-development/generated/canopy-backing-v2.png",
+-    "art/v106-development/generated/palm-original-crowns-alpha-v4.png"
++    "art/v106-development/generated/palm-original-crowns-alpha-v4.png",
++    "art/environment-fortress/stage1-hull.json"
+   ]
+ }
+diff --git a/pc-app/scene-materials-v040.js b/pc-app/scene-materials-v040.js
+index e5d0e52..a4974d6 100644
+--- a/pc-app/scene-materials-v040.js
++++ b/pc-app/scene-materials-v040.js
+@@ -24,11 +24,15 @@ class CampaignReliefRenderer extends UnifiedPreviewRenderer {
+    float sceneLuma(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}
+    vec3 sceneSample(vec2 at,vec2 lo,vec2 hi,float original){
+     at=clamp(at,lo,hi);
++    bool fortress=unifiedFortressMask>.5&&at.y>=.75&&at.x>=752./960.;
++    vec3 clean=texture2D(painting,at).rgb;
++    vec4 destroyed=fortress?texture2D(destroyedPainting,at):vec4(0.);
++    float hull=fortress?destroyed.a:1.;
+     if(unifiedBossDamage>.5&&original<.5){
+      float damage=texture2D(stateMap,(floor(uv*vec2(256.,240.))+.5)/vec2(256.,240.)).g;
+-     if(damage>0.)return texture2D(destroyedPainting,at).rgb;
++     if(damage>0.)return fortress?mix(clean,destroyed.rgb,hull):texture2D(destroyedPainting,at).rgb;
+     }
+-    return original>.5?texture2D(originalPainting,at).rgb:texture2D(painting,at).rgb;
++    return original>.5?mix(clean,texture2D(originalPainting,at).rgb,hull):clean;
+    }
+    float sceneHeight(vec2 at,vec2 lo,vec2 hi,float original){
+     return sqrt(max(.001,sceneLuma(sceneSample(at,lo,hi,original))));
+diff --git a/pc-app/unified-preview-v038.js b/pc-app/unified-preview-v038.js
+index 04d4e4c..022cb74 100644
+--- a/pc-app/unified-preview-v038.js
++++ b/pc-app/unified-preview-v038.js
+@@ -4,18 +4,22 @@
+ class UnifiedPreviewRenderer extends WholeCampaignRenderer {
+  constructor(){super();this.depthEnabled=true;this.depthReady=false;this.depthStats={};}
+  decorateWholeFragment(source){
+-  source=source.replace('uniform vec2 origin','uniform sampler2D destroyedPainting;uniform float unifiedBossDamage;uniform vec2 origin');
++  source=source.replace('uniform vec2 origin','uniform sampler2D destroyedPainting;uniform float unifiedBossDamage,unifiedFortressMask;uniform vec2 origin');
+   const target='vec2 at=clamp(p,lo+.15,hi-.15)/referenceSize;return original>.5?texture2D(originalPainting,at).rgb:texture2D(painting,at).rgb;';
+   if(!source.includes(target))throw Error('Unified material shader hook no longer matches');
+   return source.replace(target,`vec2 at=clamp(p,lo+.15,hi-.15)/referenceSize;
+    vec3 clean=texture2D(painting,at).rgb,full=texture2D(originalPainting,at).rgb;
++   bool fortress=unifiedFortressMask>.5&&p.y>=720.&&p.x>=752.;
++   vec4 destroyed=fortress?texture2D(destroyedPainting,at):vec4(0.);
++   float hull=fortress?destroyed.a:1.;
+    vec3 art=original>.5?full:clean;
++   if(original>.5)art=mix(clean,art,hull);
+    if(unifiedBossDamage>.5){
+     float encoded=floor(texture2D(stateMap,(floor(uv*vec2(256.,240.))+.5)/vec2(256.,240.)).g*255.+.5);
+     if(encoded>0.){
+      // Native erased armor reveals a recessed passable machine cavity, not
+      // rectangular forest cards. No intact hull or collider is restored.
+-     clean=texture2D(destroyedPainting,at).rgb;if(original<.5)art=clean;
++     clean=fortress?mix(clean,destroyed.rgb,hull):texture2D(destroyedPainting,at).rgb;if(original<.5)art=clean;
+      float distanceToBreak=(encoded-128.)/4.;vec2 world=origin+uv*vec2(256.,240.);
+      float irregular=sin(world.x*1.73+cos(world.y*.91)*2.)*.8+sin(world.y*2.31)*.55;
+      // Only surviving metal is cut inward. Already-erased source cells stay
+@@ -24,7 +28,7 @@ class UnifiedPreviewRenderer extends WholeCampaignRenderer {
+       float coverage=smoothstep(.2,3.5,distanceToBreak+irregular);
+       float charred=1.-smoothstep(1.,6.,distanceToBreak);
+       vec3 metal=full*mix(vec3(1.),vec3(.28,.23,.18),charred);
+-      art=mix(clean,metal,coverage);
++      art=mix(clean,metal,coverage*hull);
+      }else if(original<.5&&distanceToBreak<0.)art*=mix(.66,1.,smoothstep(0.,4.,-distanceToBreak));
+     }
+    }return art;`);
+@@ -33,11 +37,18 @@ class UnifiedPreviewRenderer extends WholeCampaignRenderer {
+   await super.init();if(!this.gl)return;
+   const s=this.worldStages[0];this.previousStageOne={image:s.image,originalImage:s.originalImage};
+   try{
+-   const [image,originalImage,destroyedImage]=await Promise.all(['stage-1-clean.png','stage-1-master.png','stage-1-destroyed.png'].map(n=>this.load('../art/v038-unified/'+n)));
++   const [image,originalImage,destroyedImage,hull]=await Promise.all([...['stage-1-clean.png','stage-1-master.png','stage-1-destroyed.png'].map(n=>this.load('../art/v038-unified/'+n)),fetch('../art/environment-fortress/stage1-hull.json').then(r=>{if(!r.ok)throw Error('Missing fortress presentation hull');return r.json();})]);
++   // Alpha carries a smooth painted silhouette in the existing eighth sampler.
++   // RGB source images remain untouched. Background outside the hull always
++   // comes from the same clean painting, in intact and damaged states alike.
++   const masked=document.createElement('canvas');masked.width=destroyedImage.width;masked.height=destroyedImage.height;
++   const mx=masked.getContext('2d'),shape=document.createElement('canvas');shape.width=masked.width;shape.height=masked.height;
++   const sx=shape.getContext('2d'),kx=shape.width/hull.reference[0],ky=shape.height/hull.reference[1];sx.scale(kx,ky);sx.beginPath();for(const [i,point]of hull.points.entries()){const x=point[0]+hull.offset[0],y=point[1]+hull.offset[1];i?sx.lineTo(x,y):sx.moveTo(x,y);}sx.closePath();sx.fillStyle=sx.strokeStyle='#fff';sx.lineJoin='round';sx.lineWidth=hull.expandNative*2;sx.shadowColor='#fff';sx.shadowBlur=hull.featherNative*Math.max(kx,ky);sx.fill();sx.stroke();mx.drawImage(destroyedImage,0,0);mx.globalCompositeOperation='destination-in';mx.drawImage(shape,0,0);mx.globalCompositeOperation='source-over';
++   this.fortressMaskAudit106={reference:hull.reference,points:hull.points.length,expandNative:hull.expandNative,featherNative:hull.featherNative,sourceImagesUnchanged:true};
+    this.unifiedStageOne={image,originalImage};const gl=this.gl;this.destroyedTexture=gl.createTexture();gl.activeTexture(gl.TEXTURE7);gl.bindTexture(gl.TEXTURE_2D,this.destroyedTexture);
+    for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+-   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,destroyedImage);gl.useProgram(this.wholeProgram);gl.uniform1i(gl.getUniformLocation(this.wholeProgram,'destroyedPainting'),7);this.depthReady=true;
++   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,masked);gl.useProgram(this.wholeProgram);gl.uniform1i(gl.getUniformLocation(this.wholeProgram,'destroyedPainting'),7);this.depthReady=true;
+   }catch(error){this.depthError=String(error);this.depthReady=false;}
+   const checkbox=document.getElementById('depth-preview');
+   if(checkbox){
+@@ -54,7 +65,7 @@ class UnifiedPreviewRenderer extends WholeCampaignRenderer {
+  }
+  buildWholeState(ppu,s,boss,origin){
+   super.buildWholeState(ppu,s,boss,origin);
+-  const gl=this.gl,u=gl.getUniformLocation(this.wholeProgram,'unifiedBossDamage');gl.useProgram(this.wholeProgram);gl.uniform1f(u,0);
++  const gl=this.gl,u=gl.getUniformLocation(this.wholeProgram,'unifiedBossDamage');gl.useProgram(this.wholeProgram);gl.uniform1f(u,0);gl.uniform1f(gl.getUniformLocation(this.wholeProgram,'unifiedFortressMask'),this.depthStats.enabled&&s.stage===1?1:0);
+   if(!this.depthStats.enabled||s.stage!==1||origin.x<2944)return;
+   const expected=new Uint8Array(256*240),alive=new Uint8Array(256*240),dead=new Uint8Array(256*240),m=this.worldMeta;
+   for(let y=16;y<240;y+=8)for(let x=0;x<256;x+=8){
