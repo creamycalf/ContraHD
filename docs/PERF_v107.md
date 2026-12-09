@@ -11,3 +11,8 @@
 2026-12-09 关闭旧v044默认覆盖、复用已验证CHR哈希后，1080p拉伸第4关真实菜单120秒仍失败：绘制均值11.071ms，呈现13次>33ms、最长93.6ms，无>100ms；原始seven-perf-stretch-1080-no-detail。当前继续检查逐像素精灵保护的查询表优化，不能拿本轮当通过。
 
 精灵保护查表后1080p第4关120秒：27次>33ms、1次>100ms，最长100.3ms，失败，已撤回查表；79点元数据相同不能代替性能达标。证据seven-perf-stretch-1080-owner-lut。
+
+2026-12-09 19:04 房间整层缓存实验：1080p拉伸第4关120秒绘制均值7.360ms，但呈现22次>33ms、最长89.2ms，仍失败；20秒剖析与25秒刷新诊断也失败。缓存会跳过父类GL闪光等动态uniform更新，元数据79点一致不足以证明显示等价，因此已撤下入口，不用于交付。证据seven-perf-stretch-1080-room-cache、seven-perf-room-cache-profile、seven-pacing-room-cache。
+exe工具已去掉640×360/0.5缩放，改请求分辨率、zoom1并断言innerWidth/Height一致，防止缩小窗口冒充1080p；实际exe复测仍未开始。
+
+2026-12-09 19:07 缩小为元数据CHR哈希复用（campaign-materials、corrections）后，八关79个原生路线采样的meta/worldMeta/environmentData均与逐次重算完全一致，绘制未改core。仅只读显示诊断，不算实战或性能通过。证据seven-metadata-hash-parity。

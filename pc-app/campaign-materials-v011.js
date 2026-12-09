@@ -38,8 +38,9 @@ class CampaignMaterialRenderer extends MaterialRenderer {
    if(!s||!tile)return;
    const base=ppu.f_bgPatternTable?256:0,lut=this.liveTileLut106||(this.liveTileLut106=new Int16Array(1024));
    const previous=this.liveTileHashes106||(this.liveTileHashes106=new Uint32Array(256)),changed=this.liveTileStage106!==stage||this.liveTileCount106!==s.tiles.size;
+   const frameHashes=actors.tileHashes(ppu);
    for(let id=0;id<256;id++){
-    const hash=this.hash(ppu.ptTile[base+id].pix);if(!changed&&previous[id]===hash)continue;previous[id]=hash;
+    const hash=frameHashes[base+id];if(!changed&&previous[id]===hash)continue;previous[id]=hash;
     for(let pal=0;pal<4;pal++)lut[id+pal*256]=s.tiles.get(hash+'/'+pal*4)??-1;
    }
    this.liveTileStage106=stage;this.liveTileCount106=s.tiles.size;

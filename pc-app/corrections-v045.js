@@ -52,10 +52,10 @@ class CorrectedCampaignRenderer extends DetailedCampaignRenderer {
  }
  metadata(ppu,stage){
   if([1,3].includes(stage)&&this.coreFrames&&this.baseStateKeys){
-   const base=ppu.f_bgPatternTable?256:0;
+   const base=ppu.f_bgPatternTable?256:0,frameHashes=actors.tileHashes(ppu);
    for(let y=24;y<216;y+=8)for(let x=0;x<248;x+=8){
     const cells=[0,1,2,3].map(k=>{const j=(y+(k>>1)*8)*320+x+(k&1)*8+32;return {id:ppu.bgTileContext[j],pal:ppu.bgAttrContext[j]};});if(cells.some(c=>c.pal!==cells[0].pal))continue;
-    const hashes=cells.map(c=>this.hash(ppu.ptTile[base+c.id].pix)),keys=hashes.map(h=>h+'/'+cells[0].pal);if(keys.every(k=>this.baseStateKeys.has(k)))continue;
+    const hashes=cells.map(c=>frameHashes[base+c.id]),keys=hashes.map(h=>h+'/'+cells[0].pal);if(keys.every(k=>this.baseStateKeys.has(k)))continue;
     const key=hashes.join('/');let matched=this.coreAliasCache.get(key);
     if(matched===undefined){
      matched=null;
