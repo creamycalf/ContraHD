@@ -19,7 +19,7 @@ window.campaign059=campaign059;
  c.validate=validate;
  c.capture=()=>{
   if(!c.active||!started||booting||!nes||c.profile.run?.restartRequired||c.profile.run?.completed)return;
-  c.snapshot={state:structuredClone(nes.toJSON()),camera:{...camera},frame,practice:false};
+  c.snapshot={state:copyNativeSnapshot106(nes.toJSON()),camera:{...camera},frame,practice:false};
  };
  c.persist=function(capture=false){
   if(capture)c.capture();
