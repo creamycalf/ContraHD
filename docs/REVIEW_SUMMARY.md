@@ -1,3 +1,11 @@
+# 待用户看：雪地进关与连续操作样片
+
+[实际菜单进关10秒视频](../video/loading-compositor-current/entry-current-10s.mp4) · [游戏截图](../video/loading-compositor-current/stage5-current.png)。普通控制器输入，未恢复或注入原生状态；加载期三次合成预热的原生帧保持663不变。视频仅看效果，性能使用另一轮无录制的120秒测量。
+
+加载页维持近乎不透明但允许合成器预热下层画面，并在加载完成后才允许性能工具开始计时。此前仅等booting=false可能在初始存档/最后预热未结束时提前开始；原48格保留为历史，不据此更新为当前通过。
+
+雪地720p真宽屏新入口120秒：4次>33ms、最长59.8ms、无>100ms，**仍未达≤3的标准**。报告loading-ready-stage5-wide/report.json；不反复整轮复测碰运气，不出Release。美术保真高清仍受阻，用户原图未被替换。
+
 # 待用户看：基地顶边色带来源核对
 
 [第2关顶边对比与放大](../verification-current/rooms-hud-seam/stage2-comparison.jpg) · [第4关顶边](../verification-current/rooms-hud-seam/stage4-comparison.jpg) · [原始基地画稿顶边](../verification-current/rooms-hud-seam/source-art-top.png)。第2关绿色斜纹直接来自原始金属屋顶画稿，不是丛林旧图块。尝试扩展HUD背景回退未改变该条纹，代码已撤回，不保留无效修改；不把画稿已有纹理误报为修好的接缝。

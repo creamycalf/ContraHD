@@ -29,7 +29,7 @@ module.exports=async({app,win,folder,headlessSurface=false})=>{
    const requestedMode=process.env.CONTRA_PERF_MODE;
    if(requestedMode){if(!['stretch','wide','original'].includes(requestedMode))throw Error('Invalid performance mode');await run(`document.body.dataset.display=${JSON.stringify(requestedMode)};setWidescreenAspect('auto',false);`);}
    if(process.env.CONTRA_PERF_MENU==='1'){
-    await run(`(async()=>{campaign059.home();document.getElementById('practice').click();document.querySelectorAll('#stage-grid .mission')[${stage-1}].click();document.getElementById('launch-run').click();for(let n=0;n<1800;n++){if(!booting&&started&&nes.cpu.mem[0x30]===${stage-1}){paused=true;paint();return;}await new Promise(r=>setTimeout(r,100));}throw Error('Menu start timeout');})()`);
+    await run(`(async()=>{campaign059.home();document.getElementById('practice').click();document.querySelectorAll('#stage-grid .mission')[${stage-1}].click();document.getElementById('launch-run').click();for(let n=0;n<1800;n++){if(!booting&&!window.stagePresentationLoading106&&started&&nes.cpu.mem[0x30]===${stage-1}){paused=true;paint();return;}await new Promise(r=>setTimeout(r,100));}throw Error('Menu start timeout');})()`);
    }else{
    await run(`(async()=>{paused=true;await campaign059.start(${stage-1},"practice","blue");paused=true;await renderer.trialScenes.load(${stage});while(renderer.trialScenes.loading.has(${stage}))await new Promise(r=>setTimeout(r,0));await renderer.trialScenes.apply(${stage});paint();})()`);
    }

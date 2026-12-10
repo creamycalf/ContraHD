@@ -12,3 +12,5 @@
 第7/8敌人筛选补拍已完成：enemy-entry-filtered，士兵与异形来源已确认；第8异形x236宽24跨原256窗口仍完整可见。两关截图已审并置顶，不当全程通过。
 
 第2/4纵深入场图已审，enemy-entry-depth；第3士兵顶部入场及24帧后完整进入已审，enemy-entry-stage3-soldier-pair，排除落石误选。非全部姿态通过。基地2顶边绿条已核对为原画金属屋顶斜纹；HUD回退试改无效且已撤回，未保留代码。
+
+加载期合成预热已接；stagePresentationLoading106覆盖初始存档/最终预热，性能工具从其结束才开始。雪地720p真宽屏新入口120秒仍4次>33ms/最长59.8ms，无>100ms，失败保留，不重复刷通过；实际进关视频loading-compositor-current已置顶。

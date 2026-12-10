@@ -1,9 +1,11 @@
 /* Prepare presentation resources behind the loading screen, without ticking. */
 (()=>{
  const nextFrame=()=>new Promise(requestAnimationFrame);
- const curtain=document.createElement('section');curtain.hidden=true;curtain.setAttribute('role','status');curtain.style.cssText='position:fixed;inset:0;z-index:100;background:#07131d;color:#e8e5dc;place-content:center;text-align:center;font:22px system-ui';document.body.append(curtain);
- const previousBegin=begin;begin=async function(stage=0,...args){if(booting)return;curtain.textContent=`准备进入 · ${missions[stage][0]}`;curtain.hidden=false;curtain.style.display='grid';await nextFrame();try{return await previousBegin(stage,...args);}finally{curtain.hidden=true;curtain.style.display='none';}};
- window.finishStageLoading106=async()=>{await nextFrame();await nextFrame();};
+ const curtain=document.createElement('section');curtain.hidden=true;curtain.setAttribute('role','status');curtain.style.cssText='position:fixed;inset:0;z-index:100;background:rgba(7,19,29,.995);color:#e8e5dc;place-content:center;text-align:center;font:22px system-ui';document.body.append(curtain);
+ const previousBegin=begin;begin=async function(stage=0,...args){if(booting)return;window.stagePresentationLoading106=true;curtain.textContent=`准备进入 · ${missions[stage][0]}`;curtain.hidden=false;curtain.style.display='grid';await nextFrame();try{return await previousBegin(stage,...args);}finally{curtain.hidden=true;curtain.style.display='none';window.stagePresentationLoading106=false;}};
+ // A fully opaque curtain lets the compositor discard the scene underneath.
+ // Keep it visually covered but composite complete paused frames before input.
+ window.finishStageLoading106=async()=>{const before=frame;for(let i=0;i<3;i++){paint();await nextFrame();}window.stageCompositorWarmAudit106={before,after:frame,unchangedFrame:before===frame};};
  window.stageResourcePreparers106=[];
  window.prepareStageResources106=async stage=>{
   const began=performance.now(),nativeFrame=frame,gl=renderer.gl;
