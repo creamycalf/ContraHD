@@ -8,7 +8,15 @@ def effect_files(root):
         p=root/name
         if not name.startswith('art/') or not p.resolve().is_relative_to(root.resolve()) or not p.is_file():
             raise SystemExit('Missing/invalid current effect resource: '+name)
-    return [root/name for name in paths]
+    # Claude owns these resources; package every file without changing them.
+    claude = sorted(p for p in (root/'art/fx-claude').rglob('*') if p.is_file())
+    required = ['stage3-water-mask-hd.png', 'stage3-water-tex.webp', 'stage3-foam-hd.json']
+    for name in required:
+        if not (root/'art/fx-claude'/name).is_file():
+            raise SystemExit('Missing Claude effect resource: '+name)
+    if not (root/'pc-app/fx-claude.js').is_file():
+        raise SystemExit('Missing Claude effect script')
+    return sorted(set([root/name for name in paths] + claude))
 
 def copy_effect_assets(root, game):
     for p in [root/'art/environment-current-assets.json',*effect_files(root)]:
