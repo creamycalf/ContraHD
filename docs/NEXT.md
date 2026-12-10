@@ -8,3 +8,5 @@
 6. 子弹15px八关实菜单图已出，见evening-current-shots；关底默认拉伸、补图候选保留。
 7. 不改preview.html加载、fx-claude.js、art/fx-claude/、环境与其他动效实现。不推、不打正式包、不提交图片或ROM、不删移文件。
 8. preview.html和surface-detail-v044.js接手时已有修改，未覆盖或提交。
+
+第7/8敌人筛选补拍已完成：enemy-entry-filtered，士兵与异形来源已确认；第8异形x236宽24跨原256窗口仍完整可见。两关截图已审并置顶，不当全程通过。

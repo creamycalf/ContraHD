@@ -1,3 +1,9 @@
+# 待用户看：第7、8关敌人入场重新取景
+
+[第7关左边入场士兵](../verification-current/enemy-entry-filtered/stage7-wide.png) · [同帧拉伸](../verification-current/enemy-entry-filtered/stage7-stretch.png) · [第8关跨原窗口的异形](../verification-current/enemy-entry-filtered/stage8-wide.png) · [同帧拉伸](../verification-current/enemy-entry-filtered/stage8-stretch.png)。这次按原生姿态来源筛选士兵/异形，实际菜单、普通按键、不注入对象状态。第8关怪物原窗口坐标x236、宽24，已跨256边界；真宽屏图里完整显示，并非道具冒充。
+
+两关图已自审，入场对象可辨认，未见旧窗口切半；不是所有姿态/连续全程通过。记录在enemy-entry-filtered/report.json，图片均仅保留本地。
+
 # 待用户看：真宽屏固定物件画布复用
 
 [同一暂停画面的修前/修后](../verification-current/group-canvas-same-frame/compare-1100.jpg) · [另一个时刻](../verification-current/group-canvas-same-frame/compare-900.jpg)。实际练习菜单与普通按键到雪地；只复用固定物件离屏画布，不改外观或游戏状态。只做两帧针对性复核，不跑全量字节证明。
