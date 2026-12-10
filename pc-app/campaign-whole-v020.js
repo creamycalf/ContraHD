@@ -288,12 +288,14 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   gl.bindBuffer(gl.ARRAY_BUFFER,this.wholeQuad);gl.enableVertexAttribArray(this.parentPosition);gl.vertexAttribPointer(this.parentPosition,2,gl.FLOAT,false,0,0);gl.bindFramebuffer(gl.FRAMEBUFFER,active?this.wholeFBO:null);
   const result=StageOneMaterialRenderer.prototype.draw.call(this,raw,ppu,stage,time,scroll,effects,surface,terrainHD,actorsHD);if(!active)return result;
   const boss=!!(s.boss&&(ppu.nes.cpu.mem[0x40]&128)),art=boss?s.boss:s,origin=this.getOrigin(s,ppu);this.buildWholeState(ppu,s,boss,origin);
+  const preparedPainting=this.preloadedPaintings106?.get(art.image),preparedOriginal=this.preloadedPaintings106?.get(art.originalImage||art.image);
+  if(this.paintingUploadTexture106){this.wholeTextures[2]=preparedPainting||this.paintingUploadTexture106;this.wholeTextures[4]=preparedOriginal||this.originalUploadTexture106;}
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.useProgram(this.wholeProgram);gl.bindBuffer(gl.ARRAY_BUFFER,this.wholeQuad);gl.enableVertexAttribArray(this.wholePosition);gl.vertexAttribPointer(this.wholePosition,2,gl.FLOAT,false,0,0);
   for(let i=0;i<7;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[i]);}
   gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.worldMeta);
   gl.activeTexture(gl.TEXTURE5);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.meta);
   if(this.boundBaseStateStage!==stage){gl.activeTexture(gl.TEXTURE6);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,this.stageAtlases[stage].tileArt);this.boundBaseStateStage=stage;}
-  if(this.boundPainting!==art){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.image);gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,art.registration.width,art.registration.height,0,gl.RGBA,gl.UNSIGNED_BYTE,art.field);gl.activeTexture(gl.TEXTURE4);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.originalImage||art.image);this.boundPainting=art;}
+  if(this.boundPainting!==art){if(!preparedPainting){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.image);}gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,art.registration.width,art.registration.height,0,gl.RGBA,gl.UNSIGNED_BYTE,art.field);if(!preparedOriginal){gl.activeTexture(gl.TEXTURE4);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.originalImage||art.image);}this.boundPainting=art;}
   // Optional presentation-only textures. No effect on earlier renderers.
   if(this.bindWholeExtras)this.bindWholeExtras(ppu,s,boss,origin,art,time,effects,surface);
   const p=this.wholeProgram,u=n=>gl.getUniformLocation(p,n),pack=s.packing;

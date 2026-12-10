@@ -85,8 +85,11 @@ window.campaign059=campaign059;
   if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,startingLives:c.initialLives(mode),restartRequired:false,completed:false};
   else Object.assign(c.profile.run,{stage,remaining,restartRequired:false,completed:false});
   c.active=true;c.snapshot=null;c.lastNativeStage=stage;c.lastSaveFrame=0;c.pendingCheckpoint=true;
-  screenState('game');await begin(stage,false);await c.persist(true);c.sync();
+  screenState('game');await begin(stage,false);c.sync();
  };
+ // Capture and serialize the initial checkpoint while input is still paused.
+ // Otherwise begin() unlocks the first frame before this large initial write.
+ window.beforeGameplayReady106=async()=>{if(!c.active)return;await c.persist(true);c.pendingCheckpoint=false;c.criticalSave=false;c.lastSaveFrame=frame;};
  grantPlaytestLives=function(){const r=c.profile.run;nes.cpu.mem[0x32]=Math.max(0,(r?.remaining||c.initialLives(r?.mode))-1);};
  const originalCreate=createCore;
  createCore=function(...args){const result=originalCreate(...args),core=nes,nativeWrite=core.cpu.write.bind(core.cpu),nativeFrame=core.frame.bind(core);

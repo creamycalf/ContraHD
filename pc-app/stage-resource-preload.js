@@ -1,0 +1,35 @@
+/* Prepare presentation resources behind the loading screen, without ticking. */
+(()=>{
+ const nextFrame=()=>new Promise(requestAnimationFrame);
+ const curtain=document.createElement('section');curtain.hidden=true;curtain.setAttribute('role','status');curtain.style.cssText='position:fixed;inset:0;z-index:100;background:#07131d;color:#e8e5dc;place-content:center;text-align:center;font:22px system-ui';document.body.append(curtain);
+ const previousBegin=begin;begin=async function(stage=0,...args){if(booting)return;curtain.textContent=`准备进入 · ${missions[stage][0]}`;curtain.hidden=false;curtain.style.display='grid';await nextFrame();try{return await previousBegin(stage,...args);}finally{curtain.hidden=true;curtain.style.display='none';}};
+ window.finishStageLoading106=async()=>{await nextFrame();await nextFrame();};
+ window.stageResourcePreparers106=[];
+ window.prepareStageResources106=async stage=>{
+  const began=performance.now(),nativeFrame=frame,gl=renderer.gl;
+  renderer.paintingUploadTexture106??=renderer.wholeTextures[2];
+  renderer.originalUploadTexture106??=renderer.wholeTextures[4];
+  renderer.wholeTextures[2]=renderer.paintingUploadTexture106;
+  renderer.wholeTextures[4]=renderer.originalUploadTexture106;
+  for(const texture of renderer.preloadedPaintings106?.values()||[])gl.deleteTexture(texture);
+  renderer.preloadedPaintings106=new Map();renderer.boundPainting=null;
+  const prepared=[];
+  if(stage===3){
+   const s=renderer.worldStages[2],images=new Set([s.image,s.originalImage,...renderer.guardianStates066].filter(Boolean));
+   for(const image of images){
+    // Rasterize complete canvases and upload every registered guardian state
+    // now. Keep these exact textures for later draws instead of re-uploading.
+    const texture=gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,texture);
+    for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR);
+    for(const p of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,image);
+    const error=gl.getError();if(error){gl.deleteTexture(texture);throw Error('第3关画稿预热失败：'+error);}
+    renderer.preloadedPaintings106.set(image,texture);prepared.push([image.width,image.height]);await nextFrame();
+   }
+  }
+  for(const prepare of window.stageResourcePreparers106)await prepare(stage);
+  // One explicit fence while booting, rather than deferred work on first input.
+  if(stage===3)gl.finish();
+  window.stageResourcePreloadAudit106={stage,paintings:prepared,loading:booting,paused,nativeFrame,unchangedFrame:frame===nativeFrame,duration:performance.now()-began};
+ };
+})();
