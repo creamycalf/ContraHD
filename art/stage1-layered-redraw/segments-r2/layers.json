@@ -1,0 +1,1637 @@
+{
+  "status": "用户否定：整体塑料感严重",
+  "size": [
+    3328,
+    240
+  ],
+  "baseplate": "baseplate-stitched-candidate.png",
+  "complete": "complete-native-candidate.png",
+  "waterMask": "water-mask-native-candidate.png",
+  "crowns": [
+    {
+      "file": "crowns/crown-001.png",
+      "position": [
+        20,
+        54
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        34,
+        73
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-002.png",
+      "position": [
+        45,
+        51
+      ],
+      "pivotLocal": [
+        16,
+        28
+      ],
+      "pivotWorld": [
+        61,
+        79
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-003.png",
+      "position": [
+        98,
+        51
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        116,
+        75
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-004.png",
+      "position": [
+        143,
+        52
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        157,
+        73
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-005.png",
+      "position": [
+        220,
+        49
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        236,
+        73
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-006.png",
+      "position": [
+        297,
+        49
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        315,
+        73
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-007.png",
+      "position": [
+        338,
+        51
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        352,
+        73
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-008.png",
+      "position": [
+        386,
+        49
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        402,
+        73
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-009.png",
+      "position": [
+        404,
+        49
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        422,
+        73
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-010.png",
+      "position": [
+        557,
+        38
+      ],
+      "pivotLocal": [
+        14,
+        24
+      ],
+      "pivotWorld": [
+        571,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-011.png",
+      "position": [
+        592,
+        40
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        608,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-012.png",
+      "position": [
+        602,
+        35
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        620,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-013.png",
+      "position": [
+        640,
+        41
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        654,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-014.png",
+      "position": [
+        653,
+        48
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        669,
+        70
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-015.png",
+      "position": [
+        688,
+        33
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        706,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-016.png",
+      "position": [
+        746,
+        40
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        760,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-017.png",
+      "position": [
+        871,
+        46
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        887,
+        68
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-018.png",
+      "position": [
+        880,
+        30
+      ],
+      "pivotLocal": [
+        18,
+        32
+      ],
+      "pivotWorld": [
+        898,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-019.png",
+      "position": [
+        905,
+        43
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        919,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-020.png",
+      "position": [
+        938,
+        38
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        954,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-021.png",
+      "position": [
+        945,
+        35
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        963,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-022.png",
+      "position": [
+        1134,
+        45
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        1148,
+        64
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-023.png",
+      "position": [
+        1142,
+        37
+      ],
+      "pivotLocal": [
+        16,
+        25
+      ],
+      "pivotWorld": [
+        1158,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-024.png",
+      "position": [
+        1155,
+        33
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        1173,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-025.png",
+      "position": [
+        1176,
+        43
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        1190,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-026.png",
+      "position": [
+        1201,
+        33
+      ],
+      "pivotLocal": [
+        16,
+        28
+      ],
+      "pivotWorld": [
+        1217,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-027.png",
+      "position": [
+        1207,
+        38
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        1225,
+        62
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-028.png",
+      "position": [
+        1238,
+        43
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        1252,
+        64
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-029.png",
+      "position": [
+        1242,
+        37
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        1258,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-030.png",
+      "position": [
+        1274,
+        37
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        1292,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-031.png",
+      "position": [
+        1295,
+        42
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        1309,
+        64
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-032.png",
+      "position": [
+        1298,
+        37
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        1314,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-033.png",
+      "position": [
+        1324,
+        37
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        1342,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-034.png",
+      "position": [
+        1350,
+        37
+      ],
+      "pivotLocal": [
+        14,
+        24
+      ],
+      "pivotWorld": [
+        1364,
+        61
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-035.png",
+      "position": [
+        1376,
+        4
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        1392,
+        26
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-036.png",
+      "position": [
+        1390,
+        -4
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        1408,
+        23
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-037.png",
+      "position": [
+        1412,
+        11
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        1426,
+        32
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-038.png",
+      "position": [
+        1418,
+        1
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        1434,
+        23
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-039.png",
+      "position": [
+        1444,
+        -5
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        1462,
+        23
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-040.png",
+      "position": [
+        1469,
+        2
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        1483,
+        24
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-041.png",
+      "position": [
+        1477,
+        5
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        1493,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-042.png",
+      "position": [
+        1495,
+        -8
+      ],
+      "pivotLocal": [
+        18,
+        32
+      ],
+      "pivotWorld": [
+        1513,
+        24
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-043.png",
+      "position": [
+        1552,
+        12
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        1566,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-044.png",
+      "position": [
+        1567,
+        7
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        1583,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-045.png",
+      "position": [
+        1584,
+        5
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        1602,
+        32
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-046.png",
+      "position": [
+        1616,
+        12
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        1630,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-047.png",
+      "position": [
+        1631,
+        6
+      ],
+      "pivotLocal": [
+        16,
+        25
+      ],
+      "pivotWorld": [
+        1647,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-048.png",
+      "position": [
+        1642,
+        3
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        1660,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-049.png",
+      "position": [
+        1673,
+        15
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        1687,
+        34
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-050.png",
+      "position": [
+        1687,
+        1
+      ],
+      "pivotLocal": [
+        16,
+        28
+      ],
+      "pivotWorld": [
+        1703,
+        29
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-051.png",
+      "position": [
+        1710,
+        6
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        1728,
+        30
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-052.png",
+      "position": [
+        1735,
+        10
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        1749,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-053.png",
+      "position": [
+        1756,
+        5
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        1772,
+        29
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-054.png",
+      "position": [
+        1872,
+        10
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        1890,
+        34
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-055.png",
+      "position": [
+        1890,
+        7
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        1904,
+        29
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-056.png",
+      "position": [
+        1914,
+        5
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        1930,
+        29
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-057.png",
+      "position": [
+        1930,
+        3
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        1948,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-058.png",
+      "position": [
+        1962,
+        3
+      ],
+      "pivotLocal": [
+        14,
+        24
+      ],
+      "pivotWorld": [
+        1976,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-059.png",
+      "position": [
+        1978,
+        7
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        1994,
+        29
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-060.png",
+      "position": [
+        1988,
+        2
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        2006,
+        29
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-061.png",
+      "position": [
+        2014,
+        13
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        2028,
+        34
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-062.png",
+      "position": [
+        2072,
+        5
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        2088,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-063.png",
+      "position": [
+        2096,
+        0
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        2114,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-064.png",
+      "position": [
+        2125,
+        6
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        2139,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-065.png",
+      "position": [
+        2150,
+        6
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        2166,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-066.png",
+      "position": [
+        2184,
+        -4
+      ],
+      "pivotLocal": [
+        18,
+        32
+      ],
+      "pivotWorld": [
+        2202,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-067.png",
+      "position": [
+        2206,
+        8
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        2220,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-068.png",
+      "position": [
+        2224,
+        8
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        2240,
+        32
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-069.png",
+      "position": [
+        2252,
+        0
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        2270,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-070.png",
+      "position": [
+        2276,
+        8
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        2290,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-071.png",
+      "position": [
+        2298,
+        7
+      ],
+      "pivotLocal": [
+        16,
+        25
+      ],
+      "pivotWorld": [
+        2314,
+        32
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-072.png",
+      "position": [
+        2322,
+        4
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        2340,
+        32
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-073.png",
+      "position": [
+        2344,
+        12
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        2358,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-074.png",
+      "position": [
+        2366,
+        5
+      ],
+      "pivotLocal": [
+        16,
+        28
+      ],
+      "pivotWorld": [
+        2382,
+        33
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-075.png",
+      "position": [
+        2384,
+        24
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        2402,
+        48
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-076.png",
+      "position": [
+        2416,
+        11
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        2430,
+        32
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-077.png",
+      "position": [
+        2437,
+        3
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        2453,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-078.png",
+      "position": [
+        2470,
+        3
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        2488,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-079.png",
+      "position": [
+        2504,
+        10
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        2518,
+        32
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-080.png",
+      "position": [
+        2584,
+        4
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        2600,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-081.png",
+      "position": [
+        2606,
+        4
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        2624,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-082.png",
+      "position": [
+        2636,
+        4
+      ],
+      "pivotLocal": [
+        14,
+        24
+      ],
+      "pivotWorld": [
+        2650,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-083.png",
+      "position": [
+        2662,
+        13
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        2678,
+        35
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-084.png",
+      "position": [
+        2696,
+        1
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        2714,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-085.png",
+      "position": [
+        2718,
+        10
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        2732,
+        31
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-086.png",
+      "position": [
+        2736,
+        13
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        2752,
+        35
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-087.png",
+      "position": [
+        2764,
+        2
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        2782,
+        30
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-088.png",
+      "position": [
+        2788,
+        5
+      ],
+      "pivotLocal": [
+        14,
+        22
+      ],
+      "pivotWorld": [
+        2802,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-089.png",
+      "position": [
+        2810,
+        14
+      ],
+      "pivotLocal": [
+        16,
+        22
+      ],
+      "pivotWorld": [
+        2826,
+        36
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-090.png",
+      "position": [
+        2834,
+        1
+      ],
+      "pivotLocal": [
+        18,
+        32
+      ],
+      "pivotWorld": [
+        2852,
+        33
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-091.png",
+      "position": [
+        2856,
+        15
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        2870,
+        34
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-092.png",
+      "position": [
+        2878,
+        12
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        2894,
+        36
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-093.png",
+      "position": [
+        2896,
+        21
+      ],
+      "pivotLocal": [
+        18,
+        27
+      ],
+      "pivotWorld": [
+        2914,
+        48
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-094.png",
+      "position": [
+        2928,
+        16
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        2942,
+        35
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-095.png",
+      "position": [
+        2948,
+        3
+      ],
+      "pivotLocal": [
+        16,
+        25
+      ],
+      "pivotWorld": [
+        2964,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-096.png",
+      "position": [
+        2982,
+        0
+      ],
+      "pivotLocal": [
+        18,
+        28
+      ],
+      "pivotWorld": [
+        3000,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-097.png",
+      "position": [
+        3016,
+        14
+      ],
+      "pivotLocal": [
+        14,
+        19
+      ],
+      "pivotWorld": [
+        3030,
+        33
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-098.png",
+      "position": [
+        3125,
+        0
+      ],
+      "pivotLocal": [
+        16,
+        28
+      ],
+      "pivotWorld": [
+        3141,
+        28
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-099.png",
+      "position": [
+        3142,
+        12
+      ],
+      "pivotLocal": [
+        18,
+        24
+      ],
+      "pivotWorld": [
+        3160,
+        36
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-100.png",
+      "position": [
+        3169,
+        6
+      ],
+      "pivotLocal": [
+        14,
+        21
+      ],
+      "pivotWorld": [
+        3183,
+        27
+      ],
+      "status": "候选，支点待逐棵核对"
+    },
+    {
+      "file": "crowns/crown-101.png",
+      "position": [
+        3187,
+        10
+      ],
+      "pivotLocal": [
+        16,
+        24
+      ],
+      "pivotWorld": [
+        3203,
+        34
+      ],
+      "status": "候选，支点待逐棵核对"
+    }
+  ],
+  "recompositionPixelDifferences": 0,
+  "geometryAccepted": false,
+  "knownIssues": [
+    "第二座桥重叠拼接不完整",
+    "平台顶边未逐处校准到1像素",
+    "支点自动提名待核对",
+    "遮罩依据原版，未适配未校准画稿"
+  ],
+  "userFeedback": "没有之前版本有质感，重新生成"
+}
