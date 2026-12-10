@@ -1,0 +1,61 @@
+{
+  "status": "候选，未接入",
+  "reference": [
+    960,
+    960
+  ],
+  "packing": {
+    "rows": 4,
+    "core": 832,
+    "overlap": 64,
+    "rowHeight": 240
+  },
+  "original": "../art/v038-unified/stage-1-master.png",
+  "crowns": "../art/v106-development/generated/palm-atlas-crowns-v1.png",
+  "backing": "../art/v106-development/generated/palm-atlas-backing-v1.png",
+  "allowedRects": [
+    [
+      82,
+      67,
+      838,
+      114
+    ],
+    [
+      122,
+      310,
+      291,
+      354
+    ],
+    [
+      405,
+      310,
+      604,
+      354
+    ],
+    [
+      598,
+      240,
+      960,
+      316
+    ],
+    [
+      0,
+      480,
+      960,
+      560
+    ],
+    [
+      0,
+      720,
+      790,
+      800
+    ]
+  ],
+  "maxTipNativePixels": 2,
+  "generator": "内置image_gen",
+  "generatedSources": [
+    "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-54eb6f6f-8fc9-43eb-a8ab-216e5d373784.png",
+    "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-e0e88784-f114-4d4a-bfc7-b28b5607cfc6.png"
+  ],
+  "selfReview": "四条原画横带保布局叶冠/去叶底图已生成，尚未叠图或实际菜单检查，不算覆盖完成。"
+}
