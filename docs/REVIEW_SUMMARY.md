@@ -1,3 +1,7 @@
+# 待用户看：基地顶边色带来源核对
+
+[第2关顶边对比与放大](../verification-current/rooms-hud-seam/stage2-comparison.jpg) · [第4关顶边](../verification-current/rooms-hud-seam/stage4-comparison.jpg) · [原始基地画稿顶边](../verification-current/rooms-hud-seam/source-art-top.png)。第2关绿色斜纹直接来自原始金属屋顶画稿，不是丛林旧图块。尝试扩展HUD背景回退未改变该条纹，代码已撤回，不保留无效修改；不把画稿已有纹理误报为修好的接缝。
+
 # 待用户看：基地纵深入场与瀑布关士兵入场
 
 [第2关纵深跑出的敌人](../verification-current/enemy-entry-depth/stage2-stretch.png) · [第4关纵深跑出的敌人](../verification-current/enemy-entry-depth/stage4-stretch.png) · [第3关顶部入场](../verification-current/enemy-entry-stage3-soldier-pair/stage3-stretch.png) · [24个原生帧后进入画内](../verification-current/enemy-entry-stage3-soldier-pair/stage3-stretch-later.png)。第3关只重播此前从实际菜单记录的控制器按键，没有恢复或注入游戏状态；已排除落石和道具误选。
