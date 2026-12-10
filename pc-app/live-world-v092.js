@@ -29,16 +29,17 @@
   // The native overlay already contains the part inside its window. Complete
   // edge-crossing poses only in the extra viewport, without double blending.
   const left=Math.max(0,Math.min(out.width,(origin.x-view.x)*4)),right=Math.max(0,Math.min(out.width,(origin.x+256-view.x)*4));
-  x.save();x.beginPath();x.rect(0,0,left,out.height);x.rect(right,0,out.width-right,out.height);x.clip();
+  x.save();const edge=window.worldEdgePoses106?.(core,'projectiles');audit.completeEdges=[];
   const displayed=core.worldDisplay096?.displayed,shots=displayed?.stage===level?displayed.projectiles:live.slots.values(),selected=displayed?.stage===level?new Set(displayed.selected):live.displaySlots;
   for(const p of shots){
-   if(!p.sprite||!selected.has(p.slot)||!p.detached&&p.x>origin.x+32&&p.x<origin.x+224)continue;
-   const r=actors.campaign.find(r=>r.code===p.sprite&&r.parts.every(part=>{const base=(part.tile&1)*256+(part.tile&254);return hashes[base]===part.hashes[0]&&hashes[base+1]===part.hashes[1];}));
+   const complete=edge?.get(p.slot);
+   if(!p.sprite||!selected.has(p.slot)||!complete&&!p.detached&&p.x>origin.x+32&&p.x<origin.x+224)continue;
+   const r=complete?.record||actors.campaign.find(r=>r.code===p.sprite&&r.parts.every(part=>{const base=(part.tile&1)*256+(part.tile&254);return hashes[base]===part.hashes[0]&&hashes[base+1]===part.hashes[1];}));
    if(!r){audit.missing.push({slot:p.slot,code:p.sprite});continue;}
    const paletteMap=new Map(r.parts.map(part=>[part.attr&3,p.attr&4?p.attr&3:part.attr&3])),art=actors.paletteArt({...r,paletteMap},core.ppu);
    const [bx,by,w,h]=r.bounds,flip=p.attr&64,flipY=p.attr&128;
    const wx=p.x+(flip?-bx-w:bx),wy=p.y+(flipY?2-by-h:by);
-   x.save();x.globalAlpha*=live.context()?.originalRange?(p.rangeOpacity??1):1;x.translate((wx-view.x+(flip?w:0))*4,(wy-view.y+(flipY?h:0))*4);x.scale(flip?-1:1,flipY?-1:1);x.imageSmoothingEnabled=true;x.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,0,0,w*4,h*4);x.restore();audit.drawn++;if(p.rangeOpacity<1)audit.rangeDrawn.push({slot:p.slot,opacity:p.rangeOpacity,x:p.x,y:p.y});
+   x.save();if(!complete){x.beginPath();x.rect(0,0,left,out.height);x.rect(right,0,out.width-right,out.height);x.clip();}else audit.completeEdges.push({slot:p.slot,code:p.sprite,bounds:[wx,wy,w,h]});x.globalAlpha*=live.context()?.originalRange?(p.rangeOpacity??1):1;x.translate((wx-view.x+(flip?w:0))*4,(wy-view.y+(flipY?h:0))*4);x.scale(flip?-1:1,flipY?-1:1);x.imageSmoothingEnabled=true;x.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,0,0,w*4,h*4);x.restore();audit.drawn++;if(p.rangeOpacity<1)audit.rangeDrawn.push({slot:p.slot,opacity:p.rangeOpacity,x:p.x,y:p.y});
   }
   x.restore();window.liveWorldAudit092=audit;
  }
