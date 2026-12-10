@@ -1,3 +1,9 @@
+# 待用户看：基地纵深入场与瀑布关士兵入场
+
+[第2关纵深跑出的敌人](../verification-current/enemy-entry-depth/stage2-stretch.png) · [第4关纵深跑出的敌人](../verification-current/enemy-entry-depth/stage4-stretch.png) · [第3关顶部入场](../verification-current/enemy-entry-stage3-soldier-pair/stage3-stretch.png) · [24个原生帧后进入画内](../verification-current/enemy-entry-stage3-soldier-pair/stage3-stretch-later.png)。第3关只重播此前从实际菜单记录的控制器按键，没有恢复或注入游戏状态；已排除落石和道具误选。
+
+第2/4关截图反映原版纵深入口，不是水平屏边验收；第3关入场时位于物理屏幕顶边，画外部分自然不可见，进入画内后完整。当前仅是这些位置和姿态的画面复核，不当八关全程连续性已过。
+
 # 待用户看：第7、8关敌人入场重新取景
 
 [第7关左边入场士兵](../verification-current/enemy-entry-filtered/stage7-wide.png) · [同帧拉伸](../verification-current/enemy-entry-filtered/stage7-stretch.png) · [第8关跨原窗口的异形](../verification-current/enemy-entry-filtered/stage8-wide.png) · [同帧拉伸](../verification-current/enemy-entry-filtered/stage8-stretch.png)。这次按原生姿态来源筛选士兵/异形，实际菜单、普通按键、不注入对象状态。第8关怪物原窗口坐标x236、宽24，已跨256边界；真宽屏图里完整显示，并非道具冒充。
