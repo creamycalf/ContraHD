@@ -1,0 +1,17 @@
+{
+  "status": "未开始",
+  "nativeSize": [
+    3328,
+    240
+  ],
+  "layoutGuide": "layout-guide-native.png",
+  "guideIsNewArt": false,
+  "palette": "夜景、灰色岩石、清楚棕榈",
+  "layers": [
+    "无前景树冠底板",
+    "逐棵透明树冠及位置/支点",
+    "水面遮罩"
+  ],
+  "approvalBeforeUpscale": true,
+  "generationError": "image generation failed: connection failed: error sending request"
+}

@@ -1,3 +1,16 @@
+# 待用户看：新分工后的画面复核（2026-12-10）
+
+最高依据：任务文件末尾“2026-12-10 新分工”和“2026-12-10 动效范围定稿”。第1/3/5/6关环境动效程序全部由审查方负责；Codex不再修改相关实现。入口已关闭两种已接树冠候选，河流、瀑布保持原状。下方历史动效样片均不代表当前启用或用户认可。
+
+- 子弹：[第1关](../verification-current/division-handoff-shots/stage1-stretch.png)，[第5关](../verification-current/division-handoff-shots/stage5-stretch.png)，[八关复拍记录](../verification-current/division-handoff-shots/report.json)。本轮复拍，默认弹沿用15像素版本；不是五武器或全程验收。
+- 拉伸：[八关三比例已有对比](../verification-current/seven-scene-fill21/stretch-contact.jpg)。历史候选，仍待运动、脚底和命中复核。
+- 被切：[雪地炮手已有修后图](../verification-current/seven-snow-complete-r2/after-140.png)。历史局部结果，全程连续性未通过。
+- 第1关重画：[3328×240整关布局参考](../art/stage1-layered-redraw/layout-guide-native.png)。这是从旧画稿展开的布局参考，**不是新画稿**。生图工具连接失败，本轮没有生成新底板、透明树冠或水面遮罩；没有放大或接入。
+
+第1关分层交付要求：同尺寸无前景树冠底板、每棵树冠RGBA及世界位置/树干顶端支点、水面黑白遮罩；整图由这些层合成，交付时仅对这一素材合成做逐像素核对。先确认原生整关构图，再做高清。六项修复尚未全部完成，不出Release。
+
+---
+
 ## 待用户看：第3关加载后进入12秒（2026-12-10）
 
 已在加载遮挡期间准备整关画稿、三个Boss状态的GPU纹理、原底图、瀑布256×2160遮罩与1024×1536水流贴图，初始存档也在解锁输入前写完。加载准备期间原生帧645不变，GL0，四张画稿纹理缓存保留复用。下方是实际练习菜单进入后正常按键，不是种子截图。
