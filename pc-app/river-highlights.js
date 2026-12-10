@@ -2,7 +2,7 @@
 (()=>{
  const mask=new Image(),ripples=new Image();mask.src='../art/environment-river/stage1-source-water-mask.png';ripples.src='../art/v106-development/generated/river-highlights.png';let shores=[];
  (window.environmentResources106??=[]).push(Promise.all([mask.decode(),ripples.decode(),fetch('../art/environment-river/shore-nodes.json').then(r=>r.json()).then(j=>shores=j.segments)]).catch(e=>{window.riverHighlightsError=String(e);}));
- const tile=document.createElement('canvas');tile.height=240;const c=tile.getContext('2d');let lastKey='';
+ const tile=document.createElement('canvas');tile.height=240;const c=tile.getContext('2d',{willReadFrequently:true});let lastKey='';
  const previous=paint;paint=function(){const result=previous();if(!nes||level!==0||!effects||!gameplayPresentationActive()||!mask.complete||!mask.naturalWidth||!ripples.complete||!ripples.naturalWidth)return result;
  const origin=renderer.getOrigin(renderer.worldStages[0],nes.ppu),mode=document.body.dataset.display,out=mode==='stretch'?$('stretch-screen'):mode==='wide'?$('wide-screen'):screen;if(!out||out.hidden)return result;
  const w=out.width,wide=mode==='wide'&&w>1024,view=wide?renderer.wideWorld.viewport(0,origin,w/960):{x:origin.x,width:256},nativeWidth=Math.ceil(view.width),phase=Math.floor(clock*30),key=view.x+':'+nativeWidth+':'+phase,time=phase/30;

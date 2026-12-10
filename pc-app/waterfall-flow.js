@@ -2,7 +2,7 @@
 (()=>{
  const mask=new Image(),flow=new Image();mask.src='../art/environment-waterfall/stage3-source-water-mask.png';flow.src='../art/v106-development/generated/waterfall-flow-b.png';
  let foamNodes=[];const resources=Promise.all([mask.decode(),flow.decode(),fetch('../art/environment-waterfall/foam-nodes.json').then(r=>r.json()).then(j=>foamNodes=j.nodes)]).catch(e=>{window.waterfallFlowError=String(e);});(window.environmentResources106??=[]).push(resources);
- const work=document.createElement('canvas');work.width=256;work.height=240;const c=work.getContext('2d');let lastKey='';
+ const work=document.createElement('canvas');work.width=256;work.height=240;const c=work.getContext('2d',{willReadFrequently:true});let lastKey='';
  const previous=paint;paint=function(){const result=previous();if(!nes||level!==2||!effects||!gameplayPresentationActive()||!mask.complete||!mask.naturalWidth||!flow.complete||!flow.naturalWidth)return result;
  const origin=renderer.getOrigin(renderer.worldStages[2],nes.ppu);if(origin.y+240<480||origin.y>2160)return result;const mode=document.body.dataset.display,out=mode==='stretch'?$('stretch-screen'):mode==='wide'?$('wide-screen'):screen;if(!out||out.hidden)return result;
  const phase=Math.floor(clock*30),key=origin.y+':'+phase,time=phase/30;if(key!==lastKey){lastKey=key;c.clearRect(0,0,256,240);
