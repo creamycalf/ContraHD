@@ -9,3 +9,5 @@
 6. 当前矩阵工具tools/run-evening-performance-matrix.cjs，输出verification-current/evening-performance-matrix。一次仅测一组，避免争GPU；48格最终汇总与exe10分钟待齐。
 7. 打包清单已补Claude所有素材，js由原有pc-app/*.js清单带入，复制检查通过。提交06b2998；预热提交5350d25。
 8. 入口和surface-detail-v044.js接手时已有修改，未覆盖、未纳入提交。关底延伸样片保留，默认拉伸不变。
+
+最新性能矩阵完成48/48，33通过15未过，见PERF_EVENING_MATRIX.md。exe十分钟进行中。敌人复核图在evening-enemy-entry，2/3/4未取到屏边，7/8边缘对象含道具，不算全八关通过。
