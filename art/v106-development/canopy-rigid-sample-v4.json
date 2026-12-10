@@ -17,12 +17,12 @@
   ],
   "crowns": [],
   "maxTipNativePixels": 2,
-  "notes": "One-screen isolated composition only, not installed; one texture reused, variation set and placement need review. No gameplay or collision change.",
-  "selfReview": "Rigid-motion/ground protection passed, but crown sharpness/yellow tone differs from original backdrop. Not runtime accepted.",
-  "proof": "verification-current/seven-canopy-sample/report.json",
+  "notes": "第一段大棕榈原画叶冠候选，运行开启；世界1362..1558，非全关覆盖。",
+  "selfReview": "当前多组树冠实现下，真实菜单三模式只读、暂停、相位返回、人物层不变通过。",
+  "proof": "verification-current/seven-live-tall-canopy-groups/report.json",
   "videos": [
-    "video/seven-canopy-sample/canopy-full-10s.mp4",
-    "video/seven-canopy-sample/canopy-zoom-10s.mp4"
+    "video/seven-live-canopy-v4/canopy-full-10s.mp4",
+    "video/seven-live-canopy-v4/canopy-zoom-10s-r2.mp4"
   ],
   "generation": {
     "tool": "built-in image_gen",

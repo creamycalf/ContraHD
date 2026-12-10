@@ -1,0 +1,76 @@
+{
+  "status": "候选",
+  "worldOrigin": [
+    218,
+    0
+  ],
+  "nativeScale": 4,
+  "static": "../art/environment-sample/scene-300-static.png",
+  "crown": "../art/v106-development/generated/palm-small-crowns-218-v2.png",
+  "backing": "../art/v106-development/generated/palm-small-backing-218-v1.png",
+  "allowedRect": [
+    16,
+    274,
+    1008,
+    446
+  ],
+  "cluster": {
+    "pivot": [
+      512,
+      440
+    ],
+    "period": 4.8,
+    "phase": 1,
+    "width": 1024,
+    "height": 960,
+    "radius": 525
+  },
+  "maxTipNativePixels": 2,
+  "generatedSources": [
+    "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-a8924920-3fc1-47d1-a1d0-adc3a30206da.png",
+    "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-8feb71c1-6b27-4f82-9619-8b6244406e7b.png"
+  ],
+  "tool": "内置image_gen",
+  "intent": "原画小棕榈叶冠透明提取与去叶底图，位置/配色不重设计。草/平台/岩石不得进入运动区域。",
+  "selfReview": "原位静态/左右相位叠图已审，树干恢复仅原图棕色像素，无矩形底板；下方446像素以下与原图逐像素相同。真实菜单三模式只读、暂停、相位返回、人物前景不变通过。覆盖222..470，非全关。",
+  "crowns": [],
+  "staticTrunks": [
+    [
+      29,
+      375,
+      16,
+      71
+    ],
+    [
+      228,
+      365,
+      16,
+      81
+    ],
+    [
+      409,
+      382,
+      16,
+      64
+    ],
+    [
+      574,
+      360,
+      16,
+      86
+    ],
+    [
+      739,
+      380,
+      16,
+      66
+    ],
+    [
+      913,
+      373,
+      16,
+      73
+    ]
+  ],
+  "runtimeEnabled": true
+}
