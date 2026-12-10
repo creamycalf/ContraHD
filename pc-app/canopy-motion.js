@@ -23,7 +23,7 @@
  })));
  const layer=canvas();layer.id='canopy-background';layer.hidden=true;renderer.canvas.after(layer);Object.assign(layer.style,{position:'absolute',inset:'0',width:'100%',height:'100%',pointerEvents:'none',zIndex:'0'});
  function draw(x,view,k,width){
-  if(!window.canopy106Enabled||!effects||!materials||!showHD||level!==0||!gameplayPresentationActive())return false;
+  if(window.canopyAtlasActive106||!window.canopy106Enabled||!effects||!materials||!showHD||level!==0||!gameplayPresentationActive())return false;
   const visible=[],key=Math.floor(clock*60),time=key/60;
   for(const group of groups){
    const {spec,crown,backing,trunks,work,mask,context}=group,[l,,r]=spec.allowedRect,start=spec.worldOrigin[0];if(view.x+view.width<start+l/4||view.x>start+r/4)continue;

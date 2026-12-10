@@ -1,0 +1,16 @@
+{
+  "scope": "Derived rendering coverage, not gameplay geometry or accepted animation",
+  "size": [
+    1254,
+    1254
+  ],
+  "coveredPixels": 305512,
+  "outsideAllowed": 0,
+  "channels": {
+    "R": "local crown replacement coverage",
+    "G": "original warm trunk preservation",
+    "B": "allowed foliage region",
+    "A": "opaque data"
+  },
+  "maxTipNativePixels": 2
+}

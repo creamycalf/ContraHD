@@ -57,5 +57,11 @@
     "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-54eb6f6f-8fc9-43eb-a8ab-216e5d373784.png",
     "C:/Users/lxx/.codex/generated_images/01a246d4-b747-7652-b3c5-49ff6aed4272/exec-e0e88784-f114-4d4a-bfc7-b28b5607cfc6.png"
   ],
-  "selfReview": "四条原画横带保布局叶冠/去叶底图已生成，尚未叠图或实际菜单检查，不算覆盖完成。"
+  "selfReview": "默认关闭。生成RGB版15位置三模式45组只读/冻结/返回通过，但局部叶色不够清楚，未通过美术；现改为原图RGB只借透明轮廓，400位置局部重验通过，仍缺新版本整关视觉复核。",
+  "runtimeEnabled": false,
+  "mask": "../art/v106-development/canopy-atlas-mask-v1.png",
+  "proof": [
+    "verification-current/seven-canopy-atlas-route/report.json",
+    "verification-current/seven-canopy-atlas-original-rgb/report.json"
+  ]
 }
