@@ -1,0 +1,13 @@
+{
+  "status": "否定，仍改变石块与草叶形状",
+  "sourceSize": [
+    640,
+    640
+  ],
+  "outputSize": [
+    1254,
+    1254
+  ],
+  "meanAbsoluteDifference": 8.272740071614583,
+  "installed": false
+}

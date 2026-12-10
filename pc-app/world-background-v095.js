@@ -38,8 +38,8 @@ class WorldBackground095 {
    if(foreground||cell.continuous){const tint=this.tints;signature+=':'+ppu.imgPalette.slice(pal,pal+4).join(',')+':'+(tint?[tint.global,tint.fade[pal/4],...tint.palette[pal/4]].join(','):'');}
   }
   const cacheKey=stage+':'+bx+':'+by,cached=this.cache.get(cacheKey);if(cached?.signature===signature)return cached;
-  if(!cells.some(c=>c?.foreground)){const result={canvas:null,signature,missing:[]};this.cache.set(cacheKey,result);return result;}
-  const canvas=document.createElement('canvas');canvas.width=canvas.height=128;const cx=canvas.getContext('2d',{willReadFrequently:true}),im=cx.createImageData(128,128),nativeMask=new Uint8Array(1024),missing=[];
+  if(!cells.some(c=>c?.foreground)){const result={canvas:null,spareCanvas:cached?.canvas||cached?.spareCanvas,signature,missing:[]};this.cache.set(cacheKey,result);return result;}
+  const canvas=cached?.canvas||cached?.spareCanvas||document.createElement('canvas');if(canvas.width!==128)canvas.width=128;if(canvas.height!==128)canvas.height=128;const cx=canvas.getContext('2d',{willReadFrequently:true}),im=cx.createImageData(128,128),nativeMask=new Uint8Array(1024),missing=[];cx.clearRect(0,0,128,128);
   if(cells.some(c=>c?.foreground&&c.continuous)){
    const pack=s.packing,row=Math.max(0,Math.min(pack.rows-1,Math.floor(bx/pack.core))),reference=s.reference_dimensions,image=s.originalImage,sx=(bx-row*pack.core+pack.overlap)*image.width/reference[0],sy=(row*240+by)*image.height/reference[1];cx.drawImage(image,sx,sy,32*image.width/reference[0],32*image.height/reference[1],0,0,128,128);
    const pixels=cx.getImageData(0,0,128,128),tints=this.tints;
