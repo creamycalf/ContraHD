@@ -4,7 +4,7 @@
 2. 继续拉伸、人物不变形、裁切、子弹、色差、性能；每项先在REVIEW_SUMMARY顶部放“待用户看”截图或视频，再做必要回归。停止逐字节全量证明。
 3. 当前新复拍：verification-current/division-handoff-shots；原15px默认弹保持。
 4. 第1关原生3328×240，13屏；旧画稿960×960四行打包，每行832有效像素、左右64重叠。
-5. art/stage1-layered-redraw/layout-guide-native.png仅旧图展开参考，不是新画稿；本轮imagegen连接失败，没有新图。不得把旧图展开或插值称重画。
+5. art/stage1-layered-redraw/layout-guide-native.png仅旧图展开参考，不是新画稿；首次imagegen连接失败；重试生成baseplate-rejected-r1.png（1476×1065、上下白边、尺寸不符），已否定，仍无可用新底板。不得把旧图展开或插值称重画。
 6. 重画按灰岩、清楚棕榈的3块参考，整关连续夜景；先底板与逐棵透明树冠，记录位置/支点，附同尺寸水面遮罩。完整图由图层合成并核对。用户确认前不放大、不接入。
 7. 审查方动效素材需求出现后按需出图；动效技术验收由审查方协调。
 8. 现有pc-app/surface-detail-v044.js有接手前未提交改动，未动、未纳入本次提交。

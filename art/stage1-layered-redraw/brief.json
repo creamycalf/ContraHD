@@ -1,5 +1,5 @@
 {
-  "status": "未开始",
+  "status": "否定",
   "nativeSize": [
     3328,
     240
@@ -13,5 +13,12 @@
     "水面遮罩"
   ],
   "approvalBeforeUpscale": true,
-  "generationError": "image generation failed: connection failed: error sending request"
+  "generationError": "image generation failed: connection failed: error sending request",
+  "generatedCandidate": "baseplate-rejected-r1.png",
+  "actualSize": [
+    1476,
+    1065
+  ],
+  "reason": "上下白边、输出尺寸不符；地形轮廓未经核对，不可接入。未交付逐棵透明树冠与遮罩。",
+  "layoutGuideExactCollision": false
 }
