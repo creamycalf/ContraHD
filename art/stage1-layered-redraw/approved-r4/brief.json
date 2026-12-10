@@ -1,0 +1,29 @@
+{
+  "status": "两次保真超分尝试未达标",
+  "source": "user-approved-source.png",
+  "instructions": "保持原图质感、亮度、色调、构图，只增强高清细节；不再改成偏暗粗糙风格",
+  "supersedes": [
+    "segments-r2塑料稿",
+    "segments-r3暗粗糙材质稿"
+  ],
+  "installed": false,
+  "attempts": [
+    {
+      "file": "enhance-attempt1.png",
+      "size": [
+        1330,
+        1182
+      ],
+      "accepted": false
+    },
+    {
+      "file": "enhance-attempt2.png",
+      "size": [
+        1330,
+        1182
+      ],
+      "accepted": false
+    }
+  ],
+  "reason": "生成器仍改变原图细部且输出未达2倍或4K，不能称原图保真高清版"
+}
