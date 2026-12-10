@@ -1,0 +1,12 @@
+{
+  "status": "候选",
+  "installed": false,
+  "source": "art/composition-upscale/stage-1/tiles/r0-c0-landing-aligned.png",
+  "backing": "art/v106-development/clear-first-crown-backing-v1.png",
+  "extractionAttempt": "art/v106-development/clear-first-crown-extraction-v1.png",
+  "extractionAccepted": false,
+  "reason": "生成透明提取改变尺寸和位置，样片改用原图RGB及局部语义alpha；未接正式入口。",
+  "video": "video/clear-first-crown-v2/full-10s.mp4",
+  "zoom": "video/clear-first-crown-v2/zoom-10s.mp4",
+  "scope": "清晰第一块素材摆动预览，不代表实战接入、全关恢复或动态门槛通过。"
+}
