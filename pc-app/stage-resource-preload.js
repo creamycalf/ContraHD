@@ -27,9 +27,20 @@
     renderer.preloadedPaintings106.set(image,texture);prepared.push([image.width,image.height]);await nextFrame();
    }
   }
+  const claudeResources=[];
+  if(stage===3){
+   // Warm complete source surfaces during loading, not only a small pattern
+   // sample. These are presentation resources; the native frame stays frozen.
+   for(const name of ['stage3-water-mask-hd.png','stage3-water-tex.webp','stage3-foam-hd.json']){
+    const url='../art/fx-claude/'+name;
+    if(name.endsWith('.json')){const response=await fetch(url);if(!response.ok)throw Error('Missing preload: '+url);await response.json();}
+    else{const image=new Image();image.src=url;await image.decode();const surface=document.createElement('canvas');surface.width=image.naturalWidth;surface.height=image.naturalHeight;const context=surface.getContext('2d');context.drawImage(image,0,0);context.getImageData(0,0,1,1);}
+    claudeResources.push(name);await nextFrame();
+   }
+  }
   for(const prepare of window.stageResourcePreparers106)await prepare(stage);
   // One explicit fence while booting, rather than deferred work on first input.
   if(stage===3)gl.finish();
-  window.stageResourcePreloadAudit106={stage,paintings:prepared,loading:booting,paused,nativeFrame,unchangedFrame:frame===nativeFrame,duration:performance.now()-began};
+  window.stageResourcePreloadAudit106={stage,claudeResources,paintings:prepared,loading:booting,paused,nativeFrame,unchangedFrame:frame===nativeFrame,duration:performance.now()-began};
  };
 })();
