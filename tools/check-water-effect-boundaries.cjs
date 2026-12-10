@@ -1,6 +1,6 @@
 /* Isolated presentation-module check. No live route or gameplay acceptance. */
 const fs=require('fs'),path=require('path'),{chromium}=require('playwright'),{createDevServer}=require('./serve-dev.cjs');
-const R=path.resolve(__dirname,'..'),Q=path.join(R,'verification-current/seven-water-boundaries');
+const R=path.resolve(__dirname,'..'),Q=path.join(R,'verification-current',process.env.CONTRA_WATER_BOUNDARY_FOLDER||'seven-water-boundaries');
 async function main(){
  fs.mkdirSync(Q,{recursive:true});const server=createDevServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
@@ -26,7 +26,7 @@ async function main(){
     const row=await page.evaluate(({stage,mode,at})=>{
      level=stage-1;origin={x:stage===1?at:0,y:stage===3?at:0};document.body.dataset.display=mode;
      const sample=t=>{clock=t;effectTileCopies=[];paint();return effectTileCopies.at(-1);};
-     const a=sample(1),b=sample(1.8),again=sample(1),mask=boundaryMask;
+     const a=sample(1.011),b=sample(1.8),again=sample(1.019),mask=boundaryMask;
      let outside=0,changed=0,repeat=0,visible=0,maskPixels=0;const firstDiff=[];
      const width=mode==='wide'&&stage===1?Math.ceil(1707/960*240):256;
      const coverage=document.createElement('canvas');coverage.width=width;coverage.height=240;const cx=coverage.getContext('2d');cx.drawImage(mask.image,origin.x,origin.y,mode==='wide'&&stage===1?1707/960*240:256,240,0,0,width,240);const allowed=cx.getImageData(0,0,width,240).data;
