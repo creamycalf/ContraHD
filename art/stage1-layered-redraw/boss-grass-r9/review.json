@@ -1,0 +1,13 @@
+{
+  "status": "待用户看，未接入",
+  "source": "source-before.png",
+  "candidate": "candidate.png",
+  "request": "Boss做旧不好看，重新调整；草地太亮，稍微降低",
+  "changes": [
+    "减少长条锈水痕和大片剥落，保留接缝与格栅积垢、少量边角磨损",
+    "草地亮度与荧光黄绿色稍降低，保留草叶层次和夜景颜色"
+  ],
+  "scope": "局部材质与色彩样片；未替换正式素材，未修改游戏或动效代码",
+  "approvedByUser": false,
+  "installed": false
+}

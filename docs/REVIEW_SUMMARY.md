@@ -1,3 +1,11 @@
+# 待用户看 · 第1关关底草地与 Boss
+
+[调整后画稿](../art/stage1-layered-redraw/boss-grass-r9/candidate.png) · [调整前画稿](../art/stage1-layered-redraw/boss-grass-r9/source-before.png)
+
+草台和地面草带的荧光黄绿已减弱，两个代表区域平均亮度分别约降16%和17%。Boss 的长锈痕和大片掉漆已收敛，接缝与格栅仍有积垢，深蓝漆面和红色弱点清晰。画稿为1448×1086，天空也有少量生成色差，待审后再校准关底素材的轮廓和落脚线。
+
+整关 r6 拼图已保存在本地，仍待几何校准及实机三处截图。关底本次只交美术样片。
+
 # 待用户看：雪地进关与连续操作样片
 
 [实际菜单进关10秒视频](../video/loading-compositor-current/entry-current-10s.mp4) · [游戏截图](../video/loading-compositor-current/stage5-current.png)。普通控制器输入，未恢复或注入原生状态；加载期三次合成预热的原生帧保持663不变。视频仅看效果，性能使用另一轮无录制的120秒测量。
