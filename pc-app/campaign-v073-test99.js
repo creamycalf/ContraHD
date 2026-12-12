@@ -36,8 +36,8 @@ window.campaign059=campaign059;
   $('new-game').textContent='开始游戏';$('new-game').disabled=!core||!c.ready;
   $('resume').hidden=false;$('resume').disabled=!core||!c.ready||!has;
   $('resume').textContent='继续游戏';$('practice').textContent='选择关卡';$('practice').disabled=!core||!c.ready;
-  const names={campaign:'闯关模式',challenge:'挑战模式'};
-  $('campaign-status').textContent=c.saveError?'自动存档失败：'+c.saveError:has?`${names[r.mode]} · ${r.character==='red'?'红色主角':'蓝色主角'} · 第 ${(r.restartRequired&&r.mode==='challenge'?0:r.stage)+1} 关${r.restartRequired?' · 重新出发':` · 剩余 ${r.remaining} 条命`}`:c.profile.cleared.length?`已通关 ${c.profile.cleared.length} / 8 关`:'新的征程，从第一关出发';
+  const names={campaign:'剧情模式',challenge:'闯关模式'};
+  $('campaign-status').textContent=c.saveError?'自动存档失败：'+c.saveError:has?`${names[r.mode]} · ${r.character==='red'?'兰斯':'比尔'} · 第 ${(r.restartRequired&&r.mode==='challenge'?0:r.stage)+1} 关${r.restartRequired?' · 重新出发':` · 剩余 ${r.remaining} 条命`}`:c.profile.cleared.length?`已通关 ${c.profile.cleared.length} / 8 关`:'新的征程，从第一关出发';
   document.querySelectorAll('#stage-grid .mission').forEach((b,i)=>{const unlocked=c.canSelectStage(i);b.disabled=!core||!unlocked;b.classList.toggle('locked',!unlocked);b.setAttribute('aria-label',`第${i+1}关 ${missions[i][0]} 测试开放，可直接进入`);b.querySelector('.stage-lock').textContent='测试开放 · 可直接进入';});
   $('stage-unlock-summary').textContent='测试版全部 8 关已开放，可直接选择任意关卡。';
  };
@@ -54,10 +54,17 @@ window.campaign059=campaign059;
   c.chooseCharacter(c.selection.character);c.drawPortraits();
  };
  c.chooseCharacter=character=>{c.selection.character=character;for(const b of document.querySelectorAll('[data-character]'))b.setAttribute('aria-pressed',String(b.dataset.character===character));};
+ const faces=new Image();
  c.drawPortraits=()=>{
-  const sprite=actors.playerCampaign?.find(s=>s.sw>0&&s.sh>0);if(!sprite)return;
-  for(const character of ['blue','red']){const canvas=$('portrait-'+character),cx=canvas.getContext('2d');cx.clearRect(0,0,canvas.width,canvas.height);let art=sprite;if(character==='red')art=c.tint(sprite);const scale=Math.min(150/art.sw,230/art.sh);cx.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,(canvas.width-art.sw*scale)/2,250-art.sh*scale,art.sw*scale,art.sh*scale);}
+  if(!faces.naturalWidth)return;
+  for(const [i,name] of ['blue','red'].entries()){
+   const canvas=$('portrait-'+name);
+   canvas.width=480;canvas.height=640;
+   const cx=canvas.getContext('2d');cx.imageSmoothingQuality='high';
+   cx.drawImage(faces,i*768+2,0,764,1024,0,0,480,640);
+  }
  };
+ faces.onload=c.drawPortraits;faces.src='../art/v001/accepted/faces-v109-r2.png';
  const tints=new WeakMap();
  c.tint=function(art){
   let cache=tints.get(art.image);if(!cache){cache=new Map();tints.set(art.image,cache);}const key=[art.sx,art.sy,art.sw,art.sh].join('/');if(cache.has(key))return cache.get(key);
@@ -178,7 +185,7 @@ window.campaign059=campaign059;
  Promise.all([window.hdReady,window.campaignReady059]).then(([hd])=>{if(hd){boot059.finish();screenState('title');c.drawPortraits();c.sync();}else{boot059.failed=true;$('boot-detail').textContent='高清资源未准备好，请重新加载。'+(gameBootState.hdError||'');$('boot-reload').hidden=false;c.sync();}});
  // The native HUD count still follows native reserves and this wrapper changes
  // only the pre-game placeholder from the retired 99-life development mode.
- const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent=String(c.initialLives('campaign'));else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.73 TEST99 · ${c.profile.run.mode==='challenge'?'挑战模式':'闯关模式'} · ${c.profile.run.character==='red'?'红色主角':'蓝色主角'}`;return result;};
+ const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent=String(c.initialLives('campaign'));else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.73 TEST99 · ${c.profile.run.mode==='challenge'?'闯关模式':'剧情模式'} · ${c.profile.run.character==='red'?'兰斯':'比尔'}`;return result;};
  window.runVerification=async()=>{
   verifying=true;await pcReady;if(!await hdReady)throw Error('HD not ready');await campaignReady059;
   const c=campaign059,checks={boot:boot059.percent===100,noCompatibilityEntry:!$('boot-compatible')},stages=[];

@@ -52,12 +52,24 @@ function transitionActive048(){
  const b=nes.mmap.toJSON().jpChrBanks[0];
  return m[0x2c]<=3||m[0x2c]===10&&[49,50].includes(b);
 }
+// Use the first 84 existing non-play frames for the next mission card.
+let cardCore109,cardFrames109=0;
+function showCard109(){
+ const m=nes.cpu.mem;
+ if(cardCore109!==nes){cardCore109=nes;cardFrames109=0;}
+ if(!started||booting||m[0x18]!==5||gameplayPresentationActive()){
+  cardFrames109=0;return false;
+ }
+ const next=m[0x30]+(m[0x2c]===10?1:0);
+ if(next<1||next>7||!(m[0x2c]===10||m[0x2c]<=3))return false;
+ return ++cardFrames109<=84;
+}
 const originalTick048=tick;
 tick=function(){
  const deferred=deferFramePaint,wasTransition=transitionActive048();deferFramePaint=true;
  try{
   originalTick048();
-  if(started&&!booting&&window.transitionFastForwardEnabled&&(wasTransition||transitionActive048())){
+  if(started&&!booting&&window.transitionFastForwardEnabled&&!showCard109()&&(wasTransition||transitionActive048())){
    const heldKeys=[...keys].filter(code=>![pad.BUTTON_START,pad.BUTTON_SELECT].includes(bindings[code])),heldPad=[...gamepadButtons].filter(b=>![pad.BUTTON_START,pad.BUTTON_SELECT].includes(b));
    releaseKeys();skipPresentation048=true;let steps=0;
    try{while((transitionActive048()||nes.cpu.mem[0x18]===5&&nes.cpu.mem[0x2c]===4&&!nativeControlReady048())&&steps<2400){originalTick048();steps++;}}
