@@ -1,0 +1,55 @@
+{
+  "stage": 1,
+  "width": 3840,
+  "height": 3840,
+  "chunks": [
+    {
+      "file": "0-0.webp",
+      "box": [
+        0,
+        0,
+        2048,
+        2048
+      ]
+    },
+    {
+      "file": "2048-0.webp",
+      "box": [
+        2048,
+        0,
+        3840,
+        2048
+      ]
+    },
+    {
+      "file": "0-2048.webp",
+      "box": [
+        0,
+        2048,
+        2048,
+        3840
+      ]
+    },
+    {
+      "file": "2048-2048.webp",
+      "box": [
+        2048,
+        2048,
+        3840,
+        3840
+      ]
+    }
+  ],
+  "source": [
+    "segment01-generated.png",
+    "segment02-generated.png",
+    "segment03-baseplate.png",
+    "segment04-shore-corrected.png",
+    "segment05-corrected.png",
+    "segment06-corrected.png",
+    "../boss-grass-r9/candidate.png"
+  ],
+  "originalFile": "master.webp",
+  "fortressPreservedFromWorldX": 3200,
+  "notes": "4x runtime sampling grid; source detail density varies, not certified 4.5x"
+}

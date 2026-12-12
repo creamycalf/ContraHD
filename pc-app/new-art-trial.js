@@ -22,36 +22,37 @@
  class TrialScenes{
   constructor(renderer){this.r=renderer;this.enabled=false;this.assets=new Map();this.originals=new Map();this.loading=new Set();this.failures={};this.manifest=null;}
   async load(stage){
-   if([1,8].includes(stage))return {stage,uniformOriginal:true,full:true};
+   if(stage===8)return {stage,uniformOriginal:true,full:true};
    if(this.assets.has(stage))return this.assets.get(stage);
    const promise=(async()=>{
-    const manifest=await(this.manifest??=loadManifest()),entry=manifest.stages.find(s=>s.stage===stage);if(!entry)throw Error('缺少关卡画稿');
-    const chunks=await Promise.all(entry.chunks.map(async c=>({...c,image:await image('../art/new-art-trial/'+c.file)})));
+    const manifest=await(this.manifest??=loadManifest()),entry=stage===1?await fetch('../art/stage1-layered-redraw/runtime-r6/manifest.json').then(r=>{if(!r.ok)throw Error('第一关画稿清单加载失败');return r.json();}):manifest.stages.find(s=>s.stage===stage);if(!entry)throw Error('缺少关卡画稿');
+    const root=stage===1?'../art/stage1-layered-redraw/runtime-r6/':'../art/new-art-trial/';
+    const chunks=await Promise.all(entry.chunks.map(async c=>({...c,image:await image(root+c.file)})));
     if(chunks.some(c=>c.image.width>4096||c.image.height>4096))throw Error('手机候选图片超过4096');
     const canvas=document.createElement('canvas');canvas.width=canvas.height=1;
-    return {...entry,chunks,canvas,key:null,rects:[]};
+    return {...entry,chunks,canvas,originalImage:entry.originalFile?await image(root+entry.originalFile):null,key:null,rects:[]};
    })();this.assets.set(stage,promise);return promise;
   }
   copy(asset,context,box,dx,dy){
    for(const c of asset.chunks){const x=Math.max(box[0],c.box[0]),y=Math.max(box[1],c.box[1]),right=Math.min(box[2],c.box[2]),bottom=Math.min(box[3],c.box[3]);if(right<=x||bottom<=y)continue;context.drawImage(c.image,x-c.box[0],y-c.box[1],right-x,bottom-y,dx+x-box[0],dy+y-box[1],right-x,bottom-y);}
   }
   async apply(stage){
-   if([1,8].includes(stage)){window.uniformOriginalArtStages=[1,8];return;}
+   if(stage===8){window.uniformOriginalArtStages=[8];return;}
    const r=this.r,s=r.worldStages[stage-1];if(this.originals.has(stage)||this.loading.has(stage)||this.failures[stage])return;this.loading.add(stage);
    try{
     const a=await this.load(stage);if(!this.enabled)return;
-    const old={image:s.image,unified:stage===1?r.unifiedStageOne.image:null,previous:stage===1?r.previousStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
+    const old={image:s.image,originalImage:s.originalImage,unifiedOriginal:r.unifiedStageOne?.originalImage,previousOriginal:r.previousStageOne?.originalImage,unified:stage===1?r.unifiedStageOne.image:null,previous:stage===1?r.previousStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
     if(stage===3){
      a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;
      r.guardianStates066=old.guardian.map(original=>{const c=document.createElement('canvas');c.width=a.width;c.height=a.height;const x=c.getContext('2d');x.drawImage(a.canvas,0,0);x.drawImage(original,0,0,original.width/3,original.height*320/896,0,0,c.width/3,c.height*320/896);return c;});
      s.image=r.guardianStates066[0];
-    }else{s.image=a.canvas;s.trialAsset=a;if(stage===1){r.unifiedStageOne.image=a.canvas;r.previousStageOne.image=a.canvas;}if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
+    }else{s.image=a.canvas;s.trialAsset=a;if(stage===1){r.unifiedStageOne.image=a.canvas;r.previousStageOne.image=a.canvas;s.originalImage=r.unifiedStageOne.originalImage=r.previousStageOne.originalImage=a.originalImage;}if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
     const limit=window.CONTRA_PC_FULL_ATLAS?Math.min(r.gl.getParameter(r.gl.MAX_TEXTURE_SIZE),16384):4096;
     if(a.width<=limit&&a.height<=limit&&a.width*a.height<=64000000&&!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
     r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};paint();
    }catch(e){this.failures[stage]=e.message;window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}finally{this.loading.delete(stage);}
   }
-  restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.previous)r.previousStageOne.image=o.previous;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}
+  restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;s.originalImage=o.originalImage;if(stage===1){r.unifiedStageOne.originalImage=o.unifiedOriginal;r.previousStageOne.originalImage=o.previousOriginal;}delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.previous)r.previousStageOne.image=o.previous;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}
   set(enabled){this.enabled=!!enabled;if(!enabled)this.restore();else this.apply((window.level||0)+1);window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}
   bind(s,boss,origin,art){
    const r=this.r,gl=r.gl,p=r.wholeProgram,u=n=>gl.getUniformLocation(p,n),a=s.trialAsset;
