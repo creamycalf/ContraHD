@@ -35,10 +35,13 @@ function paintIntermission063(play,hd,terrain){
   const weight=c=>/[，。！？、；：]/.test(c)?3:1,total=Array.from(message).reduce((n,c)=>n+weight(c),0);
   let visible=0,spent=0;for(const c of message){spent+=weight(c);if(spent>progress*total)break;visible++;}
   ctx.save();ctx.fillStyle='#03090f';ctx.fillRect(0,0,1024,960);ctx.fillStyle='#e8e5dc';ctx.font='30px "Microsoft YaHei", sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
-  const lines=[];let line='';for(const c of message){if(ctx.measureText(line+c).width>800&&line){lines.push(line);line='';}line+=c;}if(line)lines.push(line);
+  const lines=['虽然只是一个小的FC游戏，','虽然只是原版重制，','但是原来想也不敢想的事，也通过AI实现了，','由衷的感谢AI帮我解决很多问题'];
+  const box=screen.parentElement,stretch=document.body.dataset.display==='stretch'?Math.max(1,(box.clientWidth/box.clientHeight)/(1024/960)):1;
+  ctx.translate(512,0);ctx.scale(1/stretch,1);
+  const left=-Math.max(...lines.map(line=>ctx.measureText(line).width))/2;
   let remaining=visible,cursor=null;const top=480-(lines.length-1)*29;
-  for(let i=0;i<lines.length;i++){const shown=lines[i].slice(0,remaining);if(shown){ctx.fillText(shown,112,top+i*58);cursor={x:112+ctx.measureText(shown).width+7,y:top+i*58};}remaining=Math.max(0,remaining-lines[i].length);}
-  if(visible<message.length&&Math.floor(frame/30)%2===0){const c=cursor||{x:112,y:top};ctx.fillStyle='#9caeac';ctx.fillRect(c.x,c.y-16,2,31);}
+  for(let i=0;i<lines.length;i++){const shown=lines[i].slice(0,remaining);if(shown){ctx.fillText(shown,left,top+i*58);cursor={x:left+ctx.measureText(shown).width+7,y:top+i*58};}remaining=Math.max(0,remaining-lines[i].length);}
+  if(visible<message.length&&Math.floor(frame/30)%2===0){const c=cursor||{x:left,y:top};ctx.fillStyle='#9caeac';ctx.fillRect(c.x,c.y-16,2,31);}
   ctx.restore();window.endingThanksAudit108={message,nativePhase:5,lines:lines.length,visibleCharacters:visible,totalCharacters:message.length,musicElapsed:elapsed,musicDuration:duration,complete:visible===message.length,nativeClockUnchanged:true};
 
  }else endingThanksClock108=null;
