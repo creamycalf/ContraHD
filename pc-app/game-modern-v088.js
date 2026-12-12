@@ -17,10 +17,31 @@ function menu(open){paused=open;$('menu').hidden=!open;$('stage-menu').hidden=tr
 function gameplayPresentationActive(){const m=nes?.cpu.mem;return !!(started&&m&&m[0x18]===5&&(m[0x2c]===4||m[0x2c]>=4&&m[0x2c]<=10&&nes.mmap.toJSON().jpChrBanks?.[0]===1))}
 // Native transitions and ROM credits must advance visibly in every display mode.
 // This reads the most recent PPU output; it never changes the native clock.
+let endingThanksClock108=null;
 function paintIntermission063(play,hd,terrain){
  window.presentationFlowStats063={branch:play?'gameplay':'native',held:false};
- if(play||!started||booting)return false;
+ if(play||!started||booting){endingThanksClock108=null;return false;}
  ctx.imageSmoothingEnabled=false;ctx.drawImage(raw,0,0,1024,960);
+ // User's ending: native evacuation/island explosion first, then a thank-you
+ // card during the ROM's ending music. Native timers/audio keep advancing.
+ if(nes.cpu.mem[0x18]===6&&nes.cpu.mem[0x19]===5){
+  const message='虽然只是一个小的FC游戏，虽然只是原版重制，但是原来想也不敢想的事，也通过AI实现了，由衷的感谢AI帮我解决很多问题';
+  if(!endingThanksClock108||endingThanksClock108.core!==nes||frame<endingThanksClock108.start)endingThanksClock108={core:nes,start:frame};
+  const cue=music048.data?.cues?.ending,observation=music048.observation;
+  const cueStart=observation?.core===nes&&observation.token?.startsWith('ending:')?observation.at:endingThanksClock108.start;
+  const duration=cue?.duration||77.6166666667,elapsed=Math.max(0,(frame-cueStart)/60);
+  // Reserve a short breath before typing and three seconds to read the ending.
+  const progress=Math.max(0,Math.min(1,(elapsed-.8)/Math.max(1,duration-3.8)));
+  const weight=c=>/[，。！？、；：]/.test(c)?3:1,total=Array.from(message).reduce((n,c)=>n+weight(c),0);
+  let visible=0,spent=0;for(const c of message){spent+=weight(c);if(spent>progress*total)break;visible++;}
+  ctx.save();ctx.fillStyle='#03090f';ctx.fillRect(0,0,1024,960);ctx.fillStyle='#e8e5dc';ctx.font='30px "Microsoft YaHei", sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
+  const lines=[];let line='';for(const c of message){if(ctx.measureText(line+c).width>800&&line){lines.push(line);line='';}line+=c;}if(line)lines.push(line);
+  let remaining=visible,cursor=null;const top=480-(lines.length-1)*29;
+  for(let i=0;i<lines.length;i++){const shown=lines[i].slice(0,remaining);if(shown){ctx.fillText(shown,112,top+i*58);cursor={x:112+ctx.measureText(shown).width+7,y:top+i*58};}remaining=Math.max(0,remaining-lines[i].length);}
+  if(visible<message.length&&Math.floor(frame/30)%2===0){const c=cursor||{x:112,y:top};ctx.fillStyle='#9caeac';ctx.fillRect(c.x,c.y-16,2,31);}
+  ctx.restore();window.endingThanksAudit108={message,nativePhase:5,lines:lines.length,visibleCharacters:visible,totalCharacters:message.length,musicElapsed:elapsed,musicDuration:duration,complete:visible===message.length,nativeClockUnchanged:true};
+
+ }else endingThanksClock108=null;
  window.presentationFlowStats063={branch:nes.cpu.mem[0x18]===6?'ending-native':'intermission-native',held:false,stage:level+1,frame,nativeRoutine:nes.cpu.mem[0x2c]};
  return true;
 }
