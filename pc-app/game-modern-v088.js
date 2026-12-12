@@ -15,19 +15,16 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 function toast(text){$('toast').textContent=text;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2600)}
 function menu(open){paused=open;$('menu').hidden=!open;$('stage-menu').hidden=true;$('resume').hidden=!started;$('save').hidden=!started;releaseKeys();audio.clear();if(!open){if(renderAssetsReady)compatibleSession=false;renderStatus();audio.unlock?.();screen.focus()}}
 function gameplayPresentationActive(){const m=nes?.cpu.mem;return !!(started&&m&&m[0x18]===5&&(m[0x2c]===4||m[0x2c]>=4&&m[0x2c]<=10&&nes.mmap.toJSON().jpChrBanks?.[0]===1))}
-// Non-play frames must never fall through to a raw NES frame in HD mode.
-// Reuse flow-v058's existing last-gameplay capture; the native clock keeps running.
+// Native transitions and ROM credits must advance visibly in every display mode.
+// This reads the most recent PPU output; it never changes the native clock.
 function paintIntermission063(play,hd,terrain){
  window.presentationFlowStats063={branch:play?'gameplay':'native',held:false};
- if(play||!started||booting||!(hd||terrain)||window.hdTransitionGuard063===false)return false;
- const cached=ending048.previousFrameCore===nes&&ending048.previousFrame;
- ctx.fillStyle='#03090f';ctx.fillRect(0,0,1024,960);
- if(cached)ctx.drawImage(ending048.previousFrame,0,0,1024,960);
- const ending=hd&&nes.cpu.mem[0x18]===6;
- if(ending)presentation.drawCinematic(ctx,nes,lastFrameBuffer);
- window.presentationFlowStats063={branch:ending?'ending':'intermission',held:!!cached,stage:level+1,frame,nativeRoutine:nes.cpu.mem[0x2c]};
+ if(play||!started||booting)return false;
+ ctx.imageSmoothingEnabled=false;ctx.drawImage(raw,0,0,1024,960);
+ window.presentationFlowStats063={branch:nes.cpu.mem[0x18]===6?'ending-native':'intermission-native',held:false,stage:level+1,frame,nativeRoutine:nes.cpu.mem[0x2c]};
  return true;
 }
+
 function paint(){
  if(!nes)return;
  const livesText=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';if($('lives-count').textContent!==livesText)$('lives-count').textContent=livesText;ctx.imageSmoothingEnabled=false;

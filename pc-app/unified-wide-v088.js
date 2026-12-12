@@ -44,7 +44,12 @@
  }
  function draw(){
   window.projectionSidesAudit=null;const mode=document.body.dataset.display;
-  if(mode==='stretch'){audit('scene-stretch-native-background');if(!output.hidden)output.hidden=true;if(backdrop.hidden)backdrop.hidden=false;if(screen.style.opacity!=='0')screen.style.opacity='0';return;}
+  if(mode==='stretch'){
+   const nativeFrame=!nes||!gameplayPresentationActive()||!showHD||!materials;
+   output.hidden=true;backdrop.hidden=nativeFrame;
+   screen.style.opacity=nativeFrame?'1':'0';screen.style.objectFit='fill';
+   audit(nativeFrame?'stretch-native-transition':'scene-stretch-native-background');return;
+  }
   if(mode!=='wide'){audit('original');output.hidden=true;backdrop.hidden=true;screen.style.opacity='1';screen.style.objectFit='contain';return;}
   const w=Math.max(1,Math.round(960*(screen.parentElement.clientWidth||innerWidth)/(screen.parentElement.clientHeight||innerHeight)));if(output.width!==w){output.width=w;output.height=960;}
   output.hidden=false;screen.style.opacity='0';x.clearRect(0,0,w,960);
