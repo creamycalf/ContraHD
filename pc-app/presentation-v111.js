@@ -28,8 +28,9 @@
     const shift=lowShelf?58:Math.min(25,Math.max(0,-valid[Math.floor(valid.length*.75)]-2));
     if((lowShelf||valid.length>=(r-l)*.7)&&shift>1&&!(left===3008&&y===208)){
      const top=lowShelf?88:56,height=top+56;
-     const strip=canvas((r-l)*4,height),a=strip.getContext('2d');
-     a.drawImage(original,l*4,Y-top-shift,strip.width,height,0,0,strip.width,height);
+     const start=lowShelf?Math.max(0,l-6):l;
+     const strip=canvas((r-start)*4,height),a=strip.getContext('2d');
+     a.drawImage(original,start*4,Y-top-shift,strip.width,height,0,0,strip.width,height);
      a.globalCompositeOperation='destination-in';
      for(const [u,v,fade] of [[strip.width,0,14],[0,height,lowShelf?20:32]]){
       const g=a.createLinearGradient(0,0,u,v);
@@ -37,7 +38,7 @@
       g.addColorStop(1-fade/(u+v),'#fff');g.addColorStop(1,'transparent');
       a.fillStyle=g;a.fillRect(0,0,strip.width,height);
      }
-     ctx.drawImage(strip,l*4,Y-top);
+     ctx.drawImage(strip,start*4,Y-top);
     }
     samples.push([left,y,right,row,shift,offsets.filter(v=>v!==null).length]);
    }

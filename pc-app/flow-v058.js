@@ -66,6 +66,22 @@ function showCard109(){
 }
 // Bound catch-up work per call. Consume only native non-interactive frames.
 let skipCore111,skipHeld111=false,skipOutro111=false,preload111=-1;
+// Decode and assemble individual strips while settlement is playing. Never bind
+// an unfinished atlas or change live scene state. The normal loader wins races.
+async function prepareAtlas114(trial,next){
+ const a=await trial.load(next);
+ if(!window.CONTRA_PC_FULL_ATLAS||next===3||a.full||!a.chunks)return;
+ const limit=renderer.gl.getParameter(renderer.gl.MAX_TEXTURE_SIZE);
+ if(Math.max(a.width,a.height)>limit||a.width*a.height>64000000)return;
+ const surface=document.createElement('canvas');surface.width=a.width;surface.height=a.height;
+ const ctx=surface.getContext('2d');
+ for(const c of a.chunks){
+  await new Promise(requestAnimationFrame);
+  if(!trial.enabled||trial.loading.has(next)||trial.originals.has(next)||a.full)return;
+  ctx.drawImage(c.image,c.box[0],c.box[1]);
+ }
+ a.canvas=surface;a.full=true;
+}
 function outro111(){
  if(!started||booting||!nes)return false;
  const m=nes.cpu.mem;
@@ -78,7 +94,7 @@ function outro111(){
   const trial=renderer.trialScenes;
   if(trial?.enabled){
    const next=level+2,start=performance.now();
-   Promise.all([trial.load(next),...(window.stageResourcePreparers106||[]).map(fn=>fn(next))])
+   Promise.all([prepareAtlas114(trial,next),...(window.stageResourcePreparers106||[]).map(fn=>fn(next))])
     .then(()=>{(window.earlyLoad111??={})[next]=performance.now()-start})
     .catch(e=>{window.preloadError111=String(e)});
   }

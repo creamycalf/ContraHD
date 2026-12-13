@@ -5,7 +5,7 @@
  function hatch(atlas,open){
   const c=surface(164,336),g=c.getContext('2d');
   g.scale(4,4);g.translate(4,10);
-  const metal=(u,v,w,h,x,y,a,b)=>g.drawImage(atlas,u*8,v*8,w*8,h*8,x,y,a,b);
+  const metal=(u,v,w,h,x,y,a,b)=>g.drawImage(atlas.compact?(u<512?atlas.door:atlas.compact):atlas,(u%512)*8+(atlas.compact?0:u>=512?4096:0),v*8-(atlas.compact?2048:0),w*8,h*8,x,y,a,b);
   const shade=(x,y,w,h,color)=>{g.fillStyle=color;g.fillRect(x,y,w,h)};
   const halo=(x,y,r,colors)=>{
    const l=g.createRadialGradient(x,y,0,x,y,r);
@@ -38,7 +38,7 @@
    ['#010403ec','#05080622','#00000042','#06090600','#000000fa'].forEach((v,i)=>grad.addColorStop(i/4,v));
    shade(1,0,30,73,grad);
    // Riveted compression collar. Compensate for the wider projection of the wall.
-   g.save();g.translate(16,17);g.scale(.685,1);
+   g.save();g.translate(16,14.5);g.scale(.685,1);
    halo(0,1,16,['#000','#020100','#090504','#0000']);
    g.fillStyle='#130e09';g.beginPath();g.arc(0,0,13.6,0,2*Math.PI);g.fill();
    for(let i=0;i<12;i++){
@@ -67,12 +67,42 @@
   const shadow=g.createLinearGradient(0,58,0,71);
   shadow.addColorStop(0,'#03060900');shadow.addColorStop(1,'#010405b0');
   shade(-4,58,41,13,shadow);
+  // Project the inset leaf onto a receding wall. Its far jamb sits upstage
+  // of the player. The outer wall columns and foreground deck stay fixed.
+  const face=surface(164,336),f=face.getContext('2d');f.drawImage(c,0,0);
+  shade(-4,-10,41,84,'#080c0c');
+  metal(540,428,4,31,-4,-10,3,83);
+  metal(527,412,9,89,28,-10,9,83);
+  shade(28,-10,9,83,'#170c0670');
+  metal(516,511,27,5,-4,-10,41,3);
+  metal(579,413,27,24,-1,-7,31,19);
+  shade(-1,-7,31,19,'#02060ac4');
+  metal(516,511,27,5,-1,58,32,13);
+  shade(-1,58,32,13,'#070402ad');
+  // Each column has a different height. Keep the core at (204,129).
+  for(let i=0;i<104;i++){
+   const u=i/104,t=u-.5,roof=-.5-16*t,foot=68+12*t;
+   g.drawImage(face,16+u*128,32,1.28,258,3+i*.25,roof,.26,foot-roof);
+  }
+  g.beginPath();g.moveTo(-1,-6);g.lineTo(3,10.5);g.lineTo(3,59.5);g.lineTo(-1,65);g.closePath();g.clip();
+  metal(539,413,7,44,-1,-6,4,71);shade(-1,-6,4,71,'#0009');
   return c;
  }
  const proto=SceneRenderer088.prototype;
  window.hangar112=(r,x,open)=>{
   const atlas=r.worldStages[6].image;
-  if(!r.trialScenes?.enabled||atlas.width!==4896||atlas.height!==4320)return false;
+  if(!r.trialScenes?.enabled||atlas.width!==4896||atlas.height!==4320){
+   if(!r.hatchFallback114){
+    r.hatchFallback114=Promise.all(['4096-2048','4096-4096','0-2048'].map(n=>r.load('../art/new-art-trial/stage-7/'+n+'.webp'))).then(([a,b,d])=>{
+     const compact=surface(800,2272),g=compact.getContext('2d');
+     g.drawImage(a,0,0);g.drawImage(b,0,2048);
+     const proxy={compact,door:d};
+     r.altDoor114=[hatch(proxy,false),hatch(proxy,true)];
+    }).catch(e=>window.doorError114=String(e));
+   }
+   if(!r.altDoor114)return false;
+   x.drawImage(r.altDoor114[Number(open)],184,102,41,84);return true;
+  }
   if(r.hatch112?.atlas!==atlas)r.hatch112={atlas};
   const part=r.hatch112[open]??=hatch(atlas,open);
   x.drawImage(part,184,102,41,84);window.hatchAudit112={open,core:[204,129],material:'hangar'};return true;
@@ -108,9 +138,9 @@
   cover.addColorStop(0,'#fff');cover.addColorStop(.38,'#ffffff72');cover.addColorStop(1,'#ffffff00');
   fg.fillStyle=cover;fg.fillRect(0,0,76,654);fg.globalCompositeOperation='source-over';
   x.save();x.globalAlpha=1;
-  for(let j=0;j<654;j+=2){
-   const reach=48+20*Math.sin(j*.037)+6*Math.sin(j*.11);
-   x.drawImage(fringe,0,j,76,2,249,j-148,reach,2);
+  for(let j=0;j<654;j+=3){
+   const reach=35+15*Math.sin(j*.037)+6*Math.sin(j*.11);
+   x.drawImage(fringe,0,j,76,3,249,j-148,reach,3);
   }
   x.restore();
   // Source tendrils have naturally tapering alpha. Turn the free ends into
@@ -126,7 +156,24 @@
   const s=decorate.call(this,src);
   const hook='vec2 livingAt(vec2 at,vec2 low,vec2 high,float original){return at;}';
   if(!s.includes(hook))throw Error('Missing foliage sample hook');
-  return s.replace(hook,`
+  // Only shade the lit metal already present in the native bridge cells.
+  // Destroyed spans show sky or water, neither has the warm steel highlight.
+  const graded=s.replace(/void\s+main\s*\(\s*(?:void)?\s*\)/,'void scene114()')+`
+   void main(){
+    scene114();
+    vec2 q=origin+uv*vec2(256.,240.);
+    if(sceneStage!=1.||q.y<112.||q.y>=144.)return;
+    if(!((q.x>=768.&&q.x<896.)||(q.x>=1056.&&q.x<1184.)))return;
+    vec3 c=gl_FragColor.rgb;
+    float lit=smoothstep(.22,.63,c.g)*smoothstep(.01,.09,c.r-c.b);
+    float l=dot(c,vec3(.28,.58,.14));
+    float rib=mod(q.x-(q.y-112.)*.42,8.);
+    float bevel=.8+.26*smoothstep(.15,.8,rib)-.47*smoothstep(7.,7.9,rib);
+    vec3 steel=vec3(.48,.61,.72)*l*bevel;
+    steel+=vec3(.22,.25,.27)*smoothstep(.75,.96,l)*(.5+.5*cos(q.y*2.4));
+    gl_FragColor.rgb=mix(c,steel,lit);
+   }`;
+  return graded.replace(hook,`
    uniform float breeze112,windTime112;
    float grove112(vec2 p,vec4 box){
     vec2 d=min(p-box.xy,box.zw-p);
@@ -152,7 +199,9 @@
       grove112(p,vec4(0,675,91,736))+grove112(p,vec4(93,682,232,757))+
       grove112(p,vec4(232,726,265,774))+grove112(p,vec4(398,675,482,733));
      tip=1.-smoothstep(25.,103.,h);
-     strength=min(1.,trees)*(.28+tip*.57);
+     vec3 pine=trialPainting(at).rgb;
+     float ice=smoothstep(.04,.23,pine.b-pine.r+.14*pine.g);
+     strength=min(1.,trees)*(.28+tip*.57)*(.28+.72*ice);
     }else if(sceneStage==1.||sceneStage==3.){
      vec3 leaf=trialPainting(at).rgb;
      float green=leaf.g-max(leaf.b,leaf.r*.84);
