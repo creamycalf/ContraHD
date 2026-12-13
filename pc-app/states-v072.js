@@ -205,6 +205,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   if(exit==='hangar'&&![242,52,56,57].every((id,i)=>ppu.bgTileContext[row+i*8]===id)){
    x.globalAlpha=1;x.imageSmoothingEnabled=false;x.drawImage(raw,192,112,32,64,192,112,32,64);return;
   }
+  if(hangar112(this,x,exit==='hangar-open'))return;
   x.translate(192,112);
   const bar=(a,b,w,h,colors,vertical=false)=>{
    const g=x.createLinearGradient(a,b,a+(vertical?w:0),b+(vertical?0:h));
@@ -296,7 +297,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const metal=x.createLinearGradient(0,-9,0,9);metal.addColorStop(0,'#e3e5df');metal.addColorStop(.20,'#61707b');metal.addColorStop(.45,'#a9b6bb');metal.addColorStop(.63,'#222c34');metal.addColorStop(1,'#788791');x.fillStyle=metal;x.fillRect(0,-8,96,16);x.fillStyle='#232a2c';x.fillRect(90,-9,8,18);x.strokeStyle='#b8c4c7';x.lineWidth=2;x.strokeRect(88,-9,10,18);x.restore();
   }
   const heart=this.heart066;if(heart){
-   if(heart.quadrants.some(n=>n===0||n===1)){x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,36,96,172);/* Keep the vascular attachment underneath transparent spawner pixels. A native mouth update must never punch a 32px rectangular hole through the roots. */x.globalAlpha=fade;// Extend only the attachment up to the ceiling. The pulse stays at y=80.
+   if(heart.quadrants.some(n=>n===0||n===1)){x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,36,122,172);/* Keep the vascular attachment underneath transparent spawner pixels. A native mouth update must never punch a 32px rectangular hole through the roots. */x.globalAlpha=fade;// Extend only the attachment up to the ceiling. The pulse stays at y=80.
     const arteryX=(heart.x-32)*4;
     x.drawImage(this.heartArteries066,0,0,384,128,arteryX,36*4,384,176);
     x.drawImage(this.heartArteries066,0,128,384,512,arteryX,80*4,384,512);x.restore();}
@@ -315,7 +316,11 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
     // global scenery brightness must not keep a vanished Boss visible.
     const r=this.record066(cell.config,cell.id);
     for(let q=0;q<4;q++){const pal=r.palette>>(q*2)&3,colors=ppu.imgPalette.slice(pal*4+1,pal*4+4),ref=r.colors.slice(pal*4+1,pal*4+4),peak=cs=>Math.max(0,...cs.map(c=>Math.max(c&255,c>>8&255,c>>16&255)));x.globalAlpha=Math.min(1,peak(colors)/Math.max(1,peak(ref)));x.drawImage(cell.image,q%2*64,(q>>1)*64,64,64,(cell.x+q%2*16)*4,(cell.y+(q>>1)*16)*4,64,64);}
-   }else x.drawImage(cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
+   }else x.drawImage(attached(cell)?membrane112(cell.image):cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
+  if(heart&&heart.pose>=0){
+   x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,36,122,172);
+   x.globalAlpha=fade;roots112(this,x,heart);x.restore();
+  }
   // The stretch compositor moves complete mechanisms around one anchor.
   // These rectangles are transparent foreground artwork, not terrain.
   const groups=this.mechanismGroups106;

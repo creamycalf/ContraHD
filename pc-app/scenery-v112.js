@@ -1,0 +1,165 @@
+/* Reuse the installed hangar painting. Coordinates are in the atlas at 1/8 size.
+   Cache only the two static states. The native nametable still owns the switch. */
+(()=>{
+ const surface=(width,height)=>Object.assign(document.createElement('canvas'),{width,height});
+ function hatch(atlas,open){
+  const c=surface(160,288),g=c.getContext('2d');
+  g.scale(4,4);g.translate(4,4);
+  const metal=(u,v,w,h,x,y,a,b)=>g.drawImage(atlas,u*8,v*8,w*8,h*8,x,y,a,b);
+  const shade=(x,y,w,h,color)=>{g.fillStyle=color;g.fillRect(x,y,w,h)};
+  const halo=(x,y,r,colors)=>{
+   const l=g.createRadialGradient(x,y,0,x,y,r);
+   colors.forEach((c,i)=>l.addColorStop(i/(colors.length-1),c));
+   shade(x-r,y-r,r*2,r*2,l);
+  };
+  // Recess runs behind the jambs. A second, smaller doorway gives the open state depth.
+  shade(-1,-2,34,66,'#070b09');
+  if(open){
+   metal(163,322,31,33,1,0,30,62);
+   shade(3,4,26,56,'#000504a0');
+   for(let i=0;i<4;i++)metal(551,513,24,3,3,53+i*3,26,1+i*.25);
+  }else{
+   // Scored steel leaf, patinated lower armour and inset service ribs.
+   metal(579,415,29,103,1,0,30,64);
+   for(let i=0;i<3;i++){
+    metal(559,412,18,25,4,30+i*10,24,10);
+    shade(4,30+i*10,24,10,'#190e09a6');
+    metal(540,521,14,12,11,31+i*10,10,8);
+   }
+   const grad=g.createLinearGradient(0,0,32,0);
+   ['#010403ec','#05080622','#00000042','#06090600','#000000fa'].forEach((v,i)=>grad.addColorStop(i/4,v));
+   shade(1,0,30,64,grad);
+   // Riveted compression collar. Compensate for the wider projection of the wall.
+   g.save();g.translate(16,16);g.scale(.685,1);
+   halo(0,1,16,['#000','#020100','#090504','#0000']);
+   g.fillStyle='#130e09';g.beginPath();g.arc(0,0,13.6,0,2*Math.PI);g.fill();
+   for(let i=0;i<12;i++){
+    g.rotate(Math.PI/6);g.save();
+    g.beginPath();g.moveTo(-3.5,-13);g.lineTo(3.1,-13);g.lineTo(2,-7);g.lineTo(-2,-7);g.closePath();g.clip();
+    metal(527,421,9,10,-3.4,-13,6.8,6);
+    metal(539,415,3,15,-3,-13,6,1);
+    metal(559,412,3,4,-1.1,-12,2.2,2.2);
+    shade(-4,-13,8,6,'#130f1066');g.restore();
+   }
+   halo(0,0,9,['#ffebb1','#ff992e','#ed3a0d','#aa1c02','#460c03','#090504','#09070800']);
+   halo(-1,-2,4,['#fffedc','#ffba4366','#ff8c0000']);
+   halo(0,0,15,['#ff692147','#ed390e24','#ff360000']);
+   g.restore();
+  }
+  for(const flip of [false,true]){
+   g.save();if(flip){g.translate(32,0);g.scale(-1,1)}
+   metal(527,412,9,89,-1,-1,4,65);
+   metal(539,413,3,44,2,0,1.5,62);
+   for(const y of [-1,27,56])metal(527,412,9,8,-1,y,5,8);
+   shade(-1,-1,5,65,'#12090050');g.restore();
+  }
+  metal(516,511,27,5,-1,-2,34,4);
+  metal(516,511,27,5,-1,61,34,3);
+  return c;
+ }
+ const proto=SceneRenderer088.prototype;
+ window.hangar112=(r,x,open)=>{
+  const atlas=r.worldStages[6].image;
+  if(!r.trialScenes?.enabled||atlas.width!==4896||atlas.height!==4320)return false;
+  if(r.hatch112?.atlas!==atlas)r.hatch112={atlas};
+  const part=r.hatch112[open]??=hatch(atlas,open);
+  x.drawImage(part,188,108,40,72);window.hatchAudit112={open,material:'hangar'};return true;
+ };
+ // The upper spawners retain their native poses. Lose the square tile rim and
+ // shade their undersides where they overlap the heart's vascular tissue.
+ const membranes=new WeakMap();
+ window.membrane112=img=>{
+  if(membranes.has(img))return membranes.get(img);
+  const c=surface(128,128),g=c.getContext('2d');
+  g.drawImage(img,0,0);const px=g.getImageData(0,0,128,128),p=px.data;
+  for(let y=0;y<128;y++)for(let x=0;x<128;x++){
+   const o=(y*128+x)*4,dx=(x-64)/64;
+   const top=11+14*dx*dx+4*Math.sin(x*.13);
+   const edge=Math.min((y-top)/15,(127-y)/22,x/13,(127-x)/13);
+   p[o+3]*=Math.max(0,Math.min(1,edge));
+   p[o]*=.92;p[o+1]*=.76;p[o+2]=p[o+2]*.95+p[o]*.19;
+  }
+  g.putImageData(px,0,0);membranes.set(img,c);return c;
+ };
+ window.roots112=(r,x,heart)=>{
+  const a=r.heartArteries066;
+  x.save();x.translate(heart.x*4,heart.y*4);
+  // Let the main vessels turn under the wall. Use the continuous edge of
+  // the actual composite, including the current pulse, not tiled strips.
+  const fringe=r.fringe112??=surface(76,654),fg=fringe.getContext('2d');
+  const origin=x.getTransform();
+  fg.clearRect(0,0,76,654);
+  fg.save();fg.translate(76,0);fg.scale(-1,1);
+  fg.drawImage(x.canvas,origin.e+174,origin.f-148,76,654,0,0,76,654);fg.restore();
+  fg.globalCompositeOperation='destination-in';
+  const cover=fg.createLinearGradient(0,0,76,0);
+  cover.addColorStop(0,'#fff');cover.addColorStop(.38,'#ffffff72');cover.addColorStop(1,'#ffffff00');
+  fg.fillStyle=cover;fg.fillRect(0,0,76,654);fg.globalCompositeOperation='source-over';
+  x.save();x.globalAlpha=1;
+  for(let j=0;j<654;j+=2){
+   const reach=48+20*Math.sin(j*.037)+6*Math.sin(j*.11);
+   x.drawImage(fringe,0,j,76,2,249,j-148,reach,2);
+  }
+  x.restore();
+  // Source tendrils have naturally tapering alpha. Turn the free ends into
+  // the wall instead of ending all of them at x=224.
+  for(const [y,angle,scale] of [[-80,.32,.51],[71,-.38,.57],[298,.5,.49]]){
+   x.save();x.globalAlpha*=.78;x.translate(224,y);x.rotate(angle);x.scale(-scale,scale);
+   x.drawImage(a,0,46,260,195,-242,-90,260,195);x.restore();
+  }
+  x.restore();
+ };
+ const decorate=proto.decorateWholeFragment;
+ proto.decorateWholeFragment=function(src){
+  const s=decorate.call(this,src);
+  const hook='vec2 livingAt(vec2 at,vec2 low,vec2 high,float original){return at;}';
+  if(!s.includes(hook))throw Error('Missing foliage sample hook');
+  return s.replace(hook,`
+   uniform float breeze112,windTime112;
+   float grove112(vec2 p,vec4 box){
+    vec2 d=min(p-box.xy,box.zw-p);
+    return smoothstep(0.,5.,min(d.x,d.y));
+   }
+   vec2 livingAt(vec2 at,vec2 low,vec2 high,float original){
+    if(breeze112<.5||original>.5)return at;
+    vec2 w=origin+uv*vec2(256.,240.);
+    float strength=0.,tip=0.;
+    if(sceneStage==5.){
+     vec2 p=at*vec2(576.,810.);
+     float h=mod(p.y,135.);
+     // Exclude the snow line, mountains, truck and river. Bounds follow the
+     // six overlapping atlas strips. Phase is continuous across their joins.
+     float trees=grove112(p,vec4(130,12,338,84))+
+      grove112(p,vec4(202,136,263,192))+grove112(p,vec4(294,136,373,192))+
+      grove112(p,vec4(52,312,128,352))+grove112(p,vec4(308,329,461,370))+
+      grove112(p,vec4(448,279,576,370))+grove112(p,vec4(0,410,132,505))+
+      grove112(p,vec4(120,457,286,505))+grove112(p,vec4(426,451,503,490))+
+      grove112(p,vec4(486,406,576,464))+grove112(p,vec4(0,541,68,599))+
+      grove112(p,vec4(63,604,161,640))+grove112(p,vec4(265,605,339,640))+
+      grove112(p,vec4(345,552,456,623))+grove112(p,vec4(514,540,576,590))+
+      grove112(p,vec4(0,675,91,736))+grove112(p,vec4(93,682,232,757))+
+      grove112(p,vec4(232,726,265,774))+grove112(p,vec4(398,675,482,733));
+     tip=1.-smoothstep(25.,103.,h);
+     strength=min(1.,trees)*(.28+tip*.57);
+    }else if(sceneStage==1.||sceneStage==3.){
+     vec3 leaf=trialPainting(at).rgb;
+     float green=leaf.g-max(leaf.b,leaf.r*.84);
+     tip=smoothstep(.2,.75,leaf.g);
+     strength=smoothstep(.028,.15,green)*(.45+.42*tip);
+    }
+    if(strength<.005)return at;
+    float gust=sin(windTime112*1.65-w.x*.029+sin(w.y*.037))+.34*sin(windTime112*3.2-w.x*.065);
+    float flutter=sin(windTime112*4.6+w.y*.36-w.x*.24);
+    vec2 d=vec2(gust+flutter*.23*tip,.16*flutter+.08*gust)*strength;
+    return clamp(at+d/referenceSize,(low+.15)/referenceSize,(high-.15)/referenceSize);
+   }`);
+ };
+ const bind=proto.bindWholeExtras;
+ proto.bindWholeExtras=function(...args){
+  bind.apply(this,args);
+  const stage=args[1].stage,enabled=!!(effects&&this.trialScenes?.enabled&&[1,3,5].includes(stage)&&!window.disableBreeze112);
+  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'breeze112'),Number(enabled));
+  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'windTime112'),clock+(window.windOffset112||0));
+  window.breezeAudit112={stage,enabled};
+ };
+})();
