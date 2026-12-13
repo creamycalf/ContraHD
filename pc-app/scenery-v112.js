@@ -3,8 +3,8 @@
 (()=>{
  const surface=(width,height)=>Object.assign(document.createElement('canvas'),{width,height});
  function hatch(atlas,open){
-  const c=surface(160,288),g=c.getContext('2d');
-  g.scale(4,4);g.translate(4,4);
+  const c=surface(164,336),g=c.getContext('2d');
+  g.scale(4,4);g.translate(4,10);
   const metal=(u,v,w,h,x,y,a,b)=>g.drawImage(atlas,u*8,v*8,w*8,h*8,x,y,a,b);
   const shade=(x,y,w,h,color)=>{g.fillStyle=color;g.fillRect(x,y,w,h)};
   const halo=(x,y,r,colors)=>{
@@ -13,24 +13,32 @@
    shade(x-r,y-r,r*2,r*2,l);
   };
   // Recess runs behind the jambs. A second, smaller doorway gives the open state depth.
-  shade(-1,-2,34,66,'#070b09');
+  // Local origin (188,112). Seat the assembly between the two wall columns.
+  // The sloping deck occludes both states, including the last step of the walk.
+  g.beginPath();g.moveTo(-4,-10);g.lineTo(37,-10);g.lineTo(37,70.5);
+  g.lineTo(16,70.5);g.lineTo(-4,61);g.closePath();g.clip();
+  shade(-4,-10,41,84,'#070b09');
+  metal(540,428,4,31,-4,-10,4,83);
+  metal(540,428,4,31,32,-10,4,83);
+  metal(578,416,28,12,0,-10,32,10);
+  shade(0,-10,32,10,'#080d0ead');
   if(open){
-   metal(163,322,31,33,1,0,30,62);
-   shade(3,4,26,56,'#000504a0');
-   for(let i=0;i<4;i++)metal(551,513,24,3,3,53+i*3,26,1+i*.25);
+   metal(163,322,31,33,1,0,30,71);
+   shade(3,4,26,61,'#000504a0');
+   for(let i=0;i<4;i++)metal(551,513,24,3,3,60+i*3,26,1+i*.25);
   }else{
    // Scored steel leaf, patinated lower armour and inset service ribs.
-   metal(579,415,29,103,1,0,30,64);
+   metal(579,415,29,103,1,0,30,73);
    for(let i=0;i<3;i++){
-    metal(559,412,18,25,4,30+i*10,24,10);
-    shade(4,30+i*10,24,10,'#190e09a6');
-    metal(540,521,14,12,11,31+i*10,10,8);
+    metal(559,412,18,25,4,32+i*12,24,12);
+    shade(4,32+i*12,24,12,'#190e09a6');
+    metal(540,521,14,12,11,33+i*12,10,10);
    }
    const grad=g.createLinearGradient(0,0,32,0);
    ['#010403ec','#05080622','#00000042','#06090600','#000000fa'].forEach((v,i)=>grad.addColorStop(i/4,v));
-   shade(1,0,30,64,grad);
+   shade(1,0,30,73,grad);
    // Riveted compression collar. Compensate for the wider projection of the wall.
-   g.save();g.translate(16,16);g.scale(.685,1);
+   g.save();g.translate(16,17);g.scale(.685,1);
    halo(0,1,16,['#000','#020100','#090504','#0000']);
    g.fillStyle='#130e09';g.beginPath();g.arc(0,0,13.6,0,2*Math.PI);g.fill();
    for(let i=0;i<12;i++){
@@ -48,13 +56,17 @@
   }
   for(const flip of [false,true]){
    g.save();if(flip){g.translate(32,0);g.scale(-1,1)}
-   metal(527,412,9,89,-1,-1,4,65);
-   metal(539,413,3,44,2,0,1.5,62);
-   for(const y of [-1,27,56])metal(527,412,9,8,-1,y,5,8);
-   shade(-1,-1,5,65,'#12090050');g.restore();
+   metal(527,412,9,89,-1,-1,4,74);
+   metal(539,413,3,44,2,0,1.5,73);
+   for(const y of [-1,30,63])metal(527,412,9,8,-1,y,5,8);
+   shade(-1,-1,5,74,'#12090050');g.restore();
   }
   metal(516,511,27,5,-1,-2,34,4);
-  metal(516,511,27,5,-1,61,34,3);
+  metal(516,511,27,5,-4,-10,41,3);
+  metal(513,508,26,4,-1,68,34,3);
+  const shadow=g.createLinearGradient(0,58,0,71);
+  shadow.addColorStop(0,'#03060900');shadow.addColorStop(1,'#010405b0');
+  shade(-4,58,41,13,shadow);
   return c;
  }
  const proto=SceneRenderer088.prototype;
@@ -63,7 +75,7 @@
   if(!r.trialScenes?.enabled||atlas.width!==4896||atlas.height!==4320)return false;
   if(r.hatch112?.atlas!==atlas)r.hatch112={atlas};
   const part=r.hatch112[open]??=hatch(atlas,open);
-  x.drawImage(part,188,108,40,72);window.hatchAudit112={open,material:'hangar'};return true;
+  x.drawImage(part,184,102,41,84);window.hatchAudit112={open,core:[204,129],material:'hangar'};return true;
  };
  // The upper spawners retain their native poses. Lose the square tile rim and
  // shade their undersides where they overlap the heart's vascular tissue.
