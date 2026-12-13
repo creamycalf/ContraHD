@@ -104,6 +104,7 @@ async function prepareAtlas114(trial,next){
  const valid=()=>trial.enabled&&!trial.loading.has(next)&&!trial.originals.has(next)&&!a.full;
  const guardian=[];
  if(next===3){
+  await registerFalls117(surface);if(!valid())return;
   for(const old of renderer.guardianStates066){
    await idle();if(!valid())return;
    const c=document.createElement('canvas');c.width=a.width;c.height=a.height;

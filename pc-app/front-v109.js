@@ -78,7 +78,7 @@
   const draw=ctx.drawImage,rotate=ctx.rotate,clear=ctx.clearRect;
   let i=0;
   ctx.clearRect=function(...a){i=0;return clear.apply(this,a)};
-  ctx.rotate=function(angle){return rotate.call(this,level===0?angle*.27:angle)};
+  ctx.rotate=function(angle){return rotate.call(this,level===0?angle*1.18:angle)};
   ctx.drawImage=function(image,...a){
    if(level===4&&image.width===16&&image.height===16&&a.length===4){
     const n=i++,t=fxClaude.audit.phase/30,depth= n<140?.35:n<210?.7:1.15;

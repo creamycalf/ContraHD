@@ -70,11 +70,11 @@
    const mix=c.use&&by>=0?Math.min(1,(96-edge)/96):1;
    const [px,py]=c.pivot,wind=Math.sin(t*.93-px*.0018)+.26*Math.sin(t*1.83-px*.0029);
    ctx.save();ctx.globalAlpha=mix;ctx.drawImage(c.background,x,by);
-   ctx.translate(px-vx,py);ctx.rotate(.011*wind);
+   ctx.translate(px-vx,py);ctx.rotate(.048*wind+.012*Math.sin(2.8*t-px*.003));
    const base=bx-px;
    for(let i=0;i<bw;i+=8){
     const d=Math.min(1,Math.abs(base+i+4)/(bw*.46));
-    const bend=d*d*(1.6*Math.sin(t*1.65-px*.002+i*.015)+.45*Math.sin(t*2.9-px*.003+i*.03));
+    const bend=d*d*(4.6*Math.sin(t*1.65-px*.002+i*.015)+1.25*Math.sin(t*2.9-px*.003+i*.03));
     const w=Math.min(8,bw-i);
     ctx.drawImage(c.leaf,i,0,w,bh,base+i,by-py+bend,w,bh);
    }
@@ -131,6 +131,7 @@
   }
   x.globalAlpha=1;
   registerGrass111(out);
+  rock117(out);
   return out;
  };
  window.layerSource111=async()=>{await ready;return crowns};
@@ -169,3 +170,94 @@ window.matchBands111=function(surface,pack,stage){
  }
  (window.bandAudit111??={})[stage]=stats;
 };
+
+// Metal sill in the breach, after the fortress has opened for the walk-out.
+function passage117(ctx){
+ ctx.scale(4,4);
+ const shadow=ctx.createLinearGradient(0,169,0,192);
+ shadow.addColorStop(0,'rgba(2,10,14,0)');shadow.addColorStop(1,'rgba(2,10,14,.92)');
+ ctx.fillStyle=shadow;ctx.fillRect(160,169,96,23);
+ const rail=ctx.createLinearGradient(0,192,0,200);
+ for(const [v,c] of [[0,'#d4ceb2'],[.12,'#837a63'],[.33,'#2d3739'],[.4,'#101416'],[.7,'#37454b'],[1,'#080c11']])rail.addColorStop(v,c);
+ ctx.fillStyle=rail;ctx.fillRect(160,192,96,8);
+ for(let j=160;j<256;j+=16){
+  ctx.fillStyle='#101416';ctx.fillRect(j,192,.8,8);
+  ctx.fillRect(j+2,196,1.5,1.5);ctx.fillStyle='#889296';ctx.fillRect(j+2,196,1,.5);
+ }
+}
+
+// Cap displacements measured against each native 32-wide cell, including
+// both sides of the two packed overlaps. Never move a player or a hazard.
+const ledges117=fetch('ledges117.json').then(r=>r.json());
+async function registerFalls117(surface){
+ if(surface.falls117)return;
+ const rows=await ledges117,k=surface.width/768,ctx=surface.getContext('2d');
+ const block=document.createElement('canvas');block.width=32*k;block.height=32*k;
+ const g=block.getContext('2d');
+ for(const [x,y,d] of rows){
+  if(!d||Math.abs(d)>7)continue;
+  g.drawImage(surface,x*k,(y-12)*k,32*k,32*k,0,0,block.width,block.height);
+  // Piecewise linear mapping keeps both ends of the strip fixed.
+  const src=[-12,d-2,d+5,20],dst=[-12,-2,5,20];
+  for(let i=0;i<3;i++){
+   const top=Math.round((y+dst[i])*k),end=Math.round((y+dst[i+1])*k);
+   ctx.drawImage(block,0,(12+src[i])*k,block.width,(src[i+1]-src[i])*k,x*k,top,block.width,end-top);
+  }
+ }
+ surface.falls117=true;
+}
+
+// Break the bright diagonal repetition in the r6 rock interiors. Keep the
+// local colour, texture and silhouette. Use world coordinates across overlaps.
+function rock117(surface){
+ const c=surface.getContext('2d'),w=surface.width;
+ if(w!==3840)return;
+ const sample=c.getImageData(350*4,610*4,340,100).data;
+ const hash=(x,y)=>{let n=Math.imul(x,1597334677)^Math.imul(y,3812015801);n=Math.imul(n^(n>>>16),2246822519);return ((n^(n>>>13))>>>0)/4294967296};
+ for(let row=0;row<4;row++){
+  const img=c.getImageData(0,row*960+360,w,600),a=img.data;
+  // Estimate rock coverage over a local footprint so that the old dark
+  // diagonal joints disappear with their highlights. Reject grass and sea.
+  const stride=w/4,mask=new Uint8Array(stride*150);
+  for(let y=0;y<150;y++)for(let x=0;x<stride;x++){
+   let hits=0;
+   for(let j=Math.max(0,y-4);j<=Math.min(149,y+4);j+=2)for(let i=Math.max(0,x-4);i<=Math.min(stride-1,x+4);i+=2){
+    const q=4*((4*j+2)*w+4*i+2);
+    if(a[q]>26&&a[q]>=a[q+1]*.97&&a[q+1]>a[q+2]*1.08)hits++;
+   }
+   mask[y*stride+x]=hits;
+  }
+  for(let j=0;j<600;j++)for(let i=0;i<w;i++){
+   const p=(j*w+i)*4,r=a[p],g=a[p+1],b=a[p+2];
+   const fill=Math.min(1,Math.max(0,(mask[(j>>2)*stride+(i>>2)]-3)/10));
+   const edge=Math.max(0,Math.min(1,(r*1.18+5-g)/8,(g+3-b)/7));
+   if(!edge||!fill)continue;
+   const x=row*832-64+i/4,y=90+j/4;
+   if(x<18||x>3198||x<1376&&y<124||x>1856&&x<2048&&y<124||x>=2208&&x<2496&&y<124||x>=2560&&y<124||x>764&&x<1185&&(x<896||x>1055))continue;
+   const u=(x+3*Math.sin(y*.15)+1.1*Math.sin(x*.34+y*.37))/39;
+   const v=(y+.11*x+1.8*Math.sin(x*.13)+.4*Math.sin(x*.65))/24;
+   let near=10,next=10,shade=0,tx=0,ty=0;
+   for(let m=Math.floor(v)-1;m<=Math.floor(v)+1;m++)for(let n=Math.floor(u)-1;n<=Math.floor(u)+1;n++){
+    const dx=u-n-.13-.74*hash(n,m),dy=v-m-.13-.74*hash(n+51,m);
+    const d=dx*dx+dy*dy;
+    if(d<near){next=near;near=d;
+     tx=Math.floor(170+80*(hash(n+17,m)-.5)+dx*88);
+     ty=Math.floor(50+dy*54);
+     shade=.4+.56*hash(n,m+12)-.3*dy-.14*dx}
+    else if(d<next)next=d;
+   }
+   const seam=Math.min(1,(next-near)*6),mix=fill*edge;
+   const gain=1+mix*((.23+.77*seam)*shade-1);
+   // Sample intact stone faces with independent offsets per facet.
+   // Keep the dark boundary, cold forest, surf and grass in the base layer.
+   const at=4*(Math.min(99,Math.max(0,ty))*340+Math.min(339,Math.max(0,tx)));
+
+   const f=mix*(.82+.15*Math.min(1,Math.max(0,(y-165)/30)));
+   for(let channel=0;channel<3;channel++){
+    const local=a[p+channel];
+    a[p+channel]=local*gain*(1-f)+f*(sample[at+channel]*.78+local*.14+8)*(.22+.78*seam)*(.32+shade);
+   }
+  }
+  c.putImageData(img,0,row*960+360);
+ }
+}

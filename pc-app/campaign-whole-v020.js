@@ -134,7 +134,13 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   // The adapter skips scanlines above cntFV; row zero can retain last frame's
   // metadata during upward scrolling. Read a stable interior scanline.
   const m=ppu.nes.cpu.mem,phase=ppu.bgUVContext[32*320+32]||0,mod=(a,n)=>(a%n+n)%n;
-  if(s.kind==='vertical'){const approx=(s.screen_count-1)*240-m[0x64]*240-m[0x65],y=approx+mod((phase>>3)-approx,8);return {x:0,y:Math.max(0,Math.min((s.screen_count-1)*240,y))};}
+  if(s.kind==='vertical'){const approx=(s.screen_count-1)*240-m[0x64]*240-m[0x65],y=approx+mod((phase>>3)-approx,8);// At the top stop the scroll counter may wrap before the last
+   // fine-scroll steps are presented. Confirm the live grass tile boundary.
+   if(y<=0&&ppu.bgTileContext){
+    const tile=j=>ppu.bgTileContext[j*320+64];
+    for(let j=201;j<=208;j++)if(tile(j)===1&&tile(j-1)!==1&&tile(j+8)===17)return {x:0,y:208-j};
+   }
+   return {x:0,y:Math.max(0,Math.min((s.screen_count-1)*240,y))};}
   if(s.kind==='rooms')return{x:0,y:0};const approx=m[0x64]*256+m[0x65],x=approx-mod(approx-(phase&7),8);return{x:Math.max(0,Math.min(s.dimensions[0]-256,x)),y:0};
  }
  buildWholeState(ppu,s,boss,origin){

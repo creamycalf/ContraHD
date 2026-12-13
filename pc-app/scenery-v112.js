@@ -203,6 +203,15 @@
     return smoothstep(0.,5.,min(d.x,d.y));
    }
    vec2 livingAt(vec2 at,vec2 low,vec2 high,float original){
+    // Local cap corrections measured in world pixels, independent of
+    // stretch and actor projection. Keep mechanical overlay coordinates.
+    if(breeze112!=0.&&original<.5){
+     vec2 pos=origin+uv*vec2(256.,240.);
+     float cap=1.-smoothstep(4.,12.,abs(pos.y-208.));
+     if(sceneStage==6.)at.y+=cap*2.*smoothstep(1900.,1960.,pos.x)/referenceSize.y;
+     if(sceneStage==3.&&origin.y==0.)at.y-=cap*.75/referenceSize.y;
+     if(sceneStage==1.)at.y+=cap*2.5*smoothstep(3176.,3190.,pos.x)*(1.-smoothstep(3224.,3232.,pos.x))/referenceSize.y;
+    }
     // The painted snow ridges sit below their native contact rows.
     // Register only the immediate cap, tapering out before the river.
     if(sceneStage==5.&&breeze112!=0.&&original<.5){
@@ -233,7 +242,7 @@
      tip=1.-smoothstep(25.,103.,h);
      vec3 pine=trialPainting(at).rgb;
      float ice=smoothstep(.04,.23,pine.b-pine.r+.14*pine.g);
-     strength=min(1.,trees)*tip*tip*.32*ice*(1.-smoothstep(70.,94.,w.y));
+     strength=min(1.,trees)*tip*tip*.86*ice*(1.-smoothstep(70.,94.,w.y));
     }
     if(strength<.005)return at;
     float gust=sin(windTime112*1.65-w.x*.029+sin(w.y*.037))+.34*sin(windTime112*3.2-w.x*.065);
@@ -246,7 +255,7 @@
  proto.bindWholeExtras=function(...args){
   bind.apply(this,args);
   const stage=args[1].stage,enabled=!!(effects&&this.trialScenes?.enabled&&stage===5&&!window.disableBreeze112);
-  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'breeze112'),enabled?1:([1,5].includes(stage)&&this.trialScenes?.enabled?-1:0));
+  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'breeze112'),enabled?1:([1,3,5,6].includes(stage)&&this.trialScenes?.enabled?-1:0));
   this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'windTime112'),clock+(window.windOffset112||0));
   window.breezeAudit112={stage,enabled};
  };

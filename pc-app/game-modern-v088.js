@@ -83,7 +83,15 @@ function sole115(core,stage,standing){
   cache.set(key,(row||c.height)/c.height);
  }
  const bottom=(s.y??p.y)+(s.h??p.h)*cache.get(key);
- const target=y+(stage===2&&renderer.wholeStats?.origin?.y===0?11:12);
+ let target=y+(stage===2&&renderer.wholeStats?.origin?.y<=7?11:12);
+ // The cart deck moves with its OAM frame. Its visible lip is lower than
+ // the stationary terrain probe. Require same-frame horizontal support.
+ if(stage===6){
+  const x=core.cpu.mem[0x334];
+  const deck=actors.enemiesDrawn?.find(a=>/^campaign-details\/[67]$/.test(a.index)&&
+   x>=a.x&&x<a.x+a.w&&Math.abs(a.y-target)<=4);
+  if(deck)target=deck.y;
+ }
  // During landing, OAM can still show the last airborne pose for one tick.
  const lift=Math.max(-8,Math.min(8,Math.round((bottom-target)*4)/4));
  return {lift,foot:bottom-lift,bottom,target};
@@ -104,6 +112,12 @@ function paint(){
  if(play){
   // Store explicit foreground alpha, never infer actors by differencing two
   // opaque backgrounds (which can restore a whole old-width scene panel).
+  if(level===0&&terrain&&renderer.trialScenes?.enabled&&nes.cpu.mem[0x2c]===9&&renderer.wholeStats?.origin?.x===3072){
+   fx.save();
+   if(document.body.dataset.display==='stretch')fx.scale(foreground.width/1024,1);
+   passage117(fx);
+   fx.restore();
+  }
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
   if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);const m111=nes.cpu.mem;
    const standing111=m111[0x90]===1&&!m111[0xa0]&&!m111[0xa4]&&!m111[0xb2]&&!(m111[0xb4]&1);
@@ -138,7 +152,22 @@ await window.projectionSceneryReady106;
 await Promise.all(window.environmentResources106||[]);
 await window.prepareStageResources106?.(startLevel+1);
 for(let warm=0;warm<3;warm++){paint();await new Promise(requestAnimationFrame);}
-booting=false;await window.beforeGameplayReady106?.();await window.finishStageLoading106?.();audio.clear();menu(false);tick();toast(`第 ${level+1} 关 · ${missions[level][0]}`);$('loading').textContent='已就绪'}catch(error){booting=false;menu(true);$('loading').textContent=error.message;throw error}finally{document.querySelectorAll('.menu-actions button,.mission').forEach(b=>b.disabled=false)}}
+booting=false;await window.beforeGameplayReady106?.();await window.finishStageLoading106?.();audio.clear();menu(false);tick();
+ // The menu hides the composite on some GPUs. Submit visible layers under
+ // the curtain and let first presentation settle before accepting input.
+ paused=true;
+ try{
+  const initial=clock;
+  for(let i=0;i<12;i++){
+   try{
+    // Warm the next waterfall cycle, then restore the exact clock.
+    clock=i===0&&level===2?Math.ceil(initial)+2:initial;
+    paint();
+   }finally{clock=initial}
+   await new Promise(requestAnimationFrame);
+  }
+ }finally{paused=false}
+ toast(`第 ${level+1} 关 · ${missions[level][0]}`);$('loading').textContent='已就绪'}catch(error){booting=false;menu(true);$('loading').textContent=error.message;throw error}finally{document.querySelectorAll('.menu-actions button,.mission').forEach(b=>b.disabled=false)}}
 function setKey(code,down){if(down)keys.add(code);else keys.delete(code);if(!nes||bindings[code]===undefined)return;const button=bindings[code],held=Object.keys(bindings).some(k=>bindings[k]===button&&keys.has(k));held?nes.buttonDown(1,button):nes.buttonUp(1,button)}
 function releaseKeys(){for(const code of [...keys])setKey(code,false);if(nes)for(const b of Object.values(bindings))nes.buttonUp(1,b);gamepadButtons.clear()}
 function pollPad(){const g=[...navigator.getGamepads()].find(Boolean);if(!g){if($('pad-status').textContent!=='支持标准手柄')$('pad-status').textContent='支持标准手柄';return}$('pad-status').textContent=`手柄已连接 · ${g.id.split('(')[0].slice(0,24)}`;const held=new Set(),p=g.buttons;const swap=window.campaign059?.profile.settings.swapPad109;for(const [index,b]of [[0,pad.BUTTON_A],[1,pad.BUTTON_B],[2,pad.BUTTON_B],[3,pad.BUTTON_A],[8,pad.BUTTON_SELECT],[9,pad.BUTTON_START],[12,pad.BUTTON_UP],[13,pad.BUTTON_DOWN],[14,pad.BUTTON_LEFT],[15,pad.BUTTON_RIGHT]])if(p[swap&&index<4?index^1:index]?.pressed)held.add(b);if(g.axes[0]<-.35)held.add(pad.BUTTON_LEFT);if(g.axes[0]>.35)held.add(pad.BUTTON_RIGHT);if(g.axes[1]<-.35)held.add(pad.BUTTON_UP);if(g.axes[1]>.35)held.add(pad.BUTTON_DOWN);for(const b of held)nes.buttonDown(1,b);for(const b of gamepadButtons)if(!held.has(b)&&!Object.keys(bindings).some(k=>bindings[k]===b&&keys.has(k)))nes.buttonUp(1,b);gamepadButtons=held;}

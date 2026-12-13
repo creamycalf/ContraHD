@@ -1,11 +1,11 @@
 /* Prepare presentation resources behind the loading screen, without ticking. */
 (()=>{
  const nextFrame=()=>new Promise(requestAnimationFrame);
- const curtain=document.createElement('section');curtain.hidden=true;curtain.setAttribute('role','status');curtain.style.cssText='position:fixed;inset:0;z-index:100;background:rgba(7,19,29,.995);color:#e8e5dc;place-content:center;text-align:center;font:22px system-ui';document.body.append(curtain);
+ const curtain=document.createElement('section');curtain.hidden=true;curtain.setAttribute('role','status');curtain.style.cssText='position:fixed;inset:0;z-index:100;background:rgba(7,19,29,.97);color:#e8e5dc;place-content:center;text-align:center;font:22px system-ui';document.body.append(curtain);
  const previousBegin=begin;begin=async function(stage=0,...args){if(booting)return;window.stagePresentationLoading106=true;curtain.textContent=`准备进入 · ${missions[stage][0]}`;curtain.hidden=false;curtain.style.display='grid';await nextFrame();try{return await previousBegin(stage,...args);}finally{curtain.hidden=true;curtain.style.display='none';window.stagePresentationLoading106=false;}};
  // A fully opaque curtain lets the compositor discard the scene underneath.
  // Keep it visually covered but composite complete paused frames before input.
- let cold=true;
+
  window.finishStageLoading106=async()=>{
   const before=frame;
   // Decode the track and make the first full-size composite while the
@@ -13,12 +13,16 @@
   const track=music048.mode==='rock'&&audio.context?music048.get(level).catch(()=>null):null;
   const end=performance.now()+280;
   let smooth=0,last=performance.now();
-  for(let i=0;i<3||cold&&smooth<8&&last<end;i++){
-   paint();await nextFrame();
+  // Exercise changing compositor phases while the curtain is visible.
+  // Restore the presentation clock before yielding to any game callback.
+  for(let i=0;i<12||smooth<8&&last<end;i++){
+   const saved=clock;
+   try{clock=saved+(i+1)/30;paint()}finally{clock=saved}
+   await nextFrame();
    const now=performance.now();smooth=now-last<21?smooth+1:0;last=now;
-   if(i===2&&cold)renderer.gl?.finish();
+   if(i===2)renderer.gl?.finish();
   }
-  cold=false;
+  paint();await nextFrame();
   if(track&&performance.now()<end)await Promise.race([track,new Promise(done=>setTimeout(done,end-performance.now()))]);
   window.stageCompositorWarmAudit106={before,after:frame,unchangedFrame:before===frame};};
  window.stageResourcePreparers106=[];

@@ -44,6 +44,7 @@
     const old={image:s.image,originalImage:s.originalImage,unifiedOriginal:r.unifiedStageOne?.originalImage,previousOriginal:r.previousStageOne?.originalImage,unified:stage===1?r.unifiedStageOne.image:null,previous:stage===1?r.previousStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
     if(stage===3){
      if(!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
+     if(!a.guardian115)await registerFalls117(a.canvas);
      r.guardianStates066=a.guardian115||old.guardian.map(original=>{const c=document.createElement('canvas');c.width=a.width;c.height=a.height;const x=c.getContext('2d');x.drawImage(a.canvas,0,0);x.drawImage(original,0,0,original.width/3,original.height*320/896,0,0,c.width/3,c.height*320/896);return c;});
      s.image=r.guardianStates066[0];
     }else{s.image=a.canvas;s.trialAsset=a;if(stage===1){r.unifiedStageOne.image=a.canvas;r.previousStageOne.image=a.canvas;s.originalImage=r.unifiedStageOne.originalImage=r.previousStageOne.originalImage=a.originalImage;}if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
