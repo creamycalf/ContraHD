@@ -59,7 +59,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   // One alpha-edged HD vascular attachment, with no baked spawner imagery.
   const arteries=document.createElement('canvas');arteries.width=384;arteries.height=640;const ax=arteries.getContext('2d',{willReadFrequently:true});
   ax.drawImage(arteryArt,0,0,384,640);const hd=ax.getImageData(0,0,384,640);for(let yy=0;yy<640;yy++)for(let xx=0;xx<384;xx++)hd.data[(yy*384+xx)*4+3]*=Math.min(1,Math.min(xx,383-xx,yy,639-yy)/8);ax.putImageData(hd,0,0);this.heartArteries066=arteries;
-  for(const jaw of this.jawFrames.values()){const jx=jaw.getContext('2d',{willReadFrequently:true}),im=jx.getImageData(0,0,jaw.width,jaw.height),a=im.data;for(let o=0;o<a.length;o+=4){const l=a[o]*.2126+a[o+1]*.7152+a[o+2]*.0722;a[o]=a[o]*.59+l*.23;a[o+1]=a[o+1]*.68+l*.10;a[o+2]=a[o+2]*.38+l*.14;}jx.putImageData(im,0,0);}
+  for(const jaw of this.jawFrames.values()){const jx=jaw.getContext('2d',{willReadFrequently:true}),im=jx.getImageData(0,0,jaw.width,jaw.height),a=im.data;for(let o=0;o<a.length;o+=4){const l=a[o]*.2126+a[o+1]*.7152+a[o+2]*.0722;const red=a[o];a[o]=red*1.13+l*.08;a[o+1]=a[o+1]*.77;a[o+2]=a[o+2]*.68+red*.42;}jx.putImageData(im,0,0);}
   this.statesReady066=true;
  }
  record066(config,id){return this.records066.get(config+'/'+id);}
@@ -108,7 +108,13 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   this.binaryHashes066=[];
   const protect=i=>{const owner=ppu.pixrendered[i]&255;return owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);};
   const clean=(x,y,w,h)=>{for(let yy=Math.max(s.stage===3?0:16,Math.ceil(y));yy<Math.min(240,y+h);yy++)for(let xx=Math.max(0,Math.ceil(x));xx<Math.min(256,x+w);xx++){const i=yy*256+xx;if(protect(i))continue;m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}};
-  this.stateStats066={stage:s.stage,originalStateOnly:true,wholeSurfaces:true};
+  // Scroll-locked arenas only. Match visible nametable rows, never a replay timer.
+  const rowIs=(x,y,tiles)=>tiles.every((id,i)=>ppu.bgTileContext[y*320+32+x+8*i]===id);
+  const exit=s.stage===3&&origin.y===0&&rowIs(112,80,[236,237,238,239])&&rowIs(112,144,[0,0,0,0])?'cave':
+   s.stage===5&&origin.x===5120&&rowIs(176,120,[213,220,221,222])&&rowIs(176,160,[105,105,105])?'snow':
+   s.stage===7&&origin.x===3584&&rowIs(192,104,[177,177,177,177])?
+    (rowIs(192,112,[74,79,79,79])?'hangar-open':'hangar'):null;
+  this.stateStats066={exit,stage:s.stage,originalStateOnly:true,wholeSurfaces:true};
   this.liveOverlays066=[];this.liveTruck066=null;this.heart066=null;this.guardianDamage066=[];
   if(s.stage===3&&origin.y<240){
    // The intact body is not a set of separately colour-keyed 32px cards.
@@ -129,12 +135,12 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   if(s.stage===5){
    const mem=ppu.nes.cpu.mem,policy=this.liveLayerConfigs.get(15),hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
    for(let y=16;y<240;y++)for(let x=0;x<256;x++){
-    const i=y*256+x,o=i*4;if(protect(i))continue;
+    const i=y*256+x,o=i*4;if(protect(i)&&!(exit==='snow'&&mem[0x2c]===9&&x>=240&&y>=144&&y<184))continue;
     const wx=Math.max(0,Math.min(5375,Math.floor(origin.x+x))),kind=this.snowMaterial066[y*5376+wx],j=y*320+x+32,id=ppu.bgTileContext[j],r=this.sourceRecordAt(s,wx,y,false);
     // Only the final UFO arena uses the generic native live-part atlas.
     // Vehicle tiles can share hashes with other parts; never scatter its old
     // spike fragments back over the pipe when a complete pose match changes.
-    const part=r?.config===15&&policy.partKeys.has(hashes[id]+'/'+ppu.bgAttrContext[j]);
+    const part=exit!=='snow'&&r?.config===15&&policy.partKeys.has(hashes[id]+'/'+ppu.bgAttrContext[j]);
     m[o]=255;m[o+1]=0;m[o+2]=part?3:kind===2?1:0;
     if(this.environmentData){this.environmentData[o]=kind===2?255:0;this.environmentData[o+1]=kind===2?70:0;}
    }
@@ -191,13 +197,55 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    this.stateStats066.heart=this.heart066;this.stateStats066.wallMouths=this.liveOverlays066.map(({image,...r})=>r);
   }
  }
+ paintHangarExit110(x,exit,ppu){
+  const row=112*320+32+192;
+  if(exit==='hangar'&&![242,52,56,57].every((id,i)=>ppu.bgTileContext[row+i*8]===id)){
+   x.globalAlpha=1;x.imageSmoothingEnabled=false;x.drawImage(raw,192,112,32,64,192,112,32,64);return;
+  }
+  x.translate(192,112);
+  const bar=(a,b,w,h,colors,vertical=false)=>{
+   const g=x.createLinearGradient(a,b,a+(vertical?w:0),b+(vertical?0:h));
+   colors.forEach((c,i)=>g.addColorStop(i/(colors.length-1),c));
+   x.fillStyle=g;x.fillRect(a,b,w,h);
+  };
+  const bronze=['#26100d','#bc7341','#ffe0a1','#744126','#271c1b','#120d0d'];
+  const steel=['#0d161c','#6b6d66','#292b2c','#12171b','#060606'];
+  bar(0,64,32,5,bronze);
+  bar(0,0,32,64,['#030708','#080f11','#192225']);
+  if(exit==='hangar'){
+   for(const d of [0,1]){
+    x.save();if(d){x.translate(32,0);x.scale(-1,1)}
+    bar(0,0,16,64,['#1b0b08','#943923','#642011','#330f0d'],true);
+    for(let k=0;k<8;k++){
+     bar(1,k*8,14,1,steel);bar(13,k*8+2,3,3,bronze);
+     bar(3,k*8+2,1,4,bronze,true);
+    }
+    x.restore();
+   }
+   bar(1,0,30,30,steel);
+   for(let y=3;y<29;y+=4)bar(2,y,28,2,bronze);
+   x.translate(16,15);
+   for(let i=0;i<4;i++){bar(-3,-15,6,10,bronze,true);x.rotate(Math.PI/2)}
+   for(const [r,col] of [[10,'#150d0b'],[9,'#b68048'],[8,'#3c2620'],[6,'#190606']]){
+    x.fillStyle=col;x.beginPath();x.arc(0,0,r,0,Math.PI*2);x.fill();
+   }
+   const glow=x.createRadialGradient(-1,-1,0,0,0,6);
+   ['#fffaca','#ffb128','#ed4110','#670506'].forEach((c,i)=>glow.addColorStop(i/3,c));
+   x.fillStyle=glow;x.beginPath();x.arc(0,0,5.8,0,Math.PI*2);x.fill();
+   x.translate(-16,-15);
+  }else{
+   for(let i=0;i<4;i++)bar(3,53+i*3,26,1.5,steel);
+   for(const a of [4,27])bar(a,7,1,39,['#f48c42','#692d15','#0c1518']);
+  }
+  bar(0,0,3,64,bronze,true);bar(29,0,3,64,bronze,true);bar(0,0,32,3,bronze);
+ }
  clipBackground066(ctx,x,y,w,h){
   ctx.beginPath();for(let yy=Math.max(0,Math.floor(y));yy<Math.min(240,y+h);yy++){let start=-1;for(let xx=Math.max(0,Math.floor(x));xx<=Math.min(256,x+w);xx++){const on=xx<Math.min(256,x+w)&&this.worldMeta[(yy*256+xx)*4]===255;if(on&&start<0)start=xx;if(!on&&start>=0){ctx.rect(start*4,yy*4,(xx-start)*4,4);start=-1;}}}ctx.clip();
  }
  draw(...args){
   this.mechanismOverlay066=null;this.mechanismWorldView106=null;this.mechanismGroups106=[];this.mechanismNativePadding106=0;
   const rendered=super.draw(...args);if(!this.statesReady066||!this.reliefActive||!args[7])return rendered;
-  if(!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066&&!this.guardianDamage066?.length)return rendered;
+  if(!this.stateStats066?.exit&&!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066&&!this.guardianDamage066?.length)return rendered;
   this.frame066??=document.createElement('canvas');const c=this.frame066;
   const stretchLayer=document.body.dataset.display==='stretch',stretchPad=stretchLayer?512:0;
   this.mechanismNativePadding106=stretchPad;
@@ -208,8 +256,31 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   if(worldLayer)this.mechanismWorldView106={left,width:viewWidth/4,pad,stage:5};
   const ppu=args[1],fade=Math.max(...ppu.imgPalette.map(c=>Math.max(c&255,c>>8&255,c>>16&255)))/255;
   for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
+  const exit=this.stateStats066?.exit;
+  if(exit){
+   x.save();x.scale(4,4);x.globalAlpha=fade;
+   if(exit==='cave'){
+    // Keep the native floor and pedestal around the destroyed passage.
+    x.save();x.beginPath();x.moveTo(0,0);x.lineTo(256,0);x.lineTo(256,30);x.lineTo(200,38);x.lineTo(175,45);x.lineTo(150,64);
+    x.lineTo(146,81);x.lineTo(139,79);x.lineTo(137,90);x.lineTo(129,87);x.lineTo(121,93);x.lineTo(117,84);x.lineTo(102,69);x.closePath();
+    x.clip();x.drawImage(this.guardianCave066,0,0,256,240);x.restore();
+    x.beginPath();x.moveTo(101,142);x.lineTo(108,136);x.lineTo(106,131);x.lineTo(115,132);x.lineTo(114,126);x.lineTo(122,120);x.lineTo(129,125);x.lineTo(137,122);x.lineTo(141,130);x.lineTo(145,128);
+    x.lineTo(151,145);x.lineTo(149,171);x.lineTo(140,183);x.lineTo(112,182);x.lineTo(102,167);x.closePath();
+    x.clip();x.drawImage(this.guardianCave066,0,0,256,240);
+    x.strokeStyle='rgba(7,12,15,.68)';x.lineWidth=4;x.stroke();
+    x.strokeStyle='#443729';x.lineWidth=1;x.stroke();
+   }else if(exit==='snow'){
+    const tunnel=x.createLinearGradient(168,0,187,0);
+    tunnel.addColorStop(0,'#102235');tunnel.addColorStop(.23,'#030916');tunnel.addColorStop(1,'#07121d');
+    x.fillStyle=tunnel;x.fillRect(168,128,19,51);
+    x.fillStyle='#233d54';x.beginPath();x.moveTo(168,179);x.lineTo(187,179);x.lineTo(184,175);x.lineTo(172,175);x.fill();
+   }else{
+    this.paintHangarExit110(x,exit,ppu);
+   }
+   x.restore();
+  }
   const truck=this.liveTruck066;if(truck){
-   x.save();if(!worldLayer&&!stretchLayer)this.clipBackground066(x,truck.x,truck.y,96,68);x.beginPath();x.rect(truck.x*4,truck.y*4,384,272);for(const q of truck.destroyed)x.rect((truck.x+q%3*32)*4,(truck.y+Math.floor(q/3)*32)*4,128,128);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.truckBody066,truck.x*4,truck.y*4,384,272);
+   x.save();if(!worldLayer&&!stretchLayer)this.clipBackground066(x,truck.x,truck.y,96,68);x.beginPath();x.rect(truck.x*4,truck.y*4,384,272);for(const q of truck.destroyed)x.rect((truck.x+q%3*32)*4,(truck.y+Math.floor(q/3)*32)*4,128,q<3?128:(truck.h-32)*4);x.clip('evenodd');x.globalAlpha=fade;x.drawImage(this.truckBody066,truck.x*4,truck.y*4,384,272);
    for(const [index,w]of this.truckWheels068.entries()){
     const cell=truck.wheels.find(c=>index===0?[97,101].includes(c.id):[98,102].includes(c.id));
     const phase=cell&&[101,102].includes(cell.id)?1:0;
@@ -222,14 +293,20 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const metal=x.createLinearGradient(0,-9,0,9);metal.addColorStop(0,'#e3e5df');metal.addColorStop(.20,'#61707b');metal.addColorStop(.45,'#a9b6bb');metal.addColorStop(.63,'#222c34');metal.addColorStop(1,'#788791');x.fillStyle=metal;x.fillRect(0,-8,96,16);x.fillStyle='#232a2c';x.fillRect(90,-9,8,18);x.strokeStyle='#b8c4c7';x.lineWidth=2;x.strokeRect(88,-9,10,18);x.restore();
   }
   const heart=this.heart066;if(heart){
-   if(heart.quadrants.some(n=>n===0||n===1)){x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,48,96,160);/* Keep the vascular attachment underneath transparent spawner pixels. A native mouth update must never punch a 32px rectangular hole through the roots. */x.globalAlpha=fade;x.drawImage(this.heartArteries066,(heart.x-32)*4,48*4);x.restore();}
+   if(heart.quadrants.some(n=>n===0||n===1)){x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,36,96,172);/* Keep the vascular attachment underneath transparent spawner pixels. A native mouth update must never punch a 32px rectangular hole through the roots. */x.globalAlpha=fade;// Extend only the attachment up to the ceiling. The pulse stays at y=80.
+    const arteryX=(heart.x-32)*4;
+    x.drawImage(this.heartArteries066,0,0,384,128,arteryX,36*4,384,176);
+    x.drawImage(this.heartArteries066,0,128,384,512,arteryX,80*4,384,512);x.restore();}
    const sheet=this.heartSheet066,sw=sheet.width/2,sh=sheet.height/2;
    // Commit each native pulse as one complete pose, including the single
    // VRAM update frame where only its upper half has arrived. Native erased
    // quadrants still disappear at their original individual update frames.
    for(let q=0;q<4;q++){const state=heart.quadrants[q];if(state<0||state===2)continue;const dx=heart.x+q%2*32,dy=heart.y+(q>>1)*32;x.save();if(!stretchLayer)this.clipBackground066(x,dx,dy,32,32);x.globalAlpha=fade;x.drawImage(sheet,heart.pose*sw+q%2*sw/2,(q>>1)*sh/2,sw/2,sh/2,dx*4,dy*4,128,128);x.restore();}
   }
-  for(const cell of this.liveOverlays066||[]){if(!cell.image)continue;x.save();if(!stretchLayer)this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;
+  const attached=cell=>heart&&cell.config===17&&cell.y===48&&(cell.x===heart.x||cell.x===heart.x+32);
+  for(const cell of this.liveOverlays066||[]){if(!cell.image)continue;
+   if(attached(cell)&&cell.id===109&&heart.quadrants.every(n=>n===2))continue;
+   x.save();if(!stretchLayer)this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;
    if(cell.nativeFade070){
     // Native palette banks 2/3 fade the hull and thrusters independently;
     // global scenery brightness must not keep a vanished Boss visible.
@@ -240,10 +317,10 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   // These rectangles are transparent foreground artwork, not terrain.
   const groups=this.mechanismGroups106;
   if(truck)groups.push({kind:'truck',x:truck.x,y:truck.y,w:96,h:68,anchor:truck.x+48});
-  if(heart)groups.push({kind:'heart',x:heart.x-32,y:48,w:96,h:160,anchor:heart.x+32});
+  // The vascular wall is fixed scenery. Keep its edges on the background grid.
   const ufo=(this.liveOverlays066||[]).filter(cell=>cell.image&&cell.nativeFade070);
   if(ufo.length){const l=Math.min(...ufo.map(c=>c.x)),t=Math.min(...ufo.map(c=>c.y)),r=Math.max(...ufo.map(c=>c.x+32)),b=Math.max(...ufo.map(c=>c.y+32));groups.push({kind:'ufo',x:l,y:t,w:r-l,h:b-t,anchor:this.worldStages[4].dimensions[0]-128-originX});}
-  for(const cell of this.liveOverlays066||[])if(cell.image&&!cell.nativeFade070)groups.push({kind:'native-mechanism',x:cell.x,y:cell.y,w:32,h:32,anchor:cell.x+16});
+  for(const cell of this.liveOverlays066||[])if(cell.image&&!cell.nativeFade070&&!attached(cell))groups.push({kind:'native-mechanism',x:cell.x,y:cell.y,w:32,h:32,anchor:cell.x+16});
   this.mechanismOverlay066=c;
   if(window.wideBackgroundOnly088||stretchLayer)return rendered;
   const composed=this.composedFrame066??=document.createElement('canvas');composed.width=1024;composed.height=960;const cx=composed.getContext('2d');cx.drawImage(rendered,0,0);cx.drawImage(c,0,0);return composed;

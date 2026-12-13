@@ -111,7 +111,7 @@ function hasBodyCorrection048(renderer,s,boss,origin){
 }
 class FastCorrections048 extends DetailedCampaignRenderer {
  buildWholeState(ppu,s,boss,origin){
-  super.buildWholeState(ppu,s,boss,origin);if(!this.reliefActive||!this.detailEnabled)return;
+  super.buildWholeState(ppu,s,boss,origin);if(!this.reliefActive||(!this.detailEnabled&&s.stage!==8))return;
   const m=this.worldMeta,base=ppu.f_bgPatternTable?256:0,hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
   const hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));let coherent=0,cavity=0,water=0;
   this.jawCells=[];
