@@ -23,8 +23,8 @@ function paintIntermission063(play,hd,terrain){
  if(play||!started||booting){endingThanksClock108=null;return false;}
  ctx.imageSmoothingEnabled=false;ctx.drawImage(raw,0,0,1024,960);
  const ram109=nes.cpu.mem,step109=ram109[0x2c];
- if(ram109[0x18]===5&&(step109===10||step109<=3)){
-  const next=ram109[0x30]+(step109===10?1:0);
+ if(ram109[0x18]===5&&(step109===10||step109===5||step109<=3)){
+  const next=ram109[0x30]+(step109===10||step109===5?1:0);
   if(next>0&&next<8){
    ctx.save();ctx.fillStyle='#05090e';ctx.fillRect(0,0,1024,960);
    ctx.translate(512,480);ctx.textAlign='center';
@@ -79,7 +79,11 @@ function paint(){
   // Store explicit foreground alpha, never infer actors by differencing two
   // opaque backgrounds (which can restore a whole old-width scene panel).
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
-  if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);actors.player(fx,nes);presentation.drawHUD(fx,nes,actors);}
+  if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);const m111=nes.cpu.mem;
+   const standing111=m111[0x90]===1&&!m111[0xa0]&&!m111[0xa4]&&!m111[0xb2]&&!(m111[0xb4]&1);
+   const lift111=standing111&&terrain?([5,0,6,0,1,3,3,4][level]||0):0;
+   window.contactAudit111={standing:standing111,lift:lift111,foot:m111[0x31a]+17-lift111};
+   fx.save();fx.translate(0,-lift111*4);try{actors.player(fx,nes)}finally{fx.restore()}presentation.drawHUD(fx,nes,actors);}
   if(document.body.dataset.display!=='stretch'&&!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
   if(document.body.dataset.display!=='stretch'&&renderer.mechanismOverlay066&&terrain&&!renderer.mechanismWorldView106){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
   if(renderer.jawOverlay106&&terrain&&window.wideBackgroundOnly088){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.jawOverlay106,0,0);fx.globalCompositeOperation='source-over';}
@@ -112,7 +116,7 @@ booting=false;await window.beforeGameplayReady106?.();await window.finishStageLo
 function setKey(code,down){if(down)keys.add(code);else keys.delete(code);if(!nes||bindings[code]===undefined)return;const button=bindings[code],held=Object.keys(bindings).some(k=>bindings[k]===button&&keys.has(k));held?nes.buttonDown(1,button):nes.buttonUp(1,button)}
 function releaseKeys(){for(const code of [...keys])setKey(code,false);if(nes)for(const b of Object.values(bindings))nes.buttonUp(1,b);gamepadButtons.clear()}
 function pollPad(){const g=[...navigator.getGamepads()].find(Boolean);if(!g){if($('pad-status').textContent!=='支持标准手柄')$('pad-status').textContent='支持标准手柄';return}$('pad-status').textContent=`手柄已连接 · ${g.id.split('(')[0].slice(0,24)}`;const held=new Set(),p=g.buttons;const swap=window.campaign059?.profile.settings.swapPad109;for(const [index,b]of [[0,pad.BUTTON_A],[1,pad.BUTTON_B],[2,pad.BUTTON_B],[3,pad.BUTTON_A],[8,pad.BUTTON_SELECT],[9,pad.BUTTON_START],[12,pad.BUTTON_UP],[13,pad.BUTTON_DOWN],[14,pad.BUTTON_LEFT],[15,pad.BUTTON_RIGHT]])if(p[swap&&index<4?index^1:index]?.pressed)held.add(b);if(g.axes[0]<-.35)held.add(pad.BUTTON_LEFT);if(g.axes[0]>.35)held.add(pad.BUTTON_RIGHT);if(g.axes[1]<-.35)held.add(pad.BUTTON_UP);if(g.axes[1]>.35)held.add(pad.BUTTON_DOWN);for(const b of held)nes.buttonDown(1,b);for(const b of gamepadButtons)if(!held.has(b)&&!Object.keys(bindings).some(k=>bindings[k]===b&&keys.has(k)))nes.buttonUp(1,b);gamepadButtons=held;}
-function loop(time){requestAnimationFrame(loop);const elapsed=previous?Math.min(100,time-previous):0;previous=time;if(paused||booting||!started){lag=0;return}lag+=elapsed;pollPad();let count=0;deferFramePaint=true;try{while(lag>=1000/60&&count<5){tick();lag-=1000/60;count++}}finally{deferFramePaint=false}audio.flush();if(window.FRAME_PACING_PROBE106)(window.framePacingProbe106??=[]).push({time,elapsed,count,lag,at:performance.now()});if(count){paint();framePacingStats.steps+=count;framePacingStats.presents++}}
+function loop(time){requestAnimationFrame(loop);const elapsed=previous?Math.min(100,time-previous):0;previous=time;if(paused||booting||!started){lag=0;return}lag+=elapsed;pollPad();let count=0;deferFramePaint=true;try{while(lag>=1000/60&&count<5){tick();lag-=1000/60;count++;if(window.fastBatch111){lag=Math.min(lag,1000/60);break}}}finally{deferFramePaint=false}audio.flush();if(window.FRAME_PACING_PROBE106)(window.framePacingProbe106??=[]).push({time,elapsed,count,lag,at:performance.now()});if(count){paint();framePacingStats.steps+=count;framePacingStats.presents++}}
 async function save(){if(!started)return;releaseKeys();const content=JSON.stringify({format:'contra-hd-pc-v005',build:'v021-99-lives-playtest',romSHA1:'376836361f404c815d404e1d5903d5d11f4eff0e',state:nes.toJSON(),camera,frame,practice});if(window.desktop)await desktop.save(content);else localStorage.setItem('contra-hd-save',content);toast('进度已保存');$('loading').textContent='进度已保存'}
 async function load(){const content=window.desktop?await desktop.load():localStorage.getItem('contra-hd-save');if(!content){$('loading').textContent='还没有存档';return}const data=JSON.parse(content);if(data.format!=='contra-hd-pc-v005'||data.romSHA1!=='376836361f404c815d404e1d5903d5d11f4eff0e')throw Error('存档版本不匹配');await window.pcReady;compatibleSession=!renderAssetsReady;await audio.init();booting=true;actors.reset();createCore();ContraJP.restoreState(nes,data.state);camera=data.camera;frame=data.frame;practice=data.practice;started=true;lastLevel=nes.cpu.mem[0x30];level=lastLevel;lastX=nes.cpu.mem[0xfd];lastY=nes.cpu.mem[0xfc];checkpoint=nes.toJSON();booting=false;releaseKeys();menu(false);tick();$('level-name').textContent=`${level+1} / ${missions[level][0]}`;toast('已读取进度')}
 async function fullscreen(){if(window.desktop)return desktop.fullscreen();if(document.fullscreenElement)return document.exitFullscreen();return document.documentElement.requestFullscreen()}

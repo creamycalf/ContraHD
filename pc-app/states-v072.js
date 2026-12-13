@@ -22,7 +22,10 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    }
    // Static floor registration: native top-page ledge 192 + four-pixel
    // displayed foot contact. Keep the whole pedestal/grass strip together.
-   const sx=c.width/768,sy=c.height/896;x.drawImage(c,0,(64+186)*sy,256*sx,52*sy,0,(64+188)*sy,256*sx,52*sy);
+   const sx=c.width/768,sy=c.height/896;const floor=document.createElement('canvas');floor.width=c.width/3;floor.height=Math.ceil(sy*48);
+   floor.getContext('2d').drawImage(c,0,256*sy,256*sx,48*sy,0,0,floor.width,floor.height);
+   x.drawImage(c,0,(64+174)*sy,256*sx,18*sy,0,(64+174)*sy,256*sx,32*sy);
+   x.drawImage(floor,0,270*sy,256*sx,48*sy);
    this.guardianStates066.push(c);
   }
   s.image=this.guardianStates066[0];this.heartSheet066=heart;this.truck066=truck;this.smallMouths066=new Map();this.vents066=new Map();

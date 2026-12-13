@@ -64,18 +64,47 @@ function showCard109(){
  if(next<1||next>7||!(m[0x2c]===10||m[0x2c]<=3))return false;
  return ++cardFrames109<=84;
 }
+// Bound catch-up work per call. Consume only native non-interactive frames.
+let skipCore111,skipHeld111=false,skipOutro111=false,preload111=-1;
+function outro111(){
+ if(!started||booting||!nes)return false;
+ const m=nes.cpu.mem;
+ if(nes!==skipCore111){skipCore111=nes;skipHeld111=skipOutro111=false;preload111=-1;}
+ const pressed=[pad.BUTTON_START,pad.BUTTON_A].some(b=>gamepadButtons.has(b)||[...keys].some(code=>bindings[code]===b));
+ const edge=pressed&&!skipHeld111;skipHeld111=pressed;
+ if(m[0x18]!==5||level>=7||m[0x2c]===4){skipOutro111=false;return false;}
+ if(m[0x2c]===8&&preload111!==level){
+  preload111=level;
+  const trial=renderer.trialScenes;
+  if(trial?.enabled){
+   const next=level+2,start=performance.now();
+   Promise.all([trial.load(next),...(window.stageResourcePreparers106||[]).map(fn=>fn(next))])
+    .then(()=>{(window.earlyLoad111??={})[next]=performance.now()-start})
+    .catch(e=>{window.preloadError111=String(e)});
+  }
+ }
+ if(m[0x2c]===9&&edge)skipOutro111=true;
+ return skipOutro111&&m[0x2c]===9;
+}
 const originalTick048=tick;
 tick=function(){
- const deferred=deferFramePaint,wasTransition=transitionActive048();deferFramePaint=true;
+ const deferred=deferFramePaint,wasTransition=transitionActive048(),skipWalk=outro111();deferFramePaint=true;
  try{
   originalTick048();
-  if(started&&!booting&&window.transitionFastForwardEnabled&&!showCard109()&&(wasTransition||transitionActive048())){
+  const card=showCard109();window.fastBatch111=false;
+
+  if(started&&!booting&&window.transitionFastForwardEnabled&&(skipWalk||wasTransition||transitionActive048())){
    const heldKeys=[...keys].filter(code=>![pad.BUTTON_START,pad.BUTTON_SELECT].includes(bindings[code])),heldPad=[...gamepadButtons].filter(b=>![pad.BUTTON_START,pad.BUTTON_SELECT].includes(b));
    releaseKeys();skipPresentation048=true;let steps=0;
-   try{while((transitionActive048()||nes.cpu.mem[0x18]===5&&nes.cpu.mem[0x2c]===4&&!nativeControlReady048())&&steps<2400){originalTick048();steps++;}}
+   const began111=performance.now();
+   try{while(((skipWalk&&nes.cpu.mem[0x2c]===9)||transitionActive048()||nes.cpu.mem[0x18]===5&&nes.cpu.mem[0x2c]===4&&!nativeControlReady048())&&steps<23){
+    originalTick048();steps++;
+    if(performance.now()-began111>=13&&nes.cpu.mem[0x2c]!==4)break;
+   }}
    finally{skipPresentation048=false;if(lastFrameBuffer)onFrame(lastFrameBuffer);audio.clear();for(const code of heldKeys)setKey(code,true);for(const b of heldPad){nes.buttonDown(1,b);gamepadButtons.add(b);}}
-   transitionStats048.sequences++;transitionStats048.nativeFrames+=steps;
-   if(steps===2400)transitionStats048.failures++;
+   window.fastBatch111=steps>0;transitionStats048.sequences++;transitionStats048.nativeFrames+=steps;
+   transitionStats048.maxBatch=Math.max(transitionStats048.maxBatch||0,steps);
+   if(card)transitionStats048.cardBatches=(transitionStats048.cardBatches||0)+1;
   }
  }finally{deferFramePaint=deferred;}
  if(!booting&&!deferred)paint();

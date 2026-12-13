@@ -49,6 +49,15 @@
     }else{s.image=a.canvas;s.trialAsset=a;if(stage===1){r.unifiedStageOne.image=a.canvas;r.previousStageOne.image=a.canvas;s.originalImage=r.unifiedStageOne.originalImage=r.previousStageOne.originalImage=a.originalImage;}if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
     const limit=window.CONTRA_PC_FULL_ATLAS?Math.min(r.gl.getParameter(r.gl.MAX_TEXTURE_SIZE),16384):4096;
     if(a.width<=limit&&a.height<=limit&&a.width*a.height<=64000000&&!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
+    if(a.full&&stage!==1){
+     for(const atlas of stage===3?r.guardianStates066:[a.canvas])matchBands111(atlas,s.packing,stage);
+    }
+    if(stage===1&&a.full){
+     const corrected=registerR6111(a.canvas);
+     a.canvas.getContext('2d').drawImage(corrected,0,0);
+     a.originalImage=registerR6111(a.originalImage);
+     s.originalImage=r.unifiedStageOne.originalImage=r.previousStageOne.originalImage=a.originalImage;
+    }
     r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};paint();
    }catch(e){this.failures[stage]=e.message;window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}finally{this.loading.delete(stage);}
   }

@@ -8,12 +8,45 @@
  function wrap(object,name){const prior=object[name];if(!prior)return;object[name]=function(context,...args){if(!active())return prior.call(this,context,...args);const before=mapping,draw=context.drawImage;mapping=true;context.drawImage=function(image,...a){if(frameAnchored)return draw.call(this,image,...a);const {k,w}=projection(),m=this.getTransform();let dx,dy,dw,dh;if(a.length===8)[,,,,dx,dy,dw,dh]=a;else if(a.length===4)[dx,dy,dw,dh]=a;else{[dx,dy]=a;dw=image.width;dh=image.height;}const cx=m.a*(dx+dw/2)+m.c*(dy+dh/2)+m.e;this.save();this.setTransform(m.a,m.b,m.c,m.d,m.e+(w-1024)/2+(k-1)*(cx-512),m.f);try{return draw.call(this,image,...a);}finally{this.restore();}};try{return prior.call(this,context,...args);}finally{mapping=before;context.drawImage=draw;}};}
  // One translation per complete source frame, including recoil pieces.
  // Mapping each drawImage center independently separates arms/legs/weapon parts.
+ // Each chain uses one offset. Keep the original spacing and orientation of its joints.
+ const socket111=(p,s)=>level===2&&renderer.wholeStats?.origin?.y===0&&/^combat-1\/[56]$/.test(s.index)?(p.x+p.w/2<128?72:184):0;
  const actorFrame=actors.drawCampaignFrame;
  actors.drawCampaignFrame=function(context,core,p,s){
   if(!active())return actorFrame.call(this,context,core,p,s);
-  const {k,w}=projection(),center=((s.x??p.x)+(s.w??p.w)/2)*4,prior=mapping;
+  const {k,w}=projection(),center=(socket111(p,s)||((s.x??p.x)+(s.w??p.w)/2))*4,prior=mapping;
   context.save();context.translate((w-1024)/2+(k-1)*(center-512),0);mapping=true;frameAnchored++;
   try{return actorFrame.call(this,context,core,p,s);}finally{frameAnchored--;mapping=prior;context.restore();}
+ };
+ const enemies111=actors.enemies;
+ actors.enemies=function(ctx,core,...args){
+  if(active()&&level===2&&renderer.wholeStats?.origin?.y===0){
+   const {k,w}=projection(),arms=[[],[]];
+   for(let slot=0;slot<16;slot++){
+    const p=ContraJP.getEntity(core.ppu,slot+10);if(!p)continue;
+    const s=this.resolveEnemy(core,p,slot),socket=s&&socket111(p,s);if(!socket)continue;
+    arms[Number(socket>128)].push([p.x+p.w/2,p.y+p.h/2]);
+   }
+   window.armAudit111=arms;
+   for(const [side,chain] of arms.entries()){
+    if(!chain.length)continue;
+    const pivot=side?184:72,points=chain.slice();
+    ctx.save();ctx.translate((w-1024)/2+(k-1)*(pivot-128)*4,0);ctx.scale(4,4);
+    ctx.beginPath();ctx.moveTo(side?181:74,74);if(points.some(([x,y])=>x===pivot&&y===87))ctx.lineTo(pivot,87);
+    let x=pivot,y=87;
+    while(points.length){
+     const distance=([u,v])=>Math.hypot(x-u,y-v);
+     points.sort((a,b)=>distance(a)-distance(b));
+     if(distance(points[0])>19)break;
+     [x,y]=points.shift();ctx.lineTo(x,y);
+    }
+    ctx.lineJoin=ctx.lineCap='round';
+    for(const [color,size] of [['#151312',9],['#685738',7],['#bd9b5e',4],['#534631',2]]){
+     ctx.strokeStyle=color;ctx.lineWidth=size;ctx.stroke();
+    }
+    ctx.restore();
+   }
+  }
+  return enemies111.call(this,ctx,core,...args);
  };
  for(const name of ['player','enemies','turrets'])wrap(actors,name);
  wrap(particles,'paint');
@@ -21,6 +54,7 @@
  // Background mechanisms stretch with the scene. HUD remains ordinary size.
  const hud=presentation.drawHUD;presentation.drawHUD=function(context,...args){if(!active())return hud.call(this,context,...args);context.save();context.translate((projection().w-1024)/2,0);try{return hud.call(this,context,...args);}finally{context.restore();}};
  const priorPaint=paint;paint=function(){cachedProjection=null;const is=active();if(is)cachedProjection=projection();if(is){const f=window.nativeForeground088??=document.createElement('canvas');const {w}=projection();if(f.width!==w){f.width=w;f.height=960;}}const result=priorPaint();if(canvas.hidden===active())canvas.hidden=!active();if(canvas.hidden&&lastStyle!==null){Object.assign(renderer.canvas.style,{left:'0',right:'auto',width:'100%',objectFit:'contain'});lastStyle=null;}if(canvas.hidden)return result;const {k,w}=projection();if(canvas.width!==w){canvas.width=w;canvas.height=960;}const x=canvas.getContext('2d');x.clearRect(0,0,w,960);const width=1024*k,left=(w-width)/2;const backdrop=renderer.canvas;if(backdrop.hidden)backdrop.hidden=false;const styleKey=w+':'+k;if(lastStyle!==styleKey){Object.assign(backdrop.style,{left:(left/w*100)+'%',right:'auto',width:(width/w*100)+'%',height:'100%',objectFit:'fill'});lastStyle=styleKey;}x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';if(left>1){x.fillStyle='#030913';x.fillRect(0,0,left+1,960);x.fillRect(w-left-1,0,left+1,960);const feather=Math.min(128,width/8);for(const right of [false,true]){const a=right?w-left-feather:left,g=x.createLinearGradient(a,0,a+feather,0);g.addColorStop(right?0:1,'#03091300');g.addColorStop(right?1:0,'#030913');x.fillStyle=g;x.fillRect(a,0,feather,960);}}if(renderer.baseGridStretch106)x.drawImage(renderer.baseGridStretch106,left,0,width,960);
+  if(level===0)drawLeaves111(x,left,width);
   if(level===7&&renderer.jawOverlay106)x.drawImage(renderer.jawOverlay106,left,0,width,960);
   if(renderer.mechanismOverlay066)drawMechanismStretch106(x,renderer.mechanismOverlay066,renderer.mechanismGroups106,k,w,renderer.mechanismNativePadding106||0);
  x.drawImage(nativeForeground088,0,0);window.sceneStretchAudit={stage:level+1,k,width:w,actorShapeScale:1,backgroundScale:k,logicWrites:0,raster:renderer.stretchRaster106,maxAspect:21/9,sideFade:left>1,sidePixels:left};return result;};
