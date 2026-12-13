@@ -162,7 +162,30 @@
    void main(){
     scene114();
     vec2 q=origin+uv*vec2(256.,240.);
-    if(sceneStage!=1.||q.y<112.||q.y>=144.)return;
+    if(sceneStage!=1.)return;
+    // Expose the clean r6 plate through black negative space around the
+    // rotating cell. Keep the central recess and opaque moving detail.
+    if(breeze112!=0.&&q.x>=2176.&&q.x<2208.&&q.y>=48.&&q.y<80.){
+     vec2 edge=abs(q-vec2(2192.,64.));
+     vec3 c=gl_FragColor.rgb;
+     float outside=smoothstep(8.,12.,max(edge.x,edge.y));
+     float matte=1.-smoothstep(.012,.067,max(c.r,max(c.g,c.b)));
+     vec2 at=(q+vec2(-1600.,480.))/960.;
+     gl_FragColor.rgb=mix(c,trialPainting(at).rgb*globalFade,matte*outside);
+    }
+    // Attenuate only the repeated silver columns. Leave the opening moon,
+    // shoreline and the separate animated water pass intact.
+    float bridgeDist=min(abs(q.x-832.),abs(q.x-1120.));
+    float fortDist=min(abs(q.x-3040.),abs(q.x-3120.));
+    float reflection=max((1.-smoothstep(22.,54.,bridgeDist))*smoothstep(144.,162.,q.y),
+                         (1.-smoothstep(14.,32.,fortDist))*smoothstep(221.,226.,q.y));
+    if(reflection>0.){
+     vec3 water=gl_FragColor.rgb;
+     float light=dot(water,vec3(.21,.72,.07));
+     float gain=1./(1.+max(0.,light-.09)*6.5);
+     gl_FragColor.rgb=mix(water,water*gain*vec3(.58,.82,1.)+vec3(.0,.022,.05),reflection*smoothstep(.04,.32,light));
+    }
+    if(q.y<112.||q.y>=144.)return;
     if(!((q.x>=768.&&q.x<896.)||(q.x>=1056.&&q.x<1184.)))return;
     vec3 c=gl_FragColor.rgb;
     float lit=smoothstep(.22,.63,c.g)*smoothstep(.01,.09,c.r-c.b);
@@ -180,6 +203,15 @@
     return smoothstep(0.,5.,min(d.x,d.y));
    }
    vec2 livingAt(vec2 at,vec2 low,vec2 high,float original){
+    // The painted snow ridges sit below their native contact rows.
+    // Register only the immediate cap, tapering out before the river.
+    if(sceneStage==5.&&breeze112!=0.&&original<.5){
+     float y=uv.y*240.+origin.y;
+     float dy=2.*(1.-smoothstep(4.,14.,abs(y-112.)))+
+              4.5*(1.-smoothstep(5.,15.,abs(y-144.)))+
+              3.5*(1.-smoothstep(4.,14.,abs(y-176.)));
+     at.y+=dy/referenceSize.y;
+    }
     if(breeze112<.5||original>.5)return at;
     vec2 w=origin+uv*vec2(256.,240.);
     float strength=0.,tip=0.;
@@ -219,7 +251,7 @@
  proto.bindWholeExtras=function(...args){
   bind.apply(this,args);
   const stage=args[1].stage,enabled=!!(effects&&this.trialScenes?.enabled&&[1,3,5].includes(stage)&&!window.disableBreeze112);
-  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'breeze112'),Number(enabled));
+  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'breeze112'),enabled?1:(stage===5&&this.trialScenes?.enabled?-1:0));
   this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'windTime112'),clock+(window.windOffset112||0));
   window.breezeAudit112={stage,enabled};
  };

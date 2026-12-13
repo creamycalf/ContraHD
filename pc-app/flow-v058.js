@@ -68,9 +68,29 @@ function showCard109(){
 let skipCore111,skipHeld111=false,skipOutro111=false,preload111=-1;
 // Decode and assemble individual strips while settlement is playing. Never bind
 // an unfinished atlas or change live scene state. The normal loader wins races.
+// Ask Chromium to decode the same two waterfall images while the previous
+// room is still visible. The scratch canvas is never composited into the game.
+async function warmFall115(next){
+ if(next!==3||!effects||!window.fxClaude?.enabled)return;
+ const c=document.createElement('canvas');c.width=1024;c.height=960;
+ const x=c.getContext('2d');
+ for(const file of ['stage3-water-tex.webp','stage3-water-mask-hd.png']){
+  const img=new Image();img.src='../art/fx-claude/'+file;await img.decode();
+  await new Promise(requestAnimationFrame);
+  if(level!==1)return;
+  x.drawImage(img,0,img.naturalHeight-960,1024,960,0,0,1024,960);
+  await new Promise(requestAnimationFrame);
+  x.getImageData(0,0,1,1);
+ }
+}
 async function prepareAtlas114(trial,next){
+ const stage=renderer.worldStages[next-1];
+ if(next===8){
+  for(const image of new Set([stage.image,stage.originalImage].filter(Boolean)))await upload115(trial,next,image);
+  return;
+ }
  const a=await trial.load(next);
- if(!window.CONTRA_PC_FULL_ATLAS||next===3||a.full||!a.chunks)return;
+ if(!window.CONTRA_PC_FULL_ATLAS||a.full||!a.chunks)return;
  const limit=renderer.gl.getParameter(renderer.gl.MAX_TEXTURE_SIZE);
  if(Math.max(a.width,a.height)>limit||a.width*a.height>64000000)return;
  const surface=document.createElement('canvas');surface.width=a.width;surface.height=a.height;
@@ -80,11 +100,86 @@ async function prepareAtlas114(trial,next){
   if(!trial.enabled||trial.loading.has(next)||trial.originals.has(next)||a.full)return;
   ctx.drawImage(c.image,c.box[0],c.box[1]);
  }
- a.canvas=surface;a.full=true;
+ const idle=()=>new Promise(requestAnimationFrame);
+ const valid=()=>trial.enabled&&!trial.loading.has(next)&&!trial.originals.has(next)&&!a.full;
+ const guardian=[];
+ if(next===3){
+  for(const old of renderer.guardianStates066){
+   await idle();if(!valid())return;
+   const c=document.createElement('canvas');c.width=a.width;c.height=a.height;
+   const x=c.getContext('2d');x.drawImage(surface,0,0);
+   x.drawImage(old,0,0,old.width/3,old.height*320/896,0,0,c.width/3,c.height*320/896);
+   guardian.push(c);
+  }
+ }
+ // Measure overlap at native resolution. Only read the full atlas when
+ // there is a measurable lighting discrepancy. Keep the same gain threshold.
+ if(stage.packing&&stage.packing.kind!=='views'){
+  const sample=document.createElement('canvas'),pack=stage.packing;
+  sample.width=pack.kind==='columns'?256*pack.columns:pack.core+2*pack.overlap;
+  sample.height=pack.kind==='columns'?pack.core+2*pack.overlap:240*pack.rows;
+  if(sample.width&&sample.height){
+   const g=sample.getContext('2d',{willReadFrequently:true});
+   for(const img of guardian.length?guardian:[surface]){
+    await idle();if(!valid())return;
+    g.drawImage(img,0,0,sample.width,sample.height);
+    matchBands111(sample,pack,next);
+    if(window.bandAudit111?.[next]?.some(row=>row.some(x=>Math.abs(x)>=.5)))matchBands111(img,pack,next);
+   }
+  }
+ }
+ if(guardian.length)a.guardian115=guardian;
+ a.bands115=true;a.canvas=surface;a.full=true;
+ await upload115(trial,next,guardian[0]||surface);
+ if(next===3&&stage.originalImage)await upload115(trial,next,stage.originalImage);
+}
+async function upload115(trial,next,image){
+ const gl=renderer.gl,map=renderer.preloadedPaintings106;
+ if(!map||!renderer.paintingUploadTexture106)return;
+ if(map.has(image)||!image.width||!image.height)return;
+ const idle=()=>new Promise(requestAnimationFrame);
+ await idle();if(level+2!==next||map!==renderer.preloadedPaintings106||!trial.enabled)return;
+ const tex=gl.createTexture(),binding=()=>gl.getParameter(gl.TEXTURE_BINDING_2D);
+ let prior=binding(),ok=false;
+ try{
+  gl.bindTexture(gl.TEXTURE_2D,tex);
+  for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,gl.LINEAR);
+  for(const p of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,p,gl.CLAMP_TO_EDGE);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,image.width,image.height,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+  if(gl.getError()!==gl.NO_ERROR)return;
+  const strip=document.createElement('canvas');strip.width=image.width;
+  const h=360;strip.height=h;
+  const x=strip.getContext('2d');
+  for(let y=0;y<image.height;y+=h){
+   gl.bindTexture(gl.TEXTURE_2D,prior);
+   await idle();prior=binding();
+   if(level+2!==next||map!==renderer.preloadedPaintings106||!trial.enabled)return;
+   if(y+h>image.height)strip.height=image.height-y;
+   x.globalCompositeOperation='copy';
+   x.drawImage(image,0,y,image.width,strip.height,0,0,image.width,strip.height);
+   gl.bindTexture(gl.TEXTURE_2D,tex);
+   gl.texSubImage2D(gl.TEXTURE_2D,0,0,y,gl.RGBA,gl.UNSIGNED_BYTE,strip);
+   if(gl.getError()!==gl.NO_ERROR)return;
+  }
+  map.set(image,tex);ok=true;
+  (renderer.warmed115??=[]).push({stage:next,image,tex,map});
+  (window.uploaded115??=[]).push(next);
+ }finally{gl.bindTexture(gl.TEXTURE_2D,prior);if(!ok)gl.deleteTexture(tex)}
 }
 function outro111(){
  if(!started||booting||!nes)return false;
  const m=nes.cpu.mem;
+ // Never evict the visible stage or a pending upload. The boot loader owns
+ // textures from any previous map, including on a restart.
+ const cache=renderer.warmed115;
+ if(cache?.length&&m[0x2c]===4&&cache[0].stage!==level+1){
+  renderer.warmed115=cache.filter(({stage,map,image,tex})=>{
+   if(map!==renderer.preloadedPaintings106)return false;
+   if(stage===level+1)return true;
+   if(map.get(image)===tex){map.delete(image);renderer.gl.deleteTexture(tex)}
+   return false;
+  });
+ }
  if(nes!==skipCore111){skipCore111=nes;skipHeld111=skipOutro111=false;preload111=-1;}
  const pressed=[pad.BUTTON_START,pad.BUTTON_A].some(b=>gamepadButtons.has(b)||[...keys].some(code=>bindings[code]===b));
  const edge=pressed&&!skipHeld111;skipHeld111=pressed;
@@ -94,7 +189,7 @@ function outro111(){
   const trial=renderer.trialScenes;
   if(trial?.enabled){
    const next=level+2,start=performance.now();
-   Promise.all([prepareAtlas114(trial,next),...(window.stageResourcePreparers106||[]).map(fn=>fn(next))])
+   Promise.all([prepareAtlas114(trial,next),warmFall115(next),...(window.stageResourcePreparers106||[]).map(fn=>fn(next))])
     .then(()=>{(window.earlyLoad111??={})[next]=performance.now()-start})
     .catch(e=>{window.preloadError111=String(e)});
   }

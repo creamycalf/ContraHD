@@ -183,7 +183,9 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
   // change. Track the exact source identity as well as the packed object.
   if(this.detailBoundTarget!==target||this.detailBoundArt!==art||this.detailBoundSource!==original){
    gl.activeTexture(gl.TEXTURE4);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[4]);
-   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,target);
+   // A stage change already installed the unpacked texture in the parent.
+   // Re-upload only for a packed atlas or an in-place detail toggle.
+   if(packed||!this.rawBound115)gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,target);
    this.detailBoundTarget=target;this.detailBoundArt=art;this.detailBoundSource=original;
   }
   gl.uniform1f(u('detailPacked'),packed?1:0);gl.uniform1f(u('detailOn'),packed?1:0);

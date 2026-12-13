@@ -102,6 +102,17 @@
   }
   patch(115,566,198,885,88,43,6);
   patch(302,624,500,882,66,42,5);
+  // The static upper rim at world x=2982 was baked above the moving cell.
+  patch(365,618,545,875,33,21,4);
+  // Restore only the rock behind the seven recorded cells, in both copies
+  // where the same world region straddles an atlas overlap.
+  for(const [wx,wy] of [[320,144],[1248,144],[1568,144],[1632,112],[1824,112],[2272,176],[2976,176]]){
+   for(let row=0;row<4;row++){
+    const u=wx-row*832+64,v=wy+row*240;
+    if(u<0||u>=960)continue;
+    patch(340+wx%52,610,u-8,v-14,48,23,5);
+   }
+  }
   // Match the waterline and moonlit jungle just inside the original fortress.
   // Mirror the adjacent dark shoreline, never the moon reflection.
   x.save();x.translate(1536*4,0);x.scale(-1,1);

@@ -62,6 +62,33 @@ function paintIntermission063(play,hd,terrain){
  return true;
 }
 
+// Resolve the lowest solid shoe row once per sprite rectangle. Ignore sparse
+// antialiasing and retain native animation in the perspective rooms.
+const soleCache115=new WeakMap();
+function sole115(core,stage,standing){
+ const y=core.cpu.mem[0x31a],fallback=[5,0,6,0,1,3,3,4][stage]||0;
+ if(!standing||stage===1||stage===3||!y)return {lift:0,foot:y+17};
+ const p=ContraJP.getPlayer(core.ppu),s=p&&actors.resolve(core,p);
+ if(!s?.image||!s.sw||!s.sh||s.flipY)return {lift:fallback,foot:y+17-fallback};
+ let cache=soleCache115.get(s.image);if(!cache)soleCache115.set(s.image,cache=new Map());
+ const key=[s.sx,s.sy,s.sw,s.sh].join('/');
+ if(!cache.has(key)){
+  const c=document.createElement('canvas');c.width=s.sw;c.height=s.sh;
+  const a=c.getContext('2d',{willReadFrequently:true});a.drawImage(s.image,s.sx,s.sy,s.sw,s.sh,0,0,c.width,c.height);
+  const px=a.getImageData(0,0,c.width,c.height).data;
+  let row=c.height;
+  for(;row>0;row--){
+   let n=0;for(let x=0;x<c.width;x++)if(px[((row-1)*c.width+x)*4+3]>=144)n++;
+   if(n>=Math.max(2,c.width*.035))break;
+  }
+  cache.set(key,(row||c.height)/c.height);
+ }
+ const bottom=(s.y??p.y)+(s.h??p.h)*cache.get(key);
+ const target=y+(stage===2&&renderer.wholeStats?.origin?.y===0?11:12);
+ // During landing, OAM can still show the last airborne pose for one tick.
+ const lift=Math.max(-8,Math.min(8,Math.round((bottom-target)*4)/4));
+ return {lift,foot:bottom-lift,bottom,target};
+}
 function paint(){
  if(!nes)return;
  const livesText=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';if($('lives-count').textContent!==livesText)$('lives-count').textContent=livesText;ctx.imageSmoothingEnabled=false;
@@ -81,8 +108,8 @@ function paint(){
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
   if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);const m111=nes.cpu.mem;
    const standing111=m111[0x90]===1&&!m111[0xa0]&&!m111[0xa4]&&!m111[0xb2]&&!(m111[0xb4]&1);
-   const lift111=standing111&&terrain?([5,0,6,0,1,3,3,4][level]||0):0;
-   window.contactAudit111={standing:standing111,lift:lift111,foot:m111[0x31a]+17-lift111};
+   const contact=sole115(nes,level,standing111&&terrain),lift111=contact.lift;
+   window.contactAudit111={standing:standing111,...contact};
    fx.save();fx.translate(0,-lift111*4);try{actors.player(fx,nes)}finally{fx.restore()}presentation.drawHUD(fx,nes,actors);}
   if(document.body.dataset.display!=='stretch'&&!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
   if(document.body.dataset.display!=='stretch'&&renderer.mechanismOverlay066&&terrain&&!renderer.mechanismWorldView106){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
