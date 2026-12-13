@@ -6,7 +6,7 @@ window.campaign059=campaign059;
 (()=>{
  const c=campaign059,romHash=c.profile.romSHA1;
  // Test edition: access is independent of genuine cleared-stage progress.
- c.initialLives=mode=>mode==='challenge'?3:(Controls073.cheatEnabled?30:99);
+ c.initialLives=mode=>mode==='challenge'?3:(c.profile.settings.life116||Controls073.cheatEnabled?30:99);
  c.retryLives=r=>r.mode==='challenge'?3:(r.startingLives===30?30:99);
  c.canSelectStage=i=>Number.isInteger(i)&&i>=0&&i<8;
  const hide=id=>{$(id).hidden=true},show=id=>{$(id).hidden=false};
@@ -89,7 +89,7 @@ window.campaign059=campaign059;
  c.start=async function(stage=0,mode='campaign',character='blue',remaining=c.initialLives(mode),keepRun=false){
   if(booting)return;
   c.failed=false;hide('failure-menu');hide('character-menu');hide('settings-menu');hide('stage-menu');
-  if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,startingLives:c.initialLives(mode),restartRequired:false,completed:false};
+  if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,spread116:mode==='campaign'&&!!c.profile.settings.spread116,startingLives:c.initialLives(mode),restartRequired:false,completed:false};
   else Object.assign(c.profile.run,{stage,remaining,restartRequired:false,completed:false});
   c.active=true;c.snapshot=null;c.lastNativeStage=stage;c.lastSaveFrame=0;c.pendingCheckpoint=true;
   screenState('game');await begin(stage,false);c.sync();
@@ -97,7 +97,8 @@ window.campaign059=campaign059;
  // Capture and serialize the initial checkpoint while input is still paused.
  // Otherwise begin() unlocks the first frame before this large initial write.
  window.beforeGameplayReady106=async()=>{if(!c.active)return;await c.persist(true);c.pendingCheckpoint=false;c.criticalSave=false;c.lastSaveFrame=frame;};
- grantPlaytestLives=function(){const r=c.profile.run;nes.cpu.mem[0x32]=Math.max(0,(r?.remaining||c.initialLives(r?.mode))-1);};
+ // Assign only at new-run spawn and after loss of a life. Pickups still work.
+ grantPlaytestLives=function(){const r=c.profile.run;if(r?.spread116)nes.cpu.mem[0xaa]=3;nes.cpu.mem[0x32]=Math.max(0,(r?.remaining||c.initialLives(r?.mode))-1);};
  const originalCreate=createCore;
  createCore=function(...args){const result=originalCreate(...args),core=nes,nativeWrite=core.cpu.write.bind(core.cpu),nativeFrame=core.frame.bind(core);
   core.cpu.write=function(address,value){
@@ -108,7 +109,9 @@ window.campaign059=campaign059;
    if(active&&address===0x38&&!old&&value){r.remaining=0;r.restartRequired=true;c.snapshot=null;c.stats.deaths++;c.criticalSave=true;}
    return output;
   };
-  core.frame=function(){const output=nativeFrame();c.afterFrame(core);return output;};return result;
+  core.frame=function(){const state=core.cpu.mem[0x90],output=nativeFrame(),m=core.cpu.mem;
+   if(c.active&&!booting&&started&&c.profile.run?.spread116&&state!==1&&m[0x90]===1&&m[0x2c]===4&&m[0xae]&&!m[0xaa])m[0xaa]=3;
+   c.afterFrame(core);return output;};return result;
  };
  c.afterFrame=function(core){
   if(!c.active||booting||!started||core!==nes)return;const r=c.profile.run,m=core.cpu.mem;if(!r)return;

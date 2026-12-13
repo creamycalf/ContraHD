@@ -35,28 +35,27 @@ function paintIntermission063(play,hd,terrain){
    ctx.restore();window.presentationFlowStats063.branch='stage-card';return true;
   }
  }
- // User's ending: native evacuation/island explosion first, then a thank-you
- // card during the ROM's ending music. Native timers/audio keep advancing.
- if(nes.cpu.mem[0x18]===6&&nes.cpu.mem[0x19]===5){
-  const message='虽然只是一个小的FC游戏，虽然只是原版重制，但是原来想也不敢想的事，也通过AI实现了，由衷的感谢AI帮我解决很多问题';
+ // Use the existing HD sequence up to the native credits cue.
+ if(ram109[0x18]===6&&ram109[0x19]<5&&hd){
+  endingThanksClock108=null;
+  // The painted film occupies rows 112..704. Use the letterbox space
+  // to keep the helicopter and island proportional on a 16:9 display.
+  const box=screen.parentElement;
+  const scale=ram109[0x19]&&document.body.dataset.display==='stretch'?Math.min(1.57,Math.max(1,box.clientWidth/box.clientHeight*960/1024)):1;
+  ctx.save();
+  if(scale>1){ctx.translate(0,480-408*scale);ctx.scale(1,scale)}
+  const drawn=ending048.draw(ctx,nes,lastFrameBuffer);ctx.restore();
+  if(drawn){
+   window.presentationFlowStats063={branch:'ending-hd',held:false,frame};return true;
+  }
+ }
+ if(ram109[0x18]===6&&ram109[0x19]===5){
   if(!endingThanksClock108||endingThanksClock108.core!==nes||frame<endingThanksClock108.start)endingThanksClock108={core:nes,start:frame};
   const cue=music048.data?.cues?.ending,observation=music048.observation;
   const cueStart=observation?.core===nes&&observation.token?.startsWith('ending:')?observation.at:endingThanksClock108.start;
   const duration=cue?.duration||77.6166666667,elapsed=Math.max(0,(frame-cueStart)/60);
-  // Reserve a short breath before typing and three seconds to read the ending.
-  const progress=Math.max(0,Math.min(1,(elapsed-.8)/Math.max(1,duration-3.8)));
-  const weight=c=>/[，。！？、；：]/.test(c)?3:1,total=Array.from(message).reduce((n,c)=>n+weight(c),0);
-  let visible=0,spent=0;for(const c of message){spent+=weight(c);if(spent>progress*total)break;visible++;}
-  ctx.save();ctx.fillStyle='#03090f';ctx.fillRect(0,0,1024,960);ctx.fillStyle='#e8e5dc';ctx.font='30px "Microsoft YaHei", sans-serif';ctx.textAlign='left';ctx.textBaseline='middle';
-  const lines=['虽然只是一个小的FC游戏，','虽然只是原版重制，','但是原来想也不敢想的事，也通过AI实现了，','由衷的感谢AI帮我解决很多问题'];
-  const box=screen.parentElement,stretch=document.body.dataset.display==='stretch'?Math.max(1,(box.clientWidth/box.clientHeight)/(1024/960)):1;
-  ctx.translate(512,0);ctx.scale(1/stretch,1);
-  const left=-Math.max(...lines.map(line=>ctx.measureText(line).width))/2;
-  let remaining=visible,cursor=null;const top=480-(lines.length-1)*29;
-  for(let i=0;i<lines.length;i++){const shown=lines[i].slice(0,remaining);if(shown){ctx.fillText(shown,left,top+i*58);cursor={x:left+ctx.measureText(shown).width+7,y:top+i*58};}remaining=Math.max(0,remaining-lines[i].length);}
-  if(visible<message.length&&Math.floor(frame/30)%2===0){const c=cursor||{x:left,y:top};ctx.fillStyle='#9caeac';ctx.fillRect(c.x,c.y-16,2,31);}
-  ctx.restore();window.endingThanksAudit108={message,nativePhase:5,lines:lines.length,visibleCharacters:visible,totalCharacters:message.length,musicElapsed:elapsed,musicDuration:duration,complete:visible===message.length,nativeClockUnchanged:true};
-
+  thanks116(ctx,elapsed,duration);
+  window.presentationFlowStats063={branch:'ending-album',held:false,frame};return true;
  }else endingThanksClock108=null;
  window.presentationFlowStats063={branch:nes.cpu.mem[0x18]===6?'ending-native':'intermission-native',held:false,stage:level+1,frame,nativeRoutine:nes.cpu.mem[0x2c]};
  return true;
@@ -143,7 +142,9 @@ booting=false;await window.beforeGameplayReady106?.();await window.finishStageLo
 function setKey(code,down){if(down)keys.add(code);else keys.delete(code);if(!nes||bindings[code]===undefined)return;const button=bindings[code],held=Object.keys(bindings).some(k=>bindings[k]===button&&keys.has(k));held?nes.buttonDown(1,button):nes.buttonUp(1,button)}
 function releaseKeys(){for(const code of [...keys])setKey(code,false);if(nes)for(const b of Object.values(bindings))nes.buttonUp(1,b);gamepadButtons.clear()}
 function pollPad(){const g=[...navigator.getGamepads()].find(Boolean);if(!g){if($('pad-status').textContent!=='支持标准手柄')$('pad-status').textContent='支持标准手柄';return}$('pad-status').textContent=`手柄已连接 · ${g.id.split('(')[0].slice(0,24)}`;const held=new Set(),p=g.buttons;const swap=window.campaign059?.profile.settings.swapPad109;for(const [index,b]of [[0,pad.BUTTON_A],[1,pad.BUTTON_B],[2,pad.BUTTON_B],[3,pad.BUTTON_A],[8,pad.BUTTON_SELECT],[9,pad.BUTTON_START],[12,pad.BUTTON_UP],[13,pad.BUTTON_DOWN],[14,pad.BUTTON_LEFT],[15,pad.BUTTON_RIGHT]])if(p[swap&&index<4?index^1:index]?.pressed)held.add(b);if(g.axes[0]<-.35)held.add(pad.BUTTON_LEFT);if(g.axes[0]>.35)held.add(pad.BUTTON_RIGHT);if(g.axes[1]<-.35)held.add(pad.BUTTON_UP);if(g.axes[1]>.35)held.add(pad.BUTTON_DOWN);for(const b of held)nes.buttonDown(1,b);for(const b of gamepadButtons)if(!held.has(b)&&!Object.keys(bindings).some(k=>bindings[k]===b&&keys.has(k)))nes.buttonUp(1,b);gamepadButtons=held;}
-function loop(time){requestAnimationFrame(loop);const elapsed=previous?Math.min(100,time-previous):0;previous=time;if(paused||booting||!started){lag=0;return}lag+=elapsed;pollPad();let count=0;deferFramePaint=true;try{while(lag>=1000/60&&count<5){tick();lag-=1000/60;count++;if(window.fastBatch111){lag=Math.min(lag,1000/60);break}}}finally{deferFramePaint=false}audio.flush();if(window.FRAME_PACING_PROBE106)(window.framePacingProbe106??=[]).push({time,elapsed,count,lag,at:performance.now()});if(count){paint();framePacingStats.steps+=count;framePacingStats.presents++}}
+// rAF timestamps are rounded. Keep fractional debt, but don't miss a
+// presentation for a 16.6 ms interval followed by a 16.7 ms interval.
+function loop(time){requestAnimationFrame(loop);const elapsed=previous?Math.min(100,time-previous):0;previous=time;if(paused||booting||!started){lag=0;return}lag+=elapsed;pollPad();let count=0;deferFramePaint=true;try{while(lag+.35>=1000/60&&count<5){tick();lag-=1000/60;count++;if(window.fastBatch111){lag=Math.min(lag,1000/60);break}}}finally{deferFramePaint=false}audio.flush();if(window.FRAME_PACING_PROBE106)(window.framePacingProbe106??=[]).push({time,elapsed,count,lag,at:performance.now()});if(count){paint();framePacingStats.steps+=count;framePacingStats.presents++}}
 async function save(){if(!started)return;releaseKeys();const content=JSON.stringify({format:'contra-hd-pc-v005',build:'v021-99-lives-playtest',romSHA1:'376836361f404c815d404e1d5903d5d11f4eff0e',state:nes.toJSON(),camera,frame,practice});if(window.desktop)await desktop.save(content);else localStorage.setItem('contra-hd-save',content);toast('进度已保存');$('loading').textContent='进度已保存'}
 async function load(){const content=window.desktop?await desktop.load():localStorage.getItem('contra-hd-save');if(!content){$('loading').textContent='还没有存档';return}const data=JSON.parse(content);if(data.format!=='contra-hd-pc-v005'||data.romSHA1!=='376836361f404c815d404e1d5903d5d11f4eff0e')throw Error('存档版本不匹配');await window.pcReady;compatibleSession=!renderAssetsReady;await audio.init();booting=true;actors.reset();createCore();ContraJP.restoreState(nes,data.state);camera=data.camera;frame=data.frame;practice=data.practice;started=true;lastLevel=nes.cpu.mem[0x30];level=lastLevel;lastX=nes.cpu.mem[0xfd];lastY=nes.cpu.mem[0xfc];checkpoint=nes.toJSON();booting=false;releaseKeys();menu(false);tick();$('level-name').textContent=`${level+1} / ${missions[level][0]}`;toast('已读取进度')}
 async function fullscreen(){if(window.desktop)return desktop.fullscreen();if(document.fullscreenElement)return document.exitFullscreen();return document.documentElement.requestFullscreen()}

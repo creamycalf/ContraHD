@@ -316,7 +316,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
     // global scenery brightness must not keep a vanished Boss visible.
     const r=this.record066(cell.config,cell.id);
     for(let q=0;q<4;q++){const pal=r.palette>>(q*2)&3,colors=ppu.imgPalette.slice(pal*4+1,pal*4+4),ref=r.colors.slice(pal*4+1,pal*4+4),peak=cs=>Math.max(0,...cs.map(c=>Math.max(c&255,c>>8&255,c>>16&255)));x.globalAlpha=Math.min(1,peak(colors)/Math.max(1,peak(ref)));x.drawImage(cell.image,q%2*64,(q>>1)*64,64,64,(cell.x+q%2*16)*4,(cell.y+(q>>1)*16)*4,64,64);}
-   }else x.drawImage(attached(cell)?membrane112(cell.image):cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
+   }else x.drawImage((attached(cell)||cell.config===17&&cell.y===176)?membrane112(cell.image):cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
   if(heart&&heart.pose>=0){
    x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,36,122,172);
    x.globalAlpha=fade;roots112(this,x,heart);x.restore();
@@ -328,7 +328,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   // The vascular wall is fixed scenery. Keep its edges on the background grid.
   const ufo=(this.liveOverlays066||[]).filter(cell=>cell.image&&cell.nativeFade070);
   if(ufo.length){const l=Math.min(...ufo.map(c=>c.x)),t=Math.min(...ufo.map(c=>c.y)),r=Math.max(...ufo.map(c=>c.x+32)),b=Math.max(...ufo.map(c=>c.y+32));groups.push({kind:'ufo',x:l,y:t,w:r-l,h:b-t,anchor:this.worldStages[4].dimensions[0]-128-originX});}
-  for(const cell of this.liveOverlays066||[])if(cell.image&&!cell.nativeFade070&&!attached(cell))groups.push({kind:'native-mechanism',x:cell.x,y:cell.y,w:32,h:32,anchor:cell.x+16});
+  for(const cell of this.liveOverlays066||[])if(cell.image&&!cell.nativeFade070&&!attached(cell)&&!(cell.config===17&&cell.y===176))groups.push({kind:'native-mechanism',x:cell.x,y:cell.y,w:32,h:32,anchor:cell.x+16});
   this.mechanismOverlay066=c;
   if(window.wideBackgroundOnly088||stretchLayer)return rendered;
   const composed=this.composedFrame066??=document.createElement('canvas');composed.width=1024;composed.height=960;const cx=composed.getContext('2d');cx.drawImage(rendered,0,0);cx.drawImage(c,0,0);return composed;

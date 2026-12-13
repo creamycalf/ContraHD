@@ -52,6 +52,12 @@
   fit.value=c.profile.settings.sceneDisplayMode==='original'?'original':'stretch';
   document.body.dataset.display=fit.value;
   const settings=document.querySelector('.settings');
+  for(const [id,title] of [['life116','30 条命'],['spread116','默认散弹枪']]){
+   settings.insertAdjacentHTML('beforeend',`<label>金手指 · ${title} <select id="${id}"><option value="0">关</option><option value="1">开</option></select></label>`);
+   const field=$(id);field.value=c.profile.settings[id]?'1':'0';
+   field.onchange=()=>{c.profile.settings[id]=field.value==='1';c.persist(false)};
+  }
+  settings.insertAdjacentHTML('afterend','<small style="display:block;margin:0 0 12px;color:#b5c9ca">金手指仅限剧情新开局。散弹枪在开局和复活时配备。</small>');
   if(/Android/i.test(navigator.userAgent)){
    settings.insertAdjacentHTML('afterend','<p>触屏操作　左侧方向键移动和瞄准，右侧 A 跳跃、B 射击。</p>');
   }else{
@@ -63,3 +69,23 @@
  });
  c.sync();
 })();
+
+ // Constrain only this overlay's crown rotation and snow sprites. The river,
+ // mist and world masks keep their own coordinates and clocks.
+ (()=>{
+  const ctx=document.getElementById('fx-claude')?.getContext('2d');
+  if(!ctx)return;
+  const draw=ctx.drawImage,rotate=ctx.rotate,clear=ctx.clearRect;
+  let i=0;
+  ctx.clearRect=function(...a){i=0;return clear.apply(this,a)};
+  ctx.rotate=function(angle){return rotate.call(this,level===0?angle*.27:angle)};
+  ctx.drawImage=function(image,...a){
+   if(level===4&&image.width===16&&image.height===16&&a.length===4){
+    const n=i++,t=fxClaude.audit.phase/30,depth= n<140?.35:n<210?.7:1.15;
+    const drift=(13+depth*12)*t+Math.sin(n*7+t*.75)*2;
+    a[0]=((n*439.31+drift)%1150)-60-a[2]/2;
+    if(!n)window.snow116={x:a[0],t};
+   }
+   return draw.call(this,image,...a);
+  };
+ })();

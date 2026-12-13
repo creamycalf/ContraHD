@@ -68,13 +68,13 @@
    // Claude handles fully visible crowns. Supply the missing clipped silhouettes.
    if(c.use&&by>=0&&edge>=96)continue;
    const mix=c.use&&by>=0?Math.min(1,(96-edge)/96):1;
-   const [px,py]=c.pivot,wind=Math.sin(t*1.44-px*.0027)+.36*Math.sin(t*3.17+c.id);
+   const [px,py]=c.pivot,wind=Math.sin(t*.93-px*.0018)+.26*Math.sin(t*1.83-px*.0029);
    ctx.save();ctx.globalAlpha=mix;ctx.drawImage(c.background,x,by);
-   ctx.translate(px-vx,py);ctx.rotate(.037*wind);
+   ctx.translate(px-vx,py);ctx.rotate(.011*wind);
    const base=bx-px;
    for(let i=0;i<bw;i+=8){
     const d=Math.min(1,Math.abs(base+i+4)/(bw*.46));
-    const bend=d*d*(3.4*Math.sin(t*2.4+c.id+i*.027)+1.2*Math.sin(t*4.1-px*.003+i*.05));
+    const bend=d*d*(1.6*Math.sin(t*1.65-px*.002+i*.015)+.45*Math.sin(t*2.9-px*.003+i*.03));
     const w=Math.min(8,bw-i);
     ctx.drawImage(c.leaf,i,0,w,bh,base+i,by-py+bend,w,bh);
    }

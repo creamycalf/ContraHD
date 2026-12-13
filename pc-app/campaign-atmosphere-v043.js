@@ -120,7 +120,7 @@ class CampaignWeatherParticles extends GentleEnvironmentParticles {
   };
   this.lastWeather.enabled=true;ctx.save();ctx.beginPath();ctx.rect(20,104,984,792);ctx.clip();
   // Separate speeds, sizes and camera rates give genuine near/far motion.
-  const count=stage===4?66:[0,2].includes(stage)?17:stage===7?18:14;
+  const count=stage===4&&window.fxClaude?.enabled?0:stage===4?66:[0,2].includes(stage)?17:stage===7?18:14;
   for(let i=0;i<count;i++){
    const near=i%3===0,rate=near?.72:.22,snow=stage===4,leaf=[0,2].includes(stage),spore=stage===7;
    const speed=snow?(near?13:6):leaf?(near?7:3):spore?-2.2:-3.4;

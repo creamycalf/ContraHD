@@ -5,7 +5,22 @@
  const previousBegin=begin;begin=async function(stage=0,...args){if(booting)return;window.stagePresentationLoading106=true;curtain.textContent=`准备进入 · ${missions[stage][0]}`;curtain.hidden=false;curtain.style.display='grid';await nextFrame();try{return await previousBegin(stage,...args);}finally{curtain.hidden=true;curtain.style.display='none';window.stagePresentationLoading106=false;}};
  // A fully opaque curtain lets the compositor discard the scene underneath.
  // Keep it visually covered but composite complete paused frames before input.
- window.finishStageLoading106=async()=>{const before=frame;for(let i=0;i<3;i++){paint();await nextFrame();}window.stageCompositorWarmAudit106={before,after:frame,unchangedFrame:before===frame};};
+ let cold=true;
+ window.finishStageLoading106=async()=>{
+  const before=frame;
+  // Decode the track and make the first full-size composite while the
+  // loading curtain is still up. Bound the wait even if audio is missing.
+  const track=music048.mode==='rock'&&audio.context?music048.get(level).catch(()=>null):null;
+  const end=performance.now()+280;
+  let smooth=0,last=performance.now();
+  for(let i=0;i<3||cold&&smooth<8&&last<end;i++){
+   paint();await nextFrame();
+   const now=performance.now();smooth=now-last<21?smooth+1:0;last=now;
+   if(i===2&&cold)renderer.gl?.finish();
+  }
+  cold=false;
+  if(track&&performance.now()<end)await Promise.race([track,new Promise(done=>setTimeout(done,end-performance.now()))]);
+  window.stageCompositorWarmAudit106={before,after:frame,unchangedFrame:before===frame};};
  window.stageResourcePreparers106=[];
  window.prepareStageResources106=async stage=>{
   const began=performance.now(),nativeFrame=frame,gl=renderer.gl;

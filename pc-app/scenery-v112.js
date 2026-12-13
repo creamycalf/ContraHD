@@ -233,25 +233,20 @@
      tip=1.-smoothstep(25.,103.,h);
      vec3 pine=trialPainting(at).rgb;
      float ice=smoothstep(.04,.23,pine.b-pine.r+.14*pine.g);
-     strength=min(1.,trees)*(.28+tip*.57)*(.28+.72*ice);
-    }else if(sceneStage==1.||sceneStage==3.){
-     vec3 leaf=trialPainting(at).rgb;
-     float green=leaf.g-max(leaf.b,leaf.r*.84);
-     tip=smoothstep(.2,.75,leaf.g);
-     strength=smoothstep(.028,.15,green)*(.45+.42*tip);
+     strength=min(1.,trees)*tip*tip*.32*ice*(1.-smoothstep(70.,94.,w.y));
     }
     if(strength<.005)return at;
     float gust=sin(windTime112*1.65-w.x*.029+sin(w.y*.037))+.34*sin(windTime112*3.2-w.x*.065);
     float flutter=sin(windTime112*4.6+w.y*.36-w.x*.24);
-    vec2 d=vec2(gust+flutter*.23*tip,.16*flutter+.08*gust)*strength;
+    vec2 d=vec2(gust+flutter*.08*tip,0.)*strength;
     return clamp(at+d/referenceSize,(low+.15)/referenceSize,(high-.15)/referenceSize);
    }`);
  };
  const bind=proto.bindWholeExtras;
  proto.bindWholeExtras=function(...args){
   bind.apply(this,args);
-  const stage=args[1].stage,enabled=!!(effects&&this.trialScenes?.enabled&&[1,3,5].includes(stage)&&!window.disableBreeze112);
-  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'breeze112'),enabled?1:(stage===5&&this.trialScenes?.enabled?-1:0));
+  const stage=args[1].stage,enabled=!!(effects&&this.trialScenes?.enabled&&stage===5&&!window.disableBreeze112);
+  this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'breeze112'),enabled?1:([1,5].includes(stage)&&this.trialScenes?.enabled?-1:0));
   this.gl.uniform1f(this.gl.getUniformLocation(this.wholeProgram,'windTime112'),clock+(window.windOffset112||0));
   window.breezeAudit112={stage,enabled};
  };

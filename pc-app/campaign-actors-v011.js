@@ -2,7 +2,7 @@
  * Match a displayed subset to a full original pose so edge clipping never
  * shrinks a Boss or stretches half of a soldier into a complete figure. */
 class CampaignActorPresenter extends ActorPresenter {
- constructor(){super();this.campaign=[];this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
+ constructor(){super();this.campaign=[];this.protected116=null;this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
  async init(){
   await super.init();this.ready=false;
   const pages=await fetch('../art/v011-campaign/reference/actor-sheets.json').then(r=>r.json());
@@ -25,7 +25,7 @@ class CampaignActorPresenter extends ActorPresenter {
    }
   }));this.campaign.push(...frames);return frames;
  }
- reset(){super.reset();this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
+ reset(){super.reset();this.protected116=null;this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
  resolve(nes,p){if(!this.ready||!p)return null;if(nes.cpu.mem[0x300]===0x91)return this.resolveEnemy(nes,p,-10);if(nes.cpu.mem[0x40]!==0)return null;const key=ContraJP.shapeKey(nes.ppu,p),s=this.frames.get(key);if(s)return {...s,flip:false,key};const f=this.frames.get(ContraJP.shapeKey(nes.ppu,p,true));return f?{...f,flip:true,key}:null}
  tileHashes(ppu){let cache=this.hashCache.get(ppu);if(cache?.revision===ppu.presentationRevision)return cache.hashes;const hashes=ppu.ptTile.map(t=>{let h=2166136261;for(const v of t.pix)h=Math.imul(h^v,16777619)>>>0;return h});this.hashCache.set(ppu,{revision:ppu.presentationRevision,hashes});return hashes}
  resolveEnemy(nes,p,slot,pool=this.campaign,namespace='world'){
@@ -54,7 +54,26 @@ class CampaignActorPresenter extends ActorPresenter {
   cache.poses.set(key,null);return null;
  }
  hiddenEntities(nes,hd){const hidden=new Set();if(!hd||!this.ready)return hidden;const key=[nes.ppu.presentationRevision,nes.cpu.mem[0x40],nes.cpu.mem[0x300]].join('/'),cached=this.hiddenCache.get(nes.ppu);if(cached?.key===key)return cached.hidden;if(this.resolve(nes,ContraJP.getPlayer(nes.ppu)))hidden.add(0);for(let entity=2;entity<26;entity++)if(this.resolveEnemy(nes,ContraJP.getEntity(nes.ppu,entity),entity-10))hidden.add(entity);this.hiddenCache.set(nes.ppu,{key,hidden});return hidden}
- player(ctx,nes){const p=ContraJP.getPlayer(nes.ppu),s=this.resolve(nes,p);if(!s?.paletteMap)return super.player(ctx,nes);this.lastDraw={visible:true,label:'source-pose-hd',index:s.index,source:s.source,flip:s.flip,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts};this.drawCampaignFrame(ctx,nes,p,s)}
+ player(ctx,nes){
+  const p=ContraJP.getPlayer(nes.ppu),s=this.resolve(nes,p),m=nes.cpu.mem;
+  // OAM intentionally omits protected frames. Follow the native descent,
+  // using only a recent pose from this life and this level.
+  const last=this.protected116;
+  if(m[0x90]!==1||!m[0xae]||m[0x38])this.protected116=null;
+  else if(s&&p){
+   // Some stages resolve through the simple actor sheet, whose geometry
+   // comes from OAM instead of the campaign palette descriptor.
+   const pose=s.paletteMap?s:{x:p.x,y:p.y,w:p.w,h:p.h,flip:s.flip};
+   this.protected116={nes,level,frame,x:m[0x334],y:m[0x31a],s:pose,art:s.paletteMap?this.paletteArt(s,nes.ppu):s};
+  }
+  else if(!p&&last?.nes===nes&&last.level===level&&frame>=last.frame&&frame-last.frame<=5){
+   const {s:q,art:a}=last,x=q.x+m[0x334]-last.x,y=q.y+m[0x31a]-last.y;
+   ctx.save();ctx.globalAlpha*=.62;
+   ctx.translate((x+(q.flip?q.w:0))*4,(y+(q.flipY?q.h:0))*4);ctx.scale(q.flip?-1:1,q.flipY?-1:1);
+   ctx.drawImage(a.image,a.sx,a.sy,a.sw,a.sh,0,0,q.w*4,q.h*4);ctx.restore();
+   this.lastDraw={visible:true,label:'protected116',x,y,w:q.w,h:q.h};return;
+  }
+  if(!s?.paletteMap)return super.player(ctx,nes);this.lastDraw={visible:true,label:'source-pose-hd',index:s.index,source:s.source,flip:s.flip,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts};this.drawCampaignFrame(ctx,nes,p,s)}
  clipRaster(ctx,ppu,p,frame){
   const completePlatform=frame?.config===2&&frame.code===72;
   super.clipRaster(ctx,ppu,p,completePlatform);const ids=new Set(p.parts.map(s=>[s.y-1,s.tile,s.attr,s.x].join('/'))),ram=ppu.scanlineSecondaryOAM;
