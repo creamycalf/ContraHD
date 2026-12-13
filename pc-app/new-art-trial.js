@@ -54,6 +54,7 @@
      for(const atlas of stage===3?r.guardianStates066:[a.canvas])matchBands111(atlas,s.packing,stage);
     }
     if(stage===1&&a.full){
+     await cliffReady118;
      const corrected=registerR6111(a.canvas);
      a.canvas.getContext('2d').drawImage(corrected,0,0);
      a.originalImage=registerR6111(a.originalImage);
