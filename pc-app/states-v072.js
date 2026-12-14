@@ -177,16 +177,28 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    this.stateStats066.waterfallMachines=this.liveOverlays066.map(({image,...c})=>c);
   }
   if(s.stage===5){
-   const mem=ppu.nes.cpu.mem,policy=this.liveLayerConfigs.get(15),hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
-   for(let y=16;y<240;y++)for(let x=0;x<256;x++){
-    const i=y*256+x,o=i*4;if(protect(i)&&!(exit==='snow'&&mem[0x2c]===9&&x>=240&&y>=144&&y<184))continue;
-    const wx=Math.max(0,Math.min(5375,Math.floor(origin.x+x))),kind=this.snowMaterial066[y*5376+wx],j=y*320+x+32,id=ppu.bgTileContext[j],r=this.sourceRecordAt(s,wx,y,false);
-    // Only the final UFO arena uses the generic native live-part atlas.
-    // Vehicle tiles can share hashes with other parts; never scatter its old
-    // spike fragments back over the pipe when a complete pose match changes.
-    const part=exit!=='snow'&&r?.config===15&&policy.partKeys.has(hashes[id]+'/'+ppu.bgAttrContext[j]);
-    m[o]=255;m[o+1]=0;m[o+2]=part?3:kind===2?1:0;
-    if(this.environmentData){this.environmentData[o]=kind===2?255:0;this.environmentData[o+1]=kind===2?70:0;}
+   const mem=ppu.nes.cpu.mem,policy=this.liveLayerConfigs.get(15);
+   // Lookup the source once per aligned 8px tile. Resolve only the live
+   // arena patterns encountered in this frame, including palette variants.
+   const hashes=[],parts=[],left=Math.floor(origin.x);
+   for(let y=16;y<240;y++){
+    let tile=-1,arena=false;
+    for(let x=0;x<256;x++){
+     const i=y*256+x,o=i*4;if(protect(i)&&!(exit==='snow'&&mem[0x2c]===9&&x>=240&&y>=144&&y<184))continue;
+     const wx=Math.max(0,Math.min(5375,left+x)),kind=this.snowMaterial066[y*5376+wx];
+     if(tile!==(wx>>3)){
+      tile=wx>>3;
+      arena=exit!=='snow'&&this.sourceRecordAt(s,wx,y,false)?.config===15;
+     }
+     let part=false;
+     if(arena){
+      const j=y*320+x+32,id=ppu.bgTileContext[j],attr=ppu.bgAttrContext[j];
+      const variants=parts[id]??=[];
+      part=variants[attr]??=policy.partKeys.has((hashes[id]??=this.hash(ppu.ptTile[base+id].pix))+'/'+attr);
+     }
+     m[o]=255;m[o+1]=0;m[o+2]=part?3:kind===2?1:0;
+     if(this.environmentData){this.environmentData[o]=kind===2?255:0;this.environmentData[o+1]=kind===2?70:0;}
+    }
    }
    for(const cell of this.findCells066(ppu,4,[81,82,83]))this.liveOverlays066.push({...cell,image:this.vents066.get('4/'+cell.id)});
    if(origin.x>=4864){

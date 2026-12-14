@@ -133,7 +133,10 @@ async function prepareAtlas114(trial,next){
  if(guardian.length)a.guardian115=guardian;
  a.bands115=true;a.canvas=surface;a.full=true;
  await upload115(trial,next,guardian[0]||surface);
- if(next===3&&stage.originalImage)await upload115(trial,next,stage.originalImage);
+ // The original plate and the two room variants are also sampled by
+ // the shader. Prepare each unique texture before entering the stage.
+ const plates=new Set([stage.originalImage,stage.boss?.image,stage.boss?.originalImage]);
+ for(const image of plates)if(image)await upload115(trial,next,image);
  // Prepare alternate poses during settlement, before a full atlas switch in combat.
  for(const pose of guardian.slice(1))await upload115(trial,next,pose);
 }

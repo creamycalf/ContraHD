@@ -273,14 +273,22 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.flameKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
  }
  auditedFireState(ppu,s,origin,hidden,hud,hashes){
-  const flames=new Uint8Array(1024);for(let id=0;id<256;id++)for(let pal=0;pal<4;pal++)flames[id+pal*256]=this.flameKeys.has(hashes[id]+'/'+pal*4)?1:0;
+  // CHR banks may change. Recompute four palette flags only when a tile
+  // hash changes, and retain the same lookup for the next frame.
+  const flames=this.fireFlags126??=new Uint8Array(1024),seen=this.fireHashes126??=[];
+  for(let id=0;id<256;id++){
+   if(seen[id]===hashes[id]&&id in seen)continue;
+   seen[id]=hashes[id];
+   for(let pal=0;pal<4;pal++)flames[id+pal*256]=this.flameKeys.has(hashes[id]+'/'+pal*4)?1:0;
+  }
+  const sample={};
   let live=0;
   for(let y=16;y<240;y++){
    let src=null,lastCell=-1;
    for(let x=0;x<256;x++){
     const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;
     if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
-    const cell=(origin.x+x)>>3;if(cell!==lastCell){lastCell=cell;src=this.sourceAt(s,origin.x+x,y,false);}if(!src)continue;
+    const cell=(origin.x+x)>>3;if(cell!==lastCell){lastCell=cell;src=this.sourceAt(s,origin.x+x,y,false,0,sample);}if(!src)continue;
     const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];
     if(flames[id+pal*64]){this.worldMeta[o]=255;this.worldMeta[o+2]=3;live++;}
     else if(id===src.map.ids[src.index]&&pal===src.map.pals[src.index])this.worldMeta[o]=255;
