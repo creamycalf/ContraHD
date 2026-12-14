@@ -237,3 +237,48 @@
   window.breezeAudit112={stage,enabled};
  };
 })();
+
+// Preserve the original pipes and wall. Rectify only the new door insert.
+(()=>{
+ const art=new Image();art.src='../art/scene-v123/hangar.png';
+ const init=SceneRenderer088.prototype.init;
+ SceneRenderer088.prototype.init=async function(...args){
+  await Promise.all([init.apply(this,args),art.decode().catch(()=>{})]);
+ };
+ const prior=window.matchBands111;
+ window.matchBands111=function(atlas,packing,stage){
+  prior(atlas,packing,stage);
+  if(stage===7&&atlas.width>1088)paintGate123(atlas,packing);
+ };
+ window.paintGate123=function(atlas,packing){
+  if(atlas.hangar123||!art.naturalWidth)return;
+  const c=document.createElement('canvas');c.width=262;c.height=292;
+  const g=c.getContext('2d');
+  for(let i=0;i<262;i++){
+   const t=i/261,u=t<.34?t*.64/.34:t<.66?.64+(t-.34)*.55:.816+(t-.66)*.184/.34;
+   const x=1200+262*u,top=467-98*u,base=680+45*u,mid=top+.44*(base-top);
+   g.drawImage(art,x,top,1,mid-top,i,0,1,104);
+   g.drawImage(art,x,mid,1,base-mid,i,104,1,188);
+  }
+  const a=atlas.getContext('2d'),k=atlas.width/(packing.core+2*packing.overlap);
+  a.save();a.scale(k,k);a.translate(768,720);
+  a.drawImage(c,184,102,41,72);
+  // Continue the neighbouring tread across the threshold.
+  a.drawImage(atlas, (768+135)*k,(720+173)*k,43*k,12*k,182,173,43,12);
+  a.restore();
+  atlas.hangar123=true;
+ };
+ window.openGate123=function(x){
+  x.save();x.transform(41/262,0,0,72/292,184,102);
+  x.beginPath();x.rect(19,28,180,253);x.clip();
+  x.fillStyle='#060a09';x.fillRect(19,28,180,253);
+  // Reuse the recess and deck from the same painting.
+  x.drawImage(art,1238,493,60,146,19,28,51,253);
+  x.drawImage(art,1250,493,34,146,169,28,30,253);
+  x.drawImage(art,1000,677,190,34,19,253,180,28);
+  const deep=x.createLinearGradient(19,0,199,0);
+  ['#09090733','#030606cc','#050809','#040807ee','#1b17114d'].forEach((c,i)=>deep.addColorStop(i/4,c));
+  x.fillStyle=deep;x.fillRect(19,28,180,253);
+  x.restore();
+ };
+})();

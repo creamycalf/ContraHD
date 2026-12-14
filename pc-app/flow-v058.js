@@ -129,6 +129,7 @@ async function prepareAtlas114(trial,next){
    }
   }
  }
+ if(next===7)paintGate123(surface,stage.packing);
  if(guardian.length)a.guardian115=guardian;
  a.bands115=true;a.canvas=surface;a.full=true;
  await upload115(trial,next,guardian[0]||surface);

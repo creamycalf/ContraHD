@@ -10,64 +10,46 @@
  // Mapping each drawImage center independently separates arms/legs/weapon parts.
  // Each chain uses one offset. Keep the original spacing and orientation of its joints.
  const socket111=(p,s)=>level===2&&renderer.wholeStats?.origin?.y===0&&/^combat-1\/[56]$/.test(s.index)?(p.x+p.w/2<128?72:184):0;
- // Articulated steel links follow the original centres. Cache the bearing
- // texture so moving both arms needs no per-pixel gradient generation.
- const replaced114=new Set(),bearing=document.createElement('canvas');
- bearing.width=bearing.height=64;
- const metal=bearing.getContext('2d'),ring=metal.createRadialGradient(27,23,1,32,32,31);
- ['#161c1f','#46535a','#13191a','#cab880','#504939','#d7c28e','#202828','#090d0e'].forEach((v,i)=>ring.addColorStop(i/7,v));
- metal.fillStyle=ring;metal.beginPath();metal.arc(32,32,31,0,7);metal.fill();
- function tendon114(ctx,path){
-  ctx.lineCap='round';ctx.beginPath();ctx.moveTo(...path[0]);
-  for(const v of path.slice(1))ctx.lineTo(...v);
-  for(const [w,c] of [[9,'#090f13'],[6,'#696349'],[3,'#292f2e'],[1,'#bfb487']]){
-   ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke();
+ // Cache each source palette separately so native flash frames stay distinct.
+ const palette123=actors.paletteArt,bronze123=new WeakMap();
+ actors.paletteArt=function(s,ppu){
+  const a=palette123.call(this,s,ppu);
+  if(level!==2||renderer.wholeStats?.origin?.y!==0||!/^combat-1\/[56]$/.test(s.index))return a;
+  let cache=bronze123.get(a.image);
+  if(!cache)bronze123.set(a.image,cache=new Map());
+  const key=[a.sx,a.sy,a.sw,a.sh].join();
+  if(!cache.has(key)){
+   const c=document.createElement('canvas');c.width=a.sw;c.height=a.sh;
+   const g=c.getContext('2d');
+   g.filter='saturate(23%) brightness(78%) contrast(116%)';
+   g.drawImage(a.image,a.sx,a.sy,a.sw,a.sh,0,0,c.width,c.height);
+   cache.set(key,{image:c,sx:0,sy:0,sw:c.width,sh:c.height});
   }
-  for(const [x,y] of path)ctx.drawImage(bearing,x-6,y-6,12,12);
-  const [x,y]=path.at(-1);
-  for(const [r,c] of [[4,'#5b1306'],[3,'#ec4711'],[1.6,'#fff6bd']]){
-   ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();
-  }
- }
+  return cache.get(key);
+ };
  const actorFrame=actors.drawCampaignFrame;
  actors.drawCampaignFrame=function(context,core,p,s){
-  if(replaced114.size&&socket111(p,s)&&replaced114.has([p.x+p.w/2,p.y+p.h/2].join()))return;
-  if(!active())return actorFrame.call(this,context,core,p,s);
-  const {k,w}=projection(),center=(socket111(p,s)||((s.x??p.x)+(s.w??p.w)/2))*4,prior=mapping;
-  context.save();context.translate((w-1024)/2+(k-1)*(center-512),0);mapping=true;frameAnchored++;
-  try{return actorFrame.call(this,context,core,p,s);}finally{frameAnchored--;mapping=prior;context.restore();}
+  const pivot=socket111(p,s);
+  if(pivot&&window.armAudit111)window.armAudit111[Number(pivot>128)].push([p.x+p.w/2,p.y+p.h/2]);
+  const stretch=active();
+  if(!stretch&&!pivot)return actorFrame.call(this,context,core,p,s);
+  const {k,w}=stretch?projection():{k:1,w:1024},center=(pivot||((s.x??p.x)+(s.w??p.w)/2))*4,prior=mapping;
+  context.save();// Translate the complete chain to the painted socket without stretching the links.
+  const offset=pivot?(pivot===72?1:-2)*k*4:0;
+  context.translate((w-1024)/2+(k-1)*(center-512)+offset,0);mapping=true;frameAnchored++;
+  try{
+   // Seat a matching fixed collar in the socket, one link above the first moving joint.
+   if(pivot&&p.x+p.w/2===pivot&&p.y+p.h/2===87){
+    context.save();context.translate(0,-14*4);
+    try{actorFrame.call(this,context,core,p,s)}finally{context.restore()}
+   }
+   return actorFrame.call(this,context,core,p,s);
+  }finally{frameAnchored--;mapping=prior;context.restore();}
  };
  const enemies111=actors.enemies;
  actors.enemies=function(ctx,core,...args){
-  replaced114.clear();
-  if((active()||document.body.dataset.display==='original')&&level===2&&renderer.wholeStats?.origin?.y===0){
-   const {k,w}=active()?projection():{k:1,w:1024},arms=[[],[]];
-   for(let slot=0;slot<16;slot++){
-    const p=ContraJP.getEntity(core.ppu,slot+10);if(!p)continue;
-    const s=this.resolveEnemy(core,p,slot),socket=s&&socket111(p,s);if(!socket)continue;
-    arms[Number(socket>128)].push([p.x+p.w/2,p.y+p.h/2]);
-   }
-   window.armAudit111=arms;
-   for(const [side,chain] of arms.entries()){
-    if(!chain.length)continue;
-    const pivot=side?184:72,points=chain.slice();
-    ctx.save();ctx.translate((w-1024)/2+(k-1)*(pivot-128)*4,0);ctx.scale(4,4);
-    const path=[[side?181:74,74]];
-    let x=pivot,y=87;
-    while(points.length){
-     const distance=([u,v])=>Math.hypot(x-u,y-v);
-     points.sort((a,b)=>distance(a)-distance(b));
-     if(distance(points[0])>19)break;
-     [x,y]=points.shift();path.push([x,y]);
-    }
-    if(path.length>2&&!points.length){
-     frameAnchored++;try{tendon114(ctx,path)}finally{frameAnchored--;}
-     for(const xy of chain)replaced114.add(xy.join());
-    }
-    ctx.restore();
-   }
-  }
-  try{return enemies111.call(this,ctx,core,...args)}finally{replaced114.clear()}
+  if(level===2&&renderer.wholeStats?.origin?.y===0)window.armAudit111=[[],[]];
+  return enemies111.call(this,ctx,core,...args);
  };
  for(const name of ['player','enemies','turrets'])wrap(actors,name);
  wrap(particles,'paint');

@@ -202,6 +202,10 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    this.stateStats066.truck=this.liveTruck066;this.stateStats066.truckNativeSlots=native;this.stateStats066.pipeSurface='original-metal-pipe';
   }
   if(s.stage===7){
+   if(s.image.hangar123){
+    for(const vent of [3664,3728])clean(vent-origin.x,208,16,16);
+    clean(3768-origin.x,96,40,96);
+   }
    const empty=new Uint8Array(256);for(let id=0;id<256;id++)empty[id]=ppu.ptTile[base+id].pix.some(v=>v)?0:1;
    for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx,j=y*320+xx+32;if(!protect(i)&&empty[ppu.bgTileContext[j]]){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
    const cells=this.findCells066(ppu,6,[108,110,114,115]);for(const c of cells)clean(c.x,c.y,32,32);this.stateStats066.spikeRestorations=cells;
@@ -243,6 +247,11 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   }
  }
  paintHangarExit110(x,exit,ppu){
+  if(this.worldStages[6].image.hangar123){
+   const open=exit==='hangar-open';
+   if(open)openGate123(x);
+   window.hatchAudit112={open,material:'full123'};return;
+  }
   const row=112*320+32+192;
   if(exit==='hangar'&&![242,52,56,57].every((id,i)=>ppu.bgTileContext[row+i*8]===id)){
    x.globalAlpha=1;x.imageSmoothingEnabled=false;x.drawImage(raw,192,112,32,64,192,112,32,64);return;

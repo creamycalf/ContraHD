@@ -111,7 +111,7 @@ const album116=[
  ['7-04920','机库','门与透视','但是原来想也不敢想的事，也通过AI实现了，'],
  ['5-00840','雪原','雪山与林海','由衷的感谢AI帮我解决很多问题']
 ].map(([id,name,detail,line])=>{
- const pair=['png','jpg'].map(ext=>{const i=new Image();i.src='../art/ending-v122/'+id+'.'+ext;i.decode().catch(()=>{});return i});
+ const pair=['png','jpg'].map(ext=>{const i=new Image();i.src='../art/ending-v123/'+id+'.'+ext;i.decode().catch(()=>{});return i});
  return {id,name,detail,line,pair};
 });
 function thanks116(ctx,elapsed,duration){
