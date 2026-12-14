@@ -232,10 +232,11 @@ function rock117(surface){
    const p=(j*w+i)*4,r=a[p],g=a[p+1],b=a[p+2];
    const fill=Math.min(1,Math.max(0,(mask[(j>>2)*stride+(i>>2)]-3)/10));
    const edge=Math.max(0,Math.min(1,(r*1.18+5-g)/8,(g+3-b)/7));
-   if(!edge||!fill)continue;
+   const cover=cliff&&fill>=.7&&r<48&&g<50&&b<42?1:edge;
+   if(!cover||!fill)continue;
    const x=row*832-64+i/4,y=90+j/4;
    if(x<18||x>3198||x<1376&&y<124||x>1856&&x<2048&&y<124||x>=2208&&x<2496&&y<124||x>=2560&&y<124||x>764&&x<1185&&(x<896||x>1055))continue;
-   if(cliff&&x>=1185){
+   if(cliff){
     // The old bark has the same warm highlights as the rock. Stop at
     // the individual trunk roots, including the low palms in the gullies.
     if((x>=2205&&x<2232&&y<145)||(x>=2253&&x<2282&&y<113)||
@@ -244,12 +245,12 @@ function rock117(surface){
        (x>=3171&&x<3199&&y<136))continue;
     // Warm mineral coverage is evaluated over a neighbourhood, so the
     // old black diagonal joints do not punch holes in the new cliff.
-    const weight=Math.min(1,fill*1.65,edge*1.8,(x-1185)/8,(3198-x)/10,(y-90)/6);
-    const light=.70+.3*fill;
+    const weight=Math.min(1,fill*1.65,cover*1.8,(x-18)/10,(3198-x)/10,(y-90)/6);
+    const light=.77+.29*fill;
     const grey=(cliff[p]+cliff[p+1]+cliff[p+2])/3;
     for(let n=0;n<3;n++){
-     const value=(cliff[p+n]*.65+grey*.35)*light;
-     a[p+n]+=weight*(value-a[p+n]);
+     const value=(cliff[p+n]*.9+grey*.10)*light;
+     a[p+n]+=weight*(value+7-a[p+n]);
     }
     continue;
    }
@@ -280,26 +281,27 @@ function rock117(surface){
   c.putImageData(img,0,row*960+360);
  }
 }
-// Three continuous bands from one painted cliff. Use identical world coordinates
-// in both atlas overlaps and in the intact and damaged scenery buffers.
+// One palette and one brush scale across the entire jungle. Draw only
+// the spans intersecting this packed row, including its two overlap gutters.
 const cliff118=new Image();
-cliff118.src='../art/stage1-layered-redraw/cliff-v118/cliff.png';
+cliff118.src='../art/stage1-layered-redraw/cliff-v119/cliff.png';
 const cliffReady118=cliff118.decode().then(()=>true,()=>false);
 function cliffBand118(row){
- if(!row||!cliff118.naturalWidth)return null;
+ if(!cliff118.naturalWidth)return null;
  const layer=document.createElement('canvas');layer.width=3840;layer.height=600;
  const g=layer.getContext('2d',{willReadFrequently:true});
  const start=row*832-64;
- for(let k=0;k<3;k++){
-  const x=(1184+672*k-start)*4;
-  g.drawImage(cliff118,0,341*k,1536,341,x,0,2784,600);
-  if(k&&x<3840&&x+96>0){
-   for(let j=0;j<96;j++){
-    g.globalAlpha=1-j/96;
-    g.drawImage(cliff118,(2688+j)*1536/2784,341*(k-1),1536/2784,341,x+j,0,1,600);
-   }
-   g.globalAlpha=1;
+ const offsets=[8,354,135,422,206,62,298,166,388,95,253,12,336];
+ for(let k=0;k<offsets.length;k++){
+  const x=(256*k-start)*4;
+  if(x>=3840||x+1120<=0)continue;
+  g.drawImage(cliff118,0,offsets[k],1536,600,x,0,1120,600);
+  if(!k||x+96<=0)continue;
+  for(let j=0;j<96;j++){
+   g.globalAlpha=1-j/96;
+   g.drawImage(cliff118,(1024+j)*1536/1120,offsets[k-1],1536/1120,600,x+j,0,1,600);
   }
+  g.globalAlpha=1;
  }
  return g.getImageData(0,0,3840,600).data;
 }
