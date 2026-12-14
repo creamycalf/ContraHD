@@ -53,26 +53,11 @@ class CampaignActorPresenter extends ActorPresenter {
   }
   cache.poses.set(key,null);return null;
  }
- hiddenEntities(nes,hd){const hidden=new Set();if(!hd||!this.ready)return hidden;const key=[nes.ppu.presentationRevision,nes.cpu.mem[0x40],nes.cpu.mem[0x300]].join('/'),cached=this.hiddenCache.get(nes.ppu);if(cached?.key===key)return cached.hidden;if(this.resolve(nes,ContraJP.getPlayer(nes.ppu)))hidden.add(0);for(let entity=2;entity<26;entity++)if(this.resolveEnemy(nes,ContraJP.getEntity(nes.ppu,entity),entity-10))hidden.add(entity);this.hiddenCache.set(nes.ppu,{key,hidden});return hidden}
+ hiddenEntities(nes,hd){const hidden=new Set();if(!hd||!this.ready)return hidden;const key=[nes.ppu.presentationRevision,nes.cpu.mem[0x40],nes.cpu.mem[0x300]].join('/'),cached=this.hiddenCache.get(nes.ppu);if(cached?.key===key)return cached.hidden;if(nes.cpu.mem[0x2c]===9||this.resolve(nes,ContraJP.getPlayer(nes.ppu)))hidden.add(0);for(let entity=2;entity<26;entity++)if(this.resolveEnemy(nes,ContraJP.getEntity(nes.ppu,entity),entity-10))hidden.add(entity);this.hiddenCache.set(nes.ppu,{key,hidden});return hidden}
  player(ctx,nes){
   const p=ContraJP.getPlayer(nes.ppu),s=this.resolve(nes,p),m=nes.cpu.mem;
-  // OAM intentionally omits protected frames. Follow the native descent,
-  // using only a recent pose from this life and this level.
-  const last=this.protected116;
-  if(m[0x90]!==1||!m[0xae]||m[0x38])this.protected116=null;
-  else if(s&&p){
-   // Some stages resolve through the simple actor sheet, whose geometry
-   // comes from OAM instead of the campaign palette descriptor.
-   const pose=s.paletteMap?s:{x:p.x,y:p.y,w:p.w,h:p.h,flip:s.flip};
-   this.protected116={nes,level,frame,x:m[0x334],y:m[0x31a],s:pose,art:s.paletteMap?this.paletteArt(s,nes.ppu):s};
-  }
-  else if(!p&&last?.nes===nes&&last.level===level&&frame>=last.frame&&frame-last.frame<=5){
-   const {s:q,art:a}=last,x=q.x+m[0x334]-last.x,y=q.y+m[0x31a]-last.y;
-   ctx.save();ctx.globalAlpha*=.62;
-   ctx.translate((x+(q.flip?q.w:0))*4,(y+(q.flipY?q.h:0))*4);ctx.scale(q.flip?-1:1,q.flipY?-1:1);
-   ctx.drawImage(a.image,a.sx,a.sy,a.sw,a.sh,0,0,q.w*4,q.h*4);ctx.restore();
-   this.lastDraw={visible:true,label:'protected116',x,y,w:q.w,h:q.h};return;
-  }
+  // An omitted OAM pose is a blink. Do not composite a previous life.
+  if(!p){this.lastDraw={visible:false,label:'original-hidden'};return;}
   if(!s?.paletteMap)return super.player(ctx,nes);this.lastDraw={visible:true,label:'source-pose-hd',index:s.index,source:s.source,flip:s.flip,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts};this.drawCampaignFrame(ctx,nes,p,s)}
  clipRaster(ctx,ppu,p,frame){
   const completePlatform=frame?.config===2&&frame.code===72;
@@ -100,7 +85,21 @@ class CampaignActorPresenter extends ActorPresenter {
     const counter=current?display.counter:nes.cpu.mem[0x1a];
     const shot=index>=0&&index<8?shots.find(v=>v.slot===index*2+(counter&1)):null;
     ctx.save();ctx.globalAlpha*=nes.liveProjectiles092?.context()?.originalRange?(shot?.rangeOpacity??1):1;
-    this.drawCampaignFrame(ctx,nes,p,s);ctx.restore();
+    if(level===4&&p.h>=20&&p.h<=36&&p.w<=32&&nes.cpu.mem[0x528+slot]===0){
+     const bottom=(s.y??p.y)+(s.h??p.h),edge=Math.round((bottom-16)/32)*32+16;
+     if(Math.abs(bottom-edge)<=6)ctx.translate(0,(edge-bottom)*4);
+    }
+    this.drawCampaignFrame(ctx,nes,p,s);
+    if(level===0&&slot>=0&&p.w<=12&&p.h<=16&&renderer.wholeStats?.origin?.x===3072){
+     const cx=(p.x+p.w/2)*4,cy=(p.y+p.h/2)*4;
+     const mark=this.mark122??=document.createElement('canvas');
+     if(mark.width!==32){mark.width=mark.height=32;
+      const g=mark.getContext('2d'),a=g.createRadialGradient(14,13,1,16,16,14);
+      ['#fffbe4','#ffd953','#f64b15','#551808','#160d08'].forEach((c,i)=>a.addColorStop(i/4,c));
+      g.fillStyle=a;g.beginPath();g.arc(16,16,14,0,7);g.fill();}
+     ctx.drawImage(mark,cx-16,cy-16);
+    }
+    ctx.restore();
    }
    this.enemiesDrawn.push({slot,label:s?'source-pose-hd':'original-frame',index:s?.index,source:s?.source,flip:s?.flip,flipY:s?.flipY,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts});
   }

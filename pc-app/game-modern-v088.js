@@ -84,6 +84,12 @@ function sole115(core,stage,standing){
  }
  const bottom=(s.y??p.y)+(s.h??p.h)*cache.get(key);
  let target=y+(stage===2&&renderer.wholeStats?.origin?.y<=7?11:12);
+ // A standing pose at the snow ledge can still carry the last takeoff
+ // offset. Snap only the grounded support row within the current tile.
+ if(stage===4){
+  const row=Math.round((target-16)/32)*32+16;
+  if(Math.abs(row-target)<=6)target=row;
+ }
  // The cart deck moves with its OAM frame. Its visible lip is lower than
  // the stationary terrain probe. Require same-frame horizontal support.
  if(stage===6){
@@ -130,7 +136,7 @@ function paint(){
  }else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer);
 }
 function onFrame(buffer){lastFrameBuffer=buffer;if(skipPresentation048)return;for(let i=0;i<buffer.length;i++)words[i]=0xff000000|buffer[i];rx.putImageData(pixels,0,0)}
-function createCore(startLevel=0){surface.lastKey=null;nes=new jsnes.NES({emulateSound:true,sampleRate:audio.context?.sampleRate||48000,onFrame,onAudioSample:(l,r)=>{if(!booting&&!skipPresentation048)audio.sample(l,r)}});ContraJP.loadJapan(nes,rom);nes.ppu.hdEntitySet=()=>actors.hiddenEntities(nes,showHD&&hdAvailable());nes.ppu.hdSpriteIndices=()=>showHD&&hdAvailable()?presentation.hiddenIndices(nes):new Set();ContraJP.installRenderFilter(nes,()=>showHD&&hdAvailable()&&gameplayPresentationActive());if(startLevel>0){const original=nes.cpu.emulate.bind(nes.cpu);let applied=false;nes.cpu.emulate=function(){if(!applied&&this.REG_PC===0xcc41&&this.mem[0x2c]===0){this.mem[0x30]=startLevel;applied=true;}return original()}}}
+function createCore(startLevel=0){surface.lastKey=null;nes=new jsnes.NES({emulateSound:true,sampleRate:audio.context?.sampleRate||48000,onFrame,onAudioSample:(l,r)=>{if(!booting&&!skipPresentation048)audio.sample(l,r)}});ContraJP.loadJapan(nes,rom);nes.ppu.hdEntitySet=()=>actors.hiddenEntities(nes,showHD&&hdAvailable());nes.ppu.hdSpriteIndices=()=>showHD&&hdAvailable()?presentation.hiddenIndices(nes):new Set();ContraJP.installRenderFilter(nes,()=>!window.native122&&showHD&&hdAvailable()&&gameplayPresentationActive());if(startLevel>0){const original=nes.cpu.emulate.bind(nes.cpu);let applied=false;nes.cpu.emulate=function(){if(!applied&&this.REG_PC===0xcc41&&this.mem[0x2c]===0){this.mem[0x30]=startLevel;applied=true;}return original()}}}
 function updateLevel(){const current=nes.cpu.mem[0x30];if(current>=0&&current<8){level=current;if(lastLevel!==level){camera={x:0,y:0};lastX=nes.cpu.mem[0xfd];lastY=nes.cpu.mem[0xfc];lastLevel=level;window.prepareNewArtStage?.(level+1);$('level-name').textContent=`${String(level+1).padStart(2,'0')} / ${missions[level][0]}${practice?' · 练习':''}`;if(started&&!booting)toast(`第 ${level+1} 关 · ${missions[level][0]}`)}}const x=nes.cpu.mem[0xfd],y=nes.cpu.mem[0xfc],dx=(x-lastX+256)%256,dy=(lastY-y+256)%256;if(level===2){if(dy<8)camera.y-=dy}else if(dx<8)camera.x+=dx;lastX=x;lastY=y;}
 function syncWideWorld088(){
  if(!renderer.wideWorld||!nes||nes.cpu.mem[0x2c]!==4)return;

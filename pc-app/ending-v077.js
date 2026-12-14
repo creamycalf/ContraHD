@@ -71,6 +71,15 @@ class EndingPresentation048 {
     // Position/scroll come from matching native CHR + palette, never wall time.
     this.art(ctx,'helicopter',origin.x*4,origin.y*4,216*4,64*4);
     this.nativeFigures(ctx,nes,buffer,origin);
+    // Slide the adjacent windowed panel into the opening on takeoff.
+    const close=Math.max(0,Math.min(1,(96-origin.y)/14));
+    if(close){
+     const b=this.data.regions.helicopter;
+     ctx.save();ctx.translate(origin.x*4,origin.y*4);ctx.scale(864/611,256/241);
+     ctx.beginPath();ctx.rect(189,101,89,101);ctx.clip();
+     ctx.drawImage(this.helicopterBody065||this.image,...(this.helicopterBody065?[278,101,81,101]:[b[0]+278,b[1]+101,81,101]),278-close*89,101,89,101);
+     ctx.restore();
+    }
    }
    this.last={phase:'evacuation',origin,nativePosition:true,nativeFigureFrames:true};
   }else{
@@ -98,11 +107,11 @@ CompleteCampaignPresentation.prototype.drawCinematic=function(ctx,nes,buffer){
 // Four matched pairs from real development replays. Decode before the first cue.
 const album116=[
  ['1-00900','丛林','从像素到夜景','虽然只是一个小的FC游戏，'],
- ['3-03540','瀑布','触手与关节','虽然只是原版重制，'],
+ ['3-03540','瀑布','机械关节','虽然只是原版重制，'],
  ['7-04920','机库','门与透视','但是原来想也不敢想的事，也通过AI实现了，'],
- ['8-03600','异形巢穴','心脏与血管','由衷的感谢AI帮我解决很多问题']
+ ['5-00840','雪原','雪山与林海','由衷的感谢AI帮我解决很多问题']
 ].map(([id,name,detail,line])=>{
- const pair=['before','after'].map(key=>{const i=new Image();i.src='../art/ending-v116/'+(id==='1-00900'&&key==='before'?'jungle-reference.png':id+'-'+key+'.jpg');i.decode().catch(()=>{});return i});
+ const pair=['png','jpg'].map(ext=>{const i=new Image();i.src='../art/ending-v122/'+id+'.'+ext;i.decode().catch(()=>{});return i});
  return {id,name,detail,line,pair};
 });
 function thanks116(ctx,elapsed,duration){
@@ -137,7 +146,7 @@ function thanks116(ctx,elapsed,duration){
     ctx.imageSmoothingEnabled=false;ctx.drawImage(img,0,12,256,224,x,top,width,height);ctx.imageSmoothingEnabled=true;
    }else if(img.naturalWidth)ctx.drawImage(img,0,26,960,505,x,top,width,height);
    ctx.strokeStyle='#78949f60';ctx.lineWidth=1;ctx.strokeRect(x,top,width,height);
-   label(j?(i?'修改后':'高清画面'):(i?'早期版本':'原版地形'),x+width/2,top+height+36,22,j?brass:'#b3c7ca');
+   label(j?'高清版':'原版',x+width/2,top+height+36,22,j?brass:'#b3c7ca');
   }
   const size=Math.round(32+9*(unit-1)),y=top+height+136;
   ctx.font=size+'px "Microsoft YaHei",sans-serif';

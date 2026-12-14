@@ -89,3 +89,27 @@
    return draw.call(this,image,...a);
   };
  })();
+
+// The original renderer owns its own frame. Keep pause/settings above it.
+(()=>{
+ const label=document.createElement('label');
+ label.innerHTML='游戏画面 <select id="graphics122"><option value="hd">高清版</option><option value="native">原版</option></select>';
+ document.querySelector('.settings').prepend(label);
+ const select=label.querySelector('select'),layer=document.createElement('canvas');
+ layer.width=256;layer.height=240;layer.id='native122';layer.hidden=true;
+ layer.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none;image-rendering:pixelated;background:#000;object-fit:contain;z-index:3';
+ screen.after(layer);
+ const output=layer.getContext('2d'),previous=paint;
+ function choose(){
+  window.native122=select.value==='native';
+  if(!native122)layer.hidden=true;
+ }
+ campaignReady059.then(()=>{select.value=(campaign059.profile.settings.graphics122??localStorage.getItem('graphics122'))==='native'?'native':'hd';choose()});
+ select.onchange=()=>{choose();localStorage.setItem('graphics122',select.value);campaign059.profile.settings.graphics122=select.value;campaign059.persist(false);if(nes&&started&&paused)paint()};
+ paint=function(...args){
+  if(native122&&nes&&started&&!booting&&gameplayPresentationActive()){
+   output.drawImage(raw,0,0);layer.hidden=false;return;
+  }
+  layer.hidden=true;return previous.apply(this,args);
+ };
+})();

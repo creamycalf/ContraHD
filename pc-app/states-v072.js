@@ -84,6 +84,29 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
  }
  findCells066(ppu,config,ids){
   const result=[],phase=ppu.bgUVContext[32*320+32]||0,px=phase&7,py=phase>>3,records=ids.map(id=>this.record066(config,id)).filter(Boolean);
+  // During the climb most tiles match no machine. Bucket by the
+  // first visible tile, keeping recipe order and partial edge checks.
+  if(config===2||config===14){
+   const map=new Map();
+   for(const r of records){
+    const k=config===2&&(r.id===91||r.id===92)?8:0;
+    const id=r.tiles[k]+k*256;
+    if(!map.has(id))map.set(id,[]);
+    map.get(id).push(r);
+   }
+   for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){
+    const j=y*320+x+32;
+    const normal=map.get(ppu.bgTileContext[j]),lower=config===2&&map.get(2048+ppu.bgTileContext[j+5120]);
+    if(x>=0&&y>=0&&!normal&&!lower)continue;
+    const list=x<0||y<0||normal&&lower?records:normal||lower;
+    for(const r of list){
+     const k=(config===2&&(r.id===91||r.id===92)?8:y<0?4:0)+(x<0?1:0);
+     if(ppu.bgTileContext[j+(k>>2)*2560+(k&3)*8]!==r.tiles[k])continue;
+     if(this.matches066(ppu,r,x,y)){result.push({config,id:r.id,x,y,w:32,h:32});break;}
+    }
+   }
+   return result;
+  }
   for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8)for(const r of records){
    // Reject by the first visible native tile before the full 16-tile check.
    const k=(config===2&&[91,92].includes(r.id)?8:y<0?4:0)+(x<0?1:0),j=(y+(k>>2)*8)*320+x+(k%4)*8+32;
@@ -119,6 +142,11 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
     (rowIs(192,112,[74,79,79,79])?'hangar-open':'hangar'):null;
   this.stateStats066={exit,stage:s.stage,originalStateOnly:true,wholeSurfaces:true};
   this.liveOverlays066=[];this.liveTruck066=null;this.heart066=null;this.guardianDamage066=[];
+  // Use one room painting across the lit floor, including the central
+  // reflection. Keep actors and the separate live barrier pass.
+  if(s.stage===2&&!boss){
+   clean(96,121,64,17);clean(48,168,160,21);
+  }
   if(s.stage===3&&origin.y<240){
    // The intact body is not a set of separately colour-keyed 32px cards.
    clean(0,0,256,240-origin.y);let state=0,match=false;
@@ -131,7 +159,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    }
    this.stateStats066.guardian.destroyedCells=this.guardianDamage066.map(({id,x,y})=>({id,x,y}));
   }else if(s.stage===3){
-   for(let y=0;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx;if(protect(i))continue;const r=this.sourceRecordAt(s,xx,origin.y+y,false);if(r?.config===2&&![7,8,9].includes(r.id)&&m[i*4+2]>=3){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
+   for(let y=0;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx;if(m[i*4+2]<3||protect(i))continue;const r=this.sourceRecordAt(s,xx,origin.y+y,false);if(r?.config===2&&![7,8,9].includes(r.id)&&m[i*4+2]>=3){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
    for(const cell of this.findCells066(ppu,2,[...this.waterfallMachines068.keys()])){clean(cell.x,cell.y,32,32);this.liveOverlays066.push({...cell,image:this.waterfallMachines068.get(cell.id)});}
    this.stateStats066.waterfallMachines=this.liveOverlays066.map(({image,...c})=>c);
   }
@@ -179,11 +207,25 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const cells=this.findCells066(ppu,6,[108,110,114,115]);for(const c of cells)clean(c.x,c.y,32,32);this.stateStats066.spikeRestorations=cells;
   }
   if(s.stage===8){
+   // The walkway is one continuous surface beneath the live organs.
+   // Never alternate between the intact and damaged cap under a mouth.
+   for(let y=176;y<224;y++)for(let x=0;x<256;x++){
+    const i=y*256+x;
+    if(protect(i))continue;
+    const id=this.sourceRecordAt(s,origin.x+x,y,false)?.id;
+    const wall=[60,63,64,65].includes(id);
+    if((wall&&[0,2,3,18,19].includes(ppu.bgTileContext[y*320+x+32]))||[73,74,75,105,106,107,108,109,110,111,112].includes(id)){
+     m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;
+    }
+   }
    // Retain the native large-head jaw frames elsewhere in stage eight.
    // Both stage-eight CHR configurations use the same closed/open wall mouths.
    for(const config of [7,17])for(const cell of this.findCells066(ppu,config,config===7?[73,74]:[73,74,105,106,107,109,110,111])){
     const source=this.sourceAt(s,origin.x+Math.max(0,cell.x),Math.max(16,cell.y),false),record=source&&this.sourceRecords[source.map.recs[source.index]];if(record?.config!==config)continue;
-    clean(cell.x,cell.y,32,32);this.liveOverlays066.push({...cell,image:this.smallMouths066.get(config+'/'+cell.id)});
+    clean(cell.x,cell.y,32,32);
+    const lower=config===17&&cell.y===176&&cell.id>=109;
+    const image=this.smallMouths066.get(config+'/'+(lower?(cell.id===110?73:74):cell.id));
+    this.liveOverlays066.push({...cell,image});
    }
    const erased=[];for(const config of [7,17])for(const cell of this.findCells066(ppu,config,config===7?[75]:[75,108,112])){const src=this.sourceAt(s,origin.x+Math.max(0,cell.x),Math.max(16,cell.y),false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config===config){clean(cell.x,cell.y,32,32);erased.push(cell);}}
    this.stateStats066.wallDestroyed=erased;
@@ -275,9 +317,13 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
     x.strokeStyle='#443729';x.lineWidth=1;x.stroke();
    }else if(exit==='snow'){
     const tunnel=x.createLinearGradient(168,0,187,0);
-    tunnel.addColorStop(0,'#102235');tunnel.addColorStop(.23,'#030916');tunnel.addColorStop(1,'#07121d');
-    x.fillStyle=tunnel;x.fillRect(168,128,19,51);
-    x.fillStyle='#233d54';x.beginPath();x.moveTo(168,179);x.lineTo(187,179);x.lineTo(184,175);x.lineTo(172,175);x.fill();
+    ['#829db3','#304b67','#122239','#091729','#192c42','#496380','#abc4d7'].forEach((v,i)=>tunnel.addColorStop([0,.07,.2,.5,.83,.95,1][i],v));
+    x.fillStyle=tunnel;x.fillRect(168,128,19,49);
+    for(let i=0;i<5;i++){
+     x.fillStyle='rgba(164,198,223,'+(.12+i*.09)+')';
+     x.fillRect(172-i,169+i*1.6,11+i*2,.9);
+    }
+    x.fillStyle='#b0cce5';x.fillRect(168,176,19,1);
    }else{
     this.paintHangarExit110(x,exit,ppu);
    }
@@ -316,7 +362,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
     // global scenery brightness must not keep a vanished Boss visible.
     const r=this.record066(cell.config,cell.id);
     for(let q=0;q<4;q++){const pal=r.palette>>(q*2)&3,colors=ppu.imgPalette.slice(pal*4+1,pal*4+4),ref=r.colors.slice(pal*4+1,pal*4+4),peak=cs=>Math.max(0,...cs.map(c=>Math.max(c&255,c>>8&255,c>>16&255)));x.globalAlpha=Math.min(1,peak(colors)/Math.max(1,peak(ref)));x.drawImage(cell.image,q%2*64,(q>>1)*64,64,64,(cell.x+q%2*16)*4,(cell.y+(q>>1)*16)*4,64,64);}
-   }else x.drawImage((attached(cell)||cell.config===17&&cell.y===176)?membrane112(cell.image):cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
+   }else x.drawImage((cell.config===7||cell.config===17)?membrane112(cell.image):cell.image,cell.x*4,cell.y*4,128,128);x.restore();}
   if(heart&&heart.pose>=0){
    x.save();if(!stretchLayer)this.clipBackground066(x,heart.x-32,36,122,172);
    x.globalAlpha=fade;roots112(this,x,heart);x.restore();
@@ -328,7 +374,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   // The vascular wall is fixed scenery. Keep its edges on the background grid.
   const ufo=(this.liveOverlays066||[]).filter(cell=>cell.image&&cell.nativeFade070);
   if(ufo.length){const l=Math.min(...ufo.map(c=>c.x)),t=Math.min(...ufo.map(c=>c.y)),r=Math.max(...ufo.map(c=>c.x+32)),b=Math.max(...ufo.map(c=>c.y+32));groups.push({kind:'ufo',x:l,y:t,w:r-l,h:b-t,anchor:this.worldStages[4].dimensions[0]-128-originX});}
-  for(const cell of this.liveOverlays066||[])if(cell.image&&!cell.nativeFade070&&!attached(cell)&&!(cell.config===17&&cell.y===176))groups.push({kind:'native-mechanism',x:cell.x,y:cell.y,w:32,h:32,anchor:cell.x+16});
+  for(const cell of this.liveOverlays066||[])if(cell.config!==7&&cell.config!==17&&cell.image&&!cell.nativeFade070&&!attached(cell)&&!(cell.config===17&&cell.y===176))groups.push({kind:'native-mechanism',x:cell.x,y:cell.y,w:32,h:32,anchor:cell.x+16});
   this.mechanismOverlay066=c;
   if(window.wideBackgroundOnly088||stretchLayer)return rendered;
   const composed=this.composedFrame066??=document.createElement('canvas');composed.width=1024;composed.height=960;const cx=composed.getContext('2d');cx.drawImage(rendered,0,0);cx.drawImage(c,0,0);return composed;

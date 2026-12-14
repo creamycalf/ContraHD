@@ -26,6 +26,11 @@ class CorrectedSceneRenderer065 extends IntegratedCampaignRenderer062 {
     float flesh=smoothstep(.035,.15,art.r-art.g)*smoothstep(.015,.10,art.b-art.g);
     vec3 wallFlesh=vec3(art.r*.62,art.g*.72+art.r*.075,art.b*.31+art.r*.10);
     art=mix(art,wallFlesh,flesh*.96);
+    // Recess the projecting corners and tint the exposed wall tissue
+    // with the surrounding violet light, keeping the live tile mask.
+    vec2 cell=mod(origin+uv*vec2(256.,240.)-vec2(0.,16.),32.)-16.;
+    float lip=1.-smoothstep(15.,21.,length(cell));
+    art=mix(texture2D(painting,primaryAt).rgb*globalFade,art*vec3(1.,.85,1.12),lip);
    }
    if(sceneStage==5.){
     // The native tile atlas supplies only live machines. The newly registered
@@ -54,7 +59,8 @@ class CorrectedSceneRenderer065 extends IntegratedCampaignRenderer062 {
    }
    this.groundStats={nativeRegisteredTerrain:true,maxSourceShift:0,actorOffset:0,waterPixels:water};
   }
-  if(s.stage===3&&origin.y<208){
+  // The whole guardian pass already covers every pixel in this area.
+  if(s.stage===3&&origin.y<208&&!(this.statesReady066&&this.reliefActive)){
    // Palette flashes are not destruction. Compare actual CHR occupancy with
    // the recorded body, retaining intentional negative space inside a cell.
    const groups=new Map(),blank=this.hash(new Uint8Array(64)),hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
@@ -68,11 +74,16 @@ class CorrectedSceneRenderer065 extends IntegratedCampaignRenderer062 {
    this.guardianRepair065={pixels:complete,groups:groups.size,paletteIndependent:true};
   }
   if(s.stage===3){
-   for(let y=16;y<240;y++)for(let xx=0;xx<256;xx++){
-    const i=y*256+xx;if(protectedAt(i))continue;const r=this.sourceRecordAt(s,xx,origin.y+y,false);if(r?.config!==2||this.liveLayerConfigs.get(2)?.ids.has(r.id))continue;
-    // Static vertical terrain and its native CHR water frames share one fixed
-    // painting. A palette/CHR animation must not flash a raw 8px tile through it.
-    const o=i*4;m[o]=255;if(m[o+2]>=3)m[o+2]=0;
+   // Every supertile record spans 32 horizontal pixels. Look it up
+   // once per span, preserving sprite ownership per pixel.
+   const ids=this.liveLayerConfigs.get(2)?.ids;
+   for(let y=16;y<240;y++)for(let xx=0;xx<256;xx+=32){
+    const r=this.sourceRecordAt(s,xx,origin.y+y,false);
+    if(r?.config!==2||ids?.has(r.id))continue;
+    for(let i=y*256+xx,end=i+32;i<end;i++){
+     if(protectedAt(i))continue;
+     const o=i*4;m[o]=255;if(m[o+2]>=3)m[o+2]=0;
+    }
    }
   }
   if(s.stage===7){

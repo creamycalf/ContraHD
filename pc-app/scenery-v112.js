@@ -67,25 +67,10 @@
   const shadow=g.createLinearGradient(0,58,0,71);
   shadow.addColorStop(0,'#03060900');shadow.addColorStop(1,'#010405b0');
   shade(-4,58,41,13,shadow);
-  // Project the inset leaf onto a receding wall. Its far jamb sits upstage
-  // of the player. The outer wall columns and foreground deck stay fixed.
-  const face=surface(164,336),f=face.getContext('2d');f.drawImage(c,0,0);
-  shade(-4,-10,41,84,'#080c0c');
-  metal(540,428,4,31,-4,-10,3,83);
-  metal(527,412,9,89,28,-10,9,83);
-  shade(28,-10,9,83,'#170c0670');
-  metal(516,511,27,5,-4,-10,41,3);
-  metal(579,413,27,24,-1,-7,31,19);
-  shade(-1,-7,31,19,'#02060ac4');
-  metal(516,511,27,5,-1,58,32,13);
-  shade(-1,58,32,13,'#070402ad');
-  // Each column has a different height. Keep the core at (204,129).
-  for(let i=0;i<104;i++){
-   const u=i/104,t=u-.5,roof=-.5-16*t,foot=68+12*t;
-   g.drawImage(face,16+u*128,32,1.28,258,3+i*.25,roof,.26,foot-roof);
+  // Share the wall's horizontal courses and bronze highlights.
+  for(const y of [-7,28,51]){
+   metal(527,412,9,8,-3,y,6,7);metal(527,412,9,8,29,y,6,7);
   }
-  g.beginPath();g.moveTo(-1,-6);g.lineTo(3,10.5);g.lineTo(3,59.5);g.lineTo(-1,65);g.closePath();g.clip();
-  metal(539,413,7,44,-1,-6,4,71);shade(-1,-6,4,71,'#0009');
   return c;
  }
  const proto=SceneRenderer088.prototype;
@@ -128,21 +113,6 @@
   x.save();x.translate(heart.x*4,heart.y*4);
   // Let the main vessels turn under the wall. Use the continuous edge of
   // the actual composite, including the current pulse, not tiled strips.
-  const fringe=r.fringe112??=surface(76,654),fg=fringe.getContext('2d');
-  const origin=x.getTransform();
-  fg.clearRect(0,0,76,654);
-  fg.save();fg.translate(76,0);fg.scale(-1,1);
-  fg.drawImage(x.canvas,origin.e+174,origin.f-148,76,654,0,0,76,654);fg.restore();
-  fg.globalCompositeOperation='destination-in';
-  const cover=fg.createLinearGradient(0,0,76,0);
-  cover.addColorStop(0,'#fff');cover.addColorStop(.38,'#ffffff72');cover.addColorStop(1,'#ffffff00');
-  fg.fillStyle=cover;fg.fillRect(0,0,76,654);fg.globalCompositeOperation='source-over';
-  x.save();x.globalAlpha=1;
-  for(let j=0;j<654;j+=3){
-   const reach=35+15*Math.sin(j*.037)+6*Math.sin(j*.11);
-   x.drawImage(fringe,0,j,76,3,249,j-148,reach,3);
-  }
-  x.restore();
   // Source tendrils have naturally tapering alpha. Turn the free ends into
   // the wall instead of ending all of them at x=224.
   for(const [y,angle,scale] of [[-80,.32,.51],[71,-.38,.57],[298,.5,.49]]){

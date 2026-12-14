@@ -10,38 +10,24 @@
  // Mapping each drawImage center independently separates arms/legs/weapon parts.
  // Each chain uses one offset. Keep the original spacing and orientation of its joints.
  const socket111=(p,s)=>level===2&&renderer.wholeStats?.origin?.y===0&&/^combat-1\/[56]$/.test(s.index)?(p.x+p.w/2<128?72:184):0;
- // Sweep a tapered, ribbed surface through the live joint centres.
- const replaced114=new Set();
+ // Articulated steel links follow the original centres. Cache the bearing
+ // texture so moving both arms needs no per-pixel gradient generation.
+ const replaced114=new Set(),bearing=document.createElement('canvas');
+ bearing.width=bearing.height=64;
+ const metal=bearing.getContext('2d'),ring=metal.createRadialGradient(27,23,1,32,32,31);
+ ['#161c1f','#46535a','#13191a','#cab880','#504939','#d7c28e','#202828','#090d0e'].forEach((v,i)=>ring.addColorStop(i/7,v));
+ metal.fillStyle=ring;metal.beginPath();metal.arc(32,32,31,0,7);metal.fill();
  function tendon114(ctx,path){
-  const end=path.length-1;
-  for(let i=0;i<end;i++){
-   const a=path[Math.max(0,i-1)],b=path[i],c=path[i+1],d=path[Math.min(end,i+2)];
-   for(let j=0;j<18;j++){
-    const t=j/18,point=[],dir=[];
-    for(let n=0;n<2;n++){
-     const v=(c[n]-a[n])*.5,w=(d[n]-b[n])*.5,h=c[n]-b[n];
-     const q=3*h-2*v-w,r=v+w-2*h;
-     point.push(b[n]+t*(v+t*(q+t*r)));dir.push(v+t*(2*q+3*r*t));
-    }
-    const angle=Math.atan2(dir[1],dir[0]),phase=(i+t)/end;
-    const radius=(7.9-2.9*phase)*(1+.105*Math.sin(j*Math.PI/3));
-    ctx.save();ctx.translate(...point);ctx.rotate(angle);
-    const light=Math.cos(angle)-.45*Math.sin(angle);
-    if(light<0)ctx.scale(1,-1);
-    const g=ctx.createLinearGradient(0,-radius,0,radius);
-    const colors=['#090c0b','#635740','#dbcb95','#786e52','#393930','#242a25','#0a0d0b','#51442e','#070907'];
-    colors.forEach((v,n)=>g.addColorStop(n/8,v));
-    ctx.fillStyle=g;ctx.beginPath();ctx.ellipse(0,0,3.4,radius,0,0,Math.PI*2);ctx.fill();
-    if(j%6===0){
-     ctx.beginPath();ctx.ellipse(0,0,3.4,radius,0,-1.57,1.57);
-     ctx.strokeStyle='#050706dc';ctx.lineWidth=1.65;ctx.stroke();
-    }
-    ctx.restore();
-   }
+  ctx.lineCap='round';ctx.beginPath();ctx.moveTo(...path[0]);
+  for(const v of path.slice(1))ctx.lineTo(...v);
+  for(const [w,c] of [[9,'#090f13'],[6,'#696349'],[3,'#292f2e'],[1,'#bfb487']]){
+   ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke();
   }
-  const [x,y]=path[end],g=ctx.createRadialGradient(x-1,y-2,.1,x,y,8);
-  ['#ffcd77','#9d230c','#320e04','#171410','#ae9861','#15150f'].forEach((v,i)=>g.addColorStop(i/5,v));
-  ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.fill();
+  for(const [x,y] of path)ctx.drawImage(bearing,x-6,y-6,12,12);
+  const [x,y]=path.at(-1);
+  for(const [r,c] of [[4,'#5b1306'],[3,'#ec4711'],[1.6,'#fff6bd']]){
+   ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();
+  }
  }
  const actorFrame=actors.drawCampaignFrame;
  actors.drawCampaignFrame=function(context,core,p,s){
@@ -75,7 +61,7 @@
      [x,y]=points.shift();path.push([x,y]);
     }
     if(path.length>2&&!points.length){
-     tendon114(ctx,path);
+     frameAnchored++;try{tendon114(ctx,path)}finally{frameAnchored--;}
      for(const xy of chain)replaced114.add(xy.join());
     }
     ctx.restore();

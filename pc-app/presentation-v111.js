@@ -170,13 +170,18 @@ function passage117(ctx,tiles){
  shadow.addColorStop(1,'#101c20');
  ctx.fillStyle=shadow;ctx.fillRect(144,164,16,28);
  ctx.globalAlpha=.55;ctx.fillRect(160,164,end-160,28);ctx.globalAlpha=1;
+ // Use the existing ribbed frame immediately below the fortress core.
+ const plate=renderer.worldStages[0].originalImage;
  const rail=ctx.createLinearGradient(0,192,0,200);
- for(const [v,c] of [[0,'#d4ceb2'],[.12,'#837a63'],[.33,'#2d3739'],[.4,'#101416'],[.7,'#37454b'],[1,'#080c11']])rail.addColorStop(v,c);
+ ['#c5b78e','#594934','#292927','#070b0d'].forEach((c,i)=>rail.addColorStop(i/3,c));
  ctx.fillStyle=rail;ctx.fillRect(144,192,end-144,8);
- for(let j=144;j<end;j+=16){
-  ctx.fillStyle='#101416';ctx.fillRect(j,192,.8,8);
-  ctx.fillRect(j+2,196,1.5,1.5);ctx.fillStyle='#889296';ctx.fillRect(j+2,196,1,.5);
+ ctx.globalAlpha=.8;
+ for(let j=144;j<end;j+=32){
+  const w=Math.min(32,end-j);
+  ctx.drawImage(plate,4*(640+147),4*(720+198),w*4,26,j,193,w,6.5);
  }
+ ctx.globalAlpha=1;
+
 }
 
 // Cap displacements measured against each native 32-wide cell, including
