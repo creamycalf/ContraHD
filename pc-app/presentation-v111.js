@@ -156,16 +156,24 @@ window.matchBands111=function(surface,pack,stage){
  (window.bandAudit111??={})[stage]=stats;
 };
 
-// Metal sill in the breach, after the fortress has opened for the walk-out.
-function passage117(ctx){
+// Row 176 opens from left to right. Sample the actual tile row so
+// intermediate frames keep the undamaged portion of the facade.
+function passage117(ctx,tiles){
+ const tile=x=>tiles[176*320+32+x];
+ if(tile(144)!==251||tile(152)!==0)return;
+ let end=160;
+ while(end<256&&tile(end)===0)end+=8;
  ctx.scale(4,4);
- const shadow=ctx.createLinearGradient(0,169,0,192);
- shadow.addColorStop(0,'rgba(2,10,14,0)');shadow.addColorStop(1,'rgba(2,10,14,.92)');
- ctx.fillStyle=shadow;ctx.fillRect(160,169,96,23);
+ const shadow=ctx.createLinearGradient(0,164,0,192);
+ shadow.addColorStop(0,'rgba(2,10,14,0)');
+ shadow.addColorStop(.41,'rgba(2,10,14,.95)');
+ shadow.addColorStop(1,'#101c20');
+ ctx.fillStyle=shadow;ctx.fillRect(144,164,16,28);
+ ctx.globalAlpha=.55;ctx.fillRect(160,164,end-160,28);ctx.globalAlpha=1;
  const rail=ctx.createLinearGradient(0,192,0,200);
  for(const [v,c] of [[0,'#d4ceb2'],[.12,'#837a63'],[.33,'#2d3739'],[.4,'#101416'],[.7,'#37454b'],[1,'#080c11']])rail.addColorStop(v,c);
- ctx.fillStyle=rail;ctx.fillRect(160,192,96,8);
- for(let j=160;j<256;j+=16){
+ ctx.fillStyle=rail;ctx.fillRect(144,192,end-144,8);
+ for(let j=144;j<end;j+=16){
   ctx.fillStyle='#101416';ctx.fillRect(j,192,.8,8);
   ctx.fillRect(j+2,196,1.5,1.5);ctx.fillStyle='#889296';ctx.fillRect(j+2,196,1,.5);
  }
@@ -311,7 +319,7 @@ function jungle120(out,source,screens){
   const img=ctx.getImageData(0,row*960,w,960),a=img.data;
   const old=a.slice(),cliff=cliffBand118(row);
   if(!cliff)continue;
-  for(let i=Math.max(0,(2176-origin)*4);i<Math.min(w,(3232-origin)*4);i++){
+  for(let i=Math.max(0,(2176-origin)*4);i<Math.min(w,(3248-origin)*4);i++){
    const x=origin+i/4,col=x>>5,ids=columns[col],local=x%32;
    const open=forest[col],top=tops[col];
    const blendFrom=Math.max(tops[col-1],tops[col+1])-10;
@@ -340,7 +348,8 @@ function jungle120(out,source,screens){
      for(let n=0;n<3;n++)a[p+n]+=f*(old[q+n]-a[p+n]);
      continue;
     }
-    if(y<top||top<0)continue;
+    // Cell 21 starts with the last half of the grass lip, then steel.
+    if(ids[6]===21 ? y<206 : y<top||top<0)continue;
     // Replace only the false shoreline and the stray strip above it.
     const id=ids[(y-16)>>5],dy=(y-16)%32;
     const ledge=id===0||id===107?dy:id===4?dy-16:99;
@@ -357,7 +366,7 @@ function jungle120(out,source,screens){
      continue;
     }
     const d=y-208;
-    if((ids[6]===0||ids[6]===107)&&d>=-2&&d<10){
+    if((ids[6]===0||ids[6]===107||ids[6]===21)&&d>=-2&&d<10){
      const q=4*((144*4+j-208*4)*w+(920+(i%440)));
      for(let n=0;n<3;n++)a[p+n]=old[q+n];
      continue;

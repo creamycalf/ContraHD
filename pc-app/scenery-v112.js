@@ -163,6 +163,14 @@
     scene114();
     vec2 q=origin+uv*vec2(256.,240.);
     if(sceneStage!=1.)return;
+    // The left jamb crosses the boundary of the original 32px
+    // mechanism cell. Its bottom and the connecting grass belong
+    // to the intact plate, including under the opened passage.
+    if(breeze112!=0.&&q.x>=3008.&&q.x<3248.&&q.y>=176.){
+     vec2 at=(q+vec2(-2432.,720.))/960.;
+     if(q.y>=206.)gl_FragColor.rgb=trialPainting(at).rgb*globalFade;
+     else if(q.x>=3216.&&q.x<3232.)gl_FragColor.rgb=texture2D(originalPainting,at).rgb*globalFade;
+    }
     // Expose the clean r6 plate through black negative space around the
     // rotating cell. Keep the central recess and opaque moving detail.
     if(breeze112!=0.&&q.x>=2176.&&q.x<2208.&&q.y>=48.&&q.y<80.){
@@ -210,7 +218,6 @@
      float cap=1.-smoothstep(4.,12.,abs(pos.y-208.));
      if(sceneStage==6.)at.y+=cap*2.*smoothstep(1900.,1960.,pos.x)/referenceSize.y;
      if(sceneStage==3.&&origin.y==0.)at.y-=cap*.75/referenceSize.y;
-     if(sceneStage==1.)at.y+=cap*2.5*smoothstep(3176.,3190.,pos.x)*(1.-smoothstep(3224.,3232.,pos.x))/referenceSize.y;
     }
     // The painted snow ridges sit below their native contact rows.
     // Register only the immediate cap, tapering out before the river.

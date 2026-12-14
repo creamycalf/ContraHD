@@ -112,10 +112,10 @@ function paint(){
  if(play){
   // Store explicit foreground alpha, never infer actors by differencing two
   // opaque backgrounds (which can restore a whole old-width scene panel).
-  if(level===0&&terrain&&renderer.trialScenes?.enabled&&nes.cpu.mem[0x2c]===9&&renderer.wholeStats?.origin?.x===3072){
+  if(level===0&&terrain&&renderer.trialScenes?.enabled&&renderer.wholeStats?.origin?.x===3072){
    fx.save();
    if(document.body.dataset.display==='stretch')fx.scale(foreground.width/1024,1);
-   passage117(fx);
+   passage117(fx,nes.ppu.bgTileContext);
    fx.restore();
   }
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
