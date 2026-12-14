@@ -46,7 +46,7 @@ for d in (alt[0],alt[2]):
  subprocess.run([str(exe),'-xerror','-loglevel','error','-i',str(f),'-f','null','-'],check=True)
  html+=f'<video controls muted loop src="{f.name}"></video>'
 html+='</div><h2>开发与独立包 · 练习路线</h2>'
-for k in ['alt-1800','alt-2550','alt-2820','alt-3342']:
+for k in ['alt-1830','alt-2550','alt-2820','alt-3342']:
  html+='<div>'+img(alt[1],k)+img(alt[2],k)+'</div>'
 ref=read(main[0])
 for d in main[1:]:
@@ -78,3 +78,6 @@ stats['sha256']=hashlib.sha256(asset.read_bytes()).hexdigest()
 (out/'index.html').write_text(html,encoding='utf8')
 (out/'audit.json').write_text(json.dumps(stats,indent=2))
 print(stats)
+
+import re
+assert all((out/link).is_file() for link in re.findall(r'(?:src|href)="([^"]+)"',html))
