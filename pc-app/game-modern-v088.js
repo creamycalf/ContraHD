@@ -86,7 +86,7 @@ function sole115(core,stage,standing){
   if(deck)target=deck.y;
  }
  // During landing, OAM can still show the last airborne pose for one tick.
- const lift=Math.max(-8,Math.min(8,Math.round((bottom-target)*4)/4));
+ const lift=Math.max(-8,Math.min(stage===4&&target===192?11:8,Math.round((bottom-target)*4)/4));
  return {lift,foot:bottom-lift,bottom,target};
 }
 function paint(){

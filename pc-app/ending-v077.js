@@ -107,11 +107,11 @@ CompleteCampaignPresentation.prototype.drawCinematic=function(ctx,nes,buffer){
 // Four matched pairs from real development replays. Decode before the first cue.
 const album116=[
  ['1-00900','丛林','从像素到夜景','虽然只是一个小的FC游戏，'],
- ['3-03540','瀑布','机械关节','虽然只是原版重制，'],
- ['7-04920','机库','门与透视','但是原来想也不敢想的事，也通过AI实现了，'],
+ ['3-02340','瀑布','层叠水幕','虽然只是原版重制，'],
+ ['7-00840','机库','机械长廊','但是原来想也不敢想的事，也通过AI实现了，'],
  ['5-00840','雪原','雪山与林海','由衷的感谢AI帮我解决很多问题']
 ].map(([id,name,detail,line])=>{
- const pair=['png','jpg'].map(ext=>{const i=new Image();i.src='../art/ending-v123/'+id+'.'+ext;i.decode().catch(()=>{});return i});
+ const pair=['png','jpg'].map(ext=>{const i=new Image();i.src='../art/ending-v125/'+id+'.'+ext;i.decode().catch(()=>{});return i});
  return {id,name,detail,line,pair};
 });
 function thanks116(ctx,elapsed,duration){

@@ -6,6 +6,12 @@
  actions.insertAdjacentHTML('afterbegin','<button class="primary" id="story109">剧情模式</button><button id="challenge109">闯关模式</button>');
  actions.append($('open-settings'),$('resume'),$('practice'),$('new-game'));
  $('open-settings').after(Object.assign(document.createElement('button'),{id:'back109',textContent:'返回'}));
+ document.querySelector('#menu .menu-bottom .small')?.remove();
+ const note125=document.createElement('div');
+ note125.id='notice125';
+ note125.innerHTML='个人爱好，非商用。原版归 Konami 所有。<br>项目反馈　<a target="_blank" rel="noopener noreferrer" href="https://github.com/creamycalf/ContraHD/issues">github.com/creamycalf/ContraHD/issues</a>';
+ document.querySelector('#menu .menu-content').append(note125);
+ css.textContent+='@media(max-height:620px){#menu .menu-actions button{padding:6px 22px;font-size:18px}#menu #campaign-status{margin:5px auto}}#notice125{margin-top:clamp(4px,1vh,12px);font:clamp(11px,1.45vh,15px)/1.5 system-ui;color:#ced8dc;text-shadow:0 1px 3px #000}#notice125 a{color:#ecc38a;text-decoration:underline;text-underline-offset:3px}#notice125 a:hover{color:white}';
  const back=$('back109');document.querySelector('#menu .menu-bottom').prepend(back);
  let mode=null;
  const saved=m=>c.profile.run?.mode===m?{run:c.profile.run,snapshot:c.snapshot}:c.profile.reserve109?.run?.mode===m?c.profile.reserve109:null;
@@ -18,6 +24,7 @@
  const sync=c.sync;
  c.sync=()=>{
   sync();
+  note125.hidden=!!mode;
   for(const id of ['story109','challenge109','open-settings'])$(id).hidden=!!mode;
   for(const id of ['resume','new-game','back109'])$(id).hidden=!mode;
   $('practice').hidden=mode!=='campaign';
