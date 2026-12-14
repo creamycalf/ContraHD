@@ -1,7 +1,7 @@
 /* Presentation only: damaged walls follow live CHR, steel remains readable. */
 class SceneRenderer075 extends StateSceneRenderer072 {
  decorateWholeFragment(source){
-  return super.decorateWholeFragment(source).replace('vec3 art;float original=cat==5.?1.:0.;','vec3 art;float original=cat==5.?1.:0.;if(sceneStage==7.&&cat==7.)world.x-=32.;').replaceAll('cat==3.','(cat==3.||cat==8.)');
+  return super.decorateWholeFragment(source).replace('vec3 art;float original=cat==5.?1.:0.;','vec3 art;float original=cat==5.?1.:0.;if(sceneStage==7.){if(world.x>=960.&&world.x<1152.&&world.y>=128.&&world.y<152.&&(cat==7.||mod(world.x,64.)<32.))world.x=1160.+mod(world.x-1160.,32.);else if(cat==7.)world.x-=32.;}').replaceAll('cat==3.','(cat==3.||cat==8.)');
  }
  findCells066(ppu,config,ids){
   const cells=super.findCells066(ppu,config,ids);
@@ -26,7 +26,9 @@ class SceneRenderer075 extends StateSceneRenderer072 {
    this.worldMeta[o]=255;this.worldMeta[o+1]=0;
    if(!damaged.get(key)){this.worldMeta[o+2]=0;live++;}
    else if(actual===blank||[66,67,71,72,87,88,217,219,220].includes(ppu.bgTileContext[j])||
-    (r.id===58&&y-by<8&&![218,13,204].includes(ppu.bgTileContext[j]))){this.worldMeta[o+2]=7;removed++;}
+    (r.id===58&&y-by<8&&![218,13,204].includes(ppu.bgTileContext[j]))){// Only the vertical cavity needs the neighbouring wall. The
+    // fixed rail and deck must keep their own horizontal registration.
+    this.worldMeta[o+2]=7;removed++;}
    else {this.worldMeta[o+2]=0;live++;}
   }
   this.stateStats066.spike075={removedPixels:removed,intactPixels:live,liveCHR:true};

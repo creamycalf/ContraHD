@@ -69,26 +69,13 @@ function sole115(core,stage,standing){
  if(!standing||stage===1||stage===3||!y)return {lift:0,foot:y+17};
  const p=ContraJP.getPlayer(core.ppu),s=p&&actors.resolve(core,p);
  if(!s?.image||!s.sw||!s.sh||s.flipY)return {lift:fallback,foot:y+17-fallback};
- let cache=soleCache115.get(s.image);if(!cache)soleCache115.set(s.image,cache=new Map());
- const key=[s.sx,s.sy,s.sw,s.sh].join('/');
- if(!cache.has(key)){
-  const c=document.createElement('canvas');c.width=s.sw;c.height=s.sh;
-  const a=c.getContext('2d',{willReadFrequently:true});a.drawImage(s.image,s.sx,s.sy,s.sw,s.sh,0,0,c.width,c.height);
-  const px=a.getImageData(0,0,c.width,c.height).data;
-  let row=c.height;
-  for(;row>0;row--){
-   let n=0;for(let x=0;x<c.width;x++)if(px[((row-1)*c.width+x)*4+3]>=144)n++;
-   if(n>=Math.max(2,c.width*.035))break;
-  }
-  cache.set(key,(row||c.height)/c.height);
- }
- const bottom=(s.y??p.y)+(s.h??p.h)*cache.get(key);
+ const bottom=poseBottom124(s,p);
  let target=y+(stage===2&&renderer.wholeStats?.origin?.y<=7?11:12);
  // A standing pose at the snow ledge can still carry the last takeoff
  // offset. Snap only the grounded support row within the current tile.
  if(stage===4){
   const row=Math.round((target-16)/32)*32+16;
-  if(Math.abs(row-target)<=6)target=row;
+  if(Math.abs(row-target)<=6)target=snowContact124(row);
  }
  // The cart deck moves with its OAM frame. Its visible lip is lower than
  // the stationary terrain probe. Require same-frame horizontal support.
@@ -201,3 +188,23 @@ if(new URLSearchParams(location.search).has('verify')){$('verify').hidden=false;
 
 
 window.resourceBootMetrics={started:performance.now(),ready:null};window.hdReady.then(ok=>{resourceBootMetrics.ready=performance.now();resourceBootMetrics.hd=ok;resourceBootMetrics.rendererMs=renderer.refinementInitMs;});
+
+// Put the opaque edge of the boot just inside the visible snow cap.
+function snowContact124(row){return row===112?114:row===144?145:row===176?177:row}
+function poseBottom124(s,p){
+ if(!s.image||!s.sw||!s.sh||s.flipY)return (s.y??p.y)+(s.h??p.h);
+ let cache=soleCache115.get(s.image);if(!cache)soleCache115.set(s.image,cache=new Map());
+ const key=[s.sx,s.sy,s.sw,s.sh].join('/');
+ if(!cache.has(key)){
+  const c=document.createElement('canvas');c.width=s.sw;c.height=s.sh;
+  const a=c.getContext('2d',{willReadFrequently:true});a.drawImage(s.image,s.sx,s.sy,s.sw,s.sh,0,0,c.width,c.height);
+  const px=a.getImageData(0,0,c.width,c.height).data;
+  let row=c.height;
+  for(;row>0;row--){
+   let n=0;for(let x=0;x<c.width;x++)if(px[((row-1)*c.width+x)*4+3]>=144)n++;
+   if(n>=Math.max(2,c.width*.035))break;
+  }
+  cache.set(key,(row||c.height)/c.height);
+ }
+ return (s.y??p.y)+(s.h??p.h)*cache.get(key);
+ }

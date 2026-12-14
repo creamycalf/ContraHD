@@ -87,12 +87,16 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   // During the climb most tiles match no machine. Bucket by the
   // first visible tile, keeping recipe order and partial edge checks.
   if(config===2||config===14){
-   const map=new Map();
-   for(const r of records){
+   const cache=this.cellBuckets124??=new Map(),key=config+'/'+ids.join();
+   let map=cache.get(key);
+   if(!map){
+    cache.set(key,map=new Map());
+    for(const r of records){
     const k=config===2&&(r.id===91||r.id===92)?8:0;
     const id=r.tiles[k]+k*256;
     if(!map.has(id))map.set(id,[]);
     map.get(id).push(r);
+    }
    }
    for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){
     const j=y*320+x+32;
@@ -159,7 +163,16 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    }
    this.stateStats066.guardian.destroyedCells=this.guardianDamage066.map(({id,x,y})=>({id,x,y}));
   }else if(s.stage===3){
-   for(let y=0;y<240;y++)for(let xx=0;xx<256;xx++){const i=y*256+xx;if(m[i*4+2]<3||protect(i))continue;const r=this.sourceRecordAt(s,xx,origin.y+y,false);if(r?.config===2&&![7,8,9].includes(r.id)&&m[i*4+2]>=3){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}}
+   // The same native supertile covers a 32px span. Preserve per-pixel owners.
+   for(let y=0;y<240;y++)for(let xx=0;xx<256;xx+=32){
+    let r;
+    for(let i=y*256+xx,end=i+32;i<end;i++){
+     if(m[i*4+2]<3||protect(i))continue;
+     r=this.sourceRecordAt(s,xx,origin.y+y,false);
+     if(r?.config!==2||r.id===7||r.id===8||r.id===9)break;
+     for(;i<end;i++)if(m[i*4+2]>=3&&!protect(i)){m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}
+    }
+   }
    for(const cell of this.findCells066(ppu,2,[...this.waterfallMachines068.keys()])){clean(cell.x,cell.y,32,32);this.liveOverlays066.push({...cell,image:this.waterfallMachines068.get(cell.id)});}
    this.stateStats066.waterfallMachines=this.liveOverlays066.map(({image,...c})=>c);
   }
@@ -238,6 +251,16 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const x=2720-origin.x,y=80,quadrants=[];
    for(const [q,ids]of [[0,[78,82,86]],[1,[77,81,85]],[2,[80,84,88]],[3,[79,83,87]]]){
     let state=-1;for(const [n,id]of ids.entries())if(this.matches066(ppu,this.record066(17,id),x+q%2*32,y+(q>>1)*32)){state=n;break;}quadrants.push(state);
+   }
+   // The moving deck below a lower spawner changes independently.
+   // Match both rows above it, never infer a pose after destruction.
+   for(const left of [x,x+32]){
+    if(left<0||left>224)continue;
+    const id=rowIs(left,176,[246,76,144,177])&&rowIs(left,184,[133,131,128,162])?110:
+     rowIs(left,176,[245,157,148,149])&&rowIs(left,184,[93,173,164,165])?111:0;
+    if(!id||this.liveOverlays066.some(c=>c.x===left&&c.y===176))continue;
+    clean(left,176,32,32);
+    this.liveOverlays066.push({config:17,id,x:left,y:176,w:32,h:32,image:this.smallMouths066.get(id===110?'17/73':'17/74')});
    }
    if(quadrants.some(n=>n>=0)){
     clean(x-32,48,96,160);this.heart066={x,y,w:64,h:64,quadrants,pose:quadrants.find(n=>n===0||n===1)??-1};
