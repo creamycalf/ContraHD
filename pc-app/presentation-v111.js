@@ -97,11 +97,6 @@
    }
    x.drawImage(part,dx*4,dy*4);
   }
-  for(const [dx,w] of [[12,98],[104,104],[198,92],[282,85],[515,63]]){
-   patch(345+dx%90,610,dx,925,w,35,5);
-  }
-  patch(115,566,198,885,88,43,6);
-  patch(302,624,500,882,66,42,5);
   // The static upper rim at world x=2982 was baked above the moving cell.
   patch(365,618,545,875,33,21,4);
   // Restore only the rock behind the seven recorded cells, in both copies
@@ -113,17 +108,6 @@
     patch(340+wx%52,610,u-8,v-14,48,23,5);
    }
   }
-  // Match the waterline and moonlit jungle just inside the original fortress.
-  // Mirror the adjacent dark shoreline, never the moon reflection.
-  x.save();x.translate(1536*4,0);x.scale(-1,1);
-  for(let i=0;i<32;i++){
-   x.globalAlpha=Math.min(1,(32-i)/13);
-   x.drawImage(source,(767-i)*4,940*4,4,80,(767-i)*4,940*4,4,80);
-  }
-  x.restore();
-  patch(372,824,756,824,25,79,10);
-  // Join the grass and rock ledge up to the base of the fortress.
-  patch(678,916,749,916,53,26,6);
   // Feather the forest boundary without extending into the wall or palm trunks.
   for(let i=0;i<18;i++){
    x.globalAlpha=(18-i)/18;
@@ -132,6 +116,7 @@
   x.globalAlpha=1;
   registerGrass111(out);
   rock117(out);
+  jungle120(out,source,renderer.worldStages[0].screens);
   return out;
  };
  window.layerSource111=async()=>{await ready;return crowns};
@@ -304,4 +289,85 @@ function cliffBand118(row){
   g.globalAlpha=1;
  }
  return g.getImageData(0,0,3840,600).data;
+}
+
+// Original 32x32 cells begin at scanline 16. After the last shore,
+// exposed forest and solid cliff are mutually exclusive down to line 239.
+function jungle120(out,source,screens){
+ const ctx=out.getContext('2d'),w=out.width;
+ if(w!==3840)return;
+ const columns=screens.flatMap(page=>Array.from({length:8},(_,i)=>
+  Array.from({length:7},(_,j)=>page.supertiles[8*j+i])));
+ const forest=columns.map(col=>col.slice(2).every(id=>id===40));
+ const tops=columns.map(col=>16+32*col.findIndex(id=>id===0||id===107));
+ const clamp=t=>Math.max(0,Math.min(1,t));
+ // Pull the intact r6 canopy below each opening, away from the old
+ // bottom-row patches. Use the same world samples in both atlas copies.
+ const tmp=document.createElement('canvas');tmp.width=3840;tmp.height=960;
+ const g=tmp.getContext('2d');g.drawImage(source,0,-2880);
+ const trees=g.getImageData(0,0,w,960).data;
+ for(let row=2;row<4;row++){
+  const origin=row*832-64;
+  const img=ctx.getImageData(0,row*960,w,960),a=img.data;
+  const old=a.slice(),cliff=cliffBand118(row);
+  if(!cliff)continue;
+  for(let i=Math.max(0,(2176-origin)*4);i<Math.min(w,(3232-origin)*4);i++){
+   const x=origin+i/4,col=x>>5,ids=columns[col],local=x%32;
+   const open=forest[col],top=tops[col];
+   const blendFrom=Math.max(tops[col-1],tops[col+1])-10;
+   const start=open?Math.min(tops[col-1],tops[col+1])-12:Math.min(132,top);
+   const side=forest[col-1]?local:forest[col+1]?32-local:32;
+   for(let j=Math.max(360,start*4);j<960;j++){
+    const y=j/4,p=4*(j*w+i);
+    if(open){
+     const t=(y-start)/(240-start);
+     const u=2820+(col%3===0?local:32-local)*.72+1.7*Math.sin(col+t*6);
+     const v=121+t*77+3*Math.sin(col+local*.14+t*5);
+     const q=4*((v*4|0)*w+((u-2432)*4|0));
+     const edge=Math.min(local,32-local);
+     const depth=clamp((y-blendFrom)/24);
+     const green=clamp((old[p+1]-old[p]-3)/12);
+     const alpha=clamp((y-start)/20)*Math.max(depth,(1-green)*clamp((edge-1)/5));
+     const light=(1-.62*t)*(.48+.52*clamp(Math.min(local,32-local)/6));
+     for(let n=0;n<3;n++)a[p+n]+=alpha*(trees[q+n]*light-a[p+n]);
+     continue;
+    }
+    // The palm at the foot of the stairs was painted on a second,
+    // non-playable rim. Continue its trunk to the actual y=176 tread.
+    if(x>=2400&&x<2464&&y>=132&&y<175){
+     const q=p-Math.round(clamp((y-132)/26)*64)*w*4;
+     const f=clamp((175-y)/2)*clamp(Math.min(x-2400,2464-x)/2);
+     for(let n=0;n<3;n++)a[p+n]+=f*(old[q+n]-a[p+n]);
+     continue;
+    }
+    if(y<top||top<0)continue;
+    // Replace only the false shoreline and the stray strip above it.
+    const id=ids[(y-16)>>5],dy=(y-16)%32;
+    const ledge=id===0||id===107?dy:id===4?dy-16:99;
+    if(x<3008||y<195){
+     // Follow intact treads. Shade the broken vertical edge from
+     // the neighbouring cliff texture instead of cutting a square end.
+     if(ledge>=-2&&ledge<12||dy>29&&[0,107].includes(ids[((y-16)>>5)+1]))continue;
+     const q=p-360*w*4;
+     const contour=2+1.3*Math.sin(.29*y+col)+.65*Math.sin(.74*y);
+     const light=.35+.65*clamp((side-contour)/4);
+     const alpha=ledge>=12?clamp((ledge-12)/3):1;
+     const grey=(cliff[q]+cliff[q+1]+cliff[q+2])/3;
+     for(let n=0;n<3;n++)a[p+n]+=alpha*((7+1.06*(cliff[q+n]*.9+grey*.1))*light-a[p+n]);
+     continue;
+    }
+    const d=y-208;
+    if((ids[6]===0||ids[6]===107)&&d>=-2&&d<10){
+     const q=4*((144*4+j-208*4)*w+(920+(i%440)));
+     for(let n=0;n<3;n++)a[p+n]=old[q+n];
+     continue;
+    }
+    const q=p-360*w*4;
+    const shade=1-.45*clamp((y-216)/24);
+    const grey=(cliff[q]+cliff[q+1]+cliff[q+2])/3;
+    for(let n=0;n<3;n++)a[p+n]=(7+1.06*(cliff[q+n]*.9+grey*.1))*shade;
+   }
+  }
+  ctx.putImageData(img,0,row*960);
+ }
 }
