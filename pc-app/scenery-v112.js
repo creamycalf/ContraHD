@@ -197,6 +197,11 @@
               4.5*(1.-smoothstep(5.,15.,abs(y-144.)))+
               3.5*(1.-smoothstep(4.,14.,abs(y-176.)));
      at.y+=dy/referenceSize.y;
+     // Round the short right lip of the second pine shelf into the last
+     // supported stride, tapering to zero above the cap and below the rock.
+     float x=origin.x+uv.x*256.;
+     float lip=(1.-smoothstep(6.,31.,abs(x-1507.)))*(1.-smoothstep(8.,32.,abs(y-103.)));
+     at+=vec2(-7.,2.)*lip/referenceSize;
     }
     if(breeze112<.5||original>.5)return at;
     vec2 w=origin+uv*vec2(256.,240.);

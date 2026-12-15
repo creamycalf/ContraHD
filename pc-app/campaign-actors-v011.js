@@ -86,8 +86,8 @@ class CampaignActorPresenter extends ActorPresenter {
     const shot=index>=0&&index<8?shots.find(v=>v.slot===index*2+(counter&1)):null;
     ctx.save();ctx.globalAlpha*=nes.liveProjectiles092?.context()?.originalRange?(shot?.rangeOpacity??1):1;
     if(level===4&&slot>=0&&p.h>=20&&p.h<=36&&p.w<=32&&nes.cpu.mem[0x528+slot]===0){
-     const bottom=poseBottom124(s,p),edge=Math.round((bottom-16)/32)*32+16;
-     if(Math.abs(bottom-edge)<=7)ctx.translate(0,(snowContact124(edge)-bottom)*4);
+     const bottom=poseBottom124(s,p),edge=Math.round(bottom/16)*16;
+     if(Math.abs(bottom-edge)<=7)ctx.translate(0,(snowContact124(edge,(renderer.wholeStats?.origin?.x||0)+p.x+p.w/2)-bottom)*4);
     }
     this.drawCampaignFrame(ctx,nes,p,s);
     if(level===0&&slot>=0&&p.w<=12&&p.h<=16&&renderer.wholeStats?.origin?.x===3072){

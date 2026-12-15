@@ -74,8 +74,8 @@ function sole115(core,stage,standing){
  // A standing pose at the snow ledge can still carry the last takeoff
  // offset. Snap only the grounded support row within the current tile.
  if(stage===4){
-  const row=Math.round((target-16)/32)*32+16;
-  if(Math.abs(row-target)<=6)target=snowContact124(row);
+  const row=Math.round(target/16)*16;
+  if(Math.abs(row-target)<=6)target=snowContact124(row,(renderer.wholeStats?.origin?.x||0)+core.cpu.mem[0x334]);
  }
  // The cart deck moves with its OAM frame. Its visible lip is lower than
  // the stationary terrain probe. Require same-frame horizontal support.
@@ -84,9 +84,17 @@ function sole115(core,stage,standing){
   const deck=actors.enemiesDrawn?.find(a=>/^campaign-details\/[67]$/.test(a.index)&&
    x>=a.x&&x<a.x+a.w&&Math.abs(a.y-target)<=4);
   if(deck)target=deck.y;
+  else {
+   // Stand on the tread between the railing and front bevel.
+   const wx=(renderer.wholeStats?.origin?.x||0)+x;
+   if(target===112)target=wx<600?117:116;
+   else if(target===144)target=147;
+   else if(target===176)target=wx<1000?181:wx<3300?179:177;
+   else if(target===208)target=wx<1000?214:211;
+  }
  }
  // During landing, OAM can still show the last airborne pose for one tick.
- const lift=Math.max(-8,Math.min(stage===4&&target===192?11:8,Math.round((bottom-target)*4)/4));
+ const lift=Math.max(-8,Math.min(stage===4&&target===198?11:8,Math.round((bottom-target)*4)/4));
  return {lift,foot:bottom-lift,bottom,target};
 }
 function paint(){
@@ -190,7 +198,17 @@ if(new URLSearchParams(location.search).has('verify')){$('verify').hidden=false;
 window.resourceBootMetrics={started:performance.now(),ready:null};window.hdReady.then(ok=>{resourceBootMetrics.ready=performance.now();resourceBootMetrics.hd=ok;resourceBootMetrics.rendererMs=renderer.refinementInitMs;});
 
 // Put the opaque edge of the boot just inside the visible snow cap.
-function snowContact124(row){return row===112?114:row===144?145:row===176?177:row}
+// HD snow caps alternate between two sets of 32-unit rows.
+function snowContact124(row,wx){
+ switch(row){
+  case 96:case 128:case 192:return row+6;
+  case 112:return 114;
+  case 144:return 147;
+  case 176:return wx<1800?181:177;
+  case 208:return 213;
+  default:return row;
+ }
+}
 function poseBottom124(s,p){
  if(!s.image||!s.sw||!s.sh||s.flipY)return (s.y??p.y)+(s.h??p.h);
  let cache=soleCache115.get(s.image);if(!cache)soleCache115.set(s.image,cache=new Map());
