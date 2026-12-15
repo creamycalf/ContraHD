@@ -3,10 +3,11 @@ android {
  namespace 'local.contrahd.playtest'
  compileSdk 36
  buildToolsVersion '36.0.0'
- defaultConfig { applicationId 'local.contrahd.mobile129'; minSdk 26; targetSdk 35; versionCode 129; versionName '0.129' }
- sourceSets { main.assets.srcDir '../../../build-cache/android129' }
+ defaultConfig { applicationId 'local.contrahd.mobile129'; minSdk 26; targetSdk 35; versionCode 130; versionName '0.130' }
+ sourceSets { main.res.srcDir "../../../build-cache/icon130"; main.assets.srcDir '../../../build-cache/android130' }
  signingConfigs { trial { storeFile file('../../../build-cache/mobile-signing/debug.keystore'); storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } }
  buildTypes { release { signingConfig signingConfigs.trial; minifyEnabled false;  } }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
+
 
