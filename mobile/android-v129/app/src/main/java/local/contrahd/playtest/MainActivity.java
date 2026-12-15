@@ -25,6 +25,7 @@ import java.util.Collections;
 public final class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private WebView web;
+    private GameSound sound;
     private TextView startupStatus;
     private final Handler startupHandler = new Handler(Looper.getMainLooper());
     private final Runnable startupPoll = new Runnable() {
@@ -53,6 +54,9 @@ public final class MainActivity extends Activity {
         }
         setVolumeControlStream(android.media.AudioManager.STREAM_MUSIC);
         web = new WebView(this);
+        setVolumeControlStream(android.media.AudioManager.STREAM_MUSIC);
+        sound = new GameSound(getAssets());
+        web.addJavascriptInterface(sound,"Sound131");
         web.setBackgroundColor(Color.rgb(7, 11, 16));
         WebSettings settings = web.getSettings();
         settings.setJavaScriptEnabled(true);
@@ -95,7 +99,7 @@ public final class MainActivity extends Activity {
         layout.setOrientation(LinearLayout.VERTICAL);
         layout.setBackgroundColor(Color.rgb(7,11,16));
         startupStatus = new TextView(this);
-        startupStatus.setText("v0.129 正在加载游戏程序…");
+        startupStatus.setText("v0.131 正在加载游戏程序…");
         startupStatus.setTextColor(Color.rgb(243,208,146));
         startupStatus.setTextSize(13);
         int padding = Math.round(8 * getResources().getDisplayMetrics().density);
@@ -141,10 +145,12 @@ public final class MainActivity extends Activity {
             web.evaluateJavascript("window.mobilePause && window.mobilePause()", null);
             web.onPause();
         }
+        sound.pause();
         super.onPause();
     }
     @Override protected void onResume() {
         super.onResume();
+        sound.resume();
         if (web != null) { web.onResume(); startupHandler.removeCallbacks(startupPoll); startupHandler.post(startupPoll); }
     }
     @Override public void onBackPressed() {
@@ -156,8 +162,10 @@ public final class MainActivity extends Activity {
     @Override protected void onDestroy() {
         startupHandler.removeCallbacks(startupPoll);
         if (web != null) { web.stopLoading(); web.destroy(); web = null; }
+        sound.close();
         super.onDestroy();
     }
 }
+
 
 
