@@ -18,7 +18,7 @@ class ArrangedMusic048 {
  attach(){
   if(!audio.node||!audio.context||this.nativeNode===audio.node)return;
   this.nativeNode=audio.node;this.nativeGain=audio.context.createGain();audio.node.disconnect();audio.node.connect(this.nativeGain);this.nativeGain.connect(audio.gain);
-  this.gain=audio.context.createGain();this.gain.gain.value=.70;this.gain.connect(audio.gain);
+  this.gain=audio.context.createGain();this.gain.gain.value=.70;audio.scoreGain=audio.context.createGain();audio.scoreGain.gain.value=audio.volume;this.gain.connect(audio.scoreGain);audio.scoreGain.connect(audio.gain);
  }
  stop(){if(this.source){const source=this.source;this.source=null;source.onended=null;try{source.stop();}catch{}source.disconnect();}this.playingKey=null;this.stats.playing=false;}
  original(){this.stop();if(this.nativeGain)this.nativeGain.gain.setTargetAtTime(1,audio.context.currentTime,.035);}

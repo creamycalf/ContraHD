@@ -6886,17 +6886,24 @@ class PAPU {
     this.noise.accValue = smpNoise >> 4;
     this.noise.accCount = 1;
 
+    // Output only. The two effect slots borrow pulse 1 and noise.
+    // Leave the native channel accumulators and command timing untouched.
+    const mix=this.nes.opts.mix132, ram=this.nes.cpu.mem;
+    const score=mix?mix.volume:1, effect=mix?mix.sfxVolume:1;
+    const sq1=this.smpSquare1*(ram[0x10a]?effect:score);
+    const sq2=this.smpSquare2*score,tri=this.smpTriangle*score,dmc=this.smpDmc*score;
+    smpNoise=Math.round(smpNoise*(ram[0x10b]?effect:score));
     // Stereo sound.
 
     // Left channel:
     sq_index =
-      (this.smpSquare1 * this.stereoPosLSquare1 +
-        this.smpSquare2 * this.stereoPosLSquare2) >>
+      (sq1 * this.stereoPosLSquare1 +
+        sq2 * this.stereoPosLSquare2) >>
       8;
     tnd_index =
-      (3 * this.smpTriangle * this.stereoPosLTriangle +
+      (3 * tri * this.stereoPosLTriangle +
         (smpNoise << 1) * this.stereoPosLNoise +
-        this.smpDmc * this.stereoPosLDMC) >>
+        dmc * this.stereoPosLDMC) >>
       8;
     if (sq_index >= this.square_table.length) {
       sq_index = this.square_table.length - 1;
@@ -6909,13 +6916,13 @@ class PAPU {
 
     // Right channel:
     sq_index =
-      (this.smpSquare1 * this.stereoPosRSquare1 +
-        this.smpSquare2 * this.stereoPosRSquare2) >>
+      (sq1 * this.stereoPosRSquare1 +
+        sq2 * this.stereoPosRSquare2) >>
       8;
     tnd_index =
-      (3 * this.smpTriangle * this.stereoPosRTriangle +
+      (3 * tri * this.stereoPosRTriangle +
         (smpNoise << 1) * this.stereoPosRNoise +
-        this.smpDmc * this.stereoPosRDMC) >>
+        dmc * this.stereoPosRDMC) >>
       8;
     if (sq_index >= this.square_table.length) {
       sq_index = this.square_table.length - 1;

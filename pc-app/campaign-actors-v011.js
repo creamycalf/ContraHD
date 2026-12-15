@@ -89,15 +89,20 @@ class CampaignActorPresenter extends ActorPresenter {
      const bottom=poseBottom124(s,p),edge=Math.round(bottom/16)*16;
      if(Math.abs(bottom-edge)<=7)ctx.translate(0,(snowContact124(edge,(renderer.wholeStats?.origin?.x||0)+p.x+p.w/2)-bottom)*4);
     }
+    if(slot<0){
+     const shift=launchShift132(nes,p);
+     ctx.translate(shift.x*4,shift.y*4);
+    }
     this.drawCampaignFrame(ctx,nes,p,s);
-    if(level===0&&slot>=0&&p.w<=12&&p.h<=16&&renderer.wholeStats?.origin?.x===3072){
+    if(slot>=0&&(/^combat-0\/[0-4]$/.test(s.index)||s.index==='combat-1/1'||level===0&&p.w<=12&&p.h<=16&&renderer.wholeStats?.origin?.x===3072)){
      const cx=(p.x+p.w/2)*4,cy=(p.y+p.h/2)*4;
      const mark=this.mark122??=document.createElement('canvas');
      if(mark.width!==32){mark.width=mark.height=32;
       const g=mark.getContext('2d'),a=g.createRadialGradient(14,13,1,16,16,14);
       ['#fffbe4','#ffd953','#f64b15','#551808','#160d08'].forEach((c,i)=>a.addColorStop(i/4,c));
       g.fillStyle=a;g.beginPath();g.arc(16,16,14,0,7);g.fill();}
-     ctx.drawImage(mark,cx-16,cy-16);
+     const size=Math.max(32,p.w*4+6);
+     ctx.drawImage(mark,cx-size/2,cy-size/2,size,size);
     }
     ctx.restore();
    }

@@ -164,8 +164,10 @@ window.campaign059=campaign059;
  $('open-settings').onclick=()=>{hide('menu');show('settings-menu');screenState('settings');};
  $('settings-back').onclick=()=>{hide('settings-menu');show('menu');screenState('title');c.persist(false);c.sync();};
  const settingsKeys=['hd','materials','depth-preview','surface-detail','far-scenery','campaign-weather','effects'];
- function readSettings(){const s={...c.profile.settings,volume:Number($('volume').value)};for(const key of settingsKeys)s[key]=$(key).checked;c.profile.settings=s;}
+ function readSettings(){const s={...c.profile.settings,volume:Number($('volume').value),sfxVolume:Number($('sfx-volume').value)};for(const key of settingsKeys)s[key]=$(key).checked;c.profile.settings=s;}
  for(const key of settingsKeys){$(key).addEventListener('change',()=>{readSettings();c.persist(false);});}
+ $('sfx-volume').oninput=e=>audio.sfxVolume=Number(e.target.value)/100;
+ $('sfx-volume').addEventListener('change',()=>{readSettings();c.persist(false);});
  $('volume').addEventListener('change',()=>{readSettings();c.persist(false);});
  $('settings-fullscreen').onclick=()=>handle(fullscreen());
  window.campaignReady059=(async()=>{
@@ -180,6 +182,8 @@ window.campaign059=campaign059;
   const s=c.profile.settings;
   for(const key of settingsKeys)if(typeof s[key]==='boolean'&&$(key).checked!==s[key]){$(key).checked=s[key];$(key).dispatchEvent(new Event('change'));}
   if(Number.isFinite(s.volume)){$('volume').value=Math.max(0,Math.min(100,s.volume));audio.setVolume(Number($('volume').value)/100);}
+  $('sfx-volume').value=Number.isFinite(s.sfxVolume)?s.sfxVolume:$('volume').value;
+  audio.sfxVolume=Number($('sfx-volume').value)/100;
   readSettings();
   c.ready=true;c.sync();boot059.phase('profile');return true;
  })();

@@ -345,7 +345,8 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   const x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.translate(pad*4+stretchPad,0);x.imageSmoothingEnabled=true;
   if(worldLayer)this.mechanismWorldView106={left,width:viewWidth/4,pad,stage:5};
   const ppu=args[1],fade=Math.max(...ppu.imgPalette.map(c=>Math.max(c&255,c>>8&255,c>>16&255)))/255;
-  for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
+  // Once the cave is open, its continuous silhouette replaces all damage tiles.
+  if(this.stateStats066?.exit!=='cave')for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
   const exit=this.stateStats066?.exit;
   if(exit){
    x.save();x.scale(4,4);x.globalAlpha=fade;

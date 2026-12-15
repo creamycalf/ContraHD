@@ -15,6 +15,8 @@ final class GameSound {
     private final AudioAttributes attrs = new AudioAttributes.Builder()
         .setUsage(AudioAttributes.USAGE_GAME).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build();
     private MediaPlayer player;
+    private float trim=1;
+    @JavascriptInterface public void volume(float v){handler.post(()->{if(player!=null)player.setVolume(v*trim,v*trim);});}
     private AudioTrack pcm;
     private volatile boolean active = true;
     private volatile String status = "就绪";
@@ -40,6 +42,7 @@ final class GameSound {
                 player=p;
                 p.setAudioAttributes(attrs);
                 p.setDataSource(fd.getFileDescriptor(),fd.getStartOffset(),fd.getLength());
+                trim=name.startsWith("title")?0.48f:0.70f;
                 p.setVolume(gain,gain);
                 p.setOnErrorListener((mp,w,e)->{
                     if(player==mp){status="播放失败 "+w;releaseMusic();}

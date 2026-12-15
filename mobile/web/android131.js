@@ -41,7 +41,7 @@
  audio.sample=(l,r)=>{
   if(!audio.enabled)return;
   const gain=music.stats.playing?(nes.cpu.mem[0x10a]||nes.cpu.mem[0x10b]?0.72:0.24):1;
-  pcm[n++]=Math.max(-32768,Math.min(32767,(l+r)*16383*audio.volume*gain));
+  pcm[n++]=Math.max(-32768,Math.min(32767,(l+r)*16383*gain));
   if(n===pcm.length)audio.flush();
  };
  audio.flush=()=>{

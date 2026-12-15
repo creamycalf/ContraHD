@@ -97,6 +97,23 @@ function sole115(core,stage,standing){
  const lift=Math.max(-8,Math.min(stage===4&&target===198?11:8,Math.round((bottom-target)*4)/4));
  return {lift,foot:bottom-lift,bottom,target};
 }
+// Closed state of the retractable three-port unit. Never cover the
+// firing or destroyed tiles, and keep native actors above the shutter.
+function shutter132(g,ppu,width){
+ const tiles=ppu.bgTileContext;
+ if(tiles[80*320+160]!==28||tiles[88*320+160]!==168)return;
+ const scale=document.body.dataset.display==='stretch'?Math.min(width/1024,2.1875):1;
+ g.save();g.translate(width/2,0);g.scale(scale*4,4);
+ g.fillStyle='#090f0d';g.fillRect(-15,66,30,29);
+ const metal=g.createLinearGradient(-15,0,15,0);
+ ['#353723','#898754','#42462f','#838154','#30331c'].forEach((c,i)=>metal.addColorStop(i/4,c));
+ g.fillStyle=metal;g.fillRect(-14,67,28,27);
+ for(let y=69;y<94;y+=4){
+  g.fillStyle='#171d16';g.fillRect(-12,y,24,3);
+  g.fillStyle='#555b40';g.fillRect(-12,y,24,1);
+ }
+ g.restore();
+}
 function paint(){
  if(!nes)return;
  const livesText=started?String(nes.cpu.mem[0x38]?0:nes.cpu.mem[0x32]+1):'3';if($('lives-count').textContent!==livesText)$('lives-count').textContent=livesText;ctx.imageSmoothingEnabled=false;
@@ -120,10 +137,18 @@ function paint(){
    fx.restore();
   }
   if(effects&&hdAvailable())particles.paint(fx,level,clock,camera,nes,surface,renderer);
-  if(hd){actors.surface=surface;actors.turrets(fx,nes);actors.enemies(fx,nes,frame);const m111=nes.cpu.mem;
+  if(hd){actors.surface=surface;actors.turrets(fx,nes);const m111=nes.cpu.mem;
    const standing111=m111[0x90]===1&&!m111[0xa0]&&!m111[0xa4]&&!m111[0xb2]&&!(m111[0xb4]&1);
-   const contact=sole115(nes,level,standing111&&terrain),lift111=contact.lift;
+   let contact=sole115(nes,level,standing111&&terrain);
    window.contactAudit111={standing:standing111,...contact};
+   if(level===3&&renderer.wholeStats?.boss)shutter132(fx,nes.ppu,foreground.width);
+   actors.enemies(fx,nes,frame);
+   // Moving decks are available only after the current OAM pass.
+   if(level===6&&standing111&&terrain){
+    contact=sole115(nes,level,true);
+    window.contactAudit111={standing:true,...contact};
+   }
+   const lift111=contact.lift;
    fx.save();fx.translate(0,-lift111*4);try{actors.player(fx,nes)}finally{fx.restore()}presentation.drawHUD(fx,nes,actors);}
   if(document.body.dataset.display!=='stretch'&&!window.wideBackgroundOnly088)ctx.drawImage(foreground,0,0);
   if(document.body.dataset.display!=='stretch'&&renderer.mechanismOverlay066&&terrain&&!renderer.mechanismWorldView106){fx.globalCompositeOperation='destination-over';fx.drawImage(renderer.mechanismOverlay066,0,0);fx.globalCompositeOperation='source-over';}
@@ -131,7 +156,7 @@ function paint(){
  }else if(hd)presentation.drawCinematic(ctx,nes,lastFrameBuffer);
 }
 function onFrame(buffer){lastFrameBuffer=buffer;if(skipPresentation048)return;for(let i=0;i<buffer.length;i++)words[i]=0xff000000|buffer[i];rx.putImageData(pixels,0,0)}
-function createCore(startLevel=0){surface.lastKey=null;nes=new jsnes.NES({emulateSound:true,sampleRate:audio.context?.sampleRate||48000,onFrame,onAudioSample:(l,r)=>{if(!booting&&!skipPresentation048)audio.sample(l,r)}});ContraJP.loadJapan(nes,rom);nes.ppu.hdEntitySet=()=>actors.hiddenEntities(nes,showHD&&hdAvailable());nes.ppu.hdSpriteIndices=()=>showHD&&hdAvailable()?presentation.hiddenIndices(nes):new Set();ContraJP.installRenderFilter(nes,()=>!window.native122&&showHD&&hdAvailable()&&gameplayPresentationActive());if(startLevel>0){const original=nes.cpu.emulate.bind(nes.cpu);let applied=false;nes.cpu.emulate=function(){if(!applied&&this.REG_PC===0xcc41&&this.mem[0x2c]===0){this.mem[0x30]=startLevel;applied=true;}return original()}}}
+function createCore(startLevel=0){surface.lastKey=null;nes=new jsnes.NES({emulateSound:true,sampleRate:audio.context?.sampleRate||48000,onFrame,onAudioSample:(l,r)=>{if(!booting&&!skipPresentation048)audio.sample(l,r)}});nes.opts.mix132=audio;ContraJP.loadJapan(nes,rom);nes.ppu.hdEntitySet=()=>actors.hiddenEntities(nes,showHD&&hdAvailable());nes.ppu.hdSpriteIndices=()=>showHD&&hdAvailable()?presentation.hiddenIndices(nes):new Set();ContraJP.installRenderFilter(nes,()=>!window.native122&&showHD&&hdAvailable()&&gameplayPresentationActive());if(startLevel>0){const original=nes.cpu.emulate.bind(nes.cpu);let applied=false;nes.cpu.emulate=function(){if(!applied&&this.REG_PC===0xcc41&&this.mem[0x2c]===0){this.mem[0x30]=startLevel;applied=true;}return original()}}}
 function updateLevel(){const current=nes.cpu.mem[0x30];if(current>=0&&current<8){level=current;if(lastLevel!==level){camera={x:0,y:0};lastX=nes.cpu.mem[0xfd];lastY=nes.cpu.mem[0xfc];lastLevel=level;window.prepareNewArtStage?.(level+1);$('level-name').textContent=`${String(level+1).padStart(2,'0')} / ${missions[level][0]}${practice?' · 练习':''}`;if(started&&!booting)toast(`第 ${level+1} 关 · ${missions[level][0]}`)}}const x=nes.cpu.mem[0xfd],y=nes.cpu.mem[0xfc],dx=(x-lastX+256)%256,dy=(lastY-y+256)%256;if(level===2){if(dy<8)camera.y-=dy}else if(dx<8)camera.x+=dx;lastX=x;lastY=y;}
 function syncWideWorld088(){
  if(!renderer.wideWorld||!nes||nes.cpu.mem[0x2c]!==4)return;

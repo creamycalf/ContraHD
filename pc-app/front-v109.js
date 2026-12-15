@@ -115,7 +115,7 @@
  select.onchange=()=>{choose();localStorage.setItem('graphics122',select.value);campaign059.profile.settings.graphics122=select.value;campaign059.persist(false);if(nes&&started&&paused)paint()};
  paint=function(...args){
   if(native122&&nes&&started&&!booting&&gameplayPresentationActive()){
-   output.drawImage(raw,0,0);layer.hidden=false;return;
+   output.drawImage(raw,0,0);layer.hidden=false;music048.update();return;
   }
   layer.hidden=true;return previous.apply(this,args);
  };

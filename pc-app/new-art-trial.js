@@ -49,8 +49,29 @@
      r.guardianStates066=a.guardian115||old.guardian.map(original=>{const c=document.createElement('canvas');c.width=a.width;c.height=a.height;const x=c.getContext('2d');x.drawImage(a.canvas,0,0);x.drawImage(original,0,0,original.width/3,original.height*320/896,0,0,c.width/3,c.height*320/896);return c;});
      s.image=r.guardianStates066[0];
     }else{s.image=a.canvas;s.trialAsset=a;if(stage===1){r.unifiedStageOne.image=a.canvas;r.previousStageOne.image=a.canvas;s.originalImage=r.unifiedStageOne.originalImage=r.previousStageOne.originalImage=a.originalImage;}if(stage===5)r.snowOriginal062=r.snowComposed062=a.canvas;}
+    // Keep a complete registered sheet on mobile. A three-row scrolling
+    // window can exceed 4096 on long displays even at viewport height 420.
+    if(!a.full&&(!window.CONTRA_PC_FULL_ATLAS||Math.max(a.width,a.height)>r.gl.getParameter(r.gl.MAX_TEXTURE_SIZE))&&stage>=5&&stage<=7){
+     const max=Math.min(4096,r.gl.getParameter(r.gl.MAX_TEXTURE_SIZE));
+     const scale=Math.min(.6666666667,max/Math.max(a.width,a.height));
+     const rows=s.packing.rows;
+     a.canvas.width=Math.floor(a.width*scale);
+     a.canvas.height=Math.floor(a.height*scale/rows)*rows;
+     const g=a.canvas.getContext('2d');
+     for(const c of a.chunks){
+      const [l,t,x,y]=c.box.map((n,i)=>Math.round(n*(i%2?a.canvas.height/a.height:a.canvas.width/a.width)));
+      g.drawImage(c.image,l,t,x-l,y-t);
+      c.image.close();
+     }
+     a.chunks=null;a.full=true;
+    }
     const limit=window.CONTRA_PC_FULL_ATLAS?Math.min(r.gl.getParameter(r.gl.MAX_TEXTURE_SIZE),16384):4096;
     if(a.width<=limit&&a.height<=limit&&a.width*a.height<=64000000&&!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
+    if(a.full&&a.chunks){
+     // The cached canvas owns every pixel now, including on a later HD toggle.
+     for(const c of a.chunks)c.image.close();
+     a.chunks=null;
+    }
     if(a.full&&stage!==1&&!a.bands115){
      for(const atlas of stage===3?r.guardianStates066:[a.canvas])matchBands111(atlas,s.packing,stage);
     }
