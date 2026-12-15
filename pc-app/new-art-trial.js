@@ -25,12 +25,13 @@
    if(stage===8)return {stage,uniformOriginal:true,full:true};
    if(this.assets.has(stage))return this.assets.get(stage);
    const promise=(async()=>{
-    const manifest=await(this.manifest??=loadManifest()),entry=stage===1?await fetch('../art/stage1-layered-redraw/runtime-r6/manifest.json').then(r=>{if(!r.ok)throw Error('第一关画稿清单加载失败');return r.json();}):manifest.stages.find(s=>s.stage===stage);if(!entry)throw Error('缺少关卡画稿');
-    const root=stage===1?'../art/stage1-layered-redraw/runtime-r6/':'../art/new-art-trial/';
+    const stageOneRoot='../art/stage1-layered-redraw/runtime-r6/';
+    const manifest=await(this.manifest??=loadManifest()),entry=stage===1?await fetch(stageOneRoot+'manifest.json').then(r=>{if(!r.ok)throw Error('第一关画稿清单加载失败');return r.json();}):manifest.stages.find(s=>s.stage===stage);if(!entry)throw Error('缺少关卡画稿');
+    const root=stage===1?stageOneRoot:'../art/new-art-trial/';
     const chunks=await Promise.all(entry.chunks.map(async c=>({...c,image:await image(root+c.file)})));
     if(chunks.some(c=>c.image.width>4096||c.image.height>4096))throw Error('手机候选图片超过4096');
     const canvas=document.createElement('canvas');canvas.width=canvas.height=1;
-    return {...entry,chunks,canvas,originalImage:entry.originalFile?await image(root+entry.originalFile):null,key:null,rects:[]};
+    return {...entry,chunks,canvas,originalImage:entry.originalFile?await image(root+entry.originalFile):null,destroyedImage:entry.destroyedFile?await image(root+entry.destroyedFile):null,key:null,rects:[]};
    })();this.assets.set(stage,promise);return promise;
   }
   copy(asset,context,box,dx,dy){
@@ -41,7 +42,7 @@
    const r=this.r,s=r.worldStages[stage-1];if(this.originals.has(stage)||this.loading.has(stage)||this.failures[stage])return;this.loading.add(stage);
    try{
     const a=await this.load(stage);if(!this.enabled)return;
-    const old={image:s.image,originalImage:s.originalImage,unifiedOriginal:r.unifiedStageOne?.originalImage,previousOriginal:r.previousStageOne?.originalImage,unified:stage===1?r.unifiedStageOne.image:null,previous:stage===1?r.previousStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
+    const old={destroyedTexture:stage===1?r.destroyedTexture:null,image:s.image,originalImage:s.originalImage,unifiedOriginal:r.unifiedStageOne?.originalImage,previousOriginal:r.previousStageOne?.originalImage,unified:stage===1?r.unifiedStageOne.image:null,previous:stage===1?r.previousStageOne.image:null,snow:stage===5?[r.snowOriginal062,r.snowComposed062]:null,guardian:stage===3?r.guardianStates066:null};this.originals.set(stage,old);
     if(stage===3){
      if(!a.full){a.canvas.width=a.width;a.canvas.height=a.height;this.copy(a,a.canvas.getContext('2d'),[0,0,a.width,a.height],0,0);a.full=true;}
      if(!a.guardian115)await registerFalls117(a.canvas);
@@ -60,10 +61,16 @@
      a.originalImage=registerR6111(a.originalImage);
      s.originalImage=r.unifiedStageOne.originalImage=r.previousStageOne.originalImage=a.originalImage;
     }
+    if(stage===1&&a.destroyedImage){
+     const gl=r.gl;a.destroyedTexture=gl.createTexture();gl.activeTexture(gl.TEXTURE7);gl.bindTexture(gl.TEXTURE_2D,a.destroyedTexture);
+     for(const param of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,param,gl.LINEAR);
+     for(const param of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,param,gl.CLAMP_TO_EDGE);
+     gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,a.destroyedImage);r.destroyedTexture=a.destroyedTexture;
+    }
     r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};paint();
    }catch(e){this.failures[stage]=e.message;window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}finally{this.loading.delete(stage);}
   }
-  restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;s.originalImage=o.originalImage;if(stage===1){r.unifiedStageOne.originalImage=o.unifiedOriginal;r.previousStageOne.originalImage=o.previousOriginal;}delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.previous)r.previousStageOne.image=o.previous;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}
+  restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;s.originalImage=o.originalImage;if(stage===1){if(o.destroyedTexture){const active=r.destroyedTexture;r.destroyedTexture=o.destroyedTexture;if(active&&active!==o.destroyedTexture)r.gl.deleteTexture(active);}r.unifiedStageOne.originalImage=o.unifiedOriginal;r.previousStageOne.originalImage=o.previousOriginal;}delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.previous)r.previousStageOne.image=o.previous;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}
   set(enabled){this.enabled=!!enabled;if(!enabled)this.restore();else this.apply((window.level||0)+1);window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}
   bind(s,boss,origin,art){
    const r=this.r,gl=r.gl,p=r.wholeProgram,u=n=>gl.getUniformLocation(p,n),a=s.trialAsset;

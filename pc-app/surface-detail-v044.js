@@ -54,8 +54,20 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
     return texture2D(originalPainting,vec2(.5+atlas.x*.5,atlas.y)).rgb;
    }
    float detailHeight(vec2 world,float cell){return dot(detailSwatch(world,cell),vec3(.2126,.7152,.0722));}
+   // Keep the original mineral color treatment independent of the rejected
+   // repeating texture layer. This changes RGB only, with no source offsets.
+   vec3 mineralStageOne106(vec3 c,vec2 p,float cat,float nativeArt){
+    if(sceneStage!=1.||nativeArt<.99||p.y<24.||cat==3.||cat==4.||cat==5.||cat==6.)return c;
+    vec4 env=environmentMask();float lum=sceneLuma(c);
+    float green=smoothstep(.006,.115,c.g-max(c.r,c.b)),blue=smoothstep(.005,.10,c.b-c.r);
+    float mask=smoothstep(.055,.19,lum)*(1.-clamp(env.r*3.,0.,1.))*(1.-green)*(1.-blue)*(1.-smoothstep(.05,.34,env.b));
+    float warm=smoothstep(.025,.15,c.r-c.b)*(1.-green);
+    vec3 neutral=mix(vec3(lum),c,.25)*vec3(.96,.99,1.04);
+    return mix(c,mix(c,neutral,warm*.85),mask);
+   }
    vec3 tactileScene(vec3 c,vec2 p,float cat,float nativeArt){
-    if(detailOn<.5||nativeArt<.99||p.y<24.||cat==3.||cat==4.||cat==6.)return c;
+    if(detailOn<.5)return mineralStageOne106(c,p,cat,nativeArt);
+    if(nativeArt<.99||p.y<24.||cat==3.||cat==4.||cat==6.)return c;
     vec4 env=environmentMask();
     float lum=sceneLuma(c),green=smoothstep(.006,.115,c.g-max(c.r,c.b));
     float blue=smoothstep(.005,.10,c.b-c.r);
