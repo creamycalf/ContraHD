@@ -83,7 +83,7 @@ public final class MainActivity extends Activity {
                 if (path.endsWith("/")) path += "index.html";
                 try {
                     return new WebResourceResponse(mime(path), "UTF-8", 200, "OK",
-                        Collections.singletonMap("Cache-Control", "no-store"), getAssets().open("www" + path));
+                        Collections.singletonMap("Cache-Control", "no-store"), path.equals("/local-game.nes") ? openFileInput("game.nes") : getAssets().open("www" + path));
                 } catch (IOException error) { return empty(404); }
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
@@ -99,7 +99,7 @@ public final class MainActivity extends Activity {
         layout.setOrientation(LinearLayout.VERTICAL);
         layout.setBackgroundColor(Color.rgb(7,11,16));
         startupStatus = new TextView(this);
-        startupStatus.setText("v0.131 正在加载游戏程序…");
+        startupStatus.setText("v0.135 正在加载游戏程序…");
         startupStatus.setTextColor(Color.rgb(243,208,146));
         startupStatus.setTextSize(13);
         int padding = Math.round(8 * getResources().getDisplayMetrics().density);
@@ -108,6 +108,45 @@ public final class MainActivity extends Activity {
         layout.addView(web, new LinearLayout.LayoutParams(-1,0,1));
         setContentView(layout);
         immersive();
+        if (getFileStreamPath("game.nes").isFile()) launchGame();
+        else chooseGame();
+    }
+
+    private void chooseGame() {
+        new AlertDialog.Builder(this).setTitle("导入游戏文件")
+            .setMessage("请选择自备的日版 .nes 文件。文件只保存在本机。")
+            .setCancelable(false).setNegativeButton("退出",(d,w)->finish())
+            .setPositiveButton("选择文件",(d,w)->startActivityForResult(
+                new android.content.Intent(android.content.Intent.ACTION_OPEN_DOCUMENT)
+                .addCategory(android.content.Intent.CATEGORY_OPENABLE).setType("*/*"),135)).show();
+    }
+
+    @Override protected void onActivityResult(int code,int result,android.content.Intent data) {
+        super.onActivityResult(code,result,data);
+        if(code!=135)return;
+        if(result!=RESULT_OK || data==null || data.getData()==null){chooseGame();return;}
+        new Thread(()->{
+            try(java.io.InputStream in=getContentResolver().openInputStream(data.getData())){
+                java.io.ByteArrayOutputStream out=new java.io.ByteArrayOutputStream();
+                byte[] buf=new byte[16384];
+                for(int n;(n=in.read(buf))!=-1;){
+                    if(out.size()+n>1048576)throw new IOException();
+                    out.write(buf,0,n);
+                }
+                byte[] bytes=out.toByteArray();
+                byte[] hash=java.security.MessageDigest.getInstance("SHA-1").digest(bytes);
+                if(!new java.math.BigInteger(1,hash).toString(16).equals("376836361f404c815d404e1d5903d5d11f4eff0e"))throw new IOException();
+                try(java.io.OutputStream dest=openFileOutput("import.tmp",MODE_PRIVATE)){dest.write(bytes);}
+                if(!getFileStreamPath("import.tmp").renameTo(getFileStreamPath("game.nes")))throw new IOException();
+                runOnUiThread(()->{if(!isDestroyed())launchGame();});
+            }catch(Exception e){runOnUiThread(()->{
+                if(isDestroyed())return;
+                android.widget.Toast.makeText(this,"文件不匹配，请重新选择日版游戏文件",android.widget.Toast.LENGTH_LONG).show();
+                chooseGame();
+            });}
+        }).start();
+    }
+    private void launchGame(){
         web.loadUrl("https://" + HOST + "/pc-app/index.html");
         startupHandler.post(startupPoll);
     }

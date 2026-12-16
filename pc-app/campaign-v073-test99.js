@@ -5,10 +5,10 @@ const campaign059={profile:{format:'contra-hd-campaign-v059',romSHA1:'376836361f
 window.campaign059=campaign059;
 (()=>{
  const c=campaign059,romHash=c.profile.romSHA1;
- // Test edition: access is independent of genuine cleared-stage progress.
- c.initialLives=mode=>mode==='challenge'?3:(c.profile.settings.life116||Controls073.cheatEnabled?30:99);
- c.retryLives=r=>r.mode==='challenge'?3:(r.startingLives===30?30:99);
- c.canSelectStage=i=>Number.isInteger(i)&&i>=0&&i<8;
+ const test135=!!window.TEST135;
+ c.initialLives=mode=>test135?99:mode!=='challenge'&&c.profile.settings.life116?30:3;
+ c.retryLives=r=>test135?99:r.startingLives===30?30:3;
+ c.canSelectStage=i=>Number.isInteger(i)&&i>=0&&i<8&&(test135||i===0||c.profile.cleared.includes(i-1));
  const hide=id=>{$(id).hidden=true},show=id=>{$(id).hidden=false};
  function validate(d){
   if(!d||d.format!=='contra-hd-campaign-v059'||d.romSHA1!==romHash||!Array.isArray(d.cleared)||d.cleared.some(n=>!Number.isInteger(n)||n<0||n>7))throw Error('存档内容无效');
@@ -38,8 +38,8 @@ window.campaign059=campaign059;
   $('resume').textContent='继续游戏';$('practice').textContent='选择关卡';$('practice').disabled=!core||!c.ready;
   const names={campaign:'剧情模式',challenge:'闯关模式'};
   $('campaign-status').textContent=c.saveError?'自动存档失败：'+c.saveError:has?`${names[r.mode]} · ${r.character==='red'?'兰斯':'比尔'} · 第 ${(r.restartRequired&&r.mode==='challenge'?0:r.stage)+1} 关${r.restartRequired?' · 重新出发':` · 剩余 ${r.remaining} 条命`}`:c.profile.cleared.length?`已通关 ${c.profile.cleared.length} / 8 关`:'新的征程，从第一关出发';
-  document.querySelectorAll('#stage-grid .mission').forEach((b,i)=>{const unlocked=c.canSelectStage(i);b.disabled=!core||!unlocked;b.classList.toggle('locked',!unlocked);b.setAttribute('aria-label',`第${i+1}关 ${missions[i][0]} 测试开放，可直接进入`);b.querySelector('.stage-lock').textContent='测试开放 · 可直接进入';});
-  $('stage-unlock-summary').textContent='测试版全部 8 关已开放，可直接选择任意关卡。';
+  document.querySelectorAll('#stage-grid .mission').forEach((b,i)=>{const unlocked=c.canSelectStage(i);b.disabled=!core||!unlocked;b.classList.toggle('locked',!unlocked);const label=unlocked?'可进入':`通过第 ${i} 关后解锁`;b.setAttribute('aria-label',`第${i+1}关 ${missions[i][0]} ${label}`);b.querySelector('.stage-lock').textContent=label;});
+  $('stage-unlock-summary').textContent=test135?'测试版 · 99 命 · 默认散弹':`已解锁 ${Array.from({length:8},(_,i)=>i).filter(c.canSelectStage).length} / 8 关 · 通过当前关后解锁下一关`;
  };
  function screenState(name){document.body.dataset.front=name;}
  c.home=function(){
@@ -100,7 +100,7 @@ window.campaign059=campaign059;
  c.start=async function(stage=0,mode='campaign',character='blue',remaining=c.initialLives(mode),keepRun=false){
   if(booting)return;
   c.failed=false;hide('failure-menu');hide('character-menu');hide('settings-menu');hide('stage-menu');
-  if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,spread116:mode==='campaign'&&!!c.profile.settings.spread116,startingLives:c.initialLives(mode),restartRequired:false,completed:false};
+  if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,spread116:test135||mode==='campaign'&&!!c.profile.settings.spread116,startingLives:c.initialLives(mode),restartRequired:false,completed:false};
   else Object.assign(c.profile.run,{stage,remaining,restartRequired:false,completed:false});
   c.active=true;c.snapshot=null;c.lastNativeStage=stage;c.lastSaveFrame=0;c.pendingCheckpoint=true;
   screenState('game');await begin(stage,false);c.sync();
@@ -203,7 +203,7 @@ window.campaign059=campaign059;
  Promise.all([window.hdReady,window.campaignReady059]).then(([hd])=>{if(hd){boot059.finish();screenState('title');c.drawPortraits();c.sync();}else{boot059.failed=true;$('boot-detail').textContent='高清资源未准备好，请重新加载。'+(gameBootState.hdError||'');$('boot-reload').hidden=false;c.sync();}});
  // The native HUD count still follows native reserves and this wrapper changes
  // only the pre-game placeholder from the retired 99-life development mode.
- const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent=String(c.initialLives('campaign'));else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.73 TEST99 · ${c.profile.run.mode==='challenge'?'闯关模式':'剧情模式'} · ${c.profile.run.character==='red'?'兰斯':'比尔'}`;return result;};
+ const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent=String(c.initialLives('campaign'));else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.135 · ${c.profile.run.mode==='challenge'?'闯关模式':'剧情模式'} · ${c.profile.run.character==='red'?'兰斯':'比尔'}`;return result;};
  window.runVerification=async()=>{
   verifying=true;await pcReady;if(!await hdReady)throw Error('HD not ready');await campaignReady059;
   const c=campaign059,checks={boot:boot059.percent===100,noCompatibilityEntry:!$('boot-compatible')},stages=[];

@@ -59,7 +59,7 @@
   fit.value=c.profile.settings.sceneDisplayMode==='original'?'original':'stretch';
   document.body.dataset.display=fit.value;
   const settings=document.querySelector('.settings');
-  for(const [id,title] of [['life116','30 条命'],['spread116','默认散弹枪']]){
+  for(const [id,title] of window.TEST135?[]:[['life116','30 条命'],['spread116','默认散弹枪']]){
    settings.insertAdjacentHTML('beforeend',`<label>金手指 · ${title} <select id="${id}"><option value="0">关</option><option value="1">开</option></select></label>`);
    const field=$(id);field.value=c.profile.settings[id]?'1':'0';
    field.onchange=()=>{c.profile.settings[id]=field.value==='1';c.persist(false)};
