@@ -7,10 +7,9 @@
    const m=core.cpu.mem,s=renderer.worldStages?.[m[0x30]];
    if(m[0x18]!==5||m[0x2c]!==4||!s)return null;
    const horizontal=s.kind==='horizontal',origin=horizontal?{x:m[0x64]*256+m[0x65],y:0}:renderer.getOrigin(s,core.ppu);
-   const aspect=(screen.parentElement.clientWidth||innerWidth)/(screen.parentElement.clientHeight||innerHeight);
-   const wide=horizontal&&document.body.dataset.display==='wide';
-   const view=wide?renderer.wideWorld.viewport(m[0x30],origin,aspect):{...origin,width:256,height:240};
-   return {origin,view,originalRange:wide&&!!window.campaign059?.profile?.settings?.originalRange,terrain:(x,y)=>renderer.wideWorld.terrain(m[0x30],x,y)??0};
+   // Scenery outside the original viewport has no gameplay ownership.
+   const view={...origin,width:256,height:240};
+   return {origin,view,originalRange:false,terrain:(x,y)=>renderer.wideWorld.terrain(m[0x30],x,y)??0};
   });return result;
  };
  ContraJP.restoreState=function(core,state){

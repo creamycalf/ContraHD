@@ -73,9 +73,20 @@ window.campaign059=campaign059;
   for(let i=0;i<a.length;i+=4){const r=a[i],g=a[i+1],b=a[i+2];if(a[i+3]&&b>r*1.18&&b>g*1.08){a[i]=b;a[i+1]=g*.60;a[i+2]=r*.65;}}
   cx.putImageData(im,0,0);const result={image:canvas,sx:0,sy:0,sw:canvas.width,sh:canvas.height};cache.set(key,result);return result;
  };
- const palette=actors.paletteArt.bind(actors),drawPlayer=actors.player.bind(actors);
- actors.paletteArt=function(s,ppu){const art=palette(s,ppu);return c.drawingPlayer&&c.profile.run?.character==='red'?c.tint(art):art;};
- actors.player=function(...args){c.drawingPlayer=true;try{return drawPlayer(...args);}finally{c.drawingPlayer=false;}};
+ const drawPlayer=actors.player.bind(actors);
+ // Base rooms also use the common roll sprites, which bypass paletteArt.
+ // Tint the final source crop for every player path, never the enemy atlas.
+ actors.player=function(ctx,...args){
+  if(c.profile.run?.character!=='red')return drawPlayer(ctx,...args);
+  const draw=ctx.drawImage;
+  ctx.drawImage=function(image,...a){
+   const [sx,sy,sw,sh]=a.length===8?a:[0,0,image.width,image.height];
+   const art=c.tint({image,sx,sy,sw,sh});
+   return draw.call(this,art.image,...(a.length===8?[0,0,art.sw,art.sh,...a.slice(4)]:a));
+  };
+  try{return drawPlayer(ctx,...args)}finally{ctx.drawImage=draw}
+ };
+
  // Native fallback pixels are recolored only at nontransparent P1 OAM pixels
  // whose actual raster color matches that sprite. No palette/RAM edits.
  const nativeOnFrame=onFrame;

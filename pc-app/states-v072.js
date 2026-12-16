@@ -148,7 +148,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   this.liveOverlays066=[];this.liveTruck066=null;this.heart066=null;this.guardianDamage066=[];
   // Use one room painting across the lit floor, including the central
   // reflection. Keep actors and the separate live barrier pass.
-  if(s.stage===2&&!boss){
+  if(s.stage===2&&!boss&&rowIs(128,104,[2])&&rowIs(128,128,[2])){
    clean(96,121,64,17);clean(48,168,160,21);
   }
   if(s.stage===3&&origin.y<240){
@@ -355,11 +355,16 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
     x.save();x.beginPath();x.moveTo(0,0);x.lineTo(256,0);x.lineTo(256,30);x.lineTo(200,38);x.lineTo(175,45);x.lineTo(150,64);
     x.lineTo(146,81);x.lineTo(139,79);x.lineTo(137,90);x.lineTo(129,87);x.lineTo(121,93);x.lineTo(117,84);x.lineTo(102,69);x.closePath();
     x.clip();x.drawImage(this.guardianCave066,0,0,256,240);x.restore();
-    x.beginPath();x.moveTo(101,142);x.lineTo(108,136);x.lineTo(106,131);x.lineTo(115,132);x.lineTo(114,126);x.lineTo(122,120);x.lineTo(129,125);x.lineTo(137,122);x.lineTo(141,130);x.lineTo(145,128);
-    x.lineTo(151,145);x.lineTo(149,171);x.lineTo(140,183);x.lineTo(112,182);x.lineTo(102,167);x.closePath();
-    x.clip();x.drawImage(this.guardianCave066,0,0,256,240);
-    x.strokeStyle='rgba(7,12,15,.68)';x.lineWidth=4;x.stroke();
-    x.strokeStyle='#443729';x.lineWidth=1;x.stroke();
+    // Recess behind the arch, with a shadowed lip ending at the grass.
+    x.beginPath();x.moveTo(103,208);x.lineTo(103,139);
+    x.bezierCurveTo(103,115,112,107,128,107);
+    x.bezierCurveTo(144,107,153,115,153,139);
+    x.lineTo(153,208);x.quadraticCurveTo(128,211,103,208);x.closePath();
+    const depth=x.createRadialGradient(128,150,9,128,150,63);
+    depth.addColorStop(0,'#010204');depth.addColorStop(.78,'#060a0c');depth.addColorStop(1,'#151c19');
+    x.fillStyle=depth;x.fill();x.clip();
+    x.strokeStyle='#020405';x.lineWidth=6;x.stroke();
+    x.strokeStyle='#353732';x.lineWidth=1.5;x.stroke();
    }else if(exit==='snow'){
     const tunnel=x.createLinearGradient(168,0,187,0);
     ['#829db3','#304b67','#122239','#091729','#192c42','#496380','#abc4d7'].forEach((v,i)=>tunnel.addColorStop([0,.07,.2,.5,.83,.95,1][i],v));

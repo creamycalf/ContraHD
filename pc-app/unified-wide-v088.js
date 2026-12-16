@@ -71,7 +71,7 @@
   // Rasterize the background at actual display pixels instead of rendering
   // a 960px-tall surface only to shrink it to720px. Foreground coordinates and
   // original60Hz simulation stay unchanged; high-DPI retains up to native4x.
-  const displayHeight=Math.min(960,Math.max(240,Math.round((screen.parentElement.clientHeight||innerHeight)*(devicePixelRatio||1)))),displayWidth=Math.round(w*displayHeight/960);
+  const displayHeight=Math.min(window.mobileHeight130||960,Math.max(240,Math.round((screen.parentElement.clientHeight||innerHeight)*(devicePixelRatio||1)))),displayWidth=Math.round(w*displayHeight/960);
   if(renderer.canvas.width!==displayWidth)renderer.canvas.width=displayWidth;if(renderer.canvas.height!==displayHeight)renderer.canvas.height=displayHeight;
   const p=renderer.wholeProgram;gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,displayWidth,displayHeight);gl.useProgram(p);
   gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.enableVertexAttribArray(renderer.wholePosition);gl.vertexAttribPointer(renderer.wholePosition,2,gl.FLOAT,false,0,0);
