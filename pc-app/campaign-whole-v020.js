@@ -113,24 +113,39 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   for(let i=0;i<7;i++){const t=gl.createTexture();this.wholeTextures.push(t);gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);for(const p of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,p,i===1||i===5?gl.NEAREST:gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.uniform1i(gl.getUniformLocation(program,['baseImage','stateMap','painting','registration','originalPainting','baseStateMeta','baseStateAtlas'][i]),i);}
   gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[0]);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1024,960,0,gl.RGBA,gl.UNSIGNED_BYTE,null);this.wholeFBO=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,this.wholeFBO);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,this.wholeTextures[0],0);if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Whole campaign framebuffer unavailable');gl.bindFramebuffer(gl.FRAMEBUFFER,null);
  }
- sourceAt(s,x,y,boss,view=0){
+ sourceAt(s,x,y,boss,view=0,out=null){
   let map,xx,yy;
   if(boss){map=s.boss.map;xx=x;yy=y;}
   else if(s.kind==='rooms'){map=s.maps.find((_,i)=>s.screens[i].view===view);xx=x;yy=y+8;}
   else if(s.kind==='vertical'){const page=Math.floor(y/240);map=s.maps[s.screen_count-1-page];xx=x;yy=y-page*240;}
   else{const page=Math.floor(x/256);map=s.maps[page];xx=x-page*256;yy=y;}
-  if(!map||xx<0||xx>=256||yy<0||yy>=map.height)return null;const index=(yy>>3)*32+(xx>>3);return {map,index,xx,yy};
+  if(!map||xx<0||xx>=256||yy<0||yy>=map.height)return null;const index=(yy>>3)*32+(xx>>3);if(out){out.map=map;out.index=index;out.xx=xx;out.yy=yy;return out;}return {map,index,xx,yy};
+ }
+ sourceRecordAt(s,x,y,boss,view=0){
+  let map,xx,yy;
+  if(boss){map=s.boss.map;xx=x;yy=y;}
+  else if(s.kind==='rooms'){map=s.maps.find((_,i)=>s.screens[i].view===view);xx=x;yy=y+8;}
+  else if(s.kind==='vertical'){const page=Math.floor(y/240);map=s.maps[s.screen_count-1-page];xx=x;yy=y-page*240;}
+  else{const page=Math.floor(x/256);map=s.maps[page];xx=x-page*256;yy=y;}
+  if(!map||xx<0||xx>=256||yy<0||yy>=map.height)return null;
+  return this.sourceRecords[map.recs[(yy>>3)*32+(xx>>3)]];
  }
  getOrigin(s,ppu){
   // The adapter skips scanlines above cntFV; row zero can retain last frame's
   // metadata during upward scrolling. Read a stable interior scanline.
   const m=ppu.nes.cpu.mem,phase=ppu.bgUVContext[32*320+32]||0,mod=(a,n)=>(a%n+n)%n;
-  if(s.kind==='vertical'){const approx=(s.screen_count-1)*240-m[0x64]*240-m[0x65],y=approx+mod((phase>>3)-approx,8);return {x:0,y:Math.max(0,Math.min((s.screen_count-1)*240,y))};}
+  if(s.kind==='vertical'){const approx=(s.screen_count-1)*240-m[0x64]*240-m[0x65],y=approx+mod((phase>>3)-approx,8);// At the top stop the scroll counter may wrap before the last
+   // fine-scroll steps are presented. Confirm the live grass tile boundary.
+   if(y<=0&&ppu.bgTileContext){
+    const tile=j=>ppu.bgTileContext[j*320+64];
+    for(let j=201;j<=208;j++)if(tile(j)===1&&tile(j-1)!==1&&tile(j+8)===17)return {x:0,y:208-j};
+   }
+   return {x:0,y:Math.max(0,Math.min((s.screen_count-1)*240,y))};}
   if(s.kind==='rooms')return{x:0,y:0};const approx=m[0x64]*256+m[0x65],x=approx-mod(approx-(phase&7),8);return{x:Math.max(0,Math.min(s.dimensions[0]-256,x)),y:0};
  }
  buildWholeState(ppu,s,boss,origin){
-  const pixels=this.worldMeta;pixels.fill(0);const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set(),dirty=new Set(),tiles=[],views=[];
-  const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));
+  const pixels=this.worldMeta;pixels.fill(0);const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set(),dirty=new Set(),tiles=[],views=[];const pool=this.wholeTilePool106||(this.wholeTilePool106=[]);let used=0;
+  const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256);
   if(s.kind==='rooms'&&!boss){
    const unique=s.screens.filter((p,i,a)=>a.findIndex(q=>q.view===p.view)===i);
    for(let col=0;col<32;col++){let best=0,score=-1;for(const page of unique){const map=s.maps[page.index];let n=0;for(let y=24;y<224;y+=16){const src=((y+8)>>3)*32+col,j=y*320+col*8+32;if(map.ids[src]===ppu.bgTileContext[j]&&map.pals[src]===ppu.bgAttrContext[j])n++;}if(n>score){score=n;best=page.view;}}views[col]=best;}
@@ -138,8 +153,8 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   let matches=0,total=0,liveTiles=0,restoredTiles=0;const mattes=new Map();this.layerReferencePalette=null;
   // Sample at native tile origins, including partially visible scroll edges.
   const phase=ppu.bgUVContext[32*320+32],px=phase&7,py=phase>>3;
-  for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){const sx=Math.max(0,x),sy=Math.max(0,y),view=views[Math.min(31,sx>>3)]||0,src=this.sourceAt(s,origin.x+sx,origin.y+sy,boss,view);if(!src)continue;
-   const {map,index,xx,yy}=src,r=this.sourceRecords[map.recs[index]],j=sy*320+sx+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=boss||s.kind==='rooms'?((yy-16)>>5)+':'+(xx>>5):s.kind==='vertical'?Math.floor((origin.y+sy)/240)+':'+(yy>>5)+':'+(xx>>5):Math.floor((origin.x+sx)/256)+':'+((yy-16)>>5)+':'+(xx>>5);
+  for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){const sx=Math.max(0,x),sy=Math.max(0,y),view=views[Math.min(31,sx>>3)]||0,src=this.sourceAt(s,origin.x+sx,origin.y+sy,boss,view,(pool[used]??={src:{}}).src);if(!src)continue;
+   const {map,index,xx,yy}=src,r=this.sourceRecords[map.recs[index]],j=sy*320+sx+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=boss||s.kind==='rooms'?((yy-16)>>5)*32+(xx>>5):s.kind==='vertical'?Math.floor((origin.y+sy)/240)*1024+(yy>>5)*32+(xx>>5):Math.floor((origin.x+sx)/256)*1024+((yy-16)>>5)*32+(xx>>5);
    const rasterValid=sy>=py;let same=!rasterValid||id===map.ids[index]&&pal===map.pals[index];
    // CHR animation in vegetation/water is environmental, while machine CHR
    // changes select the original animated/damaged HD mechanism states.
@@ -147,6 +162,12 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
     const k=((yy- (map.height===240?16:0))%32>>3)*4+(xx%32>>3);if(k>=0&&k<16&&hashes[id]!==r.hashes[k])same=false;
    }
    const policy=r&&this.liveLayerConfigs.get(r.config),tileKey=hashes[id]+'/'+pal;
+   // A mechanism attribute update also recolors adjacent unchanged scenery.
+   // Keep that scenery on the registered painting instead of revealing raw
+   // native tiles above/below a cannon. Actual CHR/ID edits remain live.
+   const sourceK=(((yy-(map.height===240?16:0))%32)>>3)*4+((xx%32)>>3);
+   const terrainPalette=s.kind==='horizontal'&&r&&id===map.ids[index]&&pal!==map.pals[index]&&hashes[id]===r.hashes[sourceK]&&!policy?.ids.has(r.id)&&!policy?.partKeys.has(tileKey);
+   if(terrainPalette)same=true;
    // Water tiles also occur under the collapsing bridge/cannon records. They
    // are scenery, even when their animation hash is absent from the initial
    // surface set. Do not composite their legacy atlas as a machine part.
@@ -164,12 +185,13 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    let matte=null,mx=0,my=0;const continuous=!!policy?.continuousIds.has(r.id)||artery,background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
    if(layered&&!surface&&!continuous){mx=x-(xx&31);my=y-((yy-(map.height===240?16:0))&31);const mk=r.config+'/'+mx+'/'+my;matte=mattes.get(mk);if(!matte){matte=this.nativeRecessMatte(ppu,mx,my,base,hashes,policy);mattes.set(mk,matte);}}
    if(continuous&&!this.layerReferencePalette)this.layerReferencePalette=r.colors;
-   tiles.push({x,y,src,key,view,pal,id,same,policy,layered,surface,matte,mx,my,continuous,occupied});
+   const t=pool[used++];t.x=x;t.y=y;t.src=src;t.key=key;t.view=view;t.pal=terrainPalette?map.pals[index]:pal;t.id=id;t.same=same;t.policy=policy;t.layered=layered;t.surface=surface;t.matte=matte;t.mx=mx;t.my=my;t.continuous=continuous;t.occupied=occupied;tiles.push(t);
   }
   // A native 32px body cell contains intentional zero/background tiles. They
   // are negative space within one painted surface, not square damage holes.
   // Fill unchanged neighbours only while a real foreground tile in that same
   // native cell survives. Erased cells and changed eraser tiles stay clean.
+  this.wholeTileStates106=tiles;
   const aliveBodies=new Set();for(const t of tiles)if(t.continuous&&t.occupied)aliveBodies.add(t.key);
   let masterPixels=0,dynamicPixels=0;
   for(const t of tiles){const {x,y,src,view,pal,id,policy,layered,surface}=t,r=this.sourceRecords[src.map.recs[src.index]],dynamic=!t.same&&!layered;let cat=0;
@@ -186,8 +208,18 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
     // Compose the complete current mechanism cell. A source-pixel recolor
     // mask would turn its smooth metal back into a native pixel outline.
     if([2,4].includes(s.stage)&&this.baseStateKeys?.has(hashes[id]+'/'+pal)&&!protectedSprite&&!topVoid){pixels[o]=255;cat=6;const slot=this.stageAtlases[s.stage-1].tiles.get(hashes[id]+'/'+pal),j=yy*320+xx+32,uv=ppu.bgUVContext[j];this.meta[o]=slot%255+1;this.meta[o+1]=uv&7;this.meta[o+2]=uv>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
+    if(s.stage===6&&origin.x+xx>=3264&&cat===5&&this.stage6GateMask106&&!this.stage6GateMask106.at(origin.x+xx,yy))cat=0;
     pixels[o+1]=view;pixels[o+2]=cat;pixels[o+3]=pal/4;
    }
+  }
+  // The native HUD's first sixteen rows have no source records. Sending them
+  // through the live-tile atlas repeats unrelated vegetation across the sky.
+  // HD HUD is a separate foreground pass: continue the registered painting
+  // here, while retaining any genuinely visible native sprite pixels.
+  if(s.kind==='horizontal'&&!boss)for(let i=0;i<256*16;i++){
+   const owner=ppu.pixrendered[i]&255;
+   if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+   const o=i*4;pixels[o]=255;pixels[o+1]=0;pixels[o+2]=0;pixels[o+3]=0;
   }
   if(s.stage===6)this.auditedFireState(ppu,s,origin,hidden,hud,hashes);
   if(s.stage===7)this.hangarState(ppu,s,origin,hidden,hud,hashes);
@@ -235,14 +267,32 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   for(const v of records){let slot=s.tiles.get(v.key);if(slot===undefined){slot=s.tiles.size;if(slot>=1024)throw Error('Flame atlas full');s.tiles.set(v.key,slot);}this.flameKeys.add(v.key);const x=slot%32*32,y=Math.floor(slot/32)*32;ax.fillStyle='#000';ax.fillRect(x,y,32,32);if(v.id>=20&&v.id<=25){const yy=v.id>=24?0:v.id>=22?96:224;ax.drawImage(vertical,v.id%2*32,yy,32,32,x,y,32,32);}else{const p=locations[v.id];ax.drawImage(horizontal,p[0],p[1],32,32,x,y,32,32);}const im=colors.createImageData(8,8);for(let i=0;i<64;i++){const c=v.palette[v.pal+v.pattern[i]];im.data[i*4]=c&255;im.data[i*4+1]=c>>8&255;im.data[i*4+2]=c>>16&255;im.data[i*4+3]=255;}colors.putImageData(im,slot%32*8,Math.floor(slot/32)*8);}
  }
  metadata(ppu,stage){
-  super.metadata(ppu,stage);
-  if([1,3].includes(stage)&&this.baseStateKeys){const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),s=this.stageAtlases[stage];for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.baseStateKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}}
-  if(stage!==5||!this.flameKeys)return;const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),s=this.stageAtlases[5];
+  super.metadata(ppu,stage);if(this.wholeFBO)return;
+  if([1,3].includes(stage)&&this.baseStateKeys){const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256),s=this.stageAtlases[stage];for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.baseStateKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}}
+  if(stage!==5||!this.flameKeys)return;const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256),s=this.stageAtlases[5];
   for(let y=16;y<240;y++)for(let x=0;x<256;x++){const j=y*320+x+32,key=hashes[ppu.bgTileContext[j]]+'/'+ppu.bgAttrContext[j],o=(y*256+x)*4;if(!this.flameKeys.has(key)||this.meta[o+3]===255)continue;const slot=s.tiles.get(key);this.meta[o]=slot%255+1;this.meta[o+1]=ppu.bgUVContext[j]&7;this.meta[o+2]=ppu.bgUVContext[j]>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
  }
  auditedFireState(ppu,s,origin,hidden,hud,hashes){
-  let live=0;for(let y=16;y<240;y++)for(let x=0;x<256;x++){const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;const src=this.sourceAt(s,origin.x+x,y,false);if(!src)continue;const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=hashes[id]+'/'+pal;
-   if(this.flameKeys.has(key)){this.worldMeta[o]=255;this.worldMeta[o+2]=3;live++;}else if(id===src.map.ids[src.index]&&pal===src.map.pals[src.index])this.worldMeta[o]=255;
+  // CHR banks may change. Recompute four palette flags only when a tile
+  // hash changes, and retain the same lookup for the next frame.
+  const flames=this.fireFlags126??=new Uint8Array(1024),seen=this.fireHashes126??=[];
+  for(let id=0;id<256;id++){
+   if(seen[id]===hashes[id]&&id in seen)continue;
+   seen[id]=hashes[id];
+   for(let pal=0;pal<4;pal++)flames[id+pal*256]=this.flameKeys.has(hashes[id]+'/'+pal*4)?1:0;
+  }
+  const sample={};
+  let live=0;
+  for(let y=16;y<240;y++){
+   let src=null,lastCell=-1;
+   for(let x=0;x<256;x++){
+    const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;
+    if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+    const cell=(origin.x+x)>>3;if(cell!==lastCell){lastCell=cell;src=this.sourceAt(s,origin.x+x,y,false,0,sample);}if(!src)continue;
+    const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];
+    if(flames[id+pal*64]){this.worldMeta[o]=255;this.worldMeta[o+2]=3;live++;}
+    else if(id===src.map.ids[src.index]&&pal===src.map.pals[src.index])this.worldMeta[o]=255;
+   }
   }this.fireStats={livePixels:live};
  }
 
@@ -252,22 +302,27 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   gl.bindBuffer(gl.ARRAY_BUFFER,this.wholeQuad);gl.enableVertexAttribArray(this.parentPosition);gl.vertexAttribPointer(this.parentPosition,2,gl.FLOAT,false,0,0);gl.bindFramebuffer(gl.FRAMEBUFFER,active?this.wholeFBO:null);
   const result=StageOneMaterialRenderer.prototype.draw.call(this,raw,ppu,stage,time,scroll,effects,surface,terrainHD,actorsHD);if(!active)return result;
   const boss=!!(s.boss&&(ppu.nes.cpu.mem[0x40]&128)),art=boss?s.boss:s,origin=this.getOrigin(s,ppu);this.buildWholeState(ppu,s,boss,origin);
+  const preparedPainting=this.preloadedPaintings106?.get(art.image),preparedOriginal=this.preloadedPaintings106?.get(art.originalImage||art.image);
+  if(this.paintingUploadTexture106){this.wholeTextures[2]=preparedPainting||this.paintingUploadTexture106;this.wholeTextures[4]=preparedOriginal||this.originalUploadTexture106;}
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.useProgram(this.wholeProgram);gl.bindBuffer(gl.ARRAY_BUFFER,this.wholeQuad);gl.enableVertexAttribArray(this.wholePosition);gl.vertexAttribPointer(this.wholePosition,2,gl.FLOAT,false,0,0);
   for(let i=0;i<7;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[i]);}
   gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.worldMeta);
   gl.activeTexture(gl.TEXTURE5);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.meta);
   if(this.boundBaseStateStage!==stage){gl.activeTexture(gl.TEXTURE6);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,this.stageAtlases[stage].tileArt);this.boundBaseStateStage=stage;}
-  if(this.boundPainting!==art){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.image);gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,art.registration.width,art.registration.height,0,gl.RGBA,gl.UNSIGNED_BYTE,art.field);gl.activeTexture(gl.TEXTURE4);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.originalImage||art.image);this.boundPainting=art;}
+  this.rawBound115=this.boundPainting!==art;
+  if(this.boundPainting!==art){if(!preparedPainting){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.image);}gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,art.registration.width,art.registration.height,0,gl.RGBA,gl.UNSIGNED_BYTE,art.field);if(!preparedOriginal){gl.activeTexture(gl.TEXTURE4);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.originalImage||art.image);}this.boundPainting=art;}
   // Optional presentation-only textures. No effect on earlier renderers.
   if(this.bindWholeExtras)this.bindWholeExtras(ppu,s,boss,origin,art,time,effects,surface);
   const p=this.wholeProgram,u=n=>gl.getUniformLocation(p,n),pack=s.packing;
   gl.uniform2f(u('origin'),origin.x,origin.y);gl.uniform2f(u('referenceSize'),...art.registration.reference);gl.uniform2f(u('fieldSize'),art.registration.width,art.registration.height);
   gl.uniform4f(u('pack'),pack.core||0,pack.overlap||0,pack.rows||pack.columns||1,0);gl.uniform1f(u('mode'),boss?3:s.kind==='rooms'?2:s.kind==='vertical'?1:0);gl.uniform1f(u('time'),time);gl.uniform1f(u('effects'),effects?1:0);
   const peak=colors=>Math.max(...colors.map(c=>Math.max(c&255,c>>8&255,c>>16&255))),ref=s.boss&&boss?this.sourceRecords[this.sourceLookup.get(s.boss.config+'/'+s.boss.supertiles[0])]:this.sourceRecords[this.sourceLookup.get(s.screens[0].config+'/'+s.screens[0].supertiles[0])];
-  const fades=[0,1,2,3].map(i=>Math.min(1,peak(ppu.imgPalette.slice(i*4,i*4+4))/Math.max(1,peak(ref.colors.slice(i*4,i*4+4)))));gl.uniform4f(u('paletteFade'),...fades);gl.uniform1f(u('globalFade'),peak(ppu.imgPalette)/255);
+  const fades=[0,1,2,3].map(i=>Math.min(1,peak(ppu.imgPalette.slice(i*4,i*4+4))/Math.max(1,peak(ref.colors.slice(i*4,i*4+4)))));this.sceneTintState095={global:peak(ppu.imgPalette)/255,fade:fades,palette:[]};gl.uniform4f(u('paletteFade'),...fades);gl.uniform1f(u('globalFade'),peak(ppu.imgPalette)/255);
+  // A zero-energy reference channel cannot grade painted RGB. Neutral1
+  // preserves the artwork; zero would tint a whole native quadrant green/blue.
   const reference=this.layerReferencePalette||ref.colors;
-  for(let i=0;i<4;i++){const a=reference.slice(i*4+1,i*4+4),b=ppu.imgPalette.slice(i*4+1,i*4+4),normal=Math.max(.001,peak(b)/Math.max(1,peak(a))),scale=[0,8,16].map(shift=>{const sum=cs=>cs.reduce((v,c)=>v+(c>>shift&255),0);return Math.max(0,Math.min(4,sum(b)/Math.max(1,sum(a)*normal)));});gl.uniform3f(u('layerTint'+i),...scale);}
-  gl.drawArrays(gl.TRIANGLES,0,6);return this.canvas;
+  for(let i=0;i<4;i++){const a=reference.slice(i*4+1,i*4+4),b=ppu.imgPalette.slice(i*4+1,i*4+4),normal=Math.max(.001,peak(b)/Math.max(1,peak(a))),scale=[0,8,16].map(shift=>{const sum=cs=>cs.reduce((v,c)=>v+(c>>shift&255),0);const source=sum(a);return source===0?1:Math.max(0,Math.min(4,sum(b)/Math.max(1,source*normal)));});this.sceneTintState095.palette[i]=scale;gl.uniform3f(u('layerTint'+i),...scale);}
+  if(!window.wideBackgroundOnly088){if(this.stretchRaster106)gl.viewport(0,0,this.stretchRaster106.width,this.stretchRaster106.height);gl.drawArrays(gl.TRIANGLES,0,6);}return this.canvas;
  }
  captureBase(){const gl=this.gl,data=new Uint8Array(1024*960*4);gl.bindFramebuffer(gl.FRAMEBUFFER,this.wholeFBO);gl.readPixels(0,0,1024,960,gl.RGBA,gl.UNSIGNED_BYTE,data);gl.bindFramebuffer(gl.FRAMEBUFFER,null);const c=document.createElement('canvas');c.width=1024;c.height=960;const cx=c.getContext('2d'),im=cx.createImageData(1024,960);for(let y=0;y<960;y++)im.data.set(data.subarray((959-y)*4096,(960-y)*4096),y*4096);cx.putImageData(im,0,0);return c;}
 }

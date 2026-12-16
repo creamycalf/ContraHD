@@ -5,10 +5,10 @@ const campaign059={profile:{format:'contra-hd-campaign-v059',romSHA1:'376836361f
 window.campaign059=campaign059;
 (()=>{
  const c=campaign059,romHash=c.profile.romSHA1;
- // Test edition: access is independent of genuine cleared-stage progress.
- c.initialLives=mode=>mode==='challenge'?3:(Controls073.cheatEnabled?30:99);
- c.retryLives=r=>r.mode==='challenge'?3:(r.startingLives===30?30:99);
- c.canSelectStage=i=>Number.isInteger(i)&&i>=0&&i<8;
+ const test135=!!window.TEST135;
+ c.initialLives=mode=>test135?99:mode!=='challenge'&&c.profile.settings.life116?30:3;
+ c.retryLives=r=>test135?99:r.startingLives===30?30:3;
+ c.canSelectStage=i=>Number.isInteger(i)&&i>=0&&i<8&&(test135||i===0||c.profile.cleared.includes(i-1));
  const hide=id=>{$(id).hidden=true},show=id=>{$(id).hidden=false};
  function validate(d){
   if(!d||d.format!=='contra-hd-campaign-v059'||d.romSHA1!==romHash||!Array.isArray(d.cleared)||d.cleared.some(n=>!Number.isInteger(n)||n<0||n>7))throw Error('存档内容无效');
@@ -19,7 +19,7 @@ window.campaign059=campaign059;
  c.validate=validate;
  c.capture=()=>{
   if(!c.active||!started||booting||!nes||c.profile.run?.restartRequired||c.profile.run?.completed)return;
-  c.snapshot={state:structuredClone(nes.toJSON()),camera:{...camera},frame,practice:false};
+  c.snapshot={state:copyNativeSnapshot106(nes.toJSON()),camera:{...camera},frame,practice:false};
  };
  c.persist=function(capture=false){
   if(capture)c.capture();
@@ -36,10 +36,10 @@ window.campaign059=campaign059;
   $('new-game').textContent='开始游戏';$('new-game').disabled=!core||!c.ready;
   $('resume').hidden=false;$('resume').disabled=!core||!c.ready||!has;
   $('resume').textContent='继续游戏';$('practice').textContent='选择关卡';$('practice').disabled=!core||!c.ready;
-  const names={campaign:'闯关模式',challenge:'挑战模式'};
-  $('campaign-status').textContent=c.saveError?'自动存档失败：'+c.saveError:has?`${names[r.mode]} · ${r.character==='red'?'红色主角':'蓝色主角'} · 第 ${(r.restartRequired&&r.mode==='challenge'?0:r.stage)+1} 关${r.restartRequired?' · 重新出发':` · 剩余 ${r.remaining} 条命`}`:c.profile.cleared.length?`已通关 ${c.profile.cleared.length} / 8 关`:'新的征程，从第一关出发';
-  document.querySelectorAll('#stage-grid .mission').forEach((b,i)=>{const unlocked=c.canSelectStage(i);b.disabled=!core||!unlocked;b.classList.toggle('locked',!unlocked);b.setAttribute('aria-label',`第${i+1}关 ${missions[i][0]} 测试开放，可直接进入`);b.querySelector('.stage-lock').textContent='测试开放 · 可直接进入';});
-  $('stage-unlock-summary').textContent='测试版全部 8 关已开放，可直接选择任意关卡。';
+  const names={campaign:'剧情模式',challenge:'闯关模式'};
+  $('campaign-status').textContent=c.saveError?'自动存档失败：'+c.saveError:has?`${names[r.mode]} · ${r.character==='red'?'兰斯':'比尔'} · 第 ${(r.restartRequired&&r.mode==='challenge'?0:r.stage)+1} 关${r.restartRequired?' · 重新出发':` · 剩余 ${r.remaining} 条命`}`:c.profile.cleared.length?`已通关 ${c.profile.cleared.length} / 8 关`:'新的征程，从第一关出发';
+  document.querySelectorAll('#stage-grid .mission').forEach((b,i)=>{const unlocked=c.canSelectStage(i);b.disabled=!core||!unlocked;b.classList.toggle('locked',!unlocked);const label=unlocked?'可进入':`通过第 ${i} 关后解锁`;b.setAttribute('aria-label',`第${i+1}关 ${missions[i][0]} ${label}`);b.querySelector('.stage-lock').textContent=label;});
+  $('stage-unlock-summary').textContent=test135?'测试版 · 99 命 · 默认散弹':`已解锁 ${Array.from({length:8},(_,i)=>i).filter(c.canSelectStage).length} / 8 关 · 通过当前关后解锁下一关`;
  };
  function screenState(name){document.body.dataset.front=name;}
  c.home=function(){
@@ -54,10 +54,17 @@ window.campaign059=campaign059;
   c.chooseCharacter(c.selection.character);c.drawPortraits();
  };
  c.chooseCharacter=character=>{c.selection.character=character;for(const b of document.querySelectorAll('[data-character]'))b.setAttribute('aria-pressed',String(b.dataset.character===character));};
+ const faces=new Image();
  c.drawPortraits=()=>{
-  const sprite=actors.playerCampaign?.find(s=>s.sw>0&&s.sh>0);if(!sprite)return;
-  for(const character of ['blue','red']){const canvas=$('portrait-'+character),cx=canvas.getContext('2d');cx.clearRect(0,0,canvas.width,canvas.height);let art=sprite;if(character==='red')art=c.tint(sprite);const scale=Math.min(150/art.sw,230/art.sh);cx.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,(canvas.width-art.sw*scale)/2,250-art.sh*scale,art.sw*scale,art.sh*scale);}
+  if(!faces.naturalWidth)return;
+  for(const [i,name] of ['blue','red'].entries()){
+   const canvas=$('portrait-'+name);
+   canvas.width=480;canvas.height=640;
+   const cx=canvas.getContext('2d');cx.imageSmoothingQuality='high';
+   cx.drawImage(faces,i*768+2,0,764,1024,0,0,480,640);
+  }
  };
+ faces.onload=c.drawPortraits;faces.src='../art/v001/accepted/faces-v109-r2.png';
  const tints=new WeakMap();
  c.tint=function(art){
   let cache=tints.get(art.image);if(!cache){cache=new Map();tints.set(art.image,cache);}const key=[art.sx,art.sy,art.sw,art.sh].join('/');if(cache.has(key))return cache.get(key);
@@ -66,9 +73,20 @@ window.campaign059=campaign059;
   for(let i=0;i<a.length;i+=4){const r=a[i],g=a[i+1],b=a[i+2];if(a[i+3]&&b>r*1.18&&b>g*1.08){a[i]=b;a[i+1]=g*.60;a[i+2]=r*.65;}}
   cx.putImageData(im,0,0);const result={image:canvas,sx:0,sy:0,sw:canvas.width,sh:canvas.height};cache.set(key,result);return result;
  };
- const palette=actors.paletteArt.bind(actors),drawPlayer=actors.player.bind(actors);
- actors.paletteArt=function(s,ppu){const art=palette(s,ppu);return c.drawingPlayer&&c.profile.run?.character==='red'?c.tint(art):art;};
- actors.player=function(...args){c.drawingPlayer=true;try{return drawPlayer(...args);}finally{c.drawingPlayer=false;}};
+ const drawPlayer=actors.player.bind(actors);
+ // Base rooms also use the common roll sprites, which bypass paletteArt.
+ // Tint the final source crop for every player path, never the enemy atlas.
+ actors.player=function(ctx,...args){
+  if(c.profile.run?.character!=='red')return drawPlayer(ctx,...args);
+  const draw=ctx.drawImage;
+  ctx.drawImage=function(image,...a){
+   const [sx,sy,sw,sh]=a.length===8?a:[0,0,image.width,image.height];
+   const art=c.tint({image,sx,sy,sw,sh});
+   return draw.call(this,art.image,...(a.length===8?[0,0,art.sw,art.sh,...a.slice(4)]:a));
+  };
+  try{return drawPlayer(ctx,...args)}finally{ctx.drawImage=draw}
+ };
+
  // Native fallback pixels are recolored only at nontransparent P1 OAM pixels
  // whose actual raster color matches that sprite. No palette/RAM edits.
  const nativeOnFrame=onFrame;
@@ -82,12 +100,16 @@ window.campaign059=campaign059;
  c.start=async function(stage=0,mode='campaign',character='blue',remaining=c.initialLives(mode),keepRun=false){
   if(booting)return;
   c.failed=false;hide('failure-menu');hide('character-menu');hide('settings-menu');hide('stage-menu');
-  if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,startingLives:c.initialLives(mode),restartRequired:false,completed:false};
+  if(!keepRun)c.profile.run={id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),mode,character,stage,remaining,spread116:test135||mode==='campaign'&&!!c.profile.settings.spread116,startingLives:c.initialLives(mode),restartRequired:false,completed:false};
   else Object.assign(c.profile.run,{stage,remaining,restartRequired:false,completed:false});
   c.active=true;c.snapshot=null;c.lastNativeStage=stage;c.lastSaveFrame=0;c.pendingCheckpoint=true;
-  screenState('game');await begin(stage,false);await c.persist(true);c.sync();
+  screenState('game');await begin(stage,false);c.sync();
  };
- grantPlaytestLives=function(){const r=c.profile.run;nes.cpu.mem[0x32]=Math.max(0,(r?.remaining||c.initialLives(r?.mode))-1);};
+ // Capture and serialize the initial checkpoint while input is still paused.
+ // Otherwise begin() unlocks the first frame before this large initial write.
+ window.beforeGameplayReady106=async()=>{if(!c.active)return;await c.persist(true);c.pendingCheckpoint=false;c.criticalSave=false;c.lastSaveFrame=frame;};
+ // Assign only at new-run spawn and after loss of a life. Pickups still work.
+ grantPlaytestLives=function(){const r=c.profile.run;if(r?.spread116)nes.cpu.mem[0xaa]=3;nes.cpu.mem[0x32]=Math.max(0,(r?.remaining||c.initialLives(r?.mode))-1);};
  const originalCreate=createCore;
  createCore=function(...args){const result=originalCreate(...args),core=nes,nativeWrite=core.cpu.write.bind(core.cpu),nativeFrame=core.frame.bind(core);
   core.cpu.write=function(address,value){
@@ -98,7 +120,9 @@ window.campaign059=campaign059;
    if(active&&address===0x38&&!old&&value){r.remaining=0;r.restartRequired=true;c.snapshot=null;c.stats.deaths++;c.criticalSave=true;}
    return output;
   };
-  core.frame=function(){const output=nativeFrame();c.afterFrame(core);return output;};return result;
+  core.frame=function(){const state=core.cpu.mem[0x90],output=nativeFrame(),m=core.cpu.mem;
+   if(c.active&&!booting&&started&&c.profile.run?.spread116&&state!==1&&m[0x90]===1&&m[0x2c]===4&&m[0xae]&&!m[0xaa])m[0xaa]=3;
+   c.afterFrame(core);return output;};return result;
  };
  c.afterFrame=function(core){
   if(!c.active||booting||!started||core!==nes)return;const r=c.profile.run,m=core.cpu.mem;if(!r)return;
@@ -151,8 +175,10 @@ window.campaign059=campaign059;
  $('open-settings').onclick=()=>{hide('menu');show('settings-menu');screenState('settings');};
  $('settings-back').onclick=()=>{hide('settings-menu');show('menu');screenState('title');c.persist(false);c.sync();};
  const settingsKeys=['hd','materials','depth-preview','surface-detail','far-scenery','campaign-weather','effects'];
- function readSettings(){const s={...c.profile.settings,volume:Number($('volume').value)};for(const key of settingsKeys)s[key]=$(key).checked;c.profile.settings=s;}
+ function readSettings(){const s={...c.profile.settings,volume:Number($('volume').value),sfxVolume:Number($('sfx-volume').value)};for(const key of settingsKeys)s[key]=$(key).checked;c.profile.settings=s;}
  for(const key of settingsKeys){$(key).addEventListener('change',()=>{readSettings();c.persist(false);});}
+ $('sfx-volume').oninput=e=>audio.sfxVolume=Number(e.target.value)/100;
+ $('sfx-volume').addEventListener('change',()=>{readSettings();c.persist(false);});
  $('volume').addEventListener('change',()=>{readSettings();c.persist(false);});
  $('settings-fullscreen').onclick=()=>handle(fullscreen());
  window.campaignReady059=(async()=>{
@@ -167,6 +193,8 @@ window.campaign059=campaign059;
   const s=c.profile.settings;
   for(const key of settingsKeys)if(typeof s[key]==='boolean'&&$(key).checked!==s[key]){$(key).checked=s[key];$(key).dispatchEvent(new Event('change'));}
   if(Number.isFinite(s.volume)){$('volume').value=Math.max(0,Math.min(100,s.volume));audio.setVolume(Number($('volume').value)/100);}
+  $('sfx-volume').value=Number.isFinite(s.sfxVolume)?s.sfxVolume:$('volume').value;
+  audio.sfxVolume=Number($('sfx-volume').value)/100;
   readSettings();
   c.ready=true;c.sync();boot059.phase('profile');return true;
  })();
@@ -175,7 +203,7 @@ window.campaign059=campaign059;
  Promise.all([window.hdReady,window.campaignReady059]).then(([hd])=>{if(hd){boot059.finish();screenState('title');c.drawPortraits();c.sync();}else{boot059.failed=true;$('boot-detail').textContent='高清资源未准备好，请重新加载。'+(gameBootState.hdError||'');$('boot-reload').hidden=false;c.sync();}});
  // The native HUD count still follows native reserves and this wrapper changes
  // only the pre-game placeholder from the retired 99-life development mode.
- const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent=String(c.initialLives('campaign'));else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.73 TEST99 · ${c.profile.run.mode==='challenge'?'挑战模式':'闯关模式'} · ${c.profile.run.character==='red'?'红色主角':'蓝色主角'}`;return result;};
+ const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent=String(c.initialLives('campaign'));else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.135 · ${c.profile.run.mode==='challenge'?'闯关模式':'剧情模式'} · ${c.profile.run.character==='red'?'兰斯':'比尔'}`;return result;};
  window.runVerification=async()=>{
   verifying=true;await pcReady;if(!await hdReady)throw Error('HD not ready');await campaignReady059;
   const c=campaign059,checks={boot:boot059.percent===100,noCompatibilityEntry:!$('boot-compatible')},stages=[];

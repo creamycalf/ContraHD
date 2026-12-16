@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),{chromium}=require('playwright'),{createDevServer}=require('./serve-dev.cjs');
+const R=path.resolve(__dirname,'..'),Q=path.join(R,'verification-current/a100-fixed');fs.mkdirSync(Q,{recursive:true});
+(async()=>{const server=createDevServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));let browser;const report={scope:'Stage1 native archived inputs. Select actual killed type7 slot14 and type4 slot13, not first visible guns that despawned alive. HP and native routine read-only.',captures:[],errors:[]};
+try{browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});const page=await browser.newPage();await page.goto(`http://127.0.0.1:${server.address().port}/pc-app/preview.html`);await page.waitForFunction(()=>window.campaign059?.ready&&renderAssetsReady,null,{timeout:90000});const seed=JSON.parse(fs.readFileSync(path.join(R,'video/eight-speedrun-v074/source/clear1-seed.json'))),inputs=JSON.parse(fs.readFileSync(path.join(R,'video/eight-speedrun-v074/source/clear1.json'))).inputs;
+await page.evaluate(async seed=>{verifying=true;transitionFastForwardEnabled=false;campaign059.active=false;createCore();ContraJP.restoreState(nes,seed);actors.reset();started=true;paused=true;frame=0;clock=0;camera={x:0,y:0};lastLevel=-1;document.body.dataset.display='original';setNewArtTrial(true);await trialBossArtPending;await renderer.trialScenes.apply(1);},seed);
+let previous=0;
+for(const [target,slot,label]of [[2076,14,'type7-alive'],[2085,14,'type7-hit'],[2106,14,'type7-zero-hp'],[2124,14,'type7-blast'],[2155,14,'type7-after'],[3190,13,'type4-alive'],[3234,13,'type4-hit'],[3238,13,'type4-zero-hp'],[3256,13,'type4-blast'],[3290,13,'type4-after']]){
+ const part=inputs.slice(previous,target);previous=target;
+ const result=await page.evaluate(async({part,slot})=>{deferFramePaint=true;for(const held of part){for(let b=0;b<8;b++)held.includes(b)?nes.buttonDown(1,b):nes.buttonUp(1,b);tick();if(frame%12===0)paint();if(frame%120===0)await new Promise(r=>setTimeout(r,0));}deferFramePaint=false;paint();const m=nes.cpu.mem;return {frame,slot,type:m[0x528+slot],routine:m[0x4b8+slot],hp:m[0x578+slot],x:m[0x33e+slot],y:m[0x324+slot],gl:renderer.gl.getError(),image:screen.toDataURL()};},{part,slot});
+ const file=label+'-'+target+'.png';fs.writeFileSync(path.join(Q,file),Buffer.from(result.image.split(',')[1],'base64'));delete result.image;report.captures.push({label,file,...result});
+}
+}catch(e){report.errors.push(String(e.stack||e));}finally{fs.writeFileSync(path.join(R,'docs/FIXED_A100_CHECK.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));await browser?.close();server.close();}})();

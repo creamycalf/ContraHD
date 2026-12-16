@@ -71,7 +71,7 @@ class IntegratedCampaignRenderer062 extends CampaignPolishRenderer061 {
   source=source.slice(0,a)+`if(sceneRevision062>.5&&dreadLight061>.5&&sceneStage==8.){
     // A continuous material hue selects the rear web, instead of cutting the
     // grade at rectangular native collision/HUD cells. Warm flesh stays bright.
-    float safe=cat<3.?smoothstep(.025,.145,art.b-art.r):0.;
+    float safe=smoothstep(.025,.145,art.b-art.r);
     vec2 wp=origin+p;float lum=dot(art,vec3(.2126,.7152,.0722));
     float ridge=smoothstep(.12,.39,max(art.r,art.b)-art.g*.65);
     float wave=.5+.5*sin(wp.x*.031+wp.y*.019-time*1.35);
@@ -136,12 +136,11 @@ class IntegratedCampaignParticles062 extends CampaignPolishParticles061 {
   }else{
    for(let k=Math.floor(origin.x/112)-1;k<=Math.ceil((origin.x+256)/112);k++){
     const px=k*112+49-origin.x,breath=.5+.5*Math.sin(time*.91+k),py=80+mod(k*29,70);
-    glow(px,py,58,'100,4,24',.20+breath*.18);glow(px+21,174+Math.sin(time*.31+k)*9,47,'115,48,64',.12+breath*.07);glow(px-24,py-16,35,'0,0,0',.27+breath*.18);
+    // Broad fog revealed rectangular native clean-plate cells around fangs.
+    // Keep small droplets/spores; the painting supplies the alien lighting.
     for(let j=0;j<4;j++){const age=mod(time*.22+j*.24+k*.17,1),sx=px+j*11-12,sy=42+mod(k*23+j*17,55)+age*57;x.globalAlpha=(1-age)*.48;x.strokeStyle='#ac536c';x.lineWidth=1.5;x.beginPath();x.moveTo(sx*4,(sy-5)*4);x.quadraticCurveTo((sx+.7)*4,(sy-2)*4,sx*4,sy*4);x.stroke();x.fillStyle='#cf7692';x.fillRect(sx*4,sy*4,1.6,2.5);}x.globalAlpha=1;
    }
    for(let k=0;k<20;k++){const px=mod(k*67.7-origin.x*.58+Math.sin(time*.3+k)*4,244)+6,py=mod(k*41.3-time*(2+k%3),190)+29;x.globalAlpha=.2+.15*Math.sin(time+k)**2;x.fillStyle='#ba7887';x.beginPath();x.ellipse(px*4,py*4,1.3,1.8,0,0,Math.PI*2);x.fill();stats.spores++;}x.globalAlpha=1;
-   const phase=mod(time,6.1),light=phase<.65?Math.exp(-phase*6)+.48*Math.exp(-Math.pow((phase-.35)/.07,2)):0;
-   if(light>.02){const px=mod(155-origin.x*.18,230)+13;glow(px,58,82,'149,125,164',light*.34);stats.arcs++;}
   }
   x.save();x.globalCompositeOperation='destination-in';x.imageSmoothingEnabled=false;x.drawImage(mc,0,0,1024,960);x.restore();ctx.drawImage(c,0,0);stats.enabled=true;stats.nativeClock=true;stats.foregroundProtected=true;
  }

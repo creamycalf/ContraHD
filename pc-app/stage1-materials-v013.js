@@ -28,7 +28,7 @@ class StageOneMaterialRenderer extends CampaignMaterialRenderer {
   this.stageOneUpdated=updated.size;this.activeStage=-1;this.ready=true;
  }
  metadata(ppu,stage){
-  super.metadata(ppu,stage);if(stage!==0)return;
+  super.metadata(ppu,stage);if(this.wholeFBO||stage!==0)return;
   const base=ppu.f_bgPatternTable?256:0,empty=new Set();
   for(let id=0;id<256;id++)if(ppu.ptTile[base+id].pix.every(v=>v===0))empty.add(id);
   // Blank original CHR must stay blank. Reusing a painted sub-tile from a

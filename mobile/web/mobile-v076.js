@@ -1,14 +1,28 @@
 /* Touch maps to the existing configurable native buttons, never auto-fire. */
 (()=>{
- const root=document.createElement('div');root.id='mobile-controls';root.hidden=true;root.innerHTML='<div class="touch-pad" aria-label="八方向移动与瞄准"><span class="up">▲</span><span class="down">▼</span><span class="left">◀</span><span class="right">▶</span><span class="stick"></span></div><div class="touch-actions"><button class="touch-action" data-action="fire">射击 B</button><button class="touch-action" data-action="jump">跳跃 A</button></div>';document.body.append(root);
+ const root=document.createElement('div');root.id='mobile-controls';root.hidden=true;root.innerHTML='<div class="touch-pad" aria-label="八方向移动与瞄准"><span class="up">▲</span><span class="down">▼</span><span class="left">◀</span><span class="right">▶</span></div><div class="touch-actions"><button class="touch-action" data-action="fire">射击 B</button><button class="touch-action" data-action="jump">跳跃 A</button></div>';document.body.append(root);
  const padEl=root.querySelector('.touch-pad'),pointers=new Map(),held=new Set(),nativeRelease=releaseKeys;
- function refresh(){const next=new Set([...pointers.values()].flatMap(p=>p.actions.map(a=>Controls073.map[a])));for(const k of held)if(!next.has(k))setKey(k,false);for(const k of next)if(!held.has(k))setKey(k,true);held.clear();for(const k of next)held.add(k);for(const b of root.querySelectorAll('[data-action]'))b.classList.toggle('active',held.has(Controls073.map[b.dataset.action]));}
- releaseKeys=function(){pointers.clear();held.clear();padEl.classList.remove('active');padEl.style.setProperty('--dx','0px');padEl.style.setProperty('--dy','0px');root.querySelectorAll('.active').forEach(n=>n.classList.remove('active'));nativeRelease();};
- function direction(e){const r=padEl.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/(r.width/2),y=(e.clientY-r.top-r.height/2)/(r.height/2),d=Math.hypot(x,y),a=[];if(d>.2){const s=(Math.round(Math.atan2(y,x)/(Math.PI/4))+8)%8;if([7,0,1].includes(s))a.push('right');if([1,2,3].includes(s))a.push('down');if([3,4,5].includes(s))a.push('left');if([5,6,7].includes(s))a.push('up');}const scale=Math.min(1,.65/Math.max(d,.001));padEl.style.setProperty('--dx',x*scale*r.width*.25+'px');padEl.style.setProperty('--dy',y*scale*r.height*.25+'px');padEl.classList.toggle('active',!!a.length);return a;}
+ function refresh(){const dirs=[...pointers.values()].find(p=>p.target===padEl)?.actions||[];
+ padEl.classList.toggle('active',dirs.length>0);
+ for(const name of ['up','down','left','right'])padEl.querySelector('.'+name).classList.toggle('active',dirs.includes(name));
+ const next=new Set([...pointers.values()].flatMap(p=>p.actions.map(a=>Controls073.map[a])));for(const k of held)if(!next.has(k))setKey(k,false);for(const k of next)if(!held.has(k))setKey(k,true);held.clear();for(const k of next)held.add(k);for(const b of root.querySelectorAll('[data-action]'))b.classList.toggle('active',held.has(Controls073.map[b.dataset.action]));}
+ releaseKeys=function(){pointers.clear();held.clear();padEl.classList.remove('active');root.querySelectorAll('.active').forEach(n=>n.classList.remove('active'));nativeRelease();};
+ function direction(e){
+  const r=padEl.getBoundingClientRect();
+  const x=2*(e.clientX-r.left)/r.width-1,y=2*(e.clientY-r.top)/r.height-1;
+  const prev=pointers.get(e.pointerId)?.actions||[],next=[];
+  // Favour cardinal directions. Hysteresis avoids oscillation near a diagonal.
+  if(Math.hypot(x,y)>(prev.length?.11:.16)){
+   const h=x<0?'left':'right',v=y<0?'up':'down';
+   if(Math.abs(x)>Math.abs(y)*(prev.includes(h)?.45:.56))next.push(h);
+   if(Math.abs(y)>Math.abs(x)*(prev.includes(v)?.45:.56))next.push(v);
+  }
+  return next;
+ }
  for(const target of [padEl,...root.querySelectorAll('[data-action]')]){
-  target.addEventListener('pointerdown',e=>{e.preventDefault();if(paused||booting||!started)return;audio.unlock();target.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{target,actions:target===padEl?direction(e):[target.dataset.action]});refresh();});
+  target.addEventListener('pointerdown',e=>{e.preventDefault();if(paused||booting||!started)return;if(target===padEl&&[...pointers.values()].some(p=>p.target===padEl))return;audio.unlock();target.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{target,actions:target===padEl?direction(e):[target.dataset.action]});refresh();});
   target.addEventListener('pointermove',e=>{const p=pointers.get(e.pointerId);if(!p||target!==padEl)return;e.preventDefault();p.actions=direction(e);refresh();});
-  for(const name of ['pointerup','pointercancel','lostpointercapture'])target.addEventListener(name,e=>{if(!pointers.has(e.pointerId))return;pointers.delete(e.pointerId);if(target===padEl){padEl.classList.remove('active');padEl.style.setProperty('--dx','0px');padEl.style.setProperty('--dy','0px');}refresh();});
+  for(const name of ['pointerup','pointercancel','lostpointercapture'])target.addEventListener(name,e=>{if(!pointers.has(e.pointerId))return;pointers.delete(e.pointerId);if(target===padEl){padEl.classList.remove('active');}refresh();});
  }
  const sync=()=>{root.hidden=document.body.dataset.front!=='game'||paused||booting||!started;};new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['data-front']});const nativeMenu=menu;menu=function(open){nativeMenu(open);sync();};
  const oldPaint=paint;paint=function(){const v=oldPaint();sync();return v;};

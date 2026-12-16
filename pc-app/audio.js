@@ -1,7 +1,7 @@
 /* Same native APU samples, with bounded setup and a WebView-compatible fallback.
  * Audio readiness must never block campaign startup or save loading. */
 class GameAudio {
- constructor(){this.volume=.45;this.enabled=false;this.generated=0;this.peak=0;this.dropped=0;this.samples=[];this.backend='none';this.left=new Float32Array(32768);this.right=new Float32Array(32768);this.read=0;this.write=0;}
+ constructor(){this.volume=.45;this.sfxVolume=.45;this.enabled=false;this.generated=0;this.peak=0;this.dropped=0;this.samples=[];this.backend='none';this.left=new Float32Array(32768);this.right=new Float32Array(32768);this.read=0;this.write=0;}
  unlock(){if(this.context&&this.context.state==='suspended')try{const result=this.context.resume();if(result&&result.catch)result.catch(()=>{});}catch(_){} }
  init(){
   if(this.initializing){this.unlock();return this.initializing;}
@@ -9,7 +9,7 @@ class GameAudio {
    const Context=window.AudioContext||window.webkitAudioContext;
    if(!Context){this.error='此系统暂不支持声音';return Promise.resolve();}
    this.context=this.context||new Context({latencyHint:'interactive'});this.unlock();
-   this.gain=this.context.createGain();this.gain.gain.value=this.volume;this.gain.connect(this.context.destination);
+   this.gain=this.context.createGain();this.gain.gain.value=1;this.gain.connect(this.context.destination);
   }catch(error){this.error=error.message;return Promise.resolve();}
   this.initializing=this.setup().catch(error=>{this.error=error.message;this.enabled=false;});return this.initializing;
  }
@@ -29,5 +29,5 @@ class GameAudio {
  sample(l,r){if(!this.enabled)return;this.peak=Math.max(this.peak,Math.abs(l),Math.abs(r));this.generated++;if(this.backend==='worklet'){this.samples.push(l,r);if(this.samples.length>=1600)this.flush();}else{this.left[this.write&32767]=l;this.right[this.write&32767]=r;this.write++;if(this.write-this.read>8192){this.dropped+=this.write-this.read-2048;this.read=this.write-2048;}}}
  flush(){if(this.backend!=='worklet'||!this.node||!this.samples.length)return;const data=new Float32Array(this.samples);this.samples=[];this.node.port.postMessage(data,[data.buffer]);}
  clear(){this.samples=[];this.read=this.write;if(this.backend==='worklet'&&this.node)this.node.port.postMessage({clear:true});}
- setVolume(value){this.volume=value;if(this.gain)this.gain.gain.setTargetAtTime(value,this.context.currentTime,.02);}
+ setVolume(value){this.volume=value;if(this.scoreGain)this.scoreGain.gain.setTargetAtTime(value,this.context.currentTime,.02);window.Sound131?.volume(value);}
 }

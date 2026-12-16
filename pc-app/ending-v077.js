@@ -71,11 +71,20 @@ class EndingPresentation048 {
     // Position/scroll come from matching native CHR + palette, never wall time.
     this.art(ctx,'helicopter',origin.x*4,origin.y*4,216*4,64*4);
     this.nativeFigures(ctx,nes,buffer,origin);
+    // Slide the adjacent windowed panel into the opening on takeoff.
+    const close=Math.max(0,Math.min(1,(96-origin.y)/14));
+    if(close){
+     const b=this.data.regions.helicopter;
+     ctx.save();ctx.translate(origin.x*4,origin.y*4);ctx.scale(864/611,256/241);
+     ctx.beginPath();ctx.rect(189,101,89,101);ctx.clip();
+     ctx.drawImage(this.helicopterBody065||this.image,...(this.helicopterBody065?[278,101,81,101]:[b[0]+278,b[1]+101,81,101]),278-close*89,101,89,101);
+     ctx.restore();
+    }
    }
    this.last={phase:'evacuation',origin,nativePosition:true,nativeFigureFrames:true};
   }else{
-   const sky=ctx.createLinearGradient(0,192,0,576);sky.addColorStop(0,'#030911');sky.addColorStop(1,'#132334');ctx.fillStyle=sky;ctx.fillRect(32,192,960,384);
-   const sea=ctx.createLinearGradient(0,576,0,704);sea.addColorStop(0,'#164250');sea.addColorStop(1,'#071c29');ctx.fillStyle=sea;ctx.fillRect(32,576,960,128);
+   const sky=ctx.createLinearGradient(0,192,0,576);sky.addColorStop(0,'#030911');sky.addColorStop(1,'#132334');ctx.fillStyle=sky;ctx.fillRect(32,0,960,576);
+   const sea=ctx.createLinearGradient(0,576,0,704);sea.addColorStop(0,'#164250');sea.addColorStop(1,'#071c29');ctx.fillStyle=sea;ctx.fillRect(32,576,960,384);
    const intact=!!ContraJP.getEntity(nes.ppu,19);this.art(ctx,intact?'island':'ruins',66*4,126*4,120*4,22*4);
    const helicopter=ContraJP.getEntity(nes.ppu,20);
    const angle=helicopter?this.distantHelicopter(ctx,nes,buffer,helicopter):null;
@@ -95,3 +104,64 @@ CompleteCampaignPresentation.prototype.drawCinematic=function(ctx,nes,buffer){
  if(ending048.draw(ctx,nes,buffer)){this.last={cinematic:true,endingHD:true,...ending048.last};return true;}
  return originalCinematic048.call(this,ctx,nes,buffer);
 };
+// Four matched pairs from real development replays. Decode before the first cue.
+const album116=[
+ ['1-00900','丛林','从像素到夜景','虽然只是一个小的FC游戏，'],
+ ['3-02340','瀑布','层叠水幕','虽然只是原版重制，'],
+ ['7-00840','机库','机械长廊','但是原来想也不敢想的事，也通过AI实现了，'],
+ ['5-00840','雪原','雪山与林海','由衷的感谢AI帮我解决很多问题']
+].map(([id,name,detail,line])=>{
+ const pair=['png','jpg'].map(ext=>{const i=new Image();i.src='../art/ending-v125/'+id+'.'+ext;i.decode().catch(()=>{});return i});
+ return {id,name,detail,line,pair};
+});
+function thanks116(ctx,elapsed,duration){
+ const fit=document.body.dataset.display==='stretch'?Math.max(1,screen.parentElement.clientWidth/screen.parentElement.clientHeight*960/1024):1;
+ const w=1024*fit,unit=Math.min(w/1024,1.68),limit=Math.min(76,duration),span=(limit-9)/4;
+ const t=Math.max(0,elapsed),i=Math.min(3,Math.floor(t/span)),local=t-i*span;
+ const card=album116[i],lines=album116.map(a=>a.line),message=lines.join('');
+ const end=t>=4*span,clamp=x=>Math.max(0,Math.min(1,x));
+ // Keep the internal comma audible as a reading pause in the long third line.
+ const beat=local-1.6,split=card.line.indexOf('，')+1;
+ const seconds=split&&split<card.line.length&&beat>split*.35?Math.max(split*.35,beat-3):beat;
+ const typed=end?card.line.length:Math.min(card.line.length,Math.floor(Math.max(0,seconds)/.35+1e-5));
+ const count=lines.slice(0,i).join('').length+typed;
+ ctx.save();ctx.translate(512,0);ctx.scale(1/fit,1);ctx.imageSmoothingEnabled=true;
+ const bg=ctx.createLinearGradient(0,0,0,960);bg.addColorStop(0,'#12232b');bg.addColorStop(.62,'#061116');bg.addColorStop(1,'#03070a');
+ ctx.fillStyle=bg;ctx.fillRect(-w/2,0,w,960);
+ const label=(text,x,y,size,color,align='center')=>{
+  ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillStyle=color;
+  ctx.font=size+'px "Microsoft YaHei",sans-serif';ctx.fillText(text,x,y);
+ };
+ const ink='#f8efdc',brass='#e7b374';
+ if(!end){
+  const opacity=Math.min(clamp(local/.7),clamp((span-local)/.75));
+  ctx.globalAlpha=opacity;
+  const width=440*unit,height=width*505/960,half=width+14*unit,top=427-height/2;
+  label('制作手记    /    0'+(i+1),-half,top-70,24,brass,'left');
+  label(card.name+'    ·    '+card.detail,half,top-70,26,ink,'right');
+  for(let j=0;j<2;j++){
+   const x=j?14*unit:-half,img=card.pair[j];
+   ctx.fillStyle='#071119';ctx.fillRect(x,top,width,height);
+   if(img.naturalWidth===256){
+    ctx.imageSmoothingEnabled=false;ctx.drawImage(img,0,12,256,224,x,top,width,height);ctx.imageSmoothingEnabled=true;
+   }else if(img.naturalWidth)ctx.drawImage(img,0,26,960,505,x,top,width,height);
+   ctx.strokeStyle='#78949f60';ctx.lineWidth=1;ctx.strokeRect(x,top,width,height);
+   label(j?'高清版':'原版',x+width/2,top+height+36,22,j?brass:'#b3c7ca');
+  }
+  const size=Math.round(32+9*(unit-1)),y=top+height+136;
+  ctx.font=size+'px "Microsoft YaHei",sans-serif';
+  const x=-ctx.measureText(card.line).width/2,shown=card.line.slice(0,typed);
+  label(shown,x,y,size,ink,'left');
+  if(typed<card.line.length){
+   ctx.globalAlpha=opacity*(.6+.4*Math.cos(local*6.28));ctx.fillStyle=brass;
+   ctx.fillRect(x+ctx.measureText(shown).width+5,y-size*.47,3,size);
+  }
+ }else{
+  ctx.globalAlpha=clamp((t-4*span)/.85)*clamp((limit+.6-t)/1.2);
+  label('写在最后',0,242,26,brass);
+  ctx.fillStyle=brass;ctx.fillRect(-24,285,48,2);
+  lines.forEach((line,n)=>label(line,0,377+77*n,Math.round(33+9*(unit-1)),ink));
+ }
+ ctx.restore();
+ window.endingThanksAudit108={message,nativePhase:5,lines:4,visibleCharacters:count,totalCharacters:message.length,musicElapsed:t,musicDuration:duration,complete:count===message.length,nativeClockUnchanged:true,card:end?'end':card.id,photos:card.pair.map(p=>p.naturalWidth)};
+}

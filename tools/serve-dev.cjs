@@ -1,8 +1,8 @@
 'use strict';
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.gz':'application/gzip','.ogg':'audio/ogg','.mp3':'audio/mpeg','.m4a':'audio/mp4','.wav':'audio/wav','.woff2':'font/woff2'};
-function createDevServer(root=path.resolve(__dirname,'..')){
- root=fs.realpathSync(root);const rom=path.join(root,'private','local-game.nes');
+function createDevServer(root=path.resolve(__dirname,'..'),romOverride){
+ root=fs.realpathSync(root);const rom=romOverride||path.join(root,'private','local-game.nes');
  if(!fs.existsSync(rom))throw Error('Place your matching local ROM at private/local-game.nes before starting.');
  if(crypto.createHash('sha1').update(fs.readFileSync(rom)).digest('hex')!=='376836361f404c815d404e1d5903d5d11f4eff0e')throw Error('Local ROM does not match the supported Japanese version.');
  return http.createServer((req,res)=>{
@@ -12,7 +12,8 @@ function createDevServer(root=path.resolve(__dirname,'..')){
   let file;
   try{
    let url=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
-   if(url==='/'||url==='/pc-app'||url==='/pc-app/')url='/pc-app/preview-v088.html';
+   if(url==='/'||url==='/pc-app'){res.writeHead(302,{Location:'/pc-app/','Cache-Control':'no-store'});return res.end();}
+   if(url==='/pc-app/')url='/pc-app/preview.html';
    if(url==='/local-game.nes')file=rom;
    else{
     if(!/^\/(pc-app|playtest|art)\//.test(url)||url.split('/').some(p=>p.startsWith('.')||p.includes('\\')))return end(403,'Not available');

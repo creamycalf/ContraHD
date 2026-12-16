@@ -1,7 +1,7 @@
 /* Presentation only: damaged walls follow live CHR, steel remains readable. */
 class SceneRenderer075 extends StateSceneRenderer072 {
  decorateWholeFragment(source){
-  return super.decorateWholeFragment(source).replace('vec3 art;float original=cat==5.?1.:0.;','vec3 art;float original=cat==5.?1.:0.;if(sceneStage==7.&&(cat==7.||cat==8.))world.x-=32.;').replaceAll('cat==3.','(cat==3.||cat==8.)');
+  return super.decorateWholeFragment(source).replace('vec3 art;float original=cat==5.?1.:0.;','vec3 art;float original=cat==5.?1.:0.;if(sceneStage==7.){if(world.x>=960.&&world.x<1152.&&world.y>=128.&&world.y<152.&&(cat==7.||mod(world.x,64.)<32.))world.x=1160.+mod(world.x-1160.,32.);else if(cat==7.)world.x-=32.;}').replaceAll('cat==3.','(cat==3.||cat==8.)');
  }
  findCells066(ppu,config,ids){
   const cells=super.findCells066(ppu,config,ids);
@@ -18,15 +18,18 @@ class SceneRenderer075 extends StateSceneRenderer072 {
   const base=ppu.f_bgPatternTable?256:0,blank=this.hash(new Uint8Array(64)),hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();let removed=0,live=0;
   const hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),damaged=new Map();
   for(let y=16;y<176;y++)for(let x=0;x<256;x++){
-   const src=this.sourceAt(s,origin.x+x,y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config!==6||![80,59,58].includes(r.id))continue;
+   const r=this.sourceRecordAt(s,origin.x+x,y,false);if(r?.config!==6||![80,59,58].includes(r.id))continue;
    const i=y*256+x,owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
    const wx=origin.x+x,bx=Math.floor(wx/32)*32-origin.x,by=16+Math.floor((y-16)/32)*32,key=bx+'/'+by;
    if(!damaged.has(key))damaged.set(key,!this.matches066(ppu,this.record066(6,r.id),bx,by));
    const j=y*320+x+32,actual=hashes[ppu.bgTileContext[j]],o=i*4;
    this.worldMeta[o]=255;this.worldMeta[o+1]=0;
    if(!damaged.get(key)){this.worldMeta[o+2]=0;live++;}
-   else if(actual===blank){this.worldMeta[o+2]=7;removed++;}
-   else this.worldMeta[o+2]=8;
+   else if(actual===blank||[66,67,71,72,87,88,217,219,220].includes(ppu.bgTileContext[j])||
+    (r.id===58&&y-by<8&&![218,13,204].includes(ppu.bgTileContext[j]))){// Only the vertical cavity needs the neighbouring wall. The
+    // fixed rail and deck must keep their own horizontal registration.
+    this.worldMeta[o+2]=7;removed++;}
+   else {this.worldMeta[o+2]=0;live++;}
   }
   this.stateStats066.spike075={removedPixels:removed,intactPixels:live,liveCHR:true};
  }

@@ -29,6 +29,11 @@
       return cpuWrite(address,value);
     };
     const ppu=nes.ppu,bgLine=ppu.renderBgScanline;
+    // A cached scanline points at live CHR Tile objects. JSON alone loses
+    // those identities, leaving stale pixels after a bank switch on resume.
+    const ppuToJSON=ppu.toJSON.bind(ppu),ppuFromJSON=ppu.fromJSON.bind(ppu);
+    ppu.toJSON=()=>({...ppuToJSON(),jpScanTileIds:ppu.scantile.map(t=>ppu.ptTile.indexOf(t))});
+    ppu.fromJSON=state=>{ppuFromJSON(state);if(Array.isArray(state.jpScanTileIds))for(let i=0;i<Math.min(32,state.jpScanTileIds.length);i++){const tile=state.jpScanTileIds[i];if(Number.isInteger(tile)&&tile>=0&&tile<ppu.ptTile.length)ppu.scantile[i]=ppu.ptTile[tile];}};
     ppu.bgTileIds=new Uint8Array(256*240);
     // Presentation metadata only: fine coordinates of each original BG pixel.
     ppu.bgFineUV=new Uint8Array(256*240);
@@ -120,11 +125,11 @@
       const ram=this.scanlineSecondaryOAM, saved=[];
       const hide=new Set(),entities=this.hdEntitySet?this.hdEntitySet():new Set([0]),a=this.spriteMem;
       const indices=this.hdSpriteIndices?this.hdSpriteIndices():new Set();
-      for(let i=0;i<64;i++)if(entities.has(this.entityOwners?.[i])||indices.has(i)){const o=i*4;hide.add(`${a[o]},${a[o+1]},${a[o+2]},${a[o+3]}`)}
+      for(let i=0;i<64;i++)if(entities.has(this.entityOwners?.[i])||indices.has(i)){const o=i*4;hide.add(a[o]|a[o+1]<<8|a[o+2]<<16|a[o+3]<<24)}
       for(let scan=Math.max(0,start);scan<Math.min(240,start+count);scan++) {
         for(let i=0;i<this.scanlineSpriteCount[scan];i++) {
           const o=scan*32+i*4;
-          if(hide.has(`${ram[o]},${ram[o+1]},${ram[o+2]},${ram[o+3]}`)) {saved.push([o,ram[o]]);ram[o]=255;}
+          if(hide.has(ram[o]|ram[o+1]<<8|ram[o+2]<<16|ram[o+3]<<24)) {saved.push([o,ram[o]]);ram[o]=255;}
         }
       }
       try {return original.call(this,start,count,priority);}
@@ -133,6 +138,8 @@
   }
   function restoreState(nes,s) {
     // JSNES.reset() recreates a built-in mapper. Keep our VRC2b instance.
+    // JSNES restores some arrays by reference. Keep saved states immutable.
+    s=JSON.parse(JSON.stringify(s));
     nes.cpu.fromJSON(s.cpu); nes.mmap.fromJSON(s.mmap);
     nes.ppu.fromJSON(s.ppu); nes.papu.fromJSON(s.papu);
     nes.ppu.presentationRevision=(nes.ppu.presentationRevision||0)+1;

@@ -11,7 +11,7 @@ class SceneRenderer088 extends SceneRenderer086 {
   if(this.wideWorld&&ppu?.nes&&this.worldCore088!==ppu.nes){this.wideWorld.reset();this.worldCore088=ppu.nes;}
   if(this.wideWorld&&s?.kind!=='rooms'&&ppu?.nes?.cpu.mem[0x2c]===4){
    const origin=this.getOrigin(s,ppu),surface=args[6];
-   if(surface)this.worldObservation088={stage:stage+1,cells:this.wideWorld.observe(stage,origin,(x,y)=>surface.codeAt(ppu.nes.cpu.mem,x,y)),origin};
+   if(surface&&!ppu.nes.worldTiles095)this.worldObservation088={stage:stage+1,cells:this.wideWorld.observe(stage,origin,(x,y)=>surface.codeAt(ppu.nes.cpu.mem,x,y)),origin};
   }
   return super.draw(...args);
  }

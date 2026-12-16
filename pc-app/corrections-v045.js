@@ -52,10 +52,10 @@ class CorrectedCampaignRenderer extends DetailedCampaignRenderer {
  }
  metadata(ppu,stage){
   if([1,3].includes(stage)&&this.coreFrames&&this.baseStateKeys){
-   const base=ppu.f_bgPatternTable?256:0;
+   const base=ppu.f_bgPatternTable?256:0,frameHashes=actors.tileHashes(ppu);
    for(let y=24;y<216;y+=8)for(let x=0;x<248;x+=8){
     const cells=[0,1,2,3].map(k=>{const j=(y+(k>>1)*8)*320+x+(k&1)*8+32;return {id:ppu.bgTileContext[j],pal:ppu.bgAttrContext[j]};});if(cells.some(c=>c.pal!==cells[0].pal))continue;
-    const hashes=cells.map(c=>this.hash(ppu.ptTile[base+c.id].pix)),keys=hashes.map(h=>h+'/'+cells[0].pal);if(keys.every(k=>this.baseStateKeys.has(k)))continue;
+    const hashes=cells.map(c=>frameHashes[base+c.id]),keys=hashes.map(h=>h+'/'+cells[0].pal);if(keys.every(k=>this.baseStateKeys.has(k)))continue;
     const key=hashes.join('/');let matched=this.coreAliasCache.get(key);
     if(matched===undefined){
      matched=null;
@@ -80,9 +80,10 @@ class CorrectedCampaignRenderer extends DetailedCampaignRenderer {
   if(this.visualClock?.nes!==nes||input<this.visualClock.input)this.visualClock={nes,input,value:input};
   else{if(!nes.cpu.mem[0x25])this.visualClock.value+=input-this.visualClock.input;this.visualClock.input=input;}
   args[3]=this.presentationTime=this.visualClock.value;
+  this.jawOverlay106=null;
   const rendered=super.draw(...args),stage=args[2],surface=args[6];
-  if(!this.reliefActive||!this.detailEnabled||stage!==7)return rendered;
-  this.compositeCanvas??=document.createElement('canvas');const c=this.compositeCanvas;c.width=1024;c.height=960;const x=c.getContext('2d');x.drawImage(rendered,0,0);
+  if(!this.reliefActive||stage!==7)return rendered;
+  this.compositeCanvas??=document.createElement('canvas');const c=this.compositeCanvas;c.width=1024;c.height=960;const x=c.getContext('2d');const separateJaw=window.wideBackgroundOnly088||document.body.dataset.display==='stretch';if(!separateJaw)x.drawImage(rendered,0,0);
   if(stage===7)for(const cell of this.jawCells||[]){
    const art=this.jawFrames?.get(cell.id);if(!art)continue;x.save();x.beginPath();
    for(let yy=Math.max(0,cell.y);yy<Math.min(240,cell.y+32);yy++){let start=-1;for(let xx=Math.max(0,cell.x);xx<=Math.min(256,cell.x+32);xx++){
@@ -90,6 +91,7 @@ class CorrectedCampaignRenderer extends DetailedCampaignRenderer {
     if(on&&start<0)start=xx;if(!on&&start>=0){x.rect(start*4,yy*4,(xx-start)*4,4);start=-1;}
    }}x.clip();x.drawImage(art,cell.x*4,cell.y*4,128,128);x.restore();
   }
+  if(separateJaw){this.jawOverlay106=c;return rendered;}
   return c;
  }
  decorateWholeFragment(source){

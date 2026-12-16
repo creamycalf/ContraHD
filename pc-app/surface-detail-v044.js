@@ -3,7 +3,7 @@
  * packed beside the full painting so the WebGL 1 eight-sampler limit remains.
  * These are relief approximations, not a replacement for actual 3D geometry. */
 class DetailedCampaignRenderer extends CinematicCampaignRenderer {
- constructor(){super();this.detailEnabled=true;this.detailReady=false;this.detailPackCache=new WeakMap();}
+ constructor(){super();this.detailEnabled=false;this.detailReady=false;this.detailPackCache=new WeakMap();}
  async init(){
   await super.init();if(!this.gl)return;
   this.hangarFloorKeys=new Set();this.alienCapKeys=new Set();
@@ -28,7 +28,7 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
    this.detailReady=true;
   }catch(error){this.detailError=String(error);}
   const control=document.getElementById('surface-detail');
-  if(control){control.checked=this.detailReady;control.disabled=!this.detailReady;control.addEventListener('change',()=>{this.detailEnabled=control.checked;});}
+  if(control){control.checked=false;control.disabled=!this.detailReady;control.addEventListener('change',()=>{this.detailEnabled=control.checked;});}
  }
  decorateWholeFragment(source){
   source=super.decorateWholeFragment(source);
@@ -54,8 +54,20 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
     return texture2D(originalPainting,vec2(.5+atlas.x*.5,atlas.y)).rgb;
    }
    float detailHeight(vec2 world,float cell){return dot(detailSwatch(world,cell),vec3(.2126,.7152,.0722));}
+   // Keep the original mineral color treatment independent of the rejected
+   // repeating texture layer. This changes RGB only, with no source offsets.
+   vec3 mineralStageOne106(vec3 c,vec2 p,float cat,float nativeArt){
+    if(sceneStage!=1.||nativeArt<.99||p.y<24.||cat==3.||cat==4.||cat==5.||cat==6.)return c;
+    vec4 env=environmentMask();float lum=sceneLuma(c);
+    float green=smoothstep(.006,.115,c.g-max(c.r,c.b)),blue=smoothstep(.005,.10,c.b-c.r);
+    float mask=smoothstep(.055,.19,lum)*(1.-clamp(env.r*3.,0.,1.))*(1.-green)*(1.-blue)*(1.-smoothstep(.05,.34,env.b));
+    float warm=smoothstep(.025,.15,c.r-c.b)*(1.-green);
+    vec3 neutral=mix(vec3(lum),c,.25)*vec3(.96,.99,1.04);
+    return mix(c,mix(c,neutral,warm*.85),mask);
+   }
    vec3 tactileScene(vec3 c,vec2 p,float cat,float nativeArt){
-    if(detailOn<.5||nativeArt<.99||p.y<24.||cat==3.||cat==4.||cat==6.)return c;
+    if(detailOn<.5)return mineralStageOne106(c,p,cat,nativeArt);
+    if(nativeArt<.99||p.y<24.||cat==3.||cat==4.||cat==6.)return c;
     vec4 env=environmentMask();
     float lum=sceneLuma(c),green=smoothstep(.006,.115,c.g-max(c.r,c.b));
     float blue=smoothstep(.005,.10,c.b-c.r);
@@ -149,15 +161,17 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
   super.buildWholeState(ppu,s,boss,origin);
   if(!this.detailEnabled||!this.detailReady||!this.reliefActive||boss||![7,8].includes(s.stage))return;
   const base=ppu.f_bgPatternTable?256:0,hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),m=this.worldMeta,hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
+  const eligibleTiles=new Uint8Array(1024),keys=s.stage===7?this.hangarFloorKeys:this.alienCapKeys;
+  for(let id=0;id<256;id++)for(let pal=0;pal<4;pal++)eligibleTiles[id+pal*256]=keys.has(hashes[id]+'/'+pal*4)?1:0;
   let restored=0;
   for(let y=24;y<240;y++)for(let x=0;x<256;x++){
-   const i=y*256+x,o=i*4,j=y*320+x+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],key=hashes[id]+'/'+pal;
-   const eligible=s.stage===7?this.hangarFloorKeys.has(key):this.alienCapKeys.has(key);if(!eligible)continue;
-   const src=this.sourceAt(s,origin.x+x,origin.y+y,false);if(!src)continue;
-   const r=this.sourceRecords[src.map.recs[src.index]];
+   const i=y*256+x,o=i*4,j=y*320+x+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];
+   if(!eligibleTiles[id+pal*64])continue;
+   const wx=origin.x+x,map=s.maps[Math.floor(wx/256)],index=(y>>3)*32+((wx&255)>>3);if(!map)continue;
+   const r=this.sourceRecords[map.recs[index]];
    // Only the observed hangar floor transition and unchanged alien ground
    // caps are scenery. Never apply this to claws, mouths, eyes or erasers.
-   if(s.stage===7?!(r?.config===6&&r.id===17&&[80,81,82,157].includes(id)&&pal===0):!(r?.config===7&&[2,3,18,19].includes(id)&&pal===4&&id===src.map.ids[src.index]&&pal===src.map.pals[src.index]))continue;
+   if(s.stage===7?!(r?.config===6&&r.id===17&&[80,81,82,157].includes(id)&&pal===0):!(r?.config===7&&[2,3,18,19].includes(id)&&pal===4&&id===map.ids[index]&&pal===map.pals[index]))continue;
    const owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
    if(m[o]!==255||m[o+2]!==0){m[o]=255;m[o+2]=0;restored++;}
   }
@@ -181,7 +195,9 @@ class DetailedCampaignRenderer extends CinematicCampaignRenderer {
   // change. Track the exact source identity as well as the packed object.
   if(this.detailBoundTarget!==target||this.detailBoundArt!==art||this.detailBoundSource!==original){
    gl.activeTexture(gl.TEXTURE4);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[4]);
-   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,target);
+   // A stage change already installed the unpacked texture in the parent.
+   // Re-upload only for a packed atlas or an in-place detail toggle.
+   if(packed||!this.rawBound115)gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,target);
    this.detailBoundTarget=target;this.detailBoundArt=art;this.detailBoundSource=original;
   }
   gl.uniform1f(u('detailPacked'),packed?1:0);gl.uniform1f(u('detailOn'),packed?1:0);

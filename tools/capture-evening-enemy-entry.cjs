@@ -1,0 +1,12 @@
+/* Current ordinary-menu enemy edge review, screenshots before regression. */
+const fs=require('fs'),path=require('path'),{chromium}=require('playwright'),{createDevServer}=require('./serve-dev.cjs');
+const R=path.resolve(__dirname,'..'),Q=path.join(R,'verification-current/evening-enemy-entry');fs.mkdirSync(Q,{recursive:true});
+(async()=>{const server=createDevServer();await new Promise(r=>server.listen(0,'127.0.0.1',r));const b=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});const report={scope:'Actual menu and ordinary buttons; no state injection. Edge candidate frames need visual review; no full-route claim.',cases:[],errors:[]};try{const p=await b.newPage({viewport:{width:1280,height:720}});p.on('pageerror',e=>report.errors.push(String(e)));await p.addInitScript(()=>{CONTRA_NEW_ART_TRIAL_DEFAULT=true;CONTRA_WIDE_LAYOUT_DEFAULT=true;CONTRA_PC_FULL_ATLAS=true;});await p.goto(`http://127.0.0.1:${server.address().port}/pc-app/preview.html`);await p.waitForFunction(()=>campaign059?.ready&&renderAssetsReady,null,{timeout:180000});await p.evaluate(()=>{verifying=true;const prior=begin;begin=async(...a)=>{try{return await prior(...a);}finally{paused=true;}};});
+for(let stage=1;stage<=8;stage++){
+ await p.evaluate(()=>campaign059.home());await p.click('#practice');await p.locator('#stage-grid .mission').nth(stage-1).click();await p.click('#launch-run');await p.waitForFunction(()=>started&&!booting);
+ let state;for(let batch=0;batch<180;batch++){
+ state=await p.evaluate(()=>{paused=true;deferFramePaint=true;try{for(let i=0;i<8;i++){for(let k=0;k<8;k++)[1,7].includes(k)||k===0&&Math.floor(frame/36)%2?nes.buttonDown(1,k):nes.buttonUp(1,k);tick();}}finally{deferFramePaint=false;}
+ const enemies=Array.from({length:16},(_,slot)=>{const p=ContraJP.getEntity(nes.ppu,slot+10);return p?{slot,x:p.x,y:p.y,w:p.w,h:p.h}:null}).filter(Boolean);return {frame,enemies,edge:enemies.some(e=>e.x<24||e.x+e.w>232)};});if(state.edge)break;
+ }
+ for(const mode of ['stretch','wide']){await p.evaluate(mode=>{document.body.dataset.display=mode;setWidescreenAspect('auto',false);releaseKeys();paint();},mode);const file=`stage${stage}-${mode}.png`;await p.screenshot({path:path.join(Q,file)});report.cases.push({stage,mode,file,...state});}console.log('enemy review stage',stage,'edge',state.edge);
+} }catch(e){report.errors.push(String(e.stack||e));}finally{fs.writeFileSync(path.join(Q,'report.json'),JSON.stringify(report,null,2));await b.close();server.close();}})();

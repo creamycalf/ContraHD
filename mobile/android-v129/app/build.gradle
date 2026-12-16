@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+def test135 = project.hasProperty('test135')
+def signingRoot = file('../../../build-cache/mobile-signing')
+android {
+ namespace 'local.contrahd.playtest'
+ compileSdk 36
+ androidResources { noCompress += ['m4a'] }
+ buildToolsVersion '36.0.0'
+ defaultConfig { applicationId (test135 ? "local.contrahd.test135" : "io.github.creamycalf.contrahd"); manifestPlaceholders = [appTitle: test135 ? '魂斗罗HD 测试' : '魂斗罗HD']; minSdk 26; targetSdk 35; versionCode 135; versionName '0.135' }
+ sourceSets { main.res.srcDir "../../../build-cache/icon130"; main.assets.srcDir (test135 ? '../../../build-cache/test135' : '../../../build-cache/public135') }
+ signingConfigs { trial { storeFile new File(signingRoot,'release135.p12'); storePassword new File(signingRoot,'release135.pass').text.trim(); keyAlias 'contrahd'; keyPassword storePassword } }
+ buildTypes { release { signingConfig signingConfigs.trial; minifyEnabled false;  } }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+
+

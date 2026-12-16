@@ -2,7 +2,7 @@
  * Match a displayed subset to a full original pose so edge clipping never
  * shrinks a Boss or stretches half of a soldier into a complete figure. */
 class CampaignActorPresenter extends ActorPresenter {
- constructor(){super();this.campaign=[];this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
+ constructor(){super();this.campaign=[];this.protected116=null;this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
  async init(){
   await super.init();this.ready=false;
   const pages=await fetch('../art/v011-campaign/reference/actor-sheets.json').then(r=>r.json());
@@ -25,7 +25,7 @@ class CampaignActorPresenter extends ActorPresenter {
    }
   }));this.campaign.push(...frames);return frames;
  }
- reset(){super.reset();this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
+ reset(){super.reset();this.protected116=null;this.poseCache=new WeakMap();this.hashCache=new WeakMap()}
  resolve(nes,p){if(!this.ready||!p)return null;if(nes.cpu.mem[0x300]===0x91)return this.resolveEnemy(nes,p,-10);if(nes.cpu.mem[0x40]!==0)return null;const key=ContraJP.shapeKey(nes.ppu,p),s=this.frames.get(key);if(s)return {...s,flip:false,key};const f=this.frames.get(ContraJP.shapeKey(nes.ppu,p,true));return f?{...f,flip:true,key}:null}
  tileHashes(ppu){let cache=this.hashCache.get(ppu);if(cache?.revision===ppu.presentationRevision)return cache.hashes;const hashes=ppu.ptTile.map(t=>{let h=2166136261;for(const v of t.pix)h=Math.imul(h^v,16777619)>>>0;return h});this.hashCache.set(ppu,{revision:ppu.presentationRevision,hashes});return hashes}
  resolveEnemy(nes,p,slot,pool=this.campaign,namespace='world'){
@@ -53,8 +53,12 @@ class CampaignActorPresenter extends ActorPresenter {
   }
   cache.poses.set(key,null);return null;
  }
- hiddenEntities(nes,hd){const hidden=new Set();if(!hd||!this.ready)return hidden;const key=[nes.ppu.presentationRevision,nes.cpu.mem[0x40],nes.cpu.mem[0x300]].join('/'),cached=this.hiddenCache.get(nes.ppu);if(cached?.key===key)return cached.hidden;if(this.resolve(nes,ContraJP.getPlayer(nes.ppu)))hidden.add(0);for(let entity=2;entity<26;entity++)if(this.resolveEnemy(nes,ContraJP.getEntity(nes.ppu,entity),entity-10))hidden.add(entity);this.hiddenCache.set(nes.ppu,{key,hidden});return hidden}
- player(ctx,nes){const p=ContraJP.getPlayer(nes.ppu),s=this.resolve(nes,p);if(!s?.paletteMap)return super.player(ctx,nes);this.lastDraw={visible:true,label:'source-pose-hd',index:s.index,source:s.source,flip:s.flip,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts};this.drawCampaignFrame(ctx,nes,p,s)}
+ hiddenEntities(nes,hd){const hidden=new Set();if(!hd||!this.ready)return hidden;const key=[nes.ppu.presentationRevision,nes.cpu.mem[0x40],nes.cpu.mem[0x300]].join('/'),cached=this.hiddenCache.get(nes.ppu);if(cached?.key===key)return cached.hidden;if(nes.cpu.mem[0x2c]===9||this.resolve(nes,ContraJP.getPlayer(nes.ppu)))hidden.add(0);for(let entity=2;entity<26;entity++)if(this.resolveEnemy(nes,ContraJP.getEntity(nes.ppu,entity),entity-10))hidden.add(entity);this.hiddenCache.set(nes.ppu,{key,hidden});return hidden}
+ player(ctx,nes){
+  const p=ContraJP.getPlayer(nes.ppu),s=this.resolve(nes,p),m=nes.cpu.mem;
+  // An omitted OAM pose is a blink. Do not composite a previous life.
+  if(!p){this.lastDraw={visible:false,label:'original-hidden'};return;}
+  if(!s?.paletteMap)return super.player(ctx,nes);this.lastDraw={visible:true,label:'source-pose-hd',index:s.index,source:s.source,flip:s.flip,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts};this.drawCampaignFrame(ctx,nes,p,s)}
  clipRaster(ctx,ppu,p,frame){
   const completePlatform=frame?.config===2&&frame.code===72;
   super.clipRaster(ctx,ppu,p,completePlatform);const ids=new Set(p.parts.map(s=>[s.y-1,s.tile,s.attr,s.x].join('/'))),ram=ppu.scanlineSecondaryOAM;
@@ -73,7 +77,35 @@ class CampaignActorPresenter extends ActorPresenter {
  enemies(ctx,nes){
   this.enemiesDrawn=[];const visible=Array.from({length:24},(_,i)=>({slot:i-8,p:ContraJP.getEntity(nes.ppu,i+2)})).filter(v=>v.p).sort((a,b)=>Math.min(...b.p.parts.map(s=>s.oam))-Math.min(...a.p.parts.map(s=>s.oam)));for(const {slot,p}of visible){
    const s=this.resolveEnemy(nes,p,slot);
-   if(s)this.drawCampaignFrame(ctx,nes,p,s);
+   if(s){
+    // The eight displayed bullet entities alternate between sixteen ROM slots.
+    const index=slot+8,display=nes.worldDisplay096?.displayed;
+    const current=display?.stage===nes.cpu.mem[0x30];
+    const shots=current?display.projectiles:[...(nes.liveProjectiles092?.slots.values()||[])];
+    const counter=current?display.counter:nes.cpu.mem[0x1a];
+    const shot=index>=0&&index<8?shots.find(v=>v.slot===index*2+(counter&1)):null;
+    ctx.save();ctx.globalAlpha*=nes.liveProjectiles092?.context()?.originalRange?(shot?.rangeOpacity??1):1;
+    if(level===4&&slot>=0&&p.h>=20&&p.h<=36&&p.w<=32&&nes.cpu.mem[0x528+slot]===0){
+     const bottom=poseBottom124(s,p),edge=Math.round(bottom/16)*16;
+     if(Math.abs(bottom-edge)<=7)ctx.translate(0,(snowContact124(edge,(renderer.wholeStats?.origin?.x||0)+p.x+p.w/2)-bottom)*4);
+    }
+    if(slot<0){
+     const shift=launchShift132(nes,p);
+     ctx.translate(shift.x*4,shift.y*4);
+    }
+    this.drawCampaignFrame(ctx,nes,p,s);
+    if(slot>=0&&(/^combat-0\/[0-4]$/.test(s.index)||s.index==='combat-1/1'||level===0&&p.w<=12&&p.h<=16&&renderer.wholeStats?.origin?.x===3072)){
+     const cx=(p.x+p.w/2)*4,cy=(p.y+p.h/2)*4;
+     const mark=this.mark122??=document.createElement('canvas');
+     if(mark.width!==32){mark.width=mark.height=32;
+      const g=mark.getContext('2d'),a=g.createRadialGradient(14,13,1,16,16,14);
+      ['#fffbe4','#ffd953','#f64b15','#551808','#160d08'].forEach((c,i)=>a.addColorStop(i/4,c));
+      g.fillStyle=a;g.beginPath();g.arc(16,16,14,0,7);g.fill();}
+     const size=Math.max(32,p.w*4+6);
+     ctx.drawImage(mark,cx-size/2,cy-size/2,size,size);
+    }
+    ctx.restore();
+   }
    this.enemiesDrawn.push({slot,label:s?'source-pose-hd':'original-frame',index:s?.index,source:s?.source,flip:s?.flip,flipY:s?.flipY,x:p.x,y:p.y,w:p.w,h:p.h,parts:p.parts});
   }
  }

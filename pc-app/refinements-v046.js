@@ -140,7 +140,9 @@ class RefinedCampaignParticles extends DreadCampaignParticles {
   if(stage>=5){x.fillStyle=stage===7?'rgba(4,2,12,.16)':'rgba(3,9,18,.11)';x.fillRect(0,0,1024,960);}
   const glow=(px,py,r,color,power)=>{const g=x.createRadialGradient(px*4,py*4,0,px*4,py*4,r*4);g.addColorStop(0,color.replace('POWER',String(power)));g.addColorStop(1,color.replace('POWER','0'));x.fillStyle=g;x.fillRect((px-r)*4,(py-r)*4,r*8,r*8);};
   const arc=(px,py,length,seed,power,color)=>{x.save();x.strokeStyle=color;x.shadowColor=color;x.shadowBlur=12;x.globalAlpha=power;x.lineWidth=1.8;x.beginPath();x.moveTo(px*4,py*4);for(let j=1;j<=9;j++)x.lineTo((px+Math.sin(j*2.71+seed+Math.floor(time*18))*2.2)*4,(py+j*length/9)*4);x.stroke();x.globalAlpha*=.55;x.beginPath();x.moveTo(px*4,(py+length*.45)*4);x.lineTo((px+6)*4,(py+length*.72)*4);x.lineTo((px+4)*4,(py+length*.88)*4);x.stroke();x.restore();this.refinedWeather.arcs++;};
-  if(stage===5||stage===6){
+  // Stage7 has open black space here. Synthetic lamp housings and their
+  // clipped glow formed grey rectangular cards; native mechanisms stay below.
+  if(stage===5){
    for(let k=-1;k<5;k++){
     const wx=Math.floor(origin.x/72)*72+k*72+23,px=wx-origin.x,py=35+mod(Math.floor(wx/72)*17,38);if(px<3||px>253)continue;
     const phase=mod(time+wx*.019,3.4),fault=phase<.72,power=fault?(.28+.36*Math.abs(Math.sin(time*19+wx))):.12;
