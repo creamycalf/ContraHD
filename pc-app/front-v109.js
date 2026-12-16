@@ -55,9 +55,8 @@
  },true);
  campaignReady059.then(()=>{
   const fit=$('display-fit');
-  fit.innerHTML='<option value="wide">等比宽屏</option><option value="stretch">宽屏拉伸</option><option value="original">原比例</option>';
-  fit.value=c.profile.settings.sceneDisplayMode==='original'?'original':c.profile.settings.fit133==='stretch'?'stretch':'wide';
-  fit.addEventListener('change',()=>{c.profile.settings.fit133=fit.value},true);
+  fit.innerHTML='<option value="stretch">宽屏拉伸</option><option value="original">原比例</option>';
+  fit.value=c.profile.settings.sceneDisplayMode==='original'?'original':'stretch';
   document.body.dataset.display=fit.value;
   const settings=document.querySelector('.settings');
   for(const [id,title] of [['life116','30 条命'],['spread116','默认散弹枪']]){
