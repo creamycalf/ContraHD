@@ -63,7 +63,9 @@ def ambience(start,length):
  section[:len(fade)]*=fade
  section[-len(fade):]*=fade[::-1]
  return section
-mix=np.concatenate([mix[:samples(8)],ambience(4.98,6.4),mix[samples(8):samples(17.6)],ambience(11.38,3.2),mix[samples(17.6):]])
+intro=mix[:samples(17.6)]
+if not short_intro:intro=np.concatenate([intro[:samples(8)],ambience(4.98,6.4),intro[samples(8):]])
+mix=np.concatenate([intro,ambience(11.38,3.2),mix[samples(17.6):]])
 assert len(mix)==sum(b*12*1600 for _,b,_ in shots)
 audio=(.89*np.tanh(mix*1.34)).astype('float32')
 print('peak',abs(audio).max(),'rms',np.std(audio))

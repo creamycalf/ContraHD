@@ -4,7 +4,8 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance,ImageOps
 import numpy as np, subprocess as sp, math,sys,functools,json,bisect
 R=Path(__file__).resolve().parents[1]
 V=R/'verification-current'
-OUT=R/'video/trailer137-final';OUT.mkdir(exist_ok=True)
+short_intro='--v138' in sys.argv
+OUT=R/('video/trailer138' if short_intro else 'video/trailer137-final');OUT.mkdir(exist_ok=True)
 W,H=1920,1080
 gold='#ffd77e';white='#fff5df';red='#ef3921'
 def folder(s):return V/f'v117-{s}-dev'
@@ -126,6 +127,9 @@ shots=[
  ('turret',4,1904),('burst',4,1341),('alien',2,4009),('press',4,3697),
  ('dash',2,3472),('fall',2,1076),('red',2,1523),('laser',2,4241),
  ('final',6,4345),('escape',8,4472),('end',10,0)]
+
+if short_intro:
+ shots=[shot for shot in shots if shot[0] not in ('palms','river')]
 
 def render(mode,j,n,a):
  u=j/n;d=min(j,n-j)

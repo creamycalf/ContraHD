@@ -26,6 +26,10 @@ def title(im):
  text(im,540,1702,'个人爱好，非商用  ·  原版归 Konami 所有',29,white,False,'c',0)
  return im
 plan=[('bridge',144,104),('nature',96,0),('face',72,0),('falls',96,1001),('cascade',96,0),('snow',96,2281),('sound',96,3532),('story',96,520),('challenge',96,1248),('action',96,0),('end',120,0)]
+starts=[0,8,17.6,20.8,24,28.8,32.8,38.4,41.6,58.4,64.8]
+if short_intro:
+ plan=[shot for shot in plan if shot[0]!='nature']
+ starts=[0]+[round(t-6.4,1) for t in starts[2:]]
 def image(mode,j,n,a):
  u=j/n
  if mode in ['nature','cascade']:
@@ -71,15 +75,15 @@ def image(mode,j,n,a):
  return flash(out,j)
 if __name__=='__main__':
  title(tallfaces(0)).save(OUT/'cover-vertical.jpg',quality=96)
- sheet=Image.new('RGB',(1080,1152))
+ sheet=Image.new('RGB',(1080,384*((len(plan)+4)//5)))
  for i,(m,n,a) in enumerate(plan):
   sheet.paste(image(m,37,n,a).resize((216,384)),(i%5*216,i//5*384))
- sheet.crop((0,0,1080,1152)).save(OUT/'vertical-preview.jpg',quality=94)
+ sheet.crop((0,0,1080,384*((len(plan)+4)//5))).save(OUT/'vertical-preview.jpg',quality=94)
  if 'preview' in sys.argv:sys.exit()
  audio=np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',str(OUT/'ContraHD-1080p.mp4'),'-vn','-f','f32le','-ar','48000','-']),np.float32).reshape(-1,2)
  # Retain the same 150 bpm grid across all cuts.
  parts=[]
- for (mode,n,a),t in zip(plan,[0,8,17.6,20.8,24,28.8,32.8,38.4,41.6,58.4,64.8]):
+ for (mode,n,a),t in zip(plan,starts,strict=True):
   data=audio[round(t*48000):round(t*48000)+1600*n].copy()
   data[:320]*=np.linspace(0,1,320)[:,None];data[-320:]*=np.linspace(1,0,320)[:,None]
   parts.append(data)
