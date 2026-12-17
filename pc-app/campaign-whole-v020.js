@@ -309,6 +309,27 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.worldMeta);
   gl.activeTexture(gl.TEXTURE5);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.meta);
   if(this.boundBaseStateStage!==stage){gl.activeTexture(gl.TEXTURE6);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,this.stageAtlases[stage].tileArt);this.boundBaseStateStage=stage;}
+  // During continuous mobile play the three variants may not be preloaded.
+  // Only the mouth changes, all three canvases share the registered atlas.
+  const states140=stage===2&&art===s&&this.guardianStates066;
+  const previous140=this.guardianBinding140;
+  if(states140&&!preparedPainting&&previous140&&previous140.states===states140&&
+     previous140.original===art.originalImage&&previous140.image!==art.image&&
+     states140.includes(art.image)&&this.boundPainting===null&&
+     this.wholeTextures[2]===previous140.texture){
+   const src=art.image,dx=Math.floor(src.width*110/768),dy=Math.floor(src.height*94/896);
+   const w=Math.ceil(src.width*146/768)-dx,h=Math.ceil(src.height*162/896)-dy;
+   const patch=this.mouthPatch140??=document.createElement('canvas');
+   if(patch.width!==w||patch.height!==h){patch.width=w;patch.height=h;}
+   const ctx=patch.getContext('2d');ctx.clearRect(0,0,w,h);
+   ctx.drawImage(src,dx,dy,w,h,0,0,w,h);
+   gl.activeTexture(gl.TEXTURE2);
+   gl.texSubImage2D(gl.TEXTURE_2D,0,dx,dy,gl.RGBA,gl.UNSIGNED_BYTE,patch);
+   this.boundPainting=art;
+   this.mouthUpdates140=(this.mouthUpdates140||0)+1;
+  }
+  this.guardianBinding140=states140&&!preparedPainting&&states140.includes(art.image)?
+   {states:states140,image:art.image,texture:this.wholeTextures[2],original:art.originalImage}:null;
   this.rawBound115=this.boundPainting!==art;
   if(this.boundPainting!==art){if(!preparedPainting){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.image);}gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,art.registration.width,art.registration.height,0,gl.RGBA,gl.UNSIGNED_BYTE,art.field);if(!preparedOriginal){gl.activeTexture(gl.TEXTURE4);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.originalImage||art.image);}this.boundPainting=art;}
   // Optional presentation-only textures. No effect on earlier renderers.

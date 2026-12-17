@@ -1,3 +1,5 @@
+安卓 v0.141 候选见 docs/HANDOFF_v141.md。
+v0.139 正式包已发布，见 docs/HANDOFF_v139.md。
 v138 宣传片候选见 docs/HANDOFF_v138.md，输出 video/trailer138。
 v137 宣传片候选见 [补录交接](docs/HANDOFF_v137_2026-12-17.md)。横竖版位于 video/trailer137-final。
 
