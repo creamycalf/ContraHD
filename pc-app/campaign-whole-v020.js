@@ -194,20 +194,28 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   this.wholeTileStates106=tiles;
   const aliveBodies=new Set();for(const t of tiles)if(t.continuous&&t.occupied)aliveBodies.add(t.key);
   let masterPixels=0,dynamicPixels=0;
+  const baseRoom=s.stage===2||s.stage===4, jungle=s.stage===1||s.stage===3;
+  const hasVoid=!boss&&s.kind!=='vertical'&&s.kind!=='rooms';
   for(const t of tiles){const {x,y,src,view,pal,id,policy,layered,surface}=t,r=this.sourceRecords[src.map.recs[src.index]],dynamic=!t.same&&!layered;let cat=0;
    const code=this.sourceSurface?.codes;
+   const coherent=t.continuous&&aliveBodies.has(t.key)&&(t.same||t.occupied);
+   const baseKey=baseRoom?hashes[id]+'/'+pal:null;
+   const baseCell=baseRoom&&this.baseStateKeys?.has(baseKey);
+   const baseSlot=baseCell?this.stageAtlases[s.stage-1].tiles.get(baseKey):0;
+   const baseCat=jungle&&pal===0&&r?2:0;
+   const water=r&&pal===12,falls=water&&s.stage===3&&r.config===2;
    for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;const i=yy*256+xx,o=i*4,owner=ppu.pixrendered[i]&255,protectedSprite=owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);
-    const topVoid=!boss&&s.kind!=='vertical'&&s.kind!=='rooms'&&yy<16;
+    const topVoid=hasVoid&&yy<16;
     if(!dynamic&&!protectedSprite&&!topVoid){pixels[o]=255;masterPixels++;}else dynamicPixels++;
-    if(r&&pal===12&&(code?.[i]===2||s.stage===3&&r.config===2))cat=1;else if([1,3].includes(s.stage)&&pal===0&&r)cat=2;else cat=0;
+    cat=falls||water&&code?.[i]===2?1:baseCat;
     // A changed native tile never replaces its unchanged 32px neighbours.
     // In clean-plate zones, erasers reveal the same continuous painting;
     // live foreground is composited with its original pixel/palette mask.
-    const coherent=t.continuous&&aliveBodies.has(t.key)&&(t.same||t.occupied);
+
     if((coherent||layered&&!surface)&&!protectedSprite&&!topVoid){const j=yy*320+xx+32,v=ppu.ptTile[base+id].pix[ppu.bgUVContext[j]],background=policy.backgroundValues[pal],hole=t.matte?t.matte[(yy-t.my)*32+xx-t.mx]:0;cat=coherent?5:t.continuous?(t.occupied?5:0):hole===2?4:t.occupied?3:0;if(!coherent&&background?.includes(v)&&hole!==2)cat=0;}
     // Compose the complete current mechanism cell. A source-pixel recolor
     // mask would turn its smooth metal back into a native pixel outline.
-    if([2,4].includes(s.stage)&&this.baseStateKeys?.has(hashes[id]+'/'+pal)&&!protectedSprite&&!topVoid){pixels[o]=255;cat=6;const slot=this.stageAtlases[s.stage-1].tiles.get(hashes[id]+'/'+pal),j=yy*320+xx+32,uv=ppu.bgUVContext[j];this.meta[o]=slot%255+1;this.meta[o+1]=uv&7;this.meta[o+2]=uv>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
+    if(baseCell&&!protectedSprite&&!topVoid){pixels[o]=255;cat=6;const slot=baseSlot,j=yy*320+xx+32,uv=ppu.bgUVContext[j];this.meta[o]=slot%255+1;this.meta[o+1]=uv&7;this.meta[o+2]=uv>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
     if(s.stage===6&&origin.x+xx>=3264&&cat===5&&this.stage6GateMask106&&!this.stage6GateMask106.at(origin.x+xx,yy))cat=0;
     pixels[o+1]=view;pixels[o+2]=cat;pixels[o+3]=pal/4;
    }

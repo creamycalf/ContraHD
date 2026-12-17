@@ -243,13 +243,21 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   if(s.stage===8){
    // The walkway is one continuous surface beneath the live organs.
    // Never alternate between the intact and damaged cap under a mouth.
-   for(let y=176;y<224;y++)for(let x=0;x<256;x++){
-    const i=y*256+x;
-    if(protect(i))continue;
-    const id=this.sourceRecordAt(s,origin.x+x,y,false)?.id;
-    const wall=[60,63,64,65].includes(id);
-    if((wall&&[0,2,3,18,19].includes(ppu.bgTileContext[y*320+x+32]))||[73,74,75,105,106,107,108,109,110,111,112].includes(id)){
-     m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;
+   // Each source record spans one world-aligned 8x8 tile.
+   for(let y=176;y<224;y+=8)for(let left=0;left<256;){
+    const right=Math.min(256,left+8-((origin.x+left)&7));
+    const id=this.sourceRecordAt(s,origin.x+left,y,false)?.id;
+    const wall=id===60||id>=63&&id<=65;
+    const cap=id>=73&&id<=75||id>=105&&id<=112;
+    const start=left;left=right;
+    if(!wall&&!cap)continue;
+    for(let yy=y;yy<y+8;yy++)for(let x=start;x<right;x++){
+     const i=yy*256+x;
+     if(protect(i))continue;
+     const tile=ppu.bgTileContext[yy*320+x+32];
+     if(cap||tile===0||tile===2||tile===3||tile===18||tile===19){
+      m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;
+     }
     }
    }
    // Retain the native large-head jaw frames elsewhere in stage eight.
