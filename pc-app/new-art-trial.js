@@ -88,7 +88,7 @@
      for(const param of [gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,param,gl.CLAMP_TO_EDGE);
      gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,a.destroyedImage);r.destroyedTexture=a.destroyedTexture;
     }
-    r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};paint();
+    r.boundPainting=null;r.detailBoundTarget=null;window.newArtTrialAudit={enabled:true,loaded:[...this.originals.keys()],failures:this.failures};if(!booting)paint();
    }catch(e){this.failures[stage]=e.message;window.newArtTrialAudit={enabled:this.enabled,loaded:[...this.originals.keys()],failures:this.failures};}finally{this.loading.delete(stage);}
   }
   restore(){const r=this.r;for(const [stage,o]of this.originals){const s=r.worldStages[stage-1];s.image=o.image;s.originalImage=o.originalImage;if(stage===1){if(o.destroyedTexture){const active=r.destroyedTexture;r.destroyedTexture=o.destroyedTexture;if(active&&active!==o.destroyedTexture)r.gl.deleteTexture(active);}r.unifiedStageOne.originalImage=o.unifiedOriginal;r.previousStageOne.originalImage=o.previousOriginal;}delete s.trialAsset;if(o.unified)r.unifiedStageOne.image=o.unified;if(o.previous)r.previousStageOne.image=o.previous;if(o.snow)[r.snowOriginal062,r.snowComposed062]=o.snow;if(o.guardian)r.guardianStates066=o.guardian;}this.originals.clear();r.boundPainting=null;r.detailBoundTarget=null;}

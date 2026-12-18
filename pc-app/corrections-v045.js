@@ -263,6 +263,11 @@ class StateVisibleCampaignActors extends ShapeAwareCombatActors {
   for(let i=0;i<a.length;i+=4){const lum=a[i]*.213+a[i+1]*.715+a[i+2]*.072;a[i]=Math.min(255,lum*1.16+6);a[i+1]=Math.min(255,lum*.95+4);a[i+2]=lum*.59;}
   x.putImageData(im,0,0);this.bronzeJoints.set(key,c);return {image:c,sx:0,sy:0,sw:c.width,sh:c.height};
  }
+ barrierSource143(ctx,nes){
+  const campaign=window.campaign059;
+  if(campaign?.drawTinted143)return campaign.drawTinted143(ctx,(x,n)=>super.player(x,n),nes);
+  return super.player(ctx,nes);
+ }
  player(ctx,nes){
   const p=ContraJP.getPlayer(nes.ppu),timer=nes.cpu.mem[0xb0];
   this.barrierStats={active:timer>0,timer,visible:!!p};
@@ -270,8 +275,11 @@ class StateVisibleCampaignActors extends ShapeAwareCombatActors {
   // Draw the exact existing HD pose once into an isolated layer. A colored
   // contour is derived from its alpha and native visible rows, never a new
   // animation or an actor restored during the ROM's invisible frames.
-  const c=document.createElement('canvas');c.width=1024;c.height=960;const x=c.getContext('2d');super.player(x,nes);
-  const glow=document.createElement('canvas');glow.width=1024;glow.height=960;const gx=glow.getContext('2d');gx.drawImage(c,0,0);gx.globalCompositeOperation='source-in';gx.fillStyle='#a8ecff';gx.fillRect(0,0,1024,960);
+  const layer=()=>{const canvas=document.createElement('canvas');canvas.width=1024;canvas.height=960;return canvas;};
+  const c=this.barrierPlayer143??=layer(),x=c.getContext('2d');
+  x.clearRect(0,0,1024,960);x.save();try{this.barrierSource143(x,nes)}finally{x.restore()}
+  const glow=this.barrierGlow143??=layer(),gx=glow.getContext('2d');
+  gx.clearRect(0,0,1024,960);gx.drawImage(c,0,0);gx.globalCompositeOperation='source-in';gx.fillStyle='#a8ecff';gx.fillRect(0,0,1024,960);gx.globalCompositeOperation='source-over';
   ctx.save();this.clipRaster(ctx,nes.ppu,p);ctx.globalAlpha=.38+.12*Math.sin(nes.cpu.mem[0x1a]*.32);ctx.shadowColor='#92e5ff';ctx.shadowBlur=12;ctx.drawImage(glow,0,0);ctx.restore();ctx.drawImage(c,0,0);
   ctx.save();this.clipRaster(ctx,nes.ppu,p);ctx.globalAlpha=.18+.1*Math.sin(nes.cpu.mem[0x1a]*.32);ctx.drawImage(glow,0,0);ctx.restore();
  }

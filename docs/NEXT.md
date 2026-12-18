@@ -1,3 +1,4 @@
+安卓 v0.143 切图与护盾检查见 docs/HANDOFF_v143.md。
 安卓 v0.142 候选见 docs/HANDOFF_v142.md。
 安卓 v0.141 候选见 docs/HANDOFF_v141.md。
 v0.139 正式包已发布，见 docs/HANDOFF_v139.md。

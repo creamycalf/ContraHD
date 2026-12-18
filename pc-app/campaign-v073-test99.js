@@ -76,7 +76,7 @@ window.campaign059=campaign059;
  const drawPlayer=actors.player.bind(actors);
  // Base rooms also use the common roll sprites, which bypass paletteArt.
  // Tint the final source crop for every player path, never the enemy atlas.
- actors.player=function(ctx,...args){
+ c.drawTinted143=function(ctx,drawPlayer,...args){
   if(c.profile.run?.character!=='red')return drawPlayer(ctx,...args);
   const draw=ctx.drawImage;
   ctx.drawImage=function(image,...a){
@@ -87,6 +87,11 @@ window.campaign059=campaign059;
   try{return drawPlayer(ctx,...args)}finally{ctx.drawImage=draw}
  };
 
+ actors.player=function(ctx,...args){
+  // Barrier poses are tinted at their source, before the full-screen passes.
+  if(args[0]?.cpu.mem[0xb0]&&this.barrierSource143)return drawPlayer(ctx,...args);
+  return c.drawTinted143(ctx,drawPlayer,...args);
+ };
  // Native fallback pixels are recolored only at nontransparent P1 OAM pixels
  // whose actual raster color matches that sprite. No palette/RAM edits.
  const nativeOnFrame=onFrame;
