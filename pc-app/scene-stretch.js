@@ -60,6 +60,7 @@
   if(level===0)drawLeaves111(x,left,width);
   if(level===7&&renderer.jawOverlay106)x.drawImage(renderer.jawOverlay106,left,0,width,960);
   if(renderer.mechanismOverlay066)drawMechanismStretch106(x,renderer.mechanismOverlay066,renderer.mechanismGroups106,k,w,renderer.mechanismNativePadding106||0);
+ if(level===2)window.waterfallEdges146?.(x,left,width);
  x.drawImage(nativeForeground088,0,0);window.sceneStretchAudit={stage:level+1,k,width:w,actorShapeScale:1,backgroundScale:k,logicWrites:0,raster:renderer.stretchRaster106,maxAspect:21/9,sideFade:left>1,sidePixels:left};return result;};
  campaignReady059.then(()=>{const select=$('display-fit');select.innerHTML='<option value="stretch">场景拉伸</option><option value="wide">真宽屏</option><option value="original">原比例</option>';const value=campaign059.profile.settings.sceneDisplayMode||'stretch';select.value=value;document.body.dataset.display=value;select.onchange=()=>{document.body.dataset.display=select.value;campaign059.profile.settings.sceneDisplayMode=select.value;campaign059.persist(false);setWidescreenAspect(campaign059.profile.settings.widescreenAspect||'auto',false);paint();};});
 })();

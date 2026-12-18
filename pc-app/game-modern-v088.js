@@ -130,6 +130,7 @@ function paint(){
  const background=play&&(terrain||hd)?renderer.draw(raw,nes.ppu,level,clock,camera,effects,surface,terrain,hd):raw;
  window.sceneBackground106=background;
  if(document.body.dataset.display!=='stretch'&&!window.wideBackgroundOnly088)ctx.drawImage(background,0,0,1024,960);
+ if(play&&level===2&&document.body.dataset.display==='wide')window.waterfallEdges146?.(ctx,0,1024);
  if(document.body.dataset.display==='original')window.drawCanopyOriginal106?.(ctx);
  if(play){
   // Store explicit foreground alpha, never infer actors by differencing two

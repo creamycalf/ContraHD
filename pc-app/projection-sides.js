@@ -5,6 +5,23 @@
   const im=new Image();im.decoding='async';im.src='../art/v106-development/generated/'+name+'.png';
   await im.decode();images.set(+stage,im);
  })).catch(error=>{window.projectionSceneryError106=String(error);});
+ // Native stage 3 stops the player center at x=25 and x=230.
+ // Fade only the background beyond the boots, before actors and projectiles.
+ window.waterfallEdges146=(ctx,left,width)=>{
+  if(level!==2||!showHD||!materials||!(renderer.wholeStats?.origin?.y>0))return;
+  const span=width*25/256;
+  ctx.save();
+  for(const dir of [1,-1]){
+   const edge=dir===1?left:left+width;
+   const g=ctx.createLinearGradient(edge,0,edge+dir*span,0);
+   g.addColorStop(0,'rgba(2,10,15,.98)');
+   g.addColorStop(.52,'rgba(2,10,15,.91)');
+   g.addColorStop(.78,'rgba(2,10,15,.55)');
+   g.addColorStop(1,'rgba(2,10,15,0)');
+   ctx.fillStyle=g;ctx.fillRect(edge,0,dir*span,960);
+  }
+  ctx.restore();
+ };
  window.drawProjectionSides=(ctx,width,height,stage)=>{
   const enabled=window.campaign059?.profile?.settings?.projectionSides??!!window.CONTRA_WIDE_LAYOUT_DEFAULT,side=(width-1024)/2,im=images.get(stage);
   const audit=window.projectionSidesAudit={stage:stage+1,enabled,drawn:false,nativeRect:{x:Math.max(0,side),y:0,width:Math.min(width,1024),height},source:sources[stage],geometryWrites:0};
@@ -20,6 +37,7 @@
    ctx.drawImage(im,0,sy,1,sh,0,0,extra,height);ctx.drawImage(im,im.width-1,sy,1,sh,width-extra,0,extra,height);
    for(const right of [false,true]){const x=right?width-extra:0,g=ctx.createLinearGradient(x,0,x+extra,0);g.addColorStop(right?0:1,'rgba(0,0,0,0)');g.addColorStop(right?1:0,'rgba(0,0,0,.95)');ctx.fillStyle=g;ctx.fillRect(x,0,extra,height);}
   }
+  if(stage===2&&origin>0){ctx.fillStyle='rgba(2,10,15,.58)';ctx.fillRect(0,0,width,height);}
   const fade=renderer.sceneTintState095?.global??1;if(fade<1){ctx.fillStyle=`rgba(0,0,0,${1-fade})`;ctx.fillRect(0,0,width,height);}
   ctx.restore();Object.assign(audit,{drawn:true,originY:origin,worldHeight,coverage:'21:9; outer fade beyond'});
  };
