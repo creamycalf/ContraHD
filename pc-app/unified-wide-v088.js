@@ -76,6 +76,7 @@
   const p=renderer.wholeProgram;gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,displayWidth,displayHeight);gl.useProgram(p);
   gl.bindBuffer(gl.ARRAY_BUFFER,renderer.wholeQuad);gl.enableVertexAttribArray(renderer.wholePosition);gl.vertexAttribPointer(renderer.wholePosition,2,gl.FLOAT,false,0,0);
   for(let i=0;i<7;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,renderer.wholeTextures[i]);}
+  renderer.rows145?.delete(renderer.wholeTextures[1]);renderer.rows145?.delete(renderer.wholeTextures[3]);
   gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,nw,240,0,gl.RGBA,gl.UNSIGNED_BYTE,meta);
   const environment=window.buildWideEnvironment083?.(renderer,s,origin,left,nw,meta);
   if(environment){gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,nw,240,0,gl.RGBA,gl.UNSIGNED_BYTE,environment);}

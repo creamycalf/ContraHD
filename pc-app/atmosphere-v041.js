@@ -185,7 +185,7 @@ class LivingCampaignRenderer extends CampaignReliefRenderer {
   // v036; replace only this GPU texture with native-screen environment masks.
   gl.activeTexture(gl.TEXTURE3);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[3]);
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);
-  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.environmentData);
+  this.uploadRows145(3,this.environmentData);
   gl.uniform1f(u('environmentMotion'),this.environmentActive&&effects?1:0);
   gl.uniform1f(u('sceneStage'),s.stage);
   const far=!!(this.environmentActive&&this.farEnabled&&this.farReady[s.stage]?.texture&&[1,5].includes(s.stage)&&!boss&&(s.stage!==1||origin.x<1856));
