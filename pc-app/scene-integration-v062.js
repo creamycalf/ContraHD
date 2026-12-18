@@ -112,13 +112,28 @@ class IntegratedCampaignParticles062 extends CampaignPolishParticles061 {
   time=renderer.presentationTime??time;const origin=renderer.wholeStats.origin,meta=renderer.worldMeta,mod=(a,n)=>(a%n+n)%n;
   this.sceneCanvas062??=document.createElement('canvas');this.sceneMask062??=document.createElement('canvas');const c=this.sceneCanvas062,mc=this.sceneMask062;
   if(c.width!==1024){c.width=1024;c.height=960;mc.width=256;mc.height=240;}
-  const x=c.getContext('2d'),mx=mc.getContext('2d'),mask=mx.createImageData(256,240),a=mask.data;
+  const x=c.getContext('2d'),mx=mc.getContext('2d'),mask=this.mask144??=mx.createImageData(256,240);
   const safe=(px,py)=>{px=Math.floor(px);py=Math.floor(py);if(px<5||px>250||py<28||py>223)return false;const i=py*256+px;return meta[i*4]===255&&meta[i*4+2]<3&&![1,3].includes(surface.codes[i])&&!surface.edges[i];};
-  const distance=new Uint8Array(256*240);
-  for(let py=28;py<224;py++)for(let px=5;px<251;px++)if(safe(px,py))distance[py*256+px]=7;
-  for(let py=1;py<239;py++)for(let px=1;px<255;px++){const i=py*256+px;distance[i]=Math.min(distance[i],distance[i-1]+1,distance[i-256]+1);}
-  for(let py=238;py>0;py--)for(let px=254;px>0;px--){const i=py*256+px;distance[i]=Math.min(distance[i],distance[i+1]+1,distance[i+256]+1);}
-  for(let i=0;i<distance.length;i++)if(distance[i]){const o=i*4,t=Math.min(1,distance[i]/6);a[o]=a[o+1]=a[o+2]=255;a[o+3]=Math.round(t*t*(3-2*t)*255);}
+  // Safe pixels have a capped Manhattan distance to the nearest excluded pixel.
+  // Outside the fixed interior both the distance and the mask stay zero.
+  const distance=this.distance144??=new Uint8Array(256*240);
+  const rgba=this.rgba144??=new Uint32Array(mask.data.buffer);
+  const levels=this.levels144??=Uint32Array.from({length:8},(_,i)=>{
+   const t=Math.min(1,i/6);
+   return i?0xffffff|(Math.round(t*t*(3-2*t)*255)<<24):0;
+  });
+  const codes=surface.codes,edges=surface.edges;
+  for(let y=28;y<224;y++)for(let i=y*256+5,end=i+246;i<end;i++){
+   const code=codes[i],o=i*4;
+   distance[i]=meta[o]===255&&meta[o+2]<3&&code!==1&&code!==3&&!edges[i]?
+    Math.min(7,distance[i-1]+1,distance[i-256]+1):0;
+  }
+  for(let y=223;y>=28;y--)for(let i=y*256+250,end=i-246;i>end;i--){
+   const d=distance[i];
+   if(!d){rgba[i]=0;continue;}
+   const v=distance[i]=Math.min(d,distance[i+1]+1,distance[i+256]+1);
+   rgba[i]=levels[v];
+  }
   mx.putImageData(mask,0,0);x.clearRect(0,0,1024,960);CampaignWeatherParticles.prototype.paint.call(this,x,stage,time,camera,nes,surface,renderer);
   const glow=(px,py,r,color,alpha)=>{const g=x.createRadialGradient(px*4,py*4,0,px*4,py*4,r*4);g.addColorStop(0,`rgba(${color},${alpha})`);g.addColorStop(1,`rgba(${color},0)`);x.fillStyle=g;x.fillRect((px-r)*4,(py-r)*4,r*8,r*8);};
   if(stage===5){

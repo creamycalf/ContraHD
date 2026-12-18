@@ -1,3 +1,5 @@
+v0.144 本地候选与测试见 docs/HANDOFF_v144.md。下一步安卓实机复测第三关 Boss、第七关中段和第六关长帧。
+
 安卓 v0.143 切图与护盾检查见 docs/HANDOFF_v143.md。
 安卓 v0.142 候选见 docs/HANDOFF_v142.md。
 安卓 v0.141 候选见 docs/HANDOFF_v141.md。

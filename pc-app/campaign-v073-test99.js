@@ -118,6 +118,7 @@ window.campaign059=campaign059;
  const originalCreate=createCore;
  createCore=function(...args){const result=originalCreate(...args),core=nes,nativeWrite=core.cpu.write.bind(core.cpu),nativeFrame=core.frame.bind(core);
   core.cpu.write=function(address,value){
+   if(address!==0x32&&address!==0x38)return nativeWrite(address,value);
    const old=this.mem[address],r=c.profile.run,active=c.active&&!booting&&started&&r&&!r.restartRequired&&!r.completed;
    if(active&&address===0x32&&r.mode==='challenge'&&value>old){value=old;c.stats.suppressedBonuses++;}
    const output=nativeWrite(address,value);

@@ -196,6 +196,9 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   let masterPixels=0,dynamicPixels=0;
   const baseRoom=s.stage===2||s.stage===4, jungle=s.stage===1||s.stage===3;
   const hasVoid=!boss&&s.kind!=='vertical'&&s.kind!=='rooms';
+  // Sprite visibility is constant for each OAM slot during this pass.
+  const visible=this.visible144??=new Uint8Array(256);
+  for(let owner=0;owner<65;owner++)visible[owner]=!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);
   for(const t of tiles){const {x,y,src,view,pal,id,policy,layered,surface}=t,r=this.sourceRecords[src.map.recs[src.index]],dynamic=!t.same&&!layered;let cat=0;
    const code=this.sourceSurface?.codes;
    const coherent=t.continuous&&aliveBodies.has(t.key)&&(t.same||t.occupied);
@@ -204,6 +207,20 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    const baseSlot=baseCell?this.stageAtlases[s.stage-1].tiles.get(baseKey):0;
    const baseCat=jungle&&pal===0&&r?2:0;
    const water=r&&pal===12,falls=water&&s.stage===3&&r.config===2;
+   // Plain scenery has constant palette and category, including partial edge tiles.
+   if(!water&&!coherent&&!(layered&&!surface)&&!baseCell){
+    const x0=Math.max(0,x),width=Math.min(256,x+8)-x0,end=Math.min(240,y+8);
+    for(let row=Math.max(0,y);row<end;row++){
+     const live=dynamic||(hasVoid&&row<16);
+     for(let i=row*256+x0,stop=i+width;i<stop;i++){
+      const o=i*4;
+      if(live||visible[ppu.pixrendered[i]&255])dynamicPixels++;
+      else{pixels[o]=255;masterPixels++;}
+      pixels[o+1]=view;pixels[o+2]=baseCat;pixels[o+3]=pal/4;
+     }
+    }
+    continue;
+   }
    for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;const i=yy*256+xx,o=i*4,owner=ppu.pixrendered[i]&255,protectedSprite=owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);
     const topVoid=hasVoid&&yy<16;
     if(!dynamic&&!protectedSprite&&!topVoid){pixels[o]=255;masterPixels++;}else dynamicPixels++;
