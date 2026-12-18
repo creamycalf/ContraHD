@@ -7,11 +7,22 @@
  function drain(){while(active<6&&queue.length){const job=queue.shift();active++;stats.maxActive=Math.max(stats.maxActive,active);job().finally(()=>{active--;drain();});}}
  function image(src){
   const url=new URL(src,location.href).href;let promise=images.get(url);
-  if(promise){stats.imageReuse++;return promise;}
+  if(promise){
+   if(promise.then){stats.imageReuse++;return promise;}
+   const decoded=promise.deref();
+   if(decoded){stats.imageReuse++;return Promise.resolve(decoded);}
+  }
   stats.imageRequests++;
   promise=new Promise((resolve,reject)=>{
    queue.push(async()=>{try{const im=new Image();im.src=url;await im.decode();resolve(im);}catch(e){stats.failures++;images.delete(url);reject(e);}});drain();
-  });images.set(url,promise);return promise;
+  });images.set(url,promise);
+  // Share in-flight work. Once decoded, the renderer owns the live images.
+  promise.then(im=>{
+   if(images.get(url)!==promise)return;
+   if(typeof WeakRef==='function')images.set(url,new WeakRef(im));
+   else if(url.includes('/v048-runtime/canvas-'))images.delete(url);
+  },()=>{});
+  return promise;
  }
  window.fetch=function(input,options){
   const valid=(typeof input==='string'||input instanceof URL)&&(!options||!options.method||options.method.toUpperCase()==='GET')&&!options?.signal;
