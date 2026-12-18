@@ -113,7 +113,8 @@ class FastCorrections048 extends DetailedCampaignRenderer {
  buildWholeState(ppu,s,boss,origin){
   super.buildWholeState(ppu,s,boss,origin);if(!this.reliefActive||(!this.detailEnabled&&s.stage!==8))return;
   const m=this.worldMeta,base=ppu.f_bgPatternTable?256:0,hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();
-  const hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix));let coherent=0,cavity=0,water=0;
+  const correctBody=hasBodyCorrection048(this,s,boss,origin);
+  const hashes=correctBody||s.stage===8?Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)):null;let coherent=0,cavity=0,water=0;
   this.jawCells=[];
   if(s.stage===8&&!boss){
    const records=this.jawRecipes||[],phaseX=origin.x%32;
@@ -125,13 +126,20 @@ class FastCorrections048 extends DetailedCampaignRenderer {
     }
    }
   }
-  const dead=new Uint8Array(256*240),alive=new Uint8Array(256*240),expected=new Uint8Array(256*240);
-  if(hasBodyCorrection048(this,s,boss,origin))for(const tile of this.wholeTileStates106){
+  // Only fortress cavities use distance masks. Clear them once per relevant frame.
+  let dead,alive,expected;
+  if(correctBody&&s.stage===1){
+   const masks=this.damageMasks148??=Array.from({length:3},()=>new Uint8Array(256*240));
+   for(const mask of masks)mask.fill(0);
+   [dead,alive,expected]=masks;
+  }
+  if(correctBody)for(const tile of this.wholeTileStates106){
    const {src,id}=tile,r=this.sourceRecords[src.map.recs[src.index]],policy=this.liveLayerConfigs.get(r?.config);if(!r)continue;
    const sx=Math.max(0,tile.x),sy=Math.max(0,tile.y),pal=ppu.bgAttrContext[sy*320+sx+32],k=(((src.yy-(src.map.height===240?16:0))%32)>>3)*4+((src.xx%32)>>3);
    const same=id===src.map.ids[src.index]&&pal===src.map.pals[src.index]&&hashes[id]===r.hashes[k];
    const genericBody=s.stage===3&&r.config===14||s.stage===8&&(policy?.continuousIds.has(r.id)||r.id===105);
    const fortress=s.stage===1&&r.config===13;
+   if(!genericBody&&!fortress)continue;
    const damage=fortress&&this.depthStats.enabled&&policy?.continuousIds.has(r.id);
    const blank=damage&&ppu.ptTile[base+id].pix.every(v=>!v||policy.backgroundValues[pal]?.includes(v));
    for(let y=Math.max(24,tile.y);y<Math.min(240,tile.y+8);y++)for(let x=Math.max(0,tile.x);x<Math.min(256,tile.x+8);x++){
@@ -196,7 +204,16 @@ class FastErasure048 extends CorrectedCampaignRenderer {
   super.buildWholeState(ppu,s,boss,origin);
   if(s.stage===3&&origin.y<192&&this.reliefActive){
    const ids=new Set([0x35,0x36,0x37,0x38,0x39,0x3a,0x3b,0x3c,0x3d,0x3e,0x70,0x71,0x41,0x42,0x43,0x44,0x45,0x46,0x22,0x10,2,3,0x30,0x31,0x32,0x33,0x34,0x6f]);let n=0;
-   for(let y=24;y<240&&origin.y+y<192;y++)for(let x=0;x<256;x++){const o=(y*256+x)*4;if(this.worldMeta[o]!==255||this.worldMeta[o+2]!==5)continue;const src=this.sourceAt(s,x,origin.y+y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];if(r?.config===14&&ids.has(r.id)){this.worldMeta[o+1]=200;n++;}}
+   // Each group of eight pixels shares a source tile. Preserve pixel masks.
+   for(let y=24;y<240&&origin.y+y<192;y++){
+    for(let x=0;x<256;x+=8){
+     const r=this.sourceRecordAt(s,x,origin.y+y,false);
+     if(r?.config!==14||!ids.has(r.id))continue;
+     for(let o=(y*256+x)*4,end=o+32;o<end;o+=4){
+      if(this.worldMeta[o]===255&&this.worldMeta[o+2]===5){this.worldMeta[o+1]=200;n++;}
+     }
+    }
+   }
    this.guardianFinishPixels=n;
   }
   if(s.stage!==8||boss||!this.reliefActive)return;

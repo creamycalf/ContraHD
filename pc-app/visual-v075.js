@@ -16,20 +16,31 @@ class SceneRenderer075 extends StateSceneRenderer072 {
  buildWholeState(ppu,s,boss,origin){
   super.buildWholeState(ppu,s,boss,origin);if(s.stage!==7||!this.statesReady066||!this.reliefActive)return;
   const base=ppu.f_bgPatternTable?256:0,blank=this.hash(new Uint8Array(64)),hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set();let removed=0,live=0;
-  const hashes=Array.from({length:256},(_,i)=>this.hash(ppu.ptTile[base+i].pix)),damaged=new Map();
-  for(let y=16;y<176;y++)for(let x=0;x<256;x++){
-   const r=this.sourceRecordAt(s,origin.x+x,y,false);if(r?.config!==6||![80,59,58].includes(r.id))continue;
-   const i=y*256+x,owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
-   const wx=origin.x+x,bx=Math.floor(wx/32)*32-origin.x,by=16+Math.floor((y-16)/32)*32,key=bx+'/'+by;
+  const hashes=this.spikeHashes148??=new Uint32Array(256),seen=this.spikeSeen148??=new Uint8Array(256);
+  seen.fill(0);
+  const damaged=new Map();
+  // Skip non-spike tiles as a unit. Horizontal scrolling can expose a partial tile.
+  for(let y=16;y<176;y++)for(let left=0;left<256;){
+   const start=left;
+   left=Math.min(256,start+8-((origin.x+start)&7));
+   const r=this.sourceRecordAt(s,origin.x+start,y,false);
+   if(r?.config!==6||![80,59,58].includes(r.id))continue;
+   const bx=Math.floor((origin.x+start)/32)*32-origin.x,by=16+Math.floor((y-16)/32)*32,key=bx+'/'+by;
    if(!damaged.has(key))damaged.set(key,!this.matches066(ppu,this.record066(6,r.id),bx,by));
-   const j=y*320+x+32,actual=hashes[ppu.bgTileContext[j]],o=i*4;
+   const changed=damaged.get(key);
+   for(let x=start;x<left;x++){
+   const i=y*256+x,owner=ppu.pixrendered[i]&255;if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+   const j=y*320+x+32,id=ppu.bgTileContext[j],o=i*4;
+   if(!seen[id]){hashes[id]=this.hash(ppu.ptTile[base+id].pix);seen[id]=1;}
+   const actual=hashes[id];
    this.worldMeta[o]=255;this.worldMeta[o+1]=0;
-   if(!damaged.get(key)){this.worldMeta[o+2]=0;live++;}
+   if(!changed){this.worldMeta[o+2]=0;live++;}
    else if(actual===blank||[66,67,71,72,87,88,217,219,220].includes(ppu.bgTileContext[j])||
     (r.id===58&&y-by<8&&![218,13,204].includes(ppu.bgTileContext[j]))){// Only the vertical cavity needs the neighbouring wall. The
     // fixed rail and deck must keep their own horizontal registration.
     this.worldMeta[o+2]=7;removed++;}
    else {this.worldMeta[o+2]=0;live++;}
+  }
   }
   this.stateStats066.spike075={removedPixels:removed,intactPixels:live,liveCHR:true};
  }

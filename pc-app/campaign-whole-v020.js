@@ -169,6 +169,10 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    for(let col=0;col<32;col++){let best=0,score=-1;for(const page of unique){const map=s.maps[page.index];let n=0;for(let y=24;y<224;y+=16){const src=((y+8)>>3)*32+col,j=y*320+col*8+32;if(map.ids[src]===ppu.bgTileContext[j]&&map.pals[src]===ppu.bgAttrContext[j])n++;}if(n>score){score=n;best=page.view;}}views[col]=best;}
   }
   let matches=0,total=0,liveTiles=0,restoredTiles=0;const mattes=new Map();this.layerReferencePalette=null;
+  // Tile indices and palette slots repeat across a screen. Refresh only
+  // when the actual CHR hash changes, including bank swaps.
+  const keyHashes=this.keyHashes148??=new Uint32Array(1024);
+  const keys=this.tileKeys148??=new Array(1024);
   // Sample at native tile origins, including partially visible scroll edges.
   const phase=ppu.bgUVContext[32*320+32],px=phase&7,py=phase>>3;
   for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){const sx=Math.max(0,x),sy=Math.max(0,y),view=views[Math.min(31,sx>>3)]||0,src=this.sourceAt(s,origin.x+sx,origin.y+sy,boss,view,(pool[used]??={src:{}}).src);if(!src)continue;
@@ -179,7 +183,11 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    if(same&&r&&rasterValid&&(boss||s.stage===1&&r.config===13&&pal>=8)){
     const k=((yy- (map.height===240?16:0))%32>>3)*4+(xx%32>>3);if(k>=0&&k<16&&hashes[id]!==r.hashes[k])same=false;
    }
-   const policy=r&&this.liveLayerConfigs.get(r.config),tileKey=hashes[id]+'/'+pal;
+   const policy=r&&this.liveLayerConfigs.get(r.config),slot=id+pal*64;
+   if(policy&&(!keys[slot]||keyHashes[slot]!==hashes[id])){
+    keyHashes[slot]=hashes[id];keys[slot]=hashes[id]+'/'+pal;
+   }
+   const tileKey=keys[slot];
    // A mechanism attribute update also recolors adjacent unchanged scenery.
    // Keep that scenery on the registered painting instead of revealing raw
    // native tiles above/below a cannon. Actual CHR/ID edits remain live.
@@ -288,14 +296,14 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   const atlas=this.stageAtlases[6],phase=ppu.bgUVContext[32*320+32],px=phase&7,py=phase>>3;let cells=0,missing=0,pixels=0;
   for(let y=-py;y<240;y+=8)for(let x=-px;x<256;x+=8){
    const sx=Math.max(0,x),sy=Math.max(16,y);if(y+8<=16)continue;
-   const src=this.sourceAt(s,origin.x+sx,sy,false);if(!src)continue;
+   const src=this.sourceAt(s,origin.x+sx,sy,false,0,this.hangarSample148??={});if(!src)continue;
    const j=sy*320+sx+32,id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j],nativePart=(pal===0&&parts.has(id)&&id!==84&&id!==85||pal===4&&[92,93,68,69,84,85].includes(id))&&s.clawHashes.get(id)?.has(hashes[id]),initial=src.map.ids[src.index],ys=s.clawColumns.get((origin.x+sx)>>3),corridor=ys?.some(a=>sy>=a&&sy<a+80),restore=id===initial&&pal===src.map.pals[src.index]||corridor&&erase.has(id);
    if(nativePart){cells++;if(!atlas.tiles.has(hashes[id]+'/'+pal))missing++;}
    if(!nativePart&&!restore)continue;
    for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){
     const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<16||yy>=240)continue;
     const i=yy*256+xx,o=i*4,owner=ppu.pixrendered[i]&255;
-    if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+    if(this.visible144[owner])continue;
     // Restore only unchanged neighbours or the native claw's eraser rows.
     this.worldMeta[o]=255;if(nativePart){this.worldMeta[o+2]=3;pixels++;}
    }
@@ -330,7 +338,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    let src=null,lastCell=-1;
    for(let x=0;x<256;x++){
     const i=y*256+x,o=i*4,j=y*320+x+32,owner=ppu.pixrendered[i]&255;
-    if(owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner))continue;
+    if(this.visible144[owner])continue;
     const cell=(origin.x+x)>>3;if(cell!==lastCell){lastCell=cell;src=this.sourceAt(s,origin.x+x,y,false,0,sample);}if(!src)continue;
     const id=ppu.bgTileContext[j],pal=ppu.bgAttrContext[j];
     if(flames[id+pal*64]){this.worldMeta[o]=255;this.worldMeta[o+2]=3;live++;}
