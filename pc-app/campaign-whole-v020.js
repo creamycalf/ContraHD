@@ -143,6 +143,24 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    return {x:0,y:Math.max(0,Math.min((s.screen_count-1)*240,y))};}
   if(s.kind==='rooms')return{x:0,y:0};const approx=m[0x64]*256+m[0x65],x=approx-mod(approx-(phase&7),8);return{x:Math.max(0,Math.min(s.dimensions[0]-256,x)),y:0};
  }
+ // The caller has bound the corresponding 256 x 240 RGBA texture.
+ uploadRows145(slot,data){
+  const gl=this.gl,texture=this.wholeTextures[slot],cache=this.rows145??=new WeakMap();
+  const words=new Uint32Array(data.buffer,data.byteOffset,256*240);
+  let previous=cache.get(texture);
+  if(!previous){
+   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,data);
+   cache.set(texture,words.slice());return;
+  }
+  // Use a single contiguous transfer so scattered changes never cause a burst of GL calls.
+  let first=0,last=words.length-1;
+  while(first<=last&&words[first]===previous[first])first++;
+  if(first>last)return;
+  while(words[last]===previous[last])last--;
+  const y=first>>>8,end=(last>>>8)+1;
+  gl.texSubImage2D(gl.TEXTURE_2D,0,0,y,256,end-y,gl.RGBA,gl.UNSIGNED_BYTE,data.subarray(y*1024,end*1024));
+  previous.set(words.subarray(y*256,end*256),y*256);
+ }
  buildWholeState(ppu,s,boss,origin){
   const pixels=this.worldMeta;pixels.fill(0);const hidden=ppu.hdEntitySet?.()||new Set(),hud=ppu.hdSpriteIndices?.()||new Set(),dirty=new Set(),tiles=[],views=[];const pool=this.wholeTilePool106||(this.wholeTilePool106=[]);let used=0;
   const base=ppu.f_bgPatternTable?256:0,hashes=actors.tileHashes(ppu).slice(base,base+256);
@@ -194,20 +212,45 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   this.wholeTileStates106=tiles;
   const aliveBodies=new Set();for(const t of tiles)if(t.continuous&&t.occupied)aliveBodies.add(t.key);
   let masterPixels=0,dynamicPixels=0;
+  const baseRoom=s.stage===2||s.stage===4, jungle=s.stage===1||s.stage===3;
+  const hasVoid=!boss&&s.kind!=='vertical'&&s.kind!=='rooms';
+  // Sprite visibility is constant for each OAM slot during this pass.
+  const visible=this.visible144??=new Uint8Array(256);
+  for(let owner=0;owner<65;owner++)visible[owner]=!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);
   for(const t of tiles){const {x,y,src,view,pal,id,policy,layered,surface}=t,r=this.sourceRecords[src.map.recs[src.index]],dynamic=!t.same&&!layered;let cat=0;
    const code=this.sourceSurface?.codes;
+   const coherent=t.continuous&&aliveBodies.has(t.key)&&(t.same||t.occupied);
+   const baseKey=baseRoom?hashes[id]+'/'+pal:null;
+   const baseCell=baseRoom&&this.baseStateKeys?.has(baseKey);
+   const baseSlot=baseCell?this.stageAtlases[s.stage-1].tiles.get(baseKey):0;
+   const baseCat=jungle&&pal===0&&r?2:0;
+   const water=r&&pal===12,falls=water&&s.stage===3&&r.config===2;
+   // Plain scenery has constant palette and category, including partial edge tiles.
+   if(!water&&!coherent&&!(layered&&!surface)&&!baseCell){
+    const x0=Math.max(0,x),width=Math.min(256,x+8)-x0,end=Math.min(240,y+8);
+    for(let row=Math.max(0,y);row<end;row++){
+     const live=dynamic||(hasVoid&&row<16);
+     for(let i=row*256+x0,stop=i+width;i<stop;i++){
+      const o=i*4;
+      if(live||visible[ppu.pixrendered[i]&255])dynamicPixels++;
+      else{pixels[o]=255;masterPixels++;}
+      pixels[o+1]=view;pixels[o+2]=baseCat;pixels[o+3]=pal/4;
+     }
+    }
+    continue;
+   }
    for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;const i=yy*256+xx,o=i*4,owner=ppu.pixrendered[i]&255,protectedSprite=owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);
-    const topVoid=!boss&&s.kind!=='vertical'&&s.kind!=='rooms'&&yy<16;
+    const topVoid=hasVoid&&yy<16;
     if(!dynamic&&!protectedSprite&&!topVoid){pixels[o]=255;masterPixels++;}else dynamicPixels++;
-    if(r&&pal===12&&(code?.[i]===2||s.stage===3&&r.config===2))cat=1;else if([1,3].includes(s.stage)&&pal===0&&r)cat=2;else cat=0;
+    cat=falls||water&&code?.[i]===2?1:baseCat;
     // A changed native tile never replaces its unchanged 32px neighbours.
     // In clean-plate zones, erasers reveal the same continuous painting;
     // live foreground is composited with its original pixel/palette mask.
-    const coherent=t.continuous&&aliveBodies.has(t.key)&&(t.same||t.occupied);
+
     if((coherent||layered&&!surface)&&!protectedSprite&&!topVoid){const j=yy*320+xx+32,v=ppu.ptTile[base+id].pix[ppu.bgUVContext[j]],background=policy.backgroundValues[pal],hole=t.matte?t.matte[(yy-t.my)*32+xx-t.mx]:0;cat=coherent?5:t.continuous?(t.occupied?5:0):hole===2?4:t.occupied?3:0;if(!coherent&&background?.includes(v)&&hole!==2)cat=0;}
     // Compose the complete current mechanism cell. A source-pixel recolor
     // mask would turn its smooth metal back into a native pixel outline.
-    if([2,4].includes(s.stage)&&this.baseStateKeys?.has(hashes[id]+'/'+pal)&&!protectedSprite&&!topVoid){pixels[o]=255;cat=6;const slot=this.stageAtlases[s.stage-1].tiles.get(hashes[id]+'/'+pal),j=yy*320+xx+32,uv=ppu.bgUVContext[j];this.meta[o]=slot%255+1;this.meta[o+1]=uv&7;this.meta[o+2]=uv>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
+    if(baseCell&&!protectedSprite&&!topVoid){pixels[o]=255;cat=6;const slot=baseSlot,j=yy*320+xx+32,uv=ppu.bgUVContext[j];this.meta[o]=slot%255+1;this.meta[o+1]=uv&7;this.meta[o+2]=uv>>3;this.meta[o+3]=13+Math.floor(slot/255)*8;}
     if(s.stage===6&&origin.x+xx>=3264&&cat===5&&this.stage6GateMask106&&!this.stage6GateMask106.at(origin.x+xx,yy))cat=0;
     pixels[o+1]=view;pixels[o+2]=cat;pixels[o+3]=pal/4;
    }
@@ -306,11 +349,32 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   if(this.paintingUploadTexture106){this.wholeTextures[2]=preparedPainting||this.paintingUploadTexture106;this.wholeTextures[4]=preparedOriginal||this.originalUploadTexture106;}
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.useProgram(this.wholeProgram);gl.bindBuffer(gl.ARRAY_BUFFER,this.wholeQuad);gl.enableVertexAttribArray(this.wholePosition);gl.vertexAttribPointer(this.wholePosition,2,gl.FLOAT,false,0,0);
   for(let i=0;i<7;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,this.wholeTextures[i]);}
-  gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.worldMeta);
-  gl.activeTexture(gl.TEXTURE5);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,256,240,0,gl.RGBA,gl.UNSIGNED_BYTE,this.meta);
+  gl.activeTexture(gl.TEXTURE1);this.uploadRows145(1,this.worldMeta);
+  gl.activeTexture(gl.TEXTURE5);this.uploadRows145(5,this.meta);
   if(this.boundBaseStateStage!==stage){gl.activeTexture(gl.TEXTURE6);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,this.stageAtlases[stage].tileArt);this.boundBaseStateStage=stage;}
+  // During continuous mobile play the three variants may not be preloaded.
+  // Only the mouth changes, all three canvases share the registered atlas.
+  const states140=stage===2&&art===s&&this.guardianStates066;
+  const previous140=this.guardianBinding140;
+  if(states140&&!preparedPainting&&previous140&&previous140.states===states140&&
+     previous140.original===art.originalImage&&previous140.image!==art.image&&
+     states140.includes(art.image)&&this.boundPainting===null&&
+     this.wholeTextures[2]===previous140.texture){
+   const src=art.image,dx=Math.floor(src.width*110/768),dy=Math.floor(src.height*94/896);
+   const w=Math.ceil(src.width*146/768)-dx,h=Math.ceil(src.height*162/896)-dy;
+   const patch=this.mouthPatch140??=document.createElement('canvas');
+   if(patch.width!==w||patch.height!==h){patch.width=w;patch.height=h;}
+   const ctx=patch.getContext('2d');ctx.clearRect(0,0,w,h);
+   ctx.drawImage(src,dx,dy,w,h,0,0,w,h);
+   gl.activeTexture(gl.TEXTURE2);
+   gl.texSubImage2D(gl.TEXTURE_2D,0,dx,dy,gl.RGBA,gl.UNSIGNED_BYTE,patch);
+   this.boundPainting=art;
+   this.mouthUpdates140=(this.mouthUpdates140||0)+1;
+  }
+  this.guardianBinding140=states140&&!preparedPainting&&states140.includes(art.image)?
+   {states:states140,image:art.image,texture:this.wholeTextures[2],original:art.originalImage}:null;
   this.rawBound115=this.boundPainting!==art;
-  if(this.boundPainting!==art){if(!preparedPainting){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.image);}gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,art.registration.width,art.registration.height,0,gl.RGBA,gl.UNSIGNED_BYTE,art.field);if(!preparedOriginal){gl.activeTexture(gl.TEXTURE4);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.originalImage||art.image);}this.boundPainting=art;}
+  if(this.boundPainting!==art){if(!preparedPainting){gl.activeTexture(gl.TEXTURE2);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.image);}this.rows145?.delete(this.wholeTextures[3]);gl.activeTexture(gl.TEXTURE3);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,art.registration.width,art.registration.height,0,gl.RGBA,gl.UNSIGNED_BYTE,art.field);if(!preparedOriginal){gl.activeTexture(gl.TEXTURE4);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,art.originalImage||art.image);}this.boundPainting=art;}
   // Optional presentation-only textures. No effect on earlier renderers.
   if(this.bindWholeExtras)this.bindWholeExtras(ppu,s,boss,origin,art,time,effects,surface);
   const p=this.wholeProgram,u=n=>gl.getUniformLocation(p,n),pack=s.packing;

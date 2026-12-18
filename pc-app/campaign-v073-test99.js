@@ -76,7 +76,7 @@ window.campaign059=campaign059;
  const drawPlayer=actors.player.bind(actors);
  // Base rooms also use the common roll sprites, which bypass paletteArt.
  // Tint the final source crop for every player path, never the enemy atlas.
- actors.player=function(ctx,...args){
+ c.drawTinted143=function(ctx,drawPlayer,...args){
   if(c.profile.run?.character!=='red')return drawPlayer(ctx,...args);
   const draw=ctx.drawImage;
   ctx.drawImage=function(image,...a){
@@ -87,6 +87,11 @@ window.campaign059=campaign059;
   try{return drawPlayer(ctx,...args)}finally{ctx.drawImage=draw}
  };
 
+ actors.player=function(ctx,...args){
+  // Barrier poses are tinted at their source, before the full-screen passes.
+  if(args[0]?.cpu.mem[0xb0]&&this.barrierSource143)return drawPlayer(ctx,...args);
+  return c.drawTinted143(ctx,drawPlayer,...args);
+ };
  // Native fallback pixels are recolored only at nontransparent P1 OAM pixels
  // whose actual raster color matches that sprite. No palette/RAM edits.
  const nativeOnFrame=onFrame;
@@ -113,6 +118,7 @@ window.campaign059=campaign059;
  const originalCreate=createCore;
  createCore=function(...args){const result=originalCreate(...args),core=nes,nativeWrite=core.cpu.write.bind(core.cpu),nativeFrame=core.frame.bind(core);
   core.cpu.write=function(address,value){
+   if(address!==0x32&&address!==0x38)return nativeWrite(address,value);
    const old=this.mem[address],r=c.profile.run,active=c.active&&!booting&&started&&r&&!r.restartRequired&&!r.completed;
    if(active&&address===0x32&&r.mode==='challenge'&&value>old){value=old;c.stats.suppressedBonuses++;}
    const output=nativeWrite(address,value);
@@ -133,7 +139,7 @@ window.campaign059=campaign059;
   }
   if(!r.completed&&m[0x18]===6&&stage===8){c.profile.cleared=[...new Set([...c.profile.cleared,7])].sort();r.completed=true;c.criticalSave=true;c.snapshot=null;}
   if(r.completed&&m[0x18]!==6){paused=true;queueMicrotask(()=>{c.home();toast('八关通关！已解锁的关卡可随时重玩。');});}
-  if(r.restartRequired&&!c.failed&&Array.from(m.slice(0x106,0x10a)).includes(110)){
+  if(r.restartRequired&&!c.failed&&(m[0x106]===110||m[0x107]===110||m[0x108]===110||m[0x109]===110)){
    paused=true;c.failed=true;queueMicrotask(()=>c.showFailure());
   }
   const safe=m[0x18]===5&&m[0x2c]===4&&m[0x90]===1&&!m[0x38]&&!m[0xc6]&&!m[0xa4]&&!m[0xa0]&&!m[0xba];
@@ -200,7 +206,11 @@ window.campaign059=campaign059;
  })();
  window.pcReady.then(()=>{boot059.phase('core');c.sync();}).catch(()=>{boot059.failed=true;$('boot-detail').textContent='游戏程序未能加载，请重新打开或重新加载。';$('boot-reload').hidden=false;});
  $('boot-reload').onclick=()=>location.reload();
- Promise.all([window.hdReady,window.campaignReady059]).then(([hd])=>{if(hd){boot059.finish();screenState('title');c.drawPortraits();c.sync();}else{boot059.failed=true;$('boot-detail').textContent='高清资源未准备好，请重新加载。'+(gameBootState.hdError||'');$('boot-reload').hidden=false;c.sync();}});
+ Promise.all([window.hdReady,window.campaignReady059]).then(([hd])=>{if(hd){c.drawPortraits();c.sync();
+   requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(!started&&!booting)screenState('title');
+    boot059.finish();
+   }));}else{boot059.failed=true;$('boot-detail').textContent='高清资源未准备好，请重新加载。'+(gameBootState.hdError||'');$('boot-reload').hidden=false;c.sync();}});
  // The native HUD count still follows native reserves and this wrapper changes
  // only the pre-game placeholder from the retired 99-life development mode.
  const originalPaint=paint;paint=function(){const result=originalPaint();if(!started)$('lives-count').textContent=String(c.initialLives('campaign'));else if(c.profile.run)document.querySelector('.brand small').textContent=`v0.135 · ${c.profile.run.mode==='challenge'?'闯关模式':'剧情模式'} · ${c.profile.run.character==='red'?'兰斯':'比尔'}`;return result;};

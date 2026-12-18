@@ -21,7 +21,11 @@ let endingThanksClock108=null;
 function paintIntermission063(play,hd,terrain){
  window.presentationFlowStats063={branch:play?'gameplay':'native',held:false};
  if(play||!started||booting){endingThanksClock108=null;return false;}
- ctx.imageSmoothingEnabled=false;ctx.drawImage(raw,0,0,1024,960);
+ if(!window.native122&&window.campaign059?.active&&campaign059.profile.run?.restartRequired){
+   ctx.save();ctx.fillStyle='#05090e';ctx.fillRect(0,0,1024,960);ctx.restore();
+   window.presentationFlowStats063.branch='failure';return true;
+  }
+  ctx.imageSmoothingEnabled=false;ctx.drawImage(raw,0,0,1024,960);
  const ram109=nes.cpu.mem,step109=ram109[0x2c];
  if(ram109[0x18]===5&&(step109===10||step109===5||step109<=3)){
   const next=ram109[0x30]+(step109===10||step109===5?1:0);

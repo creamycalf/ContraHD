@@ -36,12 +36,15 @@ class CampaignMaterialRenderer extends MaterialRenderer {
    this.meta.fill(0);this.blocksDrawn=[];
    const s=this.stageAtlases[stage],tile=ppu.bgTileContext,attr=ppu.bgAttrContext,uv=ppu.bgUVContext;
    if(!s||!tile)return;
-   const base=ppu.f_bgPatternTable?256:0,lut=this.liveTileLut106||(this.liveTileLut106=new Int16Array(1024));
+   const base=ppu.f_bgPatternTable?256:0,lut=this.packedTiles142||(this.packedTiles142=new Int32Array(1024));
    const previous=this.liveTileHashes106||(this.liveTileHashes106=new Uint32Array(256)),changed=this.liveTileStage106!==stage||this.liveTileCount106!==s.tiles.size;
    const frameHashes=actors.tileHashes(ppu);
    for(let id=0;id<256;id++){
     const hash=frameHashes[base+id];if(!changed&&previous[id]===hash)continue;previous[id]=hash;
-    for(let pal=0;pal<4;pal++)lut[id+pal*256]=s.tiles.get(hash+'/'+pal*4)??-1;
+    for(let pal=0;pal<4;pal++){
+     const slot=s.tiles.get(hash+'/'+pal*4)??-1;
+     lut[id+pal*256]=slot<0?0:(slot%255+1)|((13+Math.floor(slot/255)*8)<<24);
+    }
    }
    this.liveTileStage106=stage;this.liveTileCount106=s.tiles.size;
    const words=new Uint32Array(this.meta.buffer,this.meta.byteOffset,256*240);
@@ -49,10 +52,8 @@ class CampaignMaterialRenderer extends MaterialRenderer {
    for(let y=0;y<240;y++)for(let x=0;x<256;x++){
     const at=y*256+x,j=y*320+x+32;
     if((ppu.pixrendered[at]&255)<65){words[at]=255<<24;continue;}
-    const slot=lut[tile[j]+attr[j]*64];if(slot<0)continue;
-    // Water motion is disabled here: only a reviewed file mask may animate it.
-    const flags=13+Math.floor(slot/255)*8;
-    words[at]=(slot%255+1)|((uv[j]&7)<<8)|((uv[j]>>3)<<16)|(flags<<24);count++;
+    const packed=lut[tile[j]+attr[j]*64];if(!packed)continue;
+    words[at]=packed|((uv[j]&7)<<8)|((uv[j]>>3)<<16);count++;
    }
    this.hdPixels=count;return;
   }

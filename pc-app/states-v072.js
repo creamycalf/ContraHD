@@ -140,12 +140,19 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   const clean=(x,y,w,h)=>{for(let yy=Math.max(s.stage===3?0:16,Math.ceil(y));yy<Math.min(240,y+h);yy++)for(let xx=Math.max(0,Math.ceil(x));xx<Math.min(256,x+w);xx++){const i=yy*256+xx;if(protect(i))continue;m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}};
   // Scroll-locked arenas only. Match visible nametable rows, never a replay timer.
   const rowIs=(x,y,tiles)=>tiles.every((id,i)=>ppu.bgTileContext[y*320+32+x+8*i]===id);
-  const exit=s.stage===3&&origin.y===0&&rowIs(112,80,[236,237,238,239])&&rowIs(112,144,[0,0,0,0])?'cave':
+  const routine140=ppu.nes.cpu.mem[0x2c];
+  const arena140=s.stage===3&&origin.y===0;
+  const open140=arena140&&rowIs(112,80,[236,237,238,239])&&rowIs(112,144,[0,0,0,0]);
+  // Keep the arch while the nametable is being cleared during auto-walk.
+  this.cave140=arena140&&(open140||routine140===9||
+   (routine140===8&&this.cave140&&this.cavePpu140===ppu));
+  this.cavePpu140=ppu;
+  const exit=this.cave140?'cave':
    s.stage===5&&origin.x===5120&&rowIs(176,120,[213,220,221,222])&&rowIs(176,160,[105,105,105])?'snow':
    s.stage===7&&origin.x===3584&&rowIs(192,104,[177,177,177,177])?
     (rowIs(192,112,[74,79,79,79])?'hangar-open':'hangar'):null;
   this.stateStats066={exit,stage:s.stage,originalStateOnly:true,wholeSurfaces:true};
-  this.liveOverlays066=[];this.liveTruck066=null;this.heart066=null;this.guardianDamage066=[];
+  this.liveOverlays066=[];this.liveTruck066=null;this.heart066=null;
   // Use one room painting across the lit floor, including the central
   // reflection. Keep actors and the separate live barrier pass.
   if(s.stage===2&&!boss&&rowIs(128,104,[2])&&rowIs(128,128,[2])){
@@ -157,11 +164,9 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
    const mouth=this.findCells066(ppu,14,[103,105,107]).find(c=>c.x>=80&&c.x<=144&&c.y+origin.y>=16&&c.y+origin.y<=80);if(mouth){state=[103,105,107].indexOf(mouth.id);match=true;}
    const target=this.guardianStates066[state];if(s.image!==target){s.image=target;this.boundPainting=null;}
    this.stateStats066.guardian={state,match,coherentBody:true};
-   for(const cell of this.findCells066(ppu,14,[96,97,98,99,100,101,102,109,110,112,113])){
-    const src=this.sourceAt(s,cell.x,origin.y+cell.y,false),r=src&&this.sourceRecords[src.map.recs[src.index]];
-    if(r?.config===14&&r.id!==cell.id&&cell.x>=64&&cell.x<192&&cell.x%32===0&&(cell.y+origin.y)%32===16&&cell.y+origin.y<208)this.guardianDamage066.push(cell);
-   }
-   this.stateStats066.guardian.destroyedCells=this.guardianDamage066.map(({id,x,y})=>({id,x,y}));
+   // The destruction sequence is one full opening. Individual background
+   // cells must never expose rectangular cuts of the landscape.
+   this.stateStats066.guardian.destroyedCells=[];
   }else if(s.stage===3){
    // The same native supertile covers a 32px span. Preserve per-pixel owners.
    for(let y=0;y<240;y++)for(let xx=0;xx<256;xx+=32){
@@ -238,13 +243,21 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   if(s.stage===8){
    // The walkway is one continuous surface beneath the live organs.
    // Never alternate between the intact and damaged cap under a mouth.
-   for(let y=176;y<224;y++)for(let x=0;x<256;x++){
-    const i=y*256+x;
-    if(protect(i))continue;
-    const id=this.sourceRecordAt(s,origin.x+x,y,false)?.id;
-    const wall=[60,63,64,65].includes(id);
-    if((wall&&[0,2,3,18,19].includes(ppu.bgTileContext[y*320+x+32]))||[73,74,75,105,106,107,108,109,110,111,112].includes(id)){
-     m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;
+   // Each source record spans one world-aligned 8x8 tile.
+   for(let y=176;y<224;y+=8)for(let left=0;left<256;){
+    const right=Math.min(256,left+8-((origin.x+left)&7));
+    const id=this.sourceRecordAt(s,origin.x+left,y,false)?.id;
+    const wall=id===60||id>=63&&id<=65;
+    const cap=id>=73&&id<=75||id>=105&&id<=112;
+    const start=left;left=right;
+    if(!wall&&!cap)continue;
+    for(let yy=y;yy<y+8;yy++)for(let x=start;x<right;x++){
+     const i=yy*256+x;
+     if(protect(i))continue;
+     const tile=ppu.bgTileContext[yy*320+x+32];
+     if(cap||tile===0||tile===2||tile===3||tile===18||tile===19){
+      m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;
+     }
     }
    }
    // Retain the native large-head jaw frames elsewhere in stage eight.
@@ -335,7 +348,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
  draw(...args){
   this.mechanismOverlay066=null;this.mechanismWorldView106=null;this.mechanismGroups106=[];this.mechanismNativePadding106=0;
   const rendered=super.draw(...args);if(!this.statesReady066||!this.reliefActive||!args[7])return rendered;
-  if(!this.stateStats066?.exit&&!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066&&!this.guardianDamage066?.length)return rendered;
+  if(!this.stateStats066?.exit&&!this.liveOverlays066?.length&&!this.liveTruck066&&!this.heart066)return rendered;
   this.frame066??=document.createElement('canvas');const c=this.frame066;
   const stretchLayer=document.body.dataset.display==='stretch',stretchPad=stretchLayer?512:0;
   this.mechanismNativePadding106=stretchPad;
@@ -345,8 +358,6 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   const x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);x.translate(pad*4+stretchPad,0);x.imageSmoothingEnabled=true;
   if(worldLayer)this.mechanismWorldView106={left,width:viewWidth/4,pad,stage:5};
   const ppu=args[1],fade=Math.max(...ppu.imgPalette.map(c=>Math.max(c&255,c>>8&255,c>>16&255)))/255;
-  // Once the cave is open, its continuous silhouette replaces all damage tiles.
-  if(this.stateStats066?.exit!=='cave')for(const cell of this.guardianDamage066||[]){x.save();this.clipBackground066(x,cell.x,cell.y,32,32);x.globalAlpha=fade;x.drawImage(this.guardianCave066,cell.x*4,cell.y*4,128,128,cell.x*4,cell.y*4,128,128);x.restore();}
   const exit=this.stateStats066?.exit;
   if(exit){
    x.save();x.scale(4,4);x.globalAlpha=fade;
