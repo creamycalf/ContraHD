@@ -1,0 +1,7 @@
+/* One pass over all eight recorded routes: stage-start states plus a state every 150 frames. */
+const {open,begin,inputs}=require('./lib.cjs'),fs=require('fs');const OUT=process.argv[2],FROM=+(process.argv[3]||1);
+(async()=>{const g=await open();try{const s0=FROM>1?JSON.parse(fs.readFileSync(`${OUT}/stage${FROM}.json`)).start:{state:inputs("initial-seed"),skip:0};g.p.on("framenavigated",f=>console.log("NAV",f.url()));g.p.on("console",m=>{if(m.type()==="error")console.log("CON",m.text().slice(0,200))});await begin(g.p,FROM-1,s0.state);await g.p.evaluate(k=>{window.skip=k},s0.skip);
+for(let st=FROM;st<=8;st++){const I=inputs(st).inputs,r={out:[]};r.start=await g.p.evaluate(()=>{window.last=-999;return {state:nes.toJSON(),skip}});for(let a=0;a<I.length;a+=600){const q=await g.p.evaluate(({inputs,st,a})=>{const out=[];for(let i=a;i<Math.min(a+600,inputs.length);i++){if(skip>0){skip--;continue}const h=inputs[i],b4=frame;for(let b=0;b<8;b++)h.includes(b)?nes.buttonDown(1,b):nes.buttonUp(1,b);deferFramePaint=true;tick();deferFramePaint=false;skip=frame-b4-1;
+ if(level===st-1&&nes.cpu.mem[0x2c]===4&&i-last>=150){last=i;out.push({i,state:nes.toJSON()});}}return {out,level}},{inputs:I,st,a});r.out.push(...q.out);r.level=q.level}
+ fs.writeFileSync(`${OUT}/stage${st}.json`,JSON.stringify(r));console.log(st,r.level,r.out.length,r.start.skip,new Date().toISOString());}
+}finally{await g.close()}})().catch(e=>{console.error(e);process.exit(1)});

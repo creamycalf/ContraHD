@@ -1,0 +1,8 @@
+/* For every frame of the recorded climb compare live collision with the painted ledge map, by screen row. */
+const {open,begin,inputs}=require('./lib.cjs'),fs=require('fs');const [,,DIR,TRUTH]=process.argv;
+(async()=>{const s0=JSON.parse(fs.readFileSync(DIR+'/stage3.json')).start,truth=JSON.parse(fs.readFileSync(TRUTH)).truth;const g=await open({w:640,h:360,dpr:1});try{await begin(g.p,2,s0.state);await g.p.evaluate(k=>{window.skip=k},s0.skip);
+ const I=inputs(3).inputs;const tot={lost:{},ghost:{},same:{},n:0,shots:[],maxFeet:0,feet:{}};for(let a=0;a<3500;a+=500){const r=await g.p.evaluate(({I,a,truth})=>{const L={},G={},S={},F={},shots=[];let n=0;for(let i=a;i<a+500;i++){if(skip>0){skip--;continue}const h=I[i],b4=frame;for(let b=0;b<8;b++)h.includes(b)?nes.buttonDown(1,b):nes.buttonUp(1,b);deferFramePaint=true;tick();deferFramePaint=false;skip=frame-b4-1;const m=nes.cpu.mem;if(level!==2||m[0x2c]!==4)continue;const o=renderer.getOrigin(renderer.worldStages[2],nes.ppu).y;if(o<240)continue;n++;
+   if(!m[0xa0]&&m[0x90]===1)F[m[0x31a]+12>>3<<3]=(F[m[0x31a]+12>>3<<3]||0)+1;
+   for(let y=2;y<224;y+=4){let l=0,gh=0,sm=0;for(let c=0;c<16;c++){const t=truth[c+','+((o+y)>>4)]===1,v=surface.codeAt(m,c*16+8,y)===1;if(t&&!v)l++;else if(v&&!t)gh++;else if(t)sm++}const k=y>>3<<3;if(l)L[k]=(L[k]||0)+1;if(gh)G[k]=(G[k]||0)+1;if(sm)S[k]=(S[k]||0)+1}}return {L,G,S,F,n,fc:nes.cpu.mem[0xfc]}},{I,a,truth});tot.n+=r.n;for(const [k,d] of [['lost','L'],['ghost','G'],['same','S'],['feet','F']])for(const y in r[d])tot[k][y]=(tot[k][y]||0)+r[d][y]}
+ console.log(JSON.stringify(tot));
+}finally{await g.close()}})().catch(e=>{console.error(e);process.exit(1)});
