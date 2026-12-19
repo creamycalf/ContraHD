@@ -30,7 +30,7 @@ function startServer(){return new Promise(resolve=>{
 })}
 app.whenReady().then(async()=>{
  const port=await startServer();
- win=new BrowserWindow({show:!diagnostic&&!artSmoke&&!campaignCheck&&!wideSmoke,useContentSize:true,width:1280,height:720,minWidth:800,minHeight:500,backgroundColor:'#070b10',icon:path.join(root,'art/v077-app-icon/icon-1024.png'),title:'魂斗罗 HD · 0.150',autoHideMenuBar:true,webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true,backgroundThrottling:false}});
+ win=new BrowserWindow({show:!diagnostic&&!artSmoke&&!campaignCheck&&!wideSmoke,useContentSize:true,width:1280,height:720,minWidth:800,minHeight:500,backgroundColor:'#070b10',icon:path.join(root,'art/v077-app-icon/icon-1024.png'),title:'魂斗罗 HD · 0.151',autoHideMenuBar:true,webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true,backgroundThrottling:false}});
  win.webContents.setWindowOpenHandler(({url})=>{if(url==='https://github.com/creamycalf/ContraHD/issues')require('electron').shell.openExternal(url).catch(console.error);return {action:'deny'}});
  win.webContents.on('will-navigate',(event,url)=>{if(new URL(url).origin!==`http://127.0.0.1:${port}`)event.preventDefault()});
  if(!diagnostic&&!artSmoke&&!campaignCheck&&!wideSmoke)win.maximize();
