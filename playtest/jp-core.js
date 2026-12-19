@@ -12,6 +12,11 @@
     nes.loadROM(bootstrap);
     const m = nes.mmap;
     const baseWrite = m.write.bind(m);
+    // Same bytes as the generic loader, copied in one block per bank switch.
+    m.load8kRomBank = function(bank, address) {
+      const at=(bank%2)*8192,rom=nes.rom.rom[Math.floor(bank/2)%nes.rom.romCount];
+      nes.cpu.mem.set(rom.subarray(at,at+8192),address);
+    };
     const chrBanks = new Uint8Array(8);
     for (let i = 0; i < 8; i++) chrBanks[i] = i;
     const baseToJSON = m.toJSON.bind(m), baseFromJSON = m.fromJSON.bind(m);
@@ -42,10 +47,27 @@
     ppu.bgTileContext=new Uint8Array(320*240);
     ppu.bgAttrContext=new Uint8Array(320*240);
     ppu.bgUVContext=new Uint8Array(320*240);
+    // Tile ids and attributes repeat on all eight rows of a tile, and the fine
+    // coordinates only depend on the two fine-scroll values: copy whole rows.
+    const uvRows=Array.from({length:64},(_,k)=>Uint8Array.from({length:320},(_,i)=>(k&56)|((i+(k&7))&7)));
+    let rowScan=-9,rowHT=-1,rowH=-1,rowFH=-1,rowV=-1,rowVT=-1;
     ppu.renderBgScanline=function(target,scan){
-      if(scan>=0&&scan<240&&scan-this.cntFV>=0){let ht=(this.regHT+28)%32,h=this.regH^(this.regHT<4?1:0);const v=this.cntV,vt=this.cntVT;
-        for(let i=-4;i<36;i++){const nt=this.nameTable[this.ntable1[v*2+h]],id=nt.getTileIndex(ht,vt),attr=nt.getAttrib(ht,vt),left=i*8-this.regFH;for(let x=Math.max(-32,left);x<Math.min(288,left+8);x++){const uv=(this.cntFV<<3)|(x-left),j=scan*320+x+32;this.bgTileContext[j]=id;this.bgAttrContext[j]=attr;this.bgUVContext[j]=uv;if(x>=0&&x<256){this.bgTileIds[scan*256+x]=id;this.bgFineUV[scan*256+x]=uv;}}if(++ht===32){ht=0;h^=1;}}
-      }
+      if(scan>=0&&scan<240&&scan-this.cntFV>=0){
+        const v=this.cntV,vt=this.cntVT,fh=this.regFH,at=scan*320,line=scan*256,uv=uvRows[(this.cntFV<<3)|fh];
+        this.bgUVContext.set(fh?uv.subarray(0,320-fh):uv,at);this.bgFineUV.set(uv.subarray(32,288),line);
+        if(scan===rowScan+1&&rowHT===this.regHT&&rowH===this.regH&&rowFH===fh&&rowV===v&&rowVT===vt){
+          this.bgTileContext.copyWithin(at,at-320,at-fh);this.bgAttrContext.copyWithin(at,at-320,at-fh);this.bgTileIds.copyWithin(line,line-256,line);
+        }else{
+          let ht=(this.regHT+28)%32,h=this.regH^(this.regHT<4?1:0);
+          for(let i=-4;i<36;i++){
+            const nt=this.nameTable[this.ntable1[v*2+h]],left=i*8-fh,from=at+Math.max(0,left+32),to=at+Math.min(320,left+40);
+            this.bgTileContext.fill(nt.getTileIndex(ht,vt),from,to);this.bgAttrContext.fill(nt.getAttrib(ht,vt),from,to);
+            if(++ht===32){ht=0;h^=1;}
+          }
+          this.bgTileIds.set(this.bgTileContext.subarray(at+32,at+288),line);
+        }
+        rowScan=scan;rowHT=this.regHT;rowH=this.regH;rowFH=fh;rowV=v;rowVT=vt;
+      }else rowScan=-9;
       return bgLine.call(this,target,scan);
     };
     m.toJSON = () => ({...baseToJSON(), jpChrBanks: Array.from(chrBanks),jpOwners:Array.from(owners),jpDisplayedOwners:Array.from(nes.ppu.entityOwners)});

@@ -136,7 +136,7 @@ class StateSceneRenderer072 extends IntegratedCampaignRenderer062 {
   // request one; avoid allocating 256 temporary pixel arrays every frame.
   // Reset once per build so bank changes and native damage stay immediate.
   this.binaryHashes066=[];
-  const protect=i=>{const owner=ppu.pixrendered[i]&255;return owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);};
+  const shown=this.visible144,protect=i=>shown[ppu.pixrendered[i]&255]===1;
   const clean=(x,y,w,h)=>{for(let yy=Math.max(s.stage===3?0:16,Math.ceil(y));yy<Math.min(240,y+h);yy++)for(let xx=Math.max(0,Math.ceil(x));xx<Math.min(256,x+w);xx++){const i=yy*256+xx;if(protect(i))continue;m[i*4]=255;m[i*4+1]=0;m[i*4+2]=0;}};
   // Scroll-locked arenas only. Match visible nametable rows, never a replay timer.
   const rowIs=(x,y,tiles)=>tiles.every((id,i)=>ppu.bgTileContext[y*320+32+x+8*i]===id);

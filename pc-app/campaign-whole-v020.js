@@ -209,7 +209,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
    // high-ID artery tiles coherent; low-ID pod poses still use the live atlas.
    const artery=r?.config===17&&[0x6a,0x6e].includes(r.id)&&(id>=128||id===0&&pal===12);
    let matte=null,mx=0,my=0;const continuous=!!policy?.continuousIds.has(r.id)||artery,background=policy?.backgroundValues[pal],occupied=layered&&!surface&&ppu.ptTile[base+id].pix.some(value=>value&&!background?.includes(value));
-   if(layered&&!surface&&!continuous){mx=x-(xx&31);my=y-((yy-(map.height===240?16:0))&31);const mk=r.config+'/'+mx+'/'+my;matte=mattes.get(mk);if(!matte){matte=this.nativeRecessMatte(ppu,mx,my,base,hashes,policy);mattes.set(mk,matte);}}
+   if(layered&&!surface&&!continuous){mx=x-(xx&31);my=y-((yy-(map.height===240?16:0))&31);const mk=r.config+'/'+mx+'/'+my;matte=mattes.get(mk);if(!matte){matte=this.recessMatte149(ppu,mx,my,base,hashes,policy);mattes.set(mk,matte);}}
    if(continuous&&!this.layerReferencePalette)this.layerReferencePalette=r.colors;
    const t=pool[used++];t.x=x;t.y=y;t.src=src;t.key=key;t.view=view;t.pal=terrainPalette?map.pals[index]:pal;t.id=id;t.same=same;t.policy=policy;t.layered=layered;t.surface=surface;t.matte=matte;t.mx=mx;t.my=my;t.continuous=continuous;t.occupied=occupied;tiles.push(t);
   }
@@ -247,7 +247,7 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
     }
     continue;
    }
-   for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;const i=yy*256+xx,o=i*4,owner=ppu.pixrendered[i]&255,protectedSprite=owner<65&&!hidden.has(ppu.entityOwners?.[owner])&&!hud.has(owner);
+   for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const xx=x+dx,yy=y+dy;if(xx<0||xx>=256||yy<0||yy>=240)continue;const i=yy*256+xx,o=i*4,protectedSprite=visible[ppu.pixrendered[i]&255];
     const topVoid=hasVoid&&yy<16;
     if(!dynamic&&!protectedSprite&&!topVoid){pixels[o]=255;masterPixels++;}else dynamicPixels++;
     cat=falls||water&&code?.[i]===2?1:baseCat;
@@ -275,6 +275,25 @@ class WholeCampaignRenderer extends UnifiedStageOneRenderer {
   if(s.stage===6)this.auditedFireState(ppu,s,origin,hidden,hud,hashes);
   if(s.stage===7)this.hangarState(ppu,s,origin,hidden,hud,hashes);
   this.layerStats={stage:s.stage,liveTiles,restoredTiles};this.wholeStats={stage:s.stage,boss,origin,masterPixels,dynamicPixels,dirtyBlocks:dirty.size,sourceMatches:matches,sourceSamples:total,views:[...new Set(views)]};
+ }
+ // The flood depends on sixteen native tiles. Reuse it while they are unchanged;
+ // rows split by a scroll change, or not on the tile grid, are always recomputed.
+ recessMatte149(ppu,bx,by,base,hashes,policy){
+  const tile=ppu.bgTileContext,attr=ppu.bgAttrContext,uv=ppu.bgUVContext;let key=by<0?'t'+by:by>208?'b'+by:'',whole=true;
+  if(bx>256)key+='r'+bx;
+  for(let row=0;row<4&&whole;row++)for(let col=0;col<4;col++){
+   const x=bx+col*8,y=by+row*8,y0=Math.max(0,y),y1=Math.min(239,y+7);
+   if(y1<y0||x>280){key+='/';continue;}
+   if(x< -32){whole=false;break;}
+   const a=y0*320+x+32,b=y1*320+x+39;
+   if(uv[a]!==(y0-y)*8||uv[b]!==(y1-y)*8+7||tile[a]!==tile[b]||attr[a]!==attr[b]){whole=false;break;}
+   key+='/'+hashes[tile[a]]+','+attr[a];
+  }
+  if(!whole)return this.nativeRecessMatte(ppu,bx,by,base,hashes,policy);
+  const all=this.recessCache149??=new WeakMap();let cache=all.get(policy);if(!cache)all.set(policy,cache=new Map());
+  let matte=cache.get(key);
+  if(!matte){matte=this.nativeRecessMatte(ppu,bx,by,base,hashes,policy);if(cache.size>=512)cache.clear();cache.set(key,matte);}
+  return matte;
  }
  // Flood only the native mask of a mechanism. Dark pixels enclosed by its
  // original frame are solid recesses; exterior black remains transparent.

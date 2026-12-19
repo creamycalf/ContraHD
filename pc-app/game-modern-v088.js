@@ -97,6 +97,12 @@ function sole115(core,stage,standing){
    else if(target===208)target=wx<1000?214:211;
   }
  }
+ // Floating rocks in the waterfall: stand on the drawn slab, not on the
+ // ledge line the ROM would use for fixed ground.
+ if(stage===2){
+  const m=core.cpu.mem;
+  for(let i=0;i<16;i++)if(m[0x4b8+i]&&m[0x528+i]===16&&Math.abs(m[0x33e+i]-m[0x334])<=20&&Math.abs(m[0x324+i]-28-y)<=2){target=m[0x324+i]-11;break;}
+ }
  // During landing, OAM can still show the last airborne pose for one tick.
  const lift=Math.max(-8,Math.min(stage===4&&target===198?11:8,Math.round((bottom-target)*4)/4));
  return {lift,foot:bottom-lift,bottom,target};

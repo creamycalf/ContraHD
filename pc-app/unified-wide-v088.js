@@ -2,7 +2,7 @@
  const original=WholeCampaignRenderer.prototype.draw;
  WholeCampaignRenderer.prototype.draw=function(...args){
   const gl=this.gl;
-  const stretch=document.body.dataset.display==='stretch',box=screen.parentElement,ratio=(box.clientWidth||1280)/(box.clientHeight||720),rasterHeight=Math.max(240,Math.round((box.clientHeight||720)*(devicePixelRatio||1))),rasterWidth=Math.round(Math.min(ratio,21/9)*rasterHeight);
+  const stretch=document.body.dataset.display==='stretch',box=screen.parentElement,ratio=(box.clientWidth||1280)/(box.clientHeight||720),rasterHeight=Math.min(window.mobileHeight130||Infinity,Math.max(240,Math.round((box.clientHeight||720)*(devicePixelRatio||1)))),rasterWidth=Math.round(Math.min(ratio,21/9)*rasterHeight);
   this.stretchRaster106=stretch?{width:rasterWidth,height:rasterHeight}:null;
   if(stretch&&(this.canvas.width!==rasterWidth||this.canvas.height!==rasterHeight)){this.canvas.width=rasterWidth;this.canvas.height=rasterHeight;}
   if(!stretch&&!window.wideBackgroundOnly088&&(this.canvas.width!==1024||this.canvas.height!==960)){this.canvas.width=1024;this.canvas.height=960;}

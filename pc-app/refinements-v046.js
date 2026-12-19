@@ -129,12 +129,12 @@ class RefinedCampaignParticles extends DreadCampaignParticles {
   const origin=renderer.wholeStats.origin,meta=renderer.worldMeta,mod=(v,n)=>(v%n+n)%n;
   this.fxCanvas??=document.createElement('canvas');this.safeCanvas??=document.createElement('canvas');
   const c=this.fxCanvas;if(c.width!==1024){c.width=1024;c.height=960;this.safeCanvas.width=256;this.safeCanvas.height=240;}
-  const x=c.getContext('2d'),mx=this.safeCanvas.getContext('2d'),mask=mx.createImageData(256,240),a=mask.data;
-  for(let yy=28;yy<222;yy++)for(let xx=5;xx<251;xx++){
-   const i=yy*256+xx,o=i*4,cat=meta[o+2];if(meta[o]!==255||[1,3].includes(surface.codes[i])||surface.edges[i])continue;
+  const x=c.getContext('2d'),mx=this.safeCanvas.getContext('2d'),mask=this.mask149??=mx.createImageData(256,240),a=this.words149??=new Uint32Array(mask.data.buffer),codes=surface.codes,edges=surface.edges;
+  a.fill(0);for(let yy=28;yy<222;yy++)for(let xx=5;xx<251;xx++){
+   const i=yy*256+xx,o=i*4,cat=meta[o+2];if(meta[o]!==255||codes[i]===1||codes[i]===3||edges[i])continue;
    let safe=cat<3;
    if(stage===7&&cat===5){const j=yy*320+xx+32,p=nes.ppu;safe=p.ptTile[(p.f_bgPatternTable?256:0)+p.bgTileContext[j]].pix[p.bgUVContext[j]]===0;}
-   if(safe){a[o]=a[o+1]=a[o+2]=255;a[o+3]=255;}
+   if(safe)a[i]=0xffffffff;
   }
   mx.putImageData(mask,0,0);x.clearRect(0,0,1024,960);x.save();
   if(stage>=5){x.fillStyle=stage===7?'rgba(4,2,12,.16)':'rgba(3,9,18,.11)';x.fillRect(0,0,1024,960);}

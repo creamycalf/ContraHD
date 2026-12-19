@@ -15,16 +15,17 @@ function launchShift132(core,shot){
  const x=shot.x+shot.w/2,y=shot.y+shot.h/2,base=m[0x40]&0x81;
  const tip=poseTip132(core),dir=Math.cos(tip.angle),up=Math.sin(tip.angle);
  const k=Math.min(2.1875,Math.max(1,nativeForeground088.width/1024));
- const cx=pose.x+pose.w/2,cy=pose.y-(window.contactAudit111?.lift||0);
+ // The body is projected from the ROM foot position (scene-stretch.js).
+ const body=pose.x+pose.w/2,foot=Math.abs(m[0x334]-body)<=16?m[0x334]:body,cx=foot+(body-foot)/k,cy=pose.y-(window.contactAudit111?.lift||0);
  let tx=cx+Math.sign(dir)*(pose.w/2-1)/k,ty=cy+pose.h*(pose.h<=16?.52:.30);
  if(base){
-  if(Math.abs(x-cx)>8||y<cy-6||y>cy+9)return zero;
+  if(Math.abs(x-body)>8||y<cy-6||y>cy+9)return zero;
   tx=cx+(pose.w>20?1.5:0)/k;ty=cy+1;
  }else{
   const d=Math.hypot(x-tip.x,y-tip.y);
   if(d>16)return zero;
-  if(m[0xa0]||m[0xa4]){tx=cx+(tip.x-cx)/k;ty=tip.y}
-  else if(up<-.3){ty=cy+1; if(Math.abs(dir)<.2)tx=cx+(tip.x-cx)/k}
+  if(m[0xa0]||m[0xa4]){tx=foot+(tip.x-foot)/k;ty=tip.y}
+  else if(up<-.3){ty=cy+1; if(Math.abs(dir)<.2)tx=foot+(tip.x-foot)/k}
   else if(up>.3)ty=cy+pose.h*.68;
   const t=Math.max(0,Math.min(1,(16-d)/12));
   return {x:(tx-tip.x-.5)*k*t,y:(ty-tip.y-.5)*t};
@@ -34,7 +35,7 @@ function launchShift132(core,shot){
 /* A visual core/outline follows displayed native player-shot ownership only. */
 (()=>{
  const previous=paint;
- paint=function(){const result=previous();if(!nes||!showHD||!gameplayPresentationActive())return result;const mode=document.body.dataset.display,out=mode==='stretch'?$('stretch-screen'):mode==='wide'?$('wide-screen'):screen;if(!out||out.hidden)return result;const x=out.getContext('2d'),w=out.width,stage=renderer.worldStages[level],origin=renderer.getOrigin(stage,nes.ppu),wide=mode==='wide'&&stage.kind==='horizontal'&&w>1024,view=wide?renderer.wideWorld.viewport(level,origin,w/960):null,k=mode==='stretch'?window.sceneStretchAudit?.k||1:1;
+ paint=function(){const result=previous();if(!nes||!showHD||!gameplayPresentationActive())return result;const mode=document.body.dataset.display,out=mode==='stretch'?$('stretch-screen'):mode==='wide'?$('wide-screen'):screen;if(!out||out.hidden)return result;const x=out.getContext('2d'),w=mode==='stretch'?window.sceneStretchAudit?.width||out.width:out.width,stage=renderer.worldStages[level],origin=renderer.getOrigin(stage,nes.ppu),wide=mode==='wide'&&stage.kind==='horizontal'&&w>1024,view=wide?renderer.wideWorld.viewport(level,origin,w/960):null,k=mode==='stretch'?window.sceneStretchAudit?.k||1:1;
  const display=nes.worldDisplay096?.displayed,current=display?.stage===level,shots=current?display.projectiles:[],selected=new Set(current?display.selected:[]),range=!!nes.liveProjectiles092?.context()?.originalRange,edges=wide?window.worldEdgePoses106?.(nes,'projectiles'):null;
  const marks=[];for(let entity=2;entity<10;entity++){
   const p=ContraJP.getEntity(nes.ppu,entity),shot=shots.find(s=>Math.floor(s.slot/2)+2===entity&&selected.has(s.slot));

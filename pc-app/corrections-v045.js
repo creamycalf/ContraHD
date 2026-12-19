@@ -302,7 +302,13 @@ class DreadCampaignParticles extends CampaignWeatherParticles {
    if([2,7].includes(stage)&&meta[o+2]===5){const p=nes.ppu,j=y*320+x+32,id=p.bgTileContext[j];return p.ptTile[(p.f_bgPatternTable?256:0)+id].pix[p.bgUVContext[j]]===0;}
    return false;
   };
-  const mod=(x,n)=>(x%n+n)%n;ctx.save();ctx.beginPath();
+  const mod=(x,n)=>(x%n+n)%n;
+  // These passes flash briefly. Build the costly clip only when one will draw.
+  if(stage!==7){
+   const age=guardian?time-this.guardianEncounter.start:-1,flash=mod(time,6.5);
+   if(!(stage===2?flash<.48||age>=0&&age<1.5:[0,1,2].some(k=>mod(time+k*1.11,4.3)<.58))){this.lastWeather.dreadArcs=0;this.lastWeather.dreadSpores=0;return;}
+  }
+  ctx.save();ctx.beginPath();
   // Pixel-accurate background clipping also protects lower platforms; the
   // first ledge in a column is no longer mistaken for the whole floor.
   for(let y=28;y<220;y++){let start=-1;for(let x=8;x<=248;x++){const ok=x<248&&safe(x,y);if(ok&&start<0)start=x;if(!ok&&start>=0){ctx.rect(start*4,y*4,(x-start)*4,4);start=-1;}}}ctx.clip();

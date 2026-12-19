@@ -44,7 +44,7 @@
 
  // ---------- stage 3 waterfall ----------
  const s3={ready:null,mask:null,tex:null,foam:[],near:null,far:null,pNear:null,pFar:null};
- s3.ready=Promise.all([load('../art/fx-claude/stage3-water-mask-hd.png'),fetch('../art/fx-claude/stage3-foam-hd.json').then(r=>r.json()),load('../art/fx-claude/stage3-water-tex.webp')]).then(([m,f,tex])=>{
+ s3.load=()=>s3.ready??=Promise.all([load('../art/fx-claude/stage3-water-mask-hd.png'),fetch('../art/fx-claude/stage3-foam-hd.json').then(r=>r.json()),load('../art/fx-claude/stage3-water-tex.webp')]).then(([m,f,tex])=>{
   s3.mask=m;s3.foam=f.segments;s3.tex=tex;
   s3.far=sheets(256,768,40,6,11,.5,.55,[210,236,255]);
   s3.near=sheets(256,512,24,5,29,.58,.85,[236,250,255]);
@@ -117,14 +117,16 @@
  // output itself (the scene shader grades the painting); the plate is matched to the GL output
  // by a per-channel gain measured on the ring just outside each crown.
  const s1={crowns:[],ready:null};
- s1.ready=Promise.all([fetch('../art/fx-claude/stage1-canopy.json').then(r=>r.json()),load('../art/fx-claude/stage1-crown.png'),load('../art/fx-claude/stage1-patch.webp'),load('../art/fx-claude/stage1-halo.png'),load('../art/fx-claude/stage1-water.png'),fetch('../art/fx-claude/stage1-shore.json').then(r=>r.json())]).then(([spec,crown,patch,halo,water,shore])=>{
+ s1.load=()=>s1.ready??=Promise.all([fetch('../art/fx-claude/stage1-canopy.json').then(r=>r.json()),load('../art/fx-claude/stage1-crown.png'),load('../art/fx-claude/stage1-patch.webp'),load('../art/fx-claude/stage1-halo.png'),load('../art/fx-claude/stage1-water.png'),fetch('../art/fx-claude/stage1-shore.json').then(r=>r.json())]).then(([spec,crown,patch,halo,water,shore])=>{
   Object.assign(s1,{crownImg:crown,patchImg:patch,haloImg:halo,water,shore:shore.points});
   const pw=32,ph=28,a=canvas2(pw,ph).getContext('2d',{willReadFrequently:true}),b=canvas2(pw,ph).getContext('2d',{willReadFrequently:true});
   for(const c of spec.crowns){if(!c.use)continue;const [cx,cy]=c.cell,[,,bw,bh]=c.box;
    a.clearRect(0,0,pw,ph);a.drawImage(crown,cx,cy,bw,bh,0,0,pw,ph);b.clearRect(0,0,pw,ph);b.drawImage(halo,cx,cy,bw,bh,0,0,pw,ph);
    const A=a.getImageData(0,0,pw,ph).data,B=b.getImageData(0,0,pw,ph).data,ring=new Float32Array(pw*ph);let n=0;
    for(let i=0;i<pw*ph;i++){const w=(B[i*4+3]/255)*(1-A[i*4+3]/255);ring[i]=w>.5?w:0;if(ring[i])n++;}
-   s1.crowns.push({...c,ring,ringCount:n,gain:null,gainAt:-99,jump:0,seed:c.id*1.618});}
+   b.clearRect(0,0,pw,ph);b.drawImage(patch,cx,cy,bw,bh,0,0,pw,ph);const Q=b.getImageData(0,0,pw,ph).data,q=[0,0,0];
+   for(let i=0;i<pw*ph;i++){const w=ring[i];if(w)for(let k=0;k<3;k++)q[k]+=Q[i*4+k]*w;}
+   s1.crowns.push({...c,ring,ringCount:n,patchSum:q,gain:null,gainAt:-99,jump:0,seed:c.id*1.618});}
   const m=canvas2(water.width,water.height).getContext('2d',{willReadFrequently:true});m.drawImage(water,0,0);const md=m.getImageData(0,0,water.width,water.height).data,r=rng(77),gl=[];
   for(let i=0;i<20000&&gl.length<900;i++){const x=Math.floor(r()*water.width),y=Math.floor(r()*water.height);if(md[(y*water.width+x)*4]>200&&md[(Math.min(239,y+2)*water.width+x)*4]>200)gl.push([x,y,r(),r()]);}
   s1.glints=gl.sort((p,q)=>p[0]-q[0]);
@@ -132,7 +134,7 @@
   s1.wave1=dashes(512,256,150,101,.55);s1.wave2=dashes(512,256,110,203,.75);
   s1.foam=(()=>{const c=canvas2(24,6),x=c.getContext('2d'),g=x.createLinearGradient(0,0,24,0);g.addColorStop(0,'rgba(245,252,255,0)');g.addColorStop(.3,'rgba(245,252,255,.95)');g.addColorStop(.7,'rgba(245,252,255,.95)');g.addColorStop(1,'rgba(245,252,255,0)');x.fillStyle=g;x.beginPath();x.ellipse(12,3,12,2.2,0,0,Math.PI*2);x.fill();return c;})();s1.spark=blob(6,'250,254,255');
   s1.tmp=canvas2(256,224);s1.pat=canvas2(256,224);s1.add=canvas2(256,224);s1.wl=canvas2(1024,960);
-  s1.probeA=canvas2(32,28).getContext('2d',{willReadFrequently:true});s1.probeB=canvas2(32,28).getContext('2d',{willReadFrequently:true});
+  s1.probeA=canvas2(32,28).getContext('2d');
  }).catch(e=>{FX.error=String(e);});
  // tileable thin horizontal ripple highlights, like the painted water lines
  function dashes(w,h,count,seed,amax){
@@ -144,22 +146,22 @@
  const lowerBound=(arr,x)=>{let lo=0,hi=arr.length;while(lo<hi){const m=(lo+hi)>>1;arr[m][0]<x?lo=m+1:hi=m;}return lo;};
 
  function probeGain(c,gx,gy,gw,gh){
-  const [cx,cy]=c.cell,[,,bw,bh]=c.box,A=s1.probeA,B=s1.probeB;
+  const A=s1.probeA,q=c.patchSum;
   if(c.ringCount<20)return null;
-  A.clearRect(0,0,32,28);A.drawImage(back,gx,gy,gw,gh,0,0,32,28);B.clearRect(0,0,32,28);B.drawImage(s1.patchImg,cx,cy,bw,bh,0,0,32,28);
-  const P=A.getImageData(0,0,32,28).data,Q=B.getImageData(0,0,32,28).data,s=[0,0,0],q=[0,0,0];
-  for(let i=0;i<896;i++){const w=c.ring[i];if(!w)continue;for(let k=0;k<3;k++){s[k]+=P[i*4+k]*w;q[k]+=Q[i*4+k]*w;}}
+  A.clearRect(0,0,32,28);A.drawImage(back,gx,gy,gw,gh,0,0,32,28);
+  const P=A.getImageData(0,0,32,28).data,s=[0,0,0];
+  for(let i=0;i<896;i++){const w=c.ring[i];if(!w)continue;for(let k=0;k<3;k++)s[k]+=P[i*4+k]*w;}
   return s.map((v,k)=>Math.max(.25,Math.min(1.8,(v+8)/(q[k]+8))));
  }
 
  function drawCrowns(origin,t,phase){
-  const sx=back.width/1024,sy=back.height/960,vx=origin.x*4,vy=origin.y*4;let drawn=0;
+  const sx=back.width/1024,sy=back.height/960,vx=origin.x*4,vy=origin.y*4;let drawn=0,probed=false;
   for(const c of s1.crowns){
    const [bx,by,bw,bh]=c.box;if(bx+bw<vx||bx>vx+1024)continue;
    // only crowns fully inside the drawn backdrop (their pixels are copied from it)
    const gx=Math.floor((bx-vx)*sx),gy=Math.floor((by-vy)*sy),gw=Math.ceil((bx+bw-vx)*sx)-gx,gh=Math.ceil((by+bh-vy)*sy)-gy,[cx,cy]=c.cell;
    const inside=gx>=0&&gx+gw<=back.width&&gy>=0&&gy+gh<=back.height;
-   if(phase-c.gainAt>=8||phase<c.gainAt){if(inside){const g=probeGain(c,gx,gy,gw,gh);if(g){c.jump=c.gain?Math.max(...g.map((v,k)=>Math.abs(v-c.gain[k]))):0;c.gain=c.gain&&c.jump<.08?c.gain.map((v,k)=>v*.5+g[k]*.5):g;}}c.gainAt=phase;}
+   if((!c.gain||phase-c.gainAt>=60||phase<c.gainAt)&&!probed){if(inside){probed=true;const g=probeGain(c,gx,gy,gw,gh);if(g){c.jump=c.gain?Math.max(...g.map((v,k)=>Math.abs(v-c.gain[k]))):0;c.gain=c.gain&&c.jump<.08?c.gain.map((v,k)=>v*.5+g[k]*.5):g;}}c.gainAt=phase;}
    if(!c.gain)continue;
    // calm the sway while the grading changes (fades, flashes) or at the screen edge
    const edge=Math.min(1,Math.max(0,Math.min(gx,back.width-gx-gw)/(24*sx))),calm=(c.jump>.08?0:1)*edge;
@@ -268,7 +270,7 @@
  // Masks come from the native complete-world reference (tools/fx-claude/build-stage5.py):
  // R = open pool, G = striped ice river. Only masked pixels change; the painting is not warped.
  const s5={ready:null};
- s5.ready=load('../art/fx-claude/stage5-water.png').then(img=>{
+ s5.load=()=>s5.ready??=load('../art/fx-claude/stage5-water.png').then(img=>{
   const W=img.width,H=img.height,c=canvas2(W,H),x=c.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0);const d=x.getImageData(0,0,W,H);
   const mk=ch=>{const m=canvas2(W,H),mx=m.getContext('2d'),o=mx.createImageData(W,H);for(let i=0;i<W*H;i++){o.data[i*4]=o.data[i*4+1]=o.data[i*4+2]=255;o.data[i*4+3]=d.data[i*4+ch];}mx.putImageData(o,0,0);return m;};
   s5.pool=mk(0);s5.ice=mk(1);
@@ -316,10 +318,20 @@
 
  // ---------- frame driver ----------
  const handlers={0:drawStage1,1:drawElectric,2:drawStage3,3:drawElectric,4:drawStage5};
+ const assets={0:s1,2:s3,4:s5},fresh={0:()=>({crowns:[]}),2:()=>({foam:[]}),4:()=>({})};
+ function keepOnly(lv){
+  for(const [k,o]of Object.entries(assets)){
+   if(+k===lv){o.load();continue;}
+   for(const c of Object.values(o))if(c instanceof HTMLCanvasElement){c.width=c.height=0;}
+   const load=o.load;for(const key of Object.keys(o))delete o[key];Object.assign(o,fresh[k](),{ready:null,load});
+  }
+ }
+ let keptLevel=-1;
  let lastKey='';
  function sync(){
   const want=FX.enabled&&effects&&started&&nes&&gameplayPresentationActive()&&handlers[level]&&!back.hidden;
   if(!want){if(!layer.hidden){layer.hidden=true;lastKey='';}return;}
+  if(keptLevel!==level){keptLevel=level;keepOnly(level);}
   if(layer.width!==back.width||layer.height!==back.height){layer.width=back.width;layer.height=back.height;lastKey='';}
   const st=back.style,ls=layer.style;
   for(const k of ['left','right','top','bottom','width','height','objectFit','inset'])if(ls[k]!==st[k])ls[k]=st[k];
@@ -335,7 +347,7 @@
   layer.hidden=!ok;FX.audit.drawn=ok;
  }
  const prior=paint;paint=function(){const r=prior();try{sync();}catch(e){FX.error=String(e.stack||e);layer.hidden=true;}return r;};
- (window.stageResourcePreparers106??=[]).push(async stage=>{if(stage===1)await s1.ready;if(stage===5)await s5.ready;if(stage===3){await s3.ready;
+ (window.stageResourcePreparers106??=[]).push(async stage=>{keptLevel=stage-1;keepOnly(stage-1);if(stage===1)await s1.ready;if(stage===5)await s5.ready;if(stage===3){await s3.ready;
   // warm the mask and patterns on the GPU behind the loading screen
   const c=document.createElement('canvas');c.width=64;c.height=64;const x=c.getContext('2d');x.drawImage(s3.mask,0,0,64,64);x.fillStyle=s3.pNear;x.fillRect(0,0,64,64);x.getImageData(0,0,1,1);}});
 })();

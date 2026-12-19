@@ -69,7 +69,7 @@ class CinematicCampaignRenderer extends FlowingWaterRenderer {
   // filled in every stage, while RGB water/foam/far channels stay intact.
   const shadows=this.shadow144??=Uint8Array.from({length:20},(_,dy)=>{const ramp=Math.min(1,dy/5),fade=Math.max(0,Math.min(1,(20-dy)/6)),shadow=ramp*ramp*(3-2*ramp)*Math.exp(-Math.max(0,dy-5)/6)*fade;return 128+Math.round(shadow*127);});
   const last=this.edges144??=new Int16Array(256);last.fill(-100);
-  const enabled=this.cinematicEnabled&&this.reliefActive;
+  const enabled=this.cinematicEnabled&&this.reliefActive,air=this.air149??=Uint8Array.from({length:240},(_,dy)=>Math.round(Math.min(1,dy/64)*72));
   for(let y=0;y<240;y++){
    for(let x=0;x<256;x++){
     const i=y*256+x,o=i*4,code=codes?.[i]||0,prev=y?codes?.[i-256]||0:0;
@@ -77,7 +77,7 @@ class CinematicCampaignRenderer extends FlowingWaterRenderer {
     data[o+3]=0;if(!enabled||y<24||meta[o]!==255||meta[o+2]>=3)continue;
     const lastEdge=last[x],dy=y-lastEdge;
     if(dy>=1&&dy<20){data[o+3]=shadows[dy];shadowPixels++;}
-    else if(code===0||code===2){data[o+3]=Math.round(Math.min(1,(Math.max(0,lastEdge<0?1:(y-lastEdge)/64)))*72);airPixels++;}
+    else if(code===0||code===2){data[o+3]=lastEdge<0?72:dy<0?0:air[dy];airPixels++;}
    }
   }
   this.contactStats={stage:s.stage,enabled:!!(this.cinematicEnabled&&this.reliefActive),shadowPixels,airPixels,sourceUVDisplacement:0,nativeGeometryUnchanged:true};
